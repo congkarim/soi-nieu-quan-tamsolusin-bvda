@@ -1475,7 +1475,7 @@ def wrap_front_signature_block(
             upper.startswith("HÀ NỘI")
             or upper.startswith("CHỦ NHIỆM")
             or upper.startswith("BS ")
-            or text == "Nguyễn Chúc Công"
+            or text.startswith("Chủ nhiệm đề tài")
             or "NGUYỄN CHÚC CÔNG" in upper
         ):
             collected.append(p)
@@ -1522,7 +1522,7 @@ def wrap_front_signature_block(
     for p_src in collected:
         text = (p_src.text or "").strip()
         bold = any(bool(r.bold) for r in p_src.runs)
-        if text == "Nguyễn Chúc Công" or text.startswith("Chủ nhiệm"):
+        if text.startswith("Chủ nhiệm"):
             bold = True
         tr = OxmlElement("w:tr")
         tc = OxmlElement("w:tc")

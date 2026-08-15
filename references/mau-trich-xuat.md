@@ -29,7 +29,7 @@ Không bịa số liệu; ô thiếu ghi `CHƯA CÓ TRONG BÀI` hoặc `CHƯA Đ
 | Thiết kế (hồi cứu / tiến cứu / RCT / tổng quan / …) | |
 | Địa điểm | |
 | Thời gian nghiên cứu | |
-| Đối tượng (tuổi, loại thoát vị) | |
+| Đối tượng (tuổi, loại bệnh / phân nhóm) | |
 | Cỡ mẫu (n) | |
 | Tiêu chuẩn chọn/loại (tóm tắt) | |
 

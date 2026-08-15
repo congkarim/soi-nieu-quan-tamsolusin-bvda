@@ -1,3 +1,6 @@
-# DANH MỤC HÌNH
+# DANH MỤC HÌNH ẢNH
 
-<!-- Trống cho đến khi có bảng/hình/biểu đồ thật. -->
+| Hình | Trang |
+| --- | --- |
+| Hình 1.1. TODO: Cần người dùng cung cấp | |
+

@@ -1,3 +1,6 @@
 # DANH MỤC BẢNG
 
-<!-- Trống cho đến khi có bảng/hình/biểu đồ thật. -->
+| Bảng | Trang |
+| --- | --- |
+| Bảng 3.1. TODO: Cần người dùng cung cấp | |
+
