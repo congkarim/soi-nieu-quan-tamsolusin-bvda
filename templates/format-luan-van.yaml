@@ -1,0 +1,79 @@
+# Cấu hình định dạng luận văn — ADR-010 (+ P9-T2 bố cục / ADR-020).
+# Nguồn: docs/requirements/tom-tat-quy-dinh-lv-bsnt.md + ADR-003.
+
+page:
+  size: A4
+  orientation: portrait
+  margin_top_cm: 3.5
+  margin_bottom_cm: 3.0
+  margin_left_cm: 3.5
+  margin_right_cm: 2.0
+  binding_gutter_cm: 0
+
+typography:
+  font: "Times New Roman"
+  body_pt: 14
+  line_spacing: 1.5
+  first_line_indent_cm: 1.0
+
+page_number:
+  # Override BSNT “giữa trên”: góc dưới phải; Ả Rập từ Đặt vấn đề → trước TLTK
+  # (không số: mục lục, danh mục, TLTK, phụ lục)
+  position: bottom_right
+  front_matter_format: none
+  body_format: decimal
+  back_matter_format: none
+  start_arabic_at: "ĐẶT VẤN ĐỀ"
+  end_arabic_before: "TÀI LIỆU THAM KHẢO"
+
+cover:
+  page_border: true
+  # Lề khung bìa (cm) — khác lề thân BSNT
+  margin_top_cm: 2.0
+  margin_bottom_cm: 2.0
+  margin_left_cm: 2.5
+  margin_right_cm: 2.0
+  inner_pad_cm: 0.7
+  border_outer_pt: 2.25
+  border_inner_pt: 0.75
+  border_gap_pt: 3.0
+  # Khoảng cách từ tên đề tài xuống khối chủ nhiệm/thành viên (cm)
+  author_space_before_cm: 0.9
+  end_marker: "PHỤ BÌA"
+
+styles:
+  Heading 1: LV_Heading_1
+  Heading 2: LV_Heading_2
+  Heading 3: LV_Heading_3
+  Normal: LV_Body
+  Body Text: LV_Body
+  Compact: LV_Body
+  First Paragraph: LV_Body_NoIndent
+  Caption: LV_Table_Title
+  Image Caption: LV_Figure_Title
+  Table Caption: LV_Table_Title
+  Bibliography: LV_Reference
+  TOC Heading: LV_Heading_1
+
+table:
+  border_val: single
+  border_sz: 4
+  header_bold: true
+  cant_split_rows: true
+  uniform_row_height_twips: 300
+  # Research tables (P9-T2 follow-up): full khung chữ; cột số cố định; cột chữ giãn
+  width_mode: window
+  tbl_layout: fixed
+  numeric_col_width_cm: 1.8
+  numeric_col_width_max_cm: 2.4
+  merge_same_col1: true
+  numeric_center: true
+  valign_center: true
+  prefer_keep_table_together: true
+  space_after_table_pt: 12
+
+widows:
+  widow_control: true
+  keep_with_next_headings: true
+  keep_caption_with_table: true
+  page_break_before_major: true

@@ -1,0 +1,144 @@
+# Git ignore — dự án luận văn nghiên cứu
+
+# --- Bí mật và môi trường ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+.secrets/
+
+# --- Dữ liệu nghiên cứu nhạy cảm / gốc ---
+# Raw mặc định không đưa vào Git. Mapping mã nghiên cứu ↔ hồ sơ gốc cũng không commit.
+data/raw/**
+!data/raw/README.md
+data/sensitive/**
+!data/sensitive/README.md
+data/interim/**
+!data/interim/README.md
+data/processed/**
+!data/processed/README.md
+data/sim/**
+**/phi/
+**/pii/
+**/*identifiable*
+**/*dinh-danh*
+**/id-map*
+**/id_map*
+**/linkage*
+**/mapping-ho-so*
+**/mapping_ho_so*
+
+# File dữ liệu / thống kê thường gặp (chỉ commit khi đã ẩn danh và task cho phép)
+*.xlsx
+*.xls
+*.csv
+*.tsv
+.~lock.*
+*.sav
+*.zsav
+*.dta
+*.sas7bdat
+*.mdb
+*.accdb
+*.rdata
+*.RData
+*.rds
+*.feather
+*.parquet
+*.sqlite
+*.db
+*.sql
+*.dump
+
+# Ảnh / media lâm sàng (raw); branding trong templates/ vẫn track được vì không match các path dưới
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.tif
+data/**/*.tiff
+data/**/*.dcm
+data/**/*.dicom
+data/**/*.mp4
+data/**/*.avi
+*.dcm
+*.dicom
+
+# Cho phép dictionary/mẫu không chứa định danh (bỏ comment khi có file cụ thể được duyệt)
+# !data/dictionaries/*.md
+# !data/dictionaries/*.json
+
+# --- Hệ điều hành / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Python / R / Julia (tạm / build) ---
+# Giữ ignore .sav/.spv phòng nhận file từ nguồn ngoài; pipeline phân tích dùng Python (ADR-007), không dùng SPSS.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.Rproj.user/
+.Rhistory
+.Ruserdata
+renv/library/
+*.jl.cov
+*.spv
+*.spo
+
+# --- Node (nếu có tool xuất bản) ---
+node_modules/
+npm-debug.log*
+
+# --- LaTeX / Pandoc build ---
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+_minted*/
+
+# --- Đầu ra build cục bộ ---
+output/
+dist/
+build/
+analysis/outputs/**
+!analysis/outputs/README.md
+*.pdf
+*.docx
+# Cho phép mẫu/quy định chính thức trong templates và tài liệu yêu cầu/đạo đức
+!templates/**/*.pdf
+!templates/**/*.docx
+!templates/reference-luan-van.docx
+!docs/requirements/**/*.pdf
+!docs/ethics/**/*.pdf
+# Bản nộp chính thức Phase 9: stage có chủ đích từng file sau khi đã kiểm tra.
+
+# --- Backup cài đặt / tạm ---
+*.bak.*
+*.tmp
+tmp/
+temp/
+.cache/
+~$*
+
+# --- AI Project OS / agent tạm ---
+# Không ignore .ai/ — đây là nguồn sự thật cần commit.

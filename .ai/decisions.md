@@ -1,0 +1,482 @@
+# Nhật ký quyết định kiến trúc
+
+Chỉ ghi quyết định dài hạn đã được chốt. Không ghi giả định chưa chốt.
+
+
+## ADR-001 — Áp dụng AI Project OS v1.0.0
+
+- ID: `ADR-001`
+- Ngày: `2026-08-03`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Dự án cần khung quản lý agent có nguồn sự thật trong repository. Yêu cầu bắt buộc dùng `congkarim/ai-project-os`.
+
+### Các phương án
+
+- Dùng AI Project OS `v1.0.0` qua script cài đặt chính thức.
+- Sao chép thủ công starter mà không qua script.
+- Tự thiết kế hệ thống quản lý riêng.
+
+### Phương án được chọn
+
+Dùng AI Project OS `v1.0.0` và cài bằng `scripts/install.sh` (dry-run trước, không `--overwrite`).
+
+### Lý do
+
+Đúng quy ước chính thức; có dry-run và chính sách không ghi đè; tránh lệch phiên bản.
+
+### Hệ quả
+
+- Nguồn sự thật nằm ở `AGENTS.md` và `.ai/*`.
+- Commit theo mẫu `[P<phase>-T<task>] ...`.
+- Không tạo file trạng thái trùng vai trò ở thư mục gốc.
+
+### Điều kiện xem xét lại
+
+Khi có phiên bản AI Project OS mới được dự án quyết định nâng cấp, hoặc khi schema tài liệu thay đổi không tương thích.
+
+
+## ADR-002 — Nguyên tắc nội dung và dữ liệu nghiên cứu
+
+- ID: `ADR-002`
+- Ngày: `2026-08-03`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Dự án luận văn dễ bị agent bịa số liệu/tài liệu và dễ lộ dữ liệu định danh nếu không có ràng buộc rõ.
+
+### Các phương án
+
+- Cho phép suy diễn nội dung nghiên cứu để “đầy đủ tài liệu”.
+- Cấm bịa nội dung; đánh dấu thông tin thiếu; bảo vệ dữ liệu gốc và định danh.
+
+### Phương án được chọn
+
+Cấm bịa nội dung nghiên cứu; đánh dấu `TODO: Cần người dùng cung cấp` / `CHƯA XÁC MINH`; dữ liệu gốc bất biến; không commit định danh; `.gitignore` bảo vệ raw/secret/build.
+
+### Lý do
+
+An toàn khoa học và đạo đức nghiên cứu; giữ khả năng kiểm chứng.
+
+### Hệ quả
+
+- Markdown là nguồn nội dung chính (định hướng).
+- BibTeX/script phân tích là nguồn tham chiếu/kết quả khi được tạo ở phase phù hợp.
+- Pipeline PDF/DOCX cụ thể chưa chốt đến khi có mẫu đơn vị đào tạo.
+
+### Điều kiện xem xét lại
+
+Khi đơn vị đào tạo bắt buộc quy trình/tool khác đã được người dùng xác nhận bằng văn bản/mẫu chính thức.
+
+
+## ADR-003 — Mẫu trình bày luận văn (thích ứng BSNT/ĐHYHN)
+
+- ID: `ADR-003`
+- Ngày: `2026-08-03`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Người dùng xác nhận luận văn trình bày giống luận văn thạc sĩ/BSNT ĐHYHN, nhưng thay tên cơ quan và không có người hướng dẫn.
+
+### Các phương án
+
+- Dùng nguyên mẫu ĐHYHN (kể cả tên trường và người hướng dẫn).
+- Thích ứng hình thức BSNT/Thạc sĩ: thay cơ quan; bỏ người hướng dẫn.
+- Tự thiết kế mẫu bệnh viện hoàn toàn mới.
+
+### Phương án được chọn
+
+Giữ cấu trúc/font/lề/trích dẫn theo `templates/Quy-dinh-LV-BSNT.pdf`; trên bìa và phụ bìa dùng **SỞ Y TẾ HÀ NỘI / BỆNH VIỆN ĐA KHOA ĐÔNG ANH** thay cho Bộ/Trường ĐHYHN; **không ghi người hướng dẫn**.
+
+### Lý do
+
+Đúng xác nhận của người dùng; vẫn tái sử dụng quy định hình thức đã có file gốc.
+
+### Hệ quả
+
+- Front matter và pipeline Phase 7–9 phải bỏ mục người hướng dẫn.
+- Logo ĐHYHN trên mẫu gốc **không** dùng; dùng `templates/branding/logo-bvdk-dong-anh.jpg` cho nhận diện BVĐK Đông Anh.
+- Logo Sở Y tế Hà Nội: `TODO: Cần người dùng cung cấp` nếu bắt buộc trên bìa.
+- Tóm tắt quy định gốc vẫn tham chiếu; phần thích ứng dự án ghi trong context và ADR này.
+
+### Điều kiện xem xét lại
+
+Khi cơ quan ban hành mẫu chính thức khác, hoặc yêu cầu lại có người hướng dẫn.
+
+
+## ADR-004 — Gói nộp gồm bài báo và luận văn
+
+- ID: `ADR-004`
+- Ngày: `2026-08-03`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Người dùng xác nhận bản nộp cuối có cả bài báo và luận văn.
+
+### Các phương án
+
+- Chỉ luận văn.
+- Chỉ bài báo.
+- Cả bài báo và luận văn.
+
+### Phương án được chọn
+
+Gói nộp gồm **bài báo** và **luận văn** (luận văn theo ADR-003).
+
+### Lý do
+
+Xác nhận trực tiếp từ người dùng.
+
+### Hệ quả
+
+- Roadmap Phase 7–9 cần đầu ra riêng cho manuscript bài báo và luận văn (cùng nguồn kết quả nghiên cứu; không duy trì hai bộ số liệu lệch nhau).
+- Tạp chí đích: **Tạp chí Nghiên cứu Y học**.
+- Thể lệ: `templates/tap-chi-nghien-cuu-y-hoc.pdf`; tóm tắt `docs/requirements/tom-tat-the-le-bai-bao.md`.
+
+### Điều kiện xem xét lại
+
+Khi cơ quan thay đổi thành phần hồ sơ nộp, hoặc đổi tạp chí đích.
+
+
+## ADR-005 — An toàn dữ liệu hồi cứu nhi khoa
+
+- ID: `ADR-005`
+- Ngày: `2026-08-04`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Đề tài hồi cứu trên trẻ em; dữ liệu thật chưa có nhưng cần chốt quy tắc trước khi tiếp nhận raw/HIS/Excel hoặc file thống kê.
+
+### Các phương án
+
+- Chỉ dựa nguyên tắc chung ADR-002.
+- Bổ sung SOP vận hành + `.gitignore` siết cho nhi khoa/hồi cứu + checklist trước commit.
+
+### Phương án được chọn
+
+SOP tại `docs/quality/quy-tac-an-toan-nghien-cuu.md`; siết `.gitignore` (raw, interim, mapping hồ sơ, file thống kê/SQL/DICOM thường gặp); checklist trước commit liên quan dữ liệu.
+
+### Lý do
+
+Đối tượng nhi khoa tăng rủi ro lộ thông tin; cần quy tắc cụ thể trước Phase 4–5.
+
+### Hệ quả
+
+- Mapping mã nghiên cứu ↔ hồ sơ gốc lưu ngoài Git.
+- `data/raw/`, `data/sensitive/`, `data/interim/` không commit.
+- Phụ lục danh sách BN (nếu có) phải theo mẫu BSNT (không họ tên đầy đủ).
+- Agent và người dùng đối chiếu checklist trong SOP trước khi stage file dữ liệu.
+
+### Điều kiện xem xét lại
+
+Khi bệnh viện ban hành SOP dữ liệu khác, hoặc khi bắt đầu thu thập/export thật phát sinh định dạng chưa cover.
+
+
+## ADR-006 — Pipeline Markdown → DOCX/PDF (Word-first)
+
+- ID: `ADR-006`
+- Ngày: `2026-08-04`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Cần pipeline xuất luận văn và bài báo từ một nguồn nội dung. Mẫu LV và thể lệ Tạp chí Nghiên cứu Y học nghiêng Microsoft Word. Máy phát triển có Pandoc và LibreOffice; chưa có TeX engine trong PATH.
+
+### Các phương án
+
+- LaTeX-first → PDF; DOCX phụ.
+- Markdown → Pandoc DOCX (chính); PDF từ DOCX qua LibreOffice khi cần.
+- Soạn trực tiếp DOCX, bỏ Markdown nguồn.
+
+### Phương án được chọn
+
+Markdown là nguồn sự thật; **Pandoc → DOCX** là đầu ra chính cho luận văn và bài báo; **LibreOffice (`soffice`)** chuyển DOCX → PDF khi cần bản in; LaTeX không dùng mặc định.
+
+### Lý do
+
+Khớp yêu cầu Word của tạp chí và hình thức BSNT/WinWord; tận dụng công cụ đã có; giữ một nguồn Markdown.
+
+### Hệ quả
+
+- Không duy trì bản thảo DOCX độc lập làm nguồn.
+- Tinh chỉnh style (reference.docx, lề, font) thuộc Phase 9.
+- BibTeX/CSL và script xuất tự động chốt dần ở phase sau.
+- Hướng dẫn: `docs/requirements/pipeline-lam-viec.md`.
+
+### Điều kiện xem xét lại
+
+Khi bắt buộc dùng LaTeX, hoặc Pandoc/LibreOffice không đáp ứng mẫu chính thức, hoặc đơn vị yêu cầu toolchain khác.
+
+
+## ADR-007 — Phân tích thống kê bằng Python (không dùng SPSS)
+
+- ID: `ADR-007`
+- Ngày: `2026-08-04`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Trước đây ghi nhận SPSS 25 theo thông tin ban đầu. Người dùng yêu cầu đổi sang công cụ phân tích và thống kê bằng Python.
+
+### Các phương án
+
+- Giữ SPSS 25.
+- Dùng Python cho toàn bộ phân tích/thống kê và xuất bảng–hình.
+- Dùng R hoặc hỗn hợp SPSS + Python.
+
+### Phương án được chọn
+
+**Python** là toolchain phân tích thống kê chính; **không dùng SPSS 25** cho pipeline dự án.
+
+### Lý do
+
+Xác nhận trực tiếp từ người dùng; khớp nguyên tắc script tái lập và một nguồn kết quả đưa vào Markdown.
+
+### Hệ quả
+
+- Script phân tích nằm dưới `analysis/scripts/` (tạo khi có task tương ứng).
+- Bảng/hình trong luận văn và bài báo xuất từ script Python (hoặc output do script tạo), không sửa số tay lệch nguồn.
+- Dependency Python sẽ được pin (`requirements.txt` / lock) ở task thiết lập môi trường phân tích. Hiện máy có `pandas`/`numpy`; `scipy`/`statsmodels`/`matplotlib` chưa cài đủ.
+- `.gitignore` vẫn chặn `.sav`/`.spv` phòng nhận file từ nguồn khác — không có nghĩa dùng SPSS.
+
+### Điều kiện xem xét lại
+
+Khi người dùng hoặc cơ quan bắt buộc phần mềm thống kê khác.
+
+
+## ADR-008 — Chính sách chọn năm và tỷ lệ tài liệu tiếng Việt (Phase 2)
+
+- ID: `ADR-008`
+- Ngày: `2026-08-04`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Cần quy tắc rõ khi tổng hợp y văn: tránh bỏ sót tài liệu kinh điển vì hạn năm, đồng thời ưu tiên bằng chứng kỹ thuật gần đây; đảm bảo tỷ lệ tiếng Việt tối thiểu theo yêu cầu người dùng.
+
+### Các phương án
+
+- Hạn một mốc năm chung cho mọi loại tài liệu.
+- Phân tầng: kinh điển không hạn năm; tài liệu liên quan kỹ thuật từ 2020; không hạn số lượng; tiếng Việt ≥ 20% danh mục cuối.
+- Không quy định tỷ lệ ngôn ngữ.
+
+### Phương án được chọn
+
+Phân tầng năm + không hạn số lượng + tiếng Việt ≥ 20% danh mục cuối cùng được dùng/trích dẫn. Chi tiết: `references/chien-luoc-tim-kiem.md`.
+
+### Lý do
+
+Khớp chỉ đạo người dùng (`2026-08-04`); cân bằng nền tảng lý thuyết và cập nhật kỹ thuật; bắt buộc có bằng chứng trong nước.
+
+### Hệ quả
+
+- Source log / evidence matrix phải gắn nhãn `kinh_dien` | `ky_thuat`.
+- Trước đóng Phase 2 phải kiểm tra tỷ lệ tiếng Việt.
+- Tài liệu người dùng nộp qua `references/inbox/` theo `references/HUONG-DAN-NOP-TAI-LIEU.md`.
+
+### Điều kiện xem xét lại
+
+Khi đơn vị đào tạo / tạp chí áp đặt hạn năm hoặc tỷ lệ ngôn ngữ khác; hoặc khi thiếu nguồn tiếng Việt sau tìm kiếm đầy đủ trên cổng đã chốt.
+
+
+## ADR-009 — Hai profile xuất bản PRE_DATA / FINAL_REAL_DATA và ý nghĩa “DONE khung”
+
+- ID: `ADR-009`
+- Ngày: `2026-08-04`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Người dùng yêu cầu luận văn hoàn chỉnh về hình thức trước khi có dữ liệu thật. Phase 5–7 trước đó ghi `DONE` ở mức khung/demo, dễ hiểu nhầm đã thu thập và phân tích thật. Cần tách trạng thái sẵn sàng khung khỏi thực thi trên dữ liệu nghiên cứu.
+
+### Các phương án
+
+- Tiếp tục QC Phase 8 như thể Phase 5–7 đã hoàn tất thực tế.
+- Rebaseline: phân biệt “khung đã thiết kế” và “đã chạy dữ liệu thật”; dùng hai profile build từ cùng nguồn Markdown.
+- Tạo bản thảo DOCX độc lập song song với Markdown.
+
+### Phương án được chọn
+
+1. Hai profile build: `PRE_DATA` (bản in thử; ô số liệu trống; không dùng số demo) và `FINAL_REAL_DATA` (chỉ khi run `REAL_PROCESSED`, cross-check PASS, không còn slot bắt buộc).
+2. Roadmap ghi rõ Phase 5–6 thực thi chờ dữ liệu thật; Phase 7 hiện là bản thảo trước dữ liệu.
+3. Hợp đồng kết quả có output key; luận văn và bài báo cùng đọc output đã khóa.
+4. Đặc tả và work package: `docs/quality/bao-cao-ra-soat-va-ke-hoach-tai-cau-truc-truoc-du-lieu.md` (đã duyệt `2026-08-04`).
+
+### Lý do
+
+Khớp yêu cầu người dùng; tránh số giả; giữ một nguồn nội dung (ADR-006/007); làm rõ cổng `READY_FOR_REAL_DATA`.
+
+### Hệ quả
+
+- Không điền số demo vào `PRE_DATA` hay `FINAL_REAL_DATA`.
+- Task QC cũ P8-T2–T5 hoãn đến khi có kết quả thật / sau WP6 tùy phạm vi.
+- Thứ tự tái cấu trúc: WP0 → WP1 → WP2∥WP3 → WP4 → WP5 → WP6 → (dữ liệu) → WP7.
+- Cần `manuscript/main.md`, reference/CSL và pipeline bảng theo đúng đơn vị BN/cuộc mổ/bên.
+
+### Điều kiện xem xét lại
+
+Khi đơn vị đào tạo bắt buộc định dạng/tool khác; hoặc khi người dùng chốt thay đổi bộ bảng Chương 3 / SAP trước khi khóa WP1.
+
+
+## ADR-010 — Định dạng luận văn: lề BSNT, hệ LV_*, post-process DOCX
+
+- ID: `ADR-010`
+- Ngày: `2026-08-05`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Cần xuất DOCX/PDF sẵn sàng in đóng quyển. Mẫu đề cương `de_cuong_TVB-01-trocart-v01.docx` dùng lề 2,54 cm, không khung bìa, Heading theme xanh. Quy định BSNT (ADR-003) và người dùng đã chốt **bộ lề B**. Pandoc `reference.docx` một mình không đủ khung trang theo section và số trang hai chế độ.
+
+### Các phương án
+
+- Sao chép hình thức mẫu đề cương (lề 2,54; không khung).
+- Chỉ chỉnh tay trong Word sau mỗi lần build.
+- Config YAML + `reference.docx` (style `LV_*`) + script post-process sau Pandoc (lề BSNT).
+
+### Phương án được chọn
+
+1. Lề cố định (cm): trên **3,5** / dưới **3,0** / trái **3,5** / phải **2,0**; gutter 0 — khai báo tại `templates/format-luan-van.yaml`.
+2. Hệ style `LV_*` trong `templates/reference-luan-van.docx` (Times New Roman, đen, body 13 pt, giãn 1,5).
+3. `scripts/format_docx.py` sau Pandoc: khung bìa (`pgBorders` section 0), tách section, số trang (La Mã front matter / Ả Rập từ Đặt vấn đề), map style, keep-with-next, widow/orphan, bảng `cantSplit`.
+4. Mẫu TVB-01 chỉ là tham chiếu cấu trúc đề cương — xem `docs/requirements/phan-tich-mau-de-cuong-tvb-01.md`.
+
+### Lý do
+
+Khớp ADR-003/BSNT và yêu cầu in đóng quyển; một bộ thông số không đổi tùy ý; tái lập được qua script.
+
+### Hệ quả
+
+- Build PRE_DATA / Phase 9 gọi post-process trước khi (tuỳ chọn) chuyển PDF.
+- Không dùng màu Heading theme Word của mẫu đề cương.
+- Codebook phụ lục theo dictionary Python (ADR-007), không gắn SPSS làm chuẩn dự án.
+
+### Điều kiện xem xét lại
+
+Khi hội đồng/đơn vị ban hành quy định lề/font khác đã xác nhận bằng văn bản.
+
+### Bổ sung sau rà soát PRE_DATA (`2026-08-05`)
+
+- Cỡ chữ thống nhất **14 pt**.
+- Số trang **giữa–dưới** (footer); chỉ đánh từ Đặt vấn đề đến hết kết luận; **không** đánh TLTK/phụ lục.
+- Bỏ phụ bìa; tóm tắt VI/EN chỉ thuộc bài báo; mục lục Pandoc sau front matter.
+- Chi tiết sửa: `docs/quality/ke-hoach-sua-sau-ra-soat-pre-data.md`.
+
+
+## ADR-019 — Skill rà soát luận văn cho Cursor và Codex
+
+- ID: `ADR-019`
+- Ngày: `2026-08-13`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Repo cần skill rà soát/biên tập luận văn y khoa (`medical-thesis-review`) dùng được trên cả Cursor và Codex. Cursor đọc `.cursor/skills/`; Codex đọc `.agents/skills/` (không đọc `.cursor/skills/`). Đã có skill văn phong `.cursor/skills/van-phong-hoc-thuat/` (chỉ Cursor).
+
+### Các phương án
+
+- Cài skill cấp user (`~/.cursor/skills/`, `~/.codex/skills/`, `~/.agents/skills/`).
+- Copy nội dung skill vào từng thư mục tool (dễ lệch bản).
+- Một nguồn trong repo; symlink tương đối vào đúng đường dẫn từng tool.
+
+### Phương án được chọn
+
+1. Nguồn: `medical-thesis-review-skill/medical-thesis-review/` (không sửa `SKILL.md` khi cài).
+2. Codex: `.agents/skills/medical-thesis-review` → symlink tới nguồn.
+3. Cursor: `.cursor/skills/medical-thesis-review` → symlink tới cùng nguồn.
+4. `AGENTS.md` chứa snippet kích hoạt skill và phân vai với `van-phong-hoc-thuat`.
+5. Không cài cấp user; không mở Phase 9.
+
+### Lý do
+
+Một lõi skill; mỗi tool đọc đúng path chính thức; tránh lệch bản giữa Cursor và Codex.
+
+### Hệ quả
+
+- Rà soát/phản biện chương đã có: `medical-thesis-review` (PLAN-FIRST).
+- Soạn đoạn mới / kiểm soát văn phong: `van-phong-hoc-thuat`.
+- Khi trùng: toàn vẹn khoa học của `medical-thesis-review` trước; checklist văn phong khi viết lại câu chữ.
+
+### Điều kiện xem xét lại
+
+Khi Cursor/Codex đổi đường dẫn discovery skill; khi cần cài `van-phong-hoc-thuat` sang Codex; khi tách skill cá nhân khỏi repo.
+
+
+## ADR-020 — Skill bố cục luận văn cho Cursor và Codex
+
+- ID: `ADR-020`
+- Ngày: `2026-08-14`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Phase 9 cần chỉnh bố cục bản in FINAL theo từng khối (bìa → phụ lục) và đóng gói thành skill tái sử dụng cho đề tài khác. Cursor đọc `.cursor/skills/`; Codex đọc `.agents/skills/`. Đã có mẫu một-lõi-symlink ở ADR-019.
+
+### Các phương án
+
+- Chỉ sửa ad-hoc `format_docx.py` / YAML mà không skill.
+- Copy skill vào từng tool (dễ lệch).
+- Một nguồn trong repo; symlink tương đối (giống ADR-019).
+
+### Phương án được chọn
+
+1. Nguồn: `bo-cuc-luan-van-skill/bo-cuc-luan-van/` (không sửa `SKILL.md` khi cài).
+2. Codex: `.agents/skills/bo-cuc-luan-van` → symlink tới nguồn.
+3. Cursor: `.cursor/skills/bo-cuc-luan-van` → symlink tới cùng nguồn.
+4. `AGENTS.md` phân vai: nội dung → `medical-thesis-review`; văn phong → `van-phong-hoc-thuat`; **bố cục bản in → `bo-cuc-luan-van`**.
+5. Phạm vi mặc định: chỉ luận văn; bài báo để sau.
+6. Ràng buộc: layout-only; sửa theo 4 lớp (Markdown cấu trúc / build / reference.docx / YAML+post-process); PLAN-FIRST; Bước 0 dò pipeline khi áp dụng đề tài khác.
+
+### Lý do
+
+Tách rõ nội dung khoa học khỏi hình thức in; một lõi skill cho hai tool; tái lập được qua script inspect/gate.
+
+### Hệ quả
+
+- Chuỗi task P9-T2.x sửa từng khối theo skill.
+- Gate `check_layout_only.py` sau mỗi rebuild.
+- Skill v0.1 lúc scaffold; **đã chốt v1.0** sau rà soát bản in FINAL (`2026-08-14`, P9-T2.13).
+- **Skill v1.1** (`2026-08-15`, P9-T2.1 front-matter + số trang): đóng gói quy ước bìa / chữ ký / danh mục 2 cột / mục lục có số / pipeline PDF→fill→PDF; reference `front-matter-va-so-trang.md`. Mô hình một-lõi-symlink **không đổi**.
+- Override đề tài này (ghi trong skill, không đổi BSNT gốc): `page_number.position: bottom_right`; mục lục chỉ Đặt vấn đề → Kết luận/kiến nghị; không số trang trên front/TOC/danh mục/TLTK/phụ lục; bỏ danh mục đối tượng trống.
+- **Skill v1.2** (`2026-08-15`, P9-T2.1 bảng + TOC + CHƯƠNG 5): bảng nghiên cứu (autofit khung chữ, cột số cố định, `vMerge` cột 1, keep caption→ghi chú→bảng); mục lục strip bullet (`numPr`) + thụt cấp; KL/KN = `CHƯƠNG 5` (+ 5.1/5.2); reference `bang-nghien-cuu-va-muc-luc.md`. Mô hình một-lõi-symlink **không đổi**.
+
+### Điều kiện xem xét lại
+
+Khi mở rộng skill sang bài báo NCYH; khi Cursor/Codex đổi đường dẫn discovery; khi đổi toolchain xuất bản (không còn Word-first); khi đổi vị trí số trang / phạm vi mục lục / đánh số KL/KN so với override v1.1–v1.2 trên đề tài này.
+
+
+## ADR-000 — Mẫu quyết định
+
+- ID: `ADR-000`
+- Ngày: `—`
+- Trạng thái: `HỦY` (chỉ giữ làm mẫu cấu trúc; không phải quyết định dự án)
+
+### Bối cảnh
+
+Mẫu từ starter AI Project OS.
+
+### Các phương án
+
+- Không áp dụng.
+
+### Phương án được chọn
+
+Không áp dụng.
+
+### Lý do
+
+Tránh hiểu nhầm mẫu thành quyết định đã chốt.
+
+### Hệ quả
+
+- Các ADR thật bắt đầu từ `ADR-001`.
+
+### Điều kiện xem xét lại
+
+Không áp dụng.

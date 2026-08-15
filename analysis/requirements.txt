@@ -1,0 +1,17 @@
+# Phân tích thống kê — pin dependency (P6-T1 / ADR-007)
+#
+# Python mục tiêu: 3.12.x
+# Cài trong virtualenv (khuyến nghị):
+#   uv venv analysis/.venv
+#   uv pip install -r analysis/requirements.txt --python analysis/.venv/bin/python
+#
+# Không dùng SPSS.
+
+pandas==3.0.3
+numpy==2.5.0
+scipy>=1.11,<2
+statsmodels>=0.14,<1
+matplotlib>=3.8,<4
+streamlit>=1.48,<2
+openpyxl>=3.1,<4
+PyYAML>=6,<7
