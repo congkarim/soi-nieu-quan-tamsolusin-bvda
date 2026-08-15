@@ -65,7 +65,7 @@ Dự án đề tài mới → điền start.md / context → PRE_DATA trống �
 
 ## 3. Tách template một lần (đã thực hiện / tái lập)
 
-Thư mục chuẩn: `../luan-van-ai-template` (cạnh repo ví dụ).
+Thư mục chuẩn (đã tạo): `/home/congnc/Code/luan-van-ai-template` (cạnh repo ví dụ).
 
 1. Copy cây khung (không copy `.git` của ví dụ) → `git init` mới (tránh history số liệu/đề tài cũ).
 2. Xóa lớp B; để stub Markdown `TODO: Cần người dùng cung cấp` đủ build PRE_DATA.
@@ -92,7 +92,7 @@ Script tái lập (trong repo ví dụ): `scripts/extract_luan_van_template.sh`.
 7. Chỉ khi đó mới vào Phase 1 (câu hỏi / mục tiêu).
 8. **Không** copy chương, bảng kết quả, bib, hay `data_sim` từ repo ví dụ thoát vị.
 
-Dự án stub minh họa (ô trống, sẵn Phase 0): `../luan-van-ai-de-tai-moi`.
+Dự án stub minh họa (đã bootstrap): `/home/congnc/Code/luan-van-ai-de-tai-moi` — Phase 0 / P0-T2; PRE_DATA trống số liệu; chờ điền đề tài thật trước Phase 1.
 
 ---
 
