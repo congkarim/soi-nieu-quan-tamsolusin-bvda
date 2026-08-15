@@ -59,6 +59,16 @@ printf '%s\n' '# Protocol' '' 'Thư mục đề cương / phương pháp. Điề
 # Quality: chỉ giữ an toàn + báo cáo định dạng khung (nếu có)
 find "$DEST/docs/quality" -maxdepth 1 -type f -name '*.md' ! -name 'quy-tac-an-toan-nghien-cuu.md' \
   ! -name 'bao-cao-kiem-tra-dinh-dang.md' -delete 2>/dev/null || true
+rm -f "$DEST/docs/requirements/phan-tich-mau-de-cuong-tvb-01.md" 2>/dev/null || true
+# README data buckets (không mang DOT/freeze đề tài ví dụ)
+printf '%s\n' '# data/' '' 'Bucket dữ liệu nghiên cứu. Raw/sensitive/interim/processed/sim mặc định gitignore (giữ README).' 'Dictionaries và mẫu nhập liệu: điền ở Phase 4 của đề tài mới. Không commit PHI.' '' \
+  > "$DEST/data/README.md"
+printf '%s\n' '# data/processed' '' 'Dataset phân tích đã ẩn danh (gitignore). Khóa freeze ghi nhận trong docs/protocol khi có.' '' \
+  > "$DEST/data/processed/README.md"
+printf '%s\n' '# data/interim' '' 'Bản trung gian làm sạch (gitignore). Không commit định danh.' '' \
+  > "$DEST/data/interim/README.md"
+printf '%s\n' '# analysis/reports' '' 'Báo cáo chạy phân tích / inventory / cross-check của đề tài mới (tạo khi Phase 5–6).' '' \
+  > "$DEST/analysis/reports/README.md"
 
 rm -f "$DEST/docs/ethics/"*.pdf 2>/dev/null || true
 printf '%s\n' '# Ethics' '' 'Đặt PDF phê duyệt đạo đức của đề tài mới tại đây (không commit nếu chứa thông tin nhạy cảm ngoài phạm vi cho phép).' '' \
@@ -173,15 +183,21 @@ fm.mkdir(parents=True, exist_ok=True)
 (fm / "loi-cam-on.md").write_text("# LỜI CẢM ƠN\n\nTODO: Cần người dùng cung cấp.\n", encoding="utf-8")
 (fm / "loi-cam-doan.md").write_text("# LỜI CAM ĐOAN\n\nTODO: Cần người dùng cung cấp.\n", encoding="utf-8")
 (fm / "danh-muc-viet-tat.md").write_text(
-    "# DANH MỤC CÁC CHỮ VIẾT TẮT\n\n| Viết tắt | Giải nghĩa |\n| --- | --- |\n| TODO | Cần người dùng cung cấp |\n",
+    "# DANH MỤC CHỮ VIẾT TẮT\n\n| Viết tắt | Giải nghĩa |\n| --- | --- |\n| TODO | Cần người dùng cung cấp |\n",
     encoding="utf-8",
 )
-for name, title in [
-    ("danh-muc-bang.md", "DANH MỤC BẢNG"),
-    ("danh-muc-hinh.md", "DANH MỤC HÌNH"),
-    ("danh-muc-bieu-do.md", "DANH MỤC BIỂU ĐỒ"),
-]:
-    (fm / name).write_text(f"# {title}\n\n<!-- Trống cho đến khi có bảng/hình/biểu đồ thật. -->\n", encoding="utf-8")
+(fm / "danh-muc-bang.md").write_text(
+    "# DANH MỤC BẢNG\n\n| Bảng | Trang |\n| --- | --- |\n| Bảng 3.1. TODO: Cần người dùng cung cấp | |\n",
+    encoding="utf-8",
+)
+(fm / "danh-muc-hinh.md").write_text(
+    "# DANH MỤC HÌNH ẢNH\n\n| Hình | Trang |\n| --- | --- |\n| Hình 1.1. TODO: Cần người dùng cung cấp | |\n",
+    encoding="utf-8",
+)
+(fm / "danh-muc-bieu-do.md").write_text(
+    "# DANH MỤC BIỂU ĐỒ\n\n<!-- Trống cho đến khi có biểu đồ thật. -->\n",
+    encoding="utf-8",
+)
 (fm / "tom-tat-vi.md").write_text("# TÓM TẮT\n\nTODO: Cần người dùng cung cấp — tóm tắt tiếng Việt (dùng cho bài báo).\n", encoding="utf-8")
 (fm / "tom-tat-en.md").write_text("# ABSTRACT\n\nTODO: Cần người dùng cung cấp — English abstract.\n", encoding="utf-8")
 (fm / "muc-luc.md").write_text("# MỤC LỤC\n\n<!-- Sinh bởi pipeline build; file này chỉ tham chiếu. -->\n", encoding="utf-8")
