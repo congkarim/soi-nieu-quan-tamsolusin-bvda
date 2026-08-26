@@ -1,3 +1,4 @@
+<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
 # Thông tin cần người dùng cung cấp
 
 Tài liệu này thuộc Phase 0. Không tự điền thay người dùng.

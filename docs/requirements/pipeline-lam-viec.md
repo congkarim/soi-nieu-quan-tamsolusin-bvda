@@ -1,3 +1,4 @@
+<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
 # Pipeline làm việc sơ bộ
 
 Ngày chốt: `2026-08-04` (ADR-006).  
@@ -7,7 +8,7 @@ Không thay thế mẫu chi tiết Phase 9.
 
 1. **Một nguồn nội dung**: viết và sửa trong Markdown (UTF-8).
 2. **Tham chiếu** (sau này): BibTeX / CSL — `CHƯA XÁC MINH` tool cụ thể đến Phase 2+.
-3. **Kết quả thống kê**: script **Python** → bảng/hình xuất ra → đưa vào Markdown (không sửa số tay lệch script/output). Không dùng SPSS trong pipeline dự án (ADR-007).
+3. **Kết quả thống kê**: script **Python** → `analysis/outputs/<data_version>/results.json` + bảng Markdown → inject token `{{TABLE:}}` / `{{VALUE:}}` lúc build (ADR-030). Không sửa số tay lệch bundle.
 4. **Không** duy trì bản thảo DOCX độc lập song song làm nguồn sự thật.
 5. Luận văn và bài báo dùng **cùng nguồn kết quả**; kiểm tra chéo ở Phase 8.
 

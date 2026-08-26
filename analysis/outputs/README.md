@@ -1,14 +1,13 @@
-# Analysis outputs
+# Outputs phân tích
 
-Thư mục output chạy script (bảng/hình/JSON).  
-**Mặc định không commit** (xem `.gitignore`).
+Mỗi lần chạy analyze ghi vào:
 
-## Quy ước
+```text
+analysis/outputs/<data_version>/
+  results.json      # values + tables map
+  bang-*.md         # bảng Markdown để {{TABLE:…}}
+```
 
-| Chế độ | Thư mục gợi ý | Được dùng làm kết quả NC? |
-| --- | --- | --- |
-| Smoke `--demo` (P6) | `demo-smoke/` | **Không** |
-| Smoke WP4 | `wp4-demo/` | **Không** |
-| Phân tích thật | `run-YYYYMMDD/` hoặc theo `processed_version` | Có — sau khi có freeze + `--input` |
+`data_version` phải khớp `manuscript_binding.data_version` trong `.ai/state.yaml`.
 
-Tóm tắt chạy P6-T2: `analysis/reports/p6-t2-run-log.md`.
+Thư mục này gitignore nội dung chạy (giữ README). Khi đề tài cần commit bundle đã QC, stage có chủ đích từng file.

@@ -6,11 +6,11 @@ TODO: Cần người dùng cung cấp — tên đề tài / tên thư mục repo
 
 ## Mục đích
 
-Quản lý toàn bộ quá trình xây dựng công trình nghiên cứu / luận văn theo AI Project OS `v1.0.0`, từ ý tưởng đến xuất DOCX/PDF sẵn sàng in.
+Quản lý toàn bộ quá trình xây dựng công trình nghiên cứu / luận văn theo AI Project OS **v2.0.0** (phase A–F), từ ý tưởng đến xuất DOCX/PDF sẵn sàng in.
 
 ## Vấn đề cần giải quyết
 
-Thiếu khung làm việc có kiểm soát để agent và người dùng theo dõi bối cảnh, roadmap, task và nguồn nội dung nghiên cứu mà không bịa số liệu, không lẫn dữ liệu nhạy cảm vào Git.
+Thiếu khung làm việc có kiểm soát để agent và người dùng theo dõi bối cảnh, roadmap, task, khóa dữ liệu và nguồn nội dung nghiên cứu mà không bịa số liệu, không lẫn dữ liệu nhạy cảm vào Git, không đoán phase đang thao tác.
 
 ## Người sử dụng
 
@@ -20,9 +20,10 @@ Thiếu khung làm việc có kiểm soát để agent và người dùng theo d
 
 ## Phạm vi
 
-- Workflow nghiên cứu theo phase/task AI Project OS.
-- Một nguồn nội dung: Markdown + BibTeX + script phân tích Python.
+- Workflow nghiên cứu theo phase A–F + task AI Project OS.
+- Một nguồn nội dung: Markdown + BibTeX + script phân tích Python + results bundle.
 - Pipeline xuất bản: Markdown → Pandoc → DOCX; PDF qua LibreOffice khi cần.
+- Profile SIM / REAL (alias PRE_DATA / FINAL_REAL_DATA).
 
 ## Ngoài phạm vi
 
@@ -32,16 +33,16 @@ Thiếu khung làm việc có kiểm soát để agent và người dùng theo d
 
 ## Nguyên tắc thiết kế
 
-- AI Project OS là nguồn quy ước vận hành.
+- AI Project OS + `.ai/state.yaml` là nguồn quy ước / trạng thái máy đọc.
 - Không bịa nội dung nghiên cứu; đánh dấu phần chưa biết.
 - Dữ liệu gốc bất biến; không commit định danh.
-- Chỉ làm đúng task hiện tại.
+- Chỉ làm đúng task / phase đã xác nhận (ADR-031).
 
 ## Công nghệ hoặc định dạng sử dụng
 
-- AI Project OS `v1.0.0`.
+- AI Project OS `v2.0.0`.
 - Phân tích: Python (ADR-007); không dùng SPSS mặc định.
-- Pipeline: ADR-006 / ADR-009 / ADR-010.
+- Pipeline: ADR-006 / ADR-009 / ADR-010 / ADR-028–030.
 - Mẫu hình thức mặc định kèm template: BSNT (`templates/Quy-dinh-LV-BSNT.pdf`) — xác nhận lại nếu đơn vị khác.
 
 ## Thông tin nghiên cứu hiện có
@@ -52,8 +53,9 @@ Xem `docs/requirements/thong-tin-can-cung-cap.md`. Mọi ô bắt buộc còn `T
 
 ```sh
 git status --short
-./scripts/render-luan-van.sh --pre-data --pdf
-MAKE_PDF=1 PROFILE=PRE_DATA ./scripts/build_pre_data.sh
+python3 scripts/check_state.py
+python3 scripts/stamp_provenance.py --check
+./scripts/render-luan-van.sh --sim --pdf
 ```
 
 ## Ràng buộc
@@ -61,3 +63,4 @@ MAKE_PDF=1 PROFILE=PRE_DATA ./scripts/build_pre_data.sh
 - Không commit secret, raw có định danh, `.env`.
 - Không bịa metadata khoa học.
 - Chi tiết: `docs/quality/quy-tac-an-toan-nghien-cuu.md`.
+- Bản đồ phase: `docs/requirements/ban-do-phase-a-f.md`.

@@ -1,3 +1,4 @@
+<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
 # Báo cáo kiểm tra định dạng luận văn (PRE_DATA) — sau sửa nhận xét
 
 Ngày: `2026-08-05` (tối).  

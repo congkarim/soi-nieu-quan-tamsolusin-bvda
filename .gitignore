@@ -21,6 +21,7 @@ data/interim/**
 data/processed/**
 !data/processed/README.md
 data/sim/**
+!data/sim/README.md
 **/phi/
 **/pii/
 **/*identifiable*

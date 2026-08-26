@@ -1,0 +1,44 @@
+os_version: 2.0.0
+active_phase: null
+phases:
+  A:
+    status: TODO
+    gate_passed: null
+  B:
+    status: TODO
+    gate_passed: null
+  C:
+    status: TODO
+    gate_passed: null
+  D:
+    status: TODO
+    gate_passed: null
+  E:
+    status: TODO
+    gate_passed: null
+  F:
+    status: TODO
+    gate_passed: null
+locks:
+  variables:
+    status: OPEN
+    version: null
+    source: null
+    sha256: null
+  sim:
+    status: OPEN
+    version: null
+    seed: null
+    n_analytic: null
+    source: null
+    sha256: null
+    depends_on: null
+  real:
+    status: OPEN
+    version: null
+    source: null
+    sha256: null
+    depends_on: null
+manuscript_binding:
+  profile: SIM
+  data_version: null

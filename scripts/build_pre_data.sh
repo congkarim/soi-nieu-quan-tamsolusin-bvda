@@ -1,12 +1,22 @@
 #!/usr/bin/env bash
-# Build bản luận văn PRE_DATA (DOCX; PDF tùy chọn).
-# ADR-006 / ADR-009 / ADR-010 (+ rà soát PRE_DATA).
+# Build bản luận văn (DOCX; PDF tùy chọn).
+# ADR-006 / ADR-009 / ADR-010 / ADR-028–030 (OS v2).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
-PROFILE="${PROFILE:-PRE_DATA}"
+# Chuẩn hóa profile: SIM|REAL (+ alias PRE_DATA|FINAL_REAL_DATA)
+PROFILE_RAW="${PROFILE:-SIM}"
+case "$PROFILE_RAW" in
+  PRE_DATA|SIM) PROFILE="SIM"; PANODOC_PROFILE="PRE_DATA" ;;
+  FINAL_REAL_DATA|REAL) PROFILE="REAL"; PANODOC_PROFILE="FINAL_REAL_DATA" ;;
+  *)
+    echo "PROFILE không hợp lệ: $PROFILE_RAW (dùng SIM|REAL|PRE_DATA|FINAL_REAL_DATA)" >&2
+    exit 2
+    ;;
+esac
+
 OUT_DIR="${OUT_DIR:-$ROOT/output}"
 STAMP="$(date +%Y%m%d)"
 DOCX="$OUT_DIR/luan-van-${PROFILE}-${STAMP}.docx"
@@ -15,10 +25,32 @@ COMBINED="$OUT_DIR/_combined_pre_data.md"
 TOC_MD="$OUT_DIR/_toc_pre_data.md"
 MAKE_PDF="${MAKE_PDF:-0}"
 SKIP_FORMAT="${SKIP_FORMAT:-0}"
+SKIP_STATE_CHECK="${SKIP_STATE_CHECK:-0}"
 REFERENCE_DOC="${REFERENCE_DOC:-$ROOT/templates/reference-luan-van.docx}"
 FORMAT_CFG="${FORMAT_CFG:-$ROOT/templates/format-luan-van.yaml}"
 
 mkdir -p "$OUT_DIR"
+
+# Đồng bộ manuscript_binding.profile trước gate
+if command -v python3 >/dev/null; then
+  python3 - <<PY
+from pathlib import Path
+import yaml
+p = Path(".ai/state.yaml")
+if p.is_file():
+    data = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+    mb = data.setdefault("manuscript_binding", {})
+    mb["profile"] = "$PROFILE"
+    p.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+PY
+fi
+
+if [[ "$SKIP_STATE_CHECK" != "1" ]]; then
+  echo "Gate: check_state.py --strict-build…"
+  python3 "$ROOT/scripts/check_state.py" --strict-build
+  echo "Gate: stamp_provenance.py --check…"
+  python3 "$ROOT/scripts/stamp_provenance.py" --check
+fi
 
 if [[ ! -f "$REFERENCE_DOC" ]] || [[ "${REBUILD_REFERENCE:-0}" == "1" ]]; then
   python3 "$ROOT/scripts/build_reference_docx.py"
@@ -168,6 +200,10 @@ YAML
 
 echo "Combined → $COMBINED"
 
+# Inject token bảng/giá trị từ results bundle (ADR-030)
+echo "Inject results tokens…"
+python3 "$ROOT/scripts/inject_results.py" "$COMBINED" -o "$COMBINED" --allow-empty
+
 # Gate: danh mục bắt buộc khi có trong bản ghép (biểu đồ chỉ khi có mục thật)
 REQUIRED_LIST_HEADINGS=(
   "DANH MỤC CHỮ VIẾT TẮT"
@@ -200,7 +236,7 @@ pandoc "$COMBINED" \
   --reference-doc="$REFERENCE_DOC" \
   --resource-path=manuscript:manuscript/figures:templates/branding:references \
   --toc=false \
-  -V profile="$PROFILE"
+  -V profile="$PANODOC_PROFILE"
 
 echo "Wrote (raw Pandoc): $DOCX"
 
@@ -235,12 +271,16 @@ if grep -q 'DEMO_PLACEHOLDER_NOT_RESEARCH' "$COMBINED"; then
   echo "WARNING: combined chứa chuỗi DEMO — kiểm tra lại nguồn manuscript." >&2
 fi
 
-if [[ "$PROFILE" == "FINAL_REAL_DATA" ]]; then
+if [[ "$PROFILE" == "REAL" || "$PROFILE" == "FINAL_REAL_DATA" ]]; then
   if grep -n '\*\*……\*\*' \
     manuscript/chapters/04-ket-qua.md \
     manuscript/chapters/05-ban-luan.md \
     manuscript/chapters/06-ket-luan-kien-nghi.md; then
-    echo "ERROR: FINAL_REAL_DATA còn ô kết quả **……** trong Chương 3–Kết luận." >&2
+    echo "ERROR: REAL còn ô kết quả **……** trong Chương 3–Kết luận." >&2
+    exit 2
+  fi
+  if grep -E '\{\{(TABLE|VALUE):' "$COMBINED"; then
+    echo "ERROR: REAL còn token chưa inject trong combined." >&2
     exit 2
   fi
 fi

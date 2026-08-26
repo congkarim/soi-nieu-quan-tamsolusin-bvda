@@ -2,11 +2,10 @@
 # Render luận văn DOCX / PDF từ Markdown (wrapper quanh build_pre_data.sh).
 #
 # Cách dùng (từ thư mục gốc repo):
-#   ./scripts/render-luan-van.sh              # DOCX FINAL (mặc định)
-#   ./scripts/render-luan-van.sh --pdf        # DOCX + PDF FINAL
-#   ./scripts/render-luan-van.sh --docx       # chỉ DOCX FINAL (tường minh)
-#   ./scripts/render-luan-van.sh --pre-data   # DOCX PRE_DATA
-#   ./scripts/render-luan-van.sh --pre-data --pdf
+#   ./scripts/render-luan-van.sh --sim --pdf     # khuyến nghị bản xem SIM
+#   ./scripts/render-luan-van.sh --real --pdf    # bản data thật (Phase F)
+#   ./scripts/render-luan-van.sh --pre-data      # alias → SIM (tương thích ngược)
+#   ./scripts/render-luan-van.sh --final         # alias → REAL
 #
 # Biến môi trường vẫn được truyền tiếp (OUT_DIR, SKIP_FORMAT, …).
 set -euo pipefail
@@ -18,17 +17,17 @@ usage() {
   cat <<'EOF'
 Render luận văn (Markdown → Pandoc → DOCX; PDF qua LibreOffice khi --pdf).
 
-  ./scripts/render-luan-van.sh              # DOCX FINAL_REAL_DATA
-  ./scripts/render-luan-van.sh --pdf        # DOCX + PDF FINAL
-  ./scripts/render-luan-van.sh --docx       # chỉ DOCX FINAL
-  ./scripts/render-luan-van.sh --pre-data   # DOCX PRE_DATA
-  ./scripts/render-luan-van.sh --pre-data --pdf
+  ./scripts/render-luan-van.sh --sim [--pdf]
+  ./scripts/render-luan-van.sh --real [--pdf]
+  ./scripts/render-luan-van.sh --pre-data [--pdf]   # alias SIM
+  ./scripts/render-luan-van.sh --final [--pdf]      # alias REAL
 
 Đầu ra: output/luan-van-<PROFILE>-YYYYMMDD.docx[.pdf]
+PROFILE nội bộ: SIM | REAL (alias PRE_DATA | FINAL_REAL_DATA vẫn chấp nhận trong build).
 EOF
 }
 
-PROFILE="FINAL_REAL_DATA"
+PROFILE="SIM"
 MAKE_PDF=0
 
 for arg in "$@"; do
@@ -39,11 +38,17 @@ for arg in "$@"; do
     --docx|docx)
       MAKE_PDF=0
       ;;
+    --sim|sim)
+      PROFILE="SIM"
+      ;;
+    --real|real)
+      PROFILE="REAL"
+      ;;
     --pre-data|--pre|pre-data)
-      PROFILE="PRE_DATA"
+      PROFILE="SIM"
       ;;
     --final|final)
-      PROFILE="FINAL_REAL_DATA"
+      PROFILE="REAL"
       ;;
     -h|--help|help)
       usage

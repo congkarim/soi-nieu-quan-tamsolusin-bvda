@@ -1,3 +1,4 @@
+<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
 # Hướng dẫn clone khung luận văn sang đề tài mới
 
 Tài liệu vận hành cho giảng dạy / khởi tạo đề tài khác từ khung AI Project OS + pipeline in PDF đã chín trong repo ví dụ `viet-luan-van-AI`.

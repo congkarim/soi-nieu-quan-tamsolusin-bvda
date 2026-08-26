@@ -143,39 +143,40 @@ Xác nhận trực tiếp từ người dùng.
 Khi cơ quan thay đổi thành phần hồ sơ nộp, hoặc đổi tạp chí đích.
 
 
-## ADR-005 — An toàn dữ liệu hồi cứu nhi khoa
+## ADR-005 — An toàn dữ liệu nghiên cứu y khoa
 
 - ID: `ADR-005`
 - Ngày: `2026-08-04`
+- Cập nhật: `2026-08-26` (generalize — bỏ ràng buộc nhi khoa/hồi cứu)
 - Trạng thái: `CHẤP_NHẬN`
 
 ### Bối cảnh
 
-Đề tài hồi cứu trên trẻ em; dữ liệu thật chưa có nhưng cần chốt quy tắc trước khi tiếp nhận raw/HIS/Excel hoặc file thống kê.
+Mọi đề tài y khoa dùng khung này đều có rủi ro lộ định danh khi tiếp nhận raw/HIS/Excel hoặc file thống kê. Cần SOP chung trước Phase C (biến số & dữ liệu), không gắn một chuyên khoa hay thiết kế cụ thể.
 
 ### Các phương án
 
 - Chỉ dựa nguyên tắc chung ADR-002.
-- Bổ sung SOP vận hành + `.gitignore` siết cho nhi khoa/hồi cứu + checklist trước commit.
+- Bổ sung SOP vận hành + `.gitignore` siết + checklist trước commit (áp dụng mọi đề tài y khoa).
 
 ### Phương án được chọn
 
-SOP tại `docs/quality/quy-tac-an-toan-nghien-cuu.md`; siết `.gitignore` (raw, interim, mapping hồ sơ, file thống kê/SQL/DICOM thường gặp); checklist trước commit liên quan dữ liệu.
+SOP tại `docs/quality/quy-tac-an-toan-nghien-cuu.md`; siết `.gitignore` (raw, sensitive, interim, sim CSV, file thống kê/SQL/DICOM thường gặp); checklist trước commit liên quan dữ liệu. Đề tài cụ thể có thể bổ sung phụ lục SOP riêng; không sửa ADR-005 thành ràng buộc chuyên khoa.
 
 ### Lý do
 
-Đối tượng nhi khoa tăng rủi ro lộ thông tin; cần quy tắc cụ thể trước Phase 4–5.
+Template phải tái dùng được cho mọi chủ đề; quy tắc ẩn danh / không commit raw là phổ quát.
 
 ### Hệ quả
 
 - Mapping mã nghiên cứu ↔ hồ sơ gốc lưu ngoài Git.
-- `data/raw/`, `data/sensitive/`, `data/interim/` không commit.
-- Phụ lục danh sách BN (nếu có) phải theo mẫu BSNT (không họ tên đầy đủ).
+- `data/raw/`, `data/sensitive/`, `data/interim/`, `data/sim/**` (trừ README) không commit mặc định.
+- Phụ lục danh sách BN (nếu có) theo mẫu đơn vị đào tạo (không họ tên đầy đủ).
 - Agent và người dùng đối chiếu checklist trong SOP trước khi stage file dữ liệu.
 
 ### Điều kiện xem xét lại
 
-Khi bệnh viện ban hành SOP dữ liệu khác, hoặc khi bắt đầu thu thập/export thật phát sinh định dạng chưa cover.
+Khi cơ quan ban hành SOP dữ liệu khác, hoặc khi bắt đầu thu thập/export thật phát sinh định dạng chưa cover.
 
 
 ## ADR-006 — Pipeline Markdown → DOCX/PDF (Word-first)
@@ -480,3 +481,185 @@ Tránh hiểu nhầm mẫu thành quyết định đã chốt.
 ### Điều kiện xem xét lại
 
 Không áp dụng.
+
+
+## ADR-026 — Mô hình phase A–F (AI Project OS v2)
+
+- ID: `ADR-026`
+- Ngày: `2026-08-26`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Mô hình Phase 0–10/0–11 tuyến tính khó định tuyến khi người dùng sửa một phần (số liệu vs câu chữ vs trích dẫn). Cần mô hình theo miền công việc, tái dùng cho mọi đề tài.
+
+### Các phương án
+
+- Giữ 0–11 và thêm lớp meta.
+- Thay bằng 6 phase A–F theo miền: vấn đề, tài liệu, dữ liệu, viết, xuất bản SIM, dữ liệu thật.
+
+### Phương án được chọn
+
+Sáu phase A–F; ánh xạ chi tiết tại `docs/requirements/ban-do-phase-a-f.md`. Commit template: `[OS-T<n>]`; commit đề tài: `[<PHASE>-T<n>]` (ví dụ `[C-T2]`).
+
+### Lý do
+
+Mỗi phase gắn một miền sự thật rõ; agent không đoán phase; cổng ra từng phase đo được.
+
+### Hệ quả
+
+- `.ai/roadmap.md` dùng A–F.
+- Phase F chỉ kích hoạt khi người dùng gửi dữ liệu thật.
+- Đổi A làm `LOCK-VAR` → `STALE` (ADR-029).
+
+### Điều kiện xem xét lại
+
+Khi có loại công trình không khớp 6 miền (ví dụ chỉ bài báo không luận văn).
+
+
+## ADR-027 — Registry agent + skill theo phase
+
+- ID: `ADR-027`
+- Ngày: `2026-08-26`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Cần mỗi công việc chính có agent định danh với hợp đồng input/output và nguồn sự thật.
+
+### Các phương án
+
+- Chỉ Cursor Skills.
+- Chỉ registry văn bản trong `.ai/`.
+- Kết hợp: skill theo phase (tri thức + PLAN-FIRST) + registry `.ai/agents/` (hợp đồng).
+
+### Phương án được chọn
+
+Kết hợp. Skill lõi tại `*-skill/` + symlink `.agents/skills/` và `.cursor/skills/`. Hợp đồng tại `.ai/agents/<ma>.md` + `registry.md`.
+
+### Lý do
+
+Tiền lệ ADR-019/020; hợp đồng kiểm soát “chương lấy sự thật từ đâu”.
+
+### Hệ quả
+
+- Agent viết chương không được gõ số tay khi có `results.json`.
+- Skill `dieu-phoi-phase` bắt buộc hỏi khi `active_phase` null.
+
+### Điều kiện xem xét lại
+
+Khi Cursor đổi cơ chế discovery skill.
+
+
+## ADR-028 — `.ai/state.yaml` nguồn sự thật máy đọc
+
+- ID: `ADR-028`
+- Ngày: `2026-08-26`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Trạng thái phase chỉ nằm trong Markdown khiến agent tự đoán.
+
+### Phương án được chọn
+
+File `.ai/state.yaml` (os_version, active_phase, phases, locks, manuscript_binding). `scripts/check_state.py` kiểm schema, depends_on, checksum; tự đặt `STALE` khi lệch. Build gọi check trước khi xuất bản.
+
+### Lý do
+
+Máy đọc được; `active_phase: null` = phải hỏi người dùng (ADR-031).
+
+### Hệ quả
+
+- Agent đọc `state.yaml` ngay sau `AGENTS.md`.
+- `roadmap.md` vẫn là nhật ký người đọc; không thay thế state.yaml.
+
+### Điều kiện xem xét lại
+
+Khi cần đồng bộ multi-repo hoặc CI bắt buộc.
+
+
+## ADR-029 — Khóa 3 tầng LOCK-VAR / LOCK-SIM / LOCK-REAL
+
+- ID: `ADR-029`
+- Ngày: `2026-08-26`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+“Khóa” trước đây chỉ là quy ước; dictionary đổi mà CSV sim không đổi đã xảy ra trên đề tài mẫu.
+
+### Phương án được chọn
+
+Ba khóa trong `state.yaml`: `variables`, `sim`, `real` với status `OPEN|LOCKED|STALE`, version, source, sha256, depends_on. Lệnh `scripts/lock_data.py`. Build fail nếu khóa cần thiết `STALE` hoặc thiếu khi profile yêu cầu.
+
+### Lý do
+
+Phát hiện lệch cột/schema sớm; lan truyền STALE khi thượng nguồn đổi.
+
+### Hệ quả
+
+- Đổi A / dictionary → mở khóa lại C.
+- Phase E yêu cầu `LOCK-SIM`; Phase F yêu cầu `LOCK-REAL`.
+
+### Điều kiện xem xét lại
+
+Khi thêm khóa hình / phụ lục số liệu riêng.
+
+
+## ADR-030 — Dấu xuất xứ + token bảng kết quả
+
+- ID: `ADR-030`
+- Ngày: `2026-08-26`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Copy-paste số liệu vào Markdown phá đồng nhất giữa phase; thiếu nhãn SIM/REAL trên mọi file.
+
+### Phương án được chọn
+
+1. HTML comment provenance ở đầu mọi `.md` bản thảo (`scripts/stamp_provenance.py --write|--check`).
+2. Bundle `analysis/outputs/<data_version>/results.json` + bảng `.md`.
+3. Token `{{TABLE:x}}` / `{{VALUE:key}}` inject bởi `scripts/inject_results.py` lúc build.
+
+### Lý do
+
+Pandoc bỏ qua HTML comment; Phase F chỉ đổi binding + chạy lại analyze.
+
+### Hệ quả
+
+- Gate provenance trong `build_pre_data.sh`.
+- Cấm gõ số tay vào chương kết quả khi đã có bundle.
+
+### Điều kiện xem xét lại
+
+Khi chuyển sang include/transclusion native của Pandoc.
+
+
+## ADR-031 — Không đoán phase đang thao tác
+
+- ID: `ADR-031`
+- Ngày: `2026-08-26`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Người dùng giao tiếp với repo mà không luôn nêu phase; agent tự suy diễn gây sửa sai miền.
+
+### Phương án được chọn
+
+Nếu `.ai/state.yaml` có `active_phase: null` hoặc yêu cầu chạm nhiều phase / không map một-một → **hỏi lại** người dùng trước khi sửa. Skill `dieu-phoi-phase` và `AGENTS.md` bắt buộc quy tắc này.
+
+### Lý do
+
+Giảm sửa nhầm; giữ đồng nhất dữ liệu giữa phase.
+
+### Hệ quả
+
+- Không tự đặt `active_phase` trừ khi người dùng xác nhận rõ.
+- Định tuyến sửa: số liệu→C; câu chữ chương→D; trích dẫn→B; layout→E; mục tiêu/thiết kế→A; data thật→F.
+
+### Điều kiện xem xét lại
+
+Khi có UI chọn phase tường minh trong IDE.

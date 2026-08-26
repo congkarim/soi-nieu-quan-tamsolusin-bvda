@@ -2,11 +2,11 @@
 
 ## ID
 
-`P0-T1`
+`OS-T1`
 
 ## Phase
 
-Phase 0 — Khởi tạo và xác lập bối cảnh
+OS — tái cấu trúc template (chưa gắn đề tài)
 
 ## Trạng thái
 
@@ -14,9 +14,9 @@ Phase 0 — Khởi tạo và xác lập bối cảnh
 
 ## Mục tiêu
 
-Xác nhận template đã sẵn sàng; thu thập thông tin đề tài mới vào `start.md` / `thong-tin-can-cung-cap.md` và đồng bộ `.ai/context.md`.
+Hoàn thiện khung AI Project OS v2.0.0 trên template: phase A–F, state.yaml, agents, skills, provenance, khóa 3 tầng, inject results, profile SIM/REAL.
 
 ## Việc tiếp theo
 
-- `P0-T2` — Thu thập và xác nhận thông tin dự án còn thiếu
-- Không nhảy Phase 1 khi còn ô bắt buộc trống
+- Smoke test `check_state` + `stamp --check` + `render --sim --pdf`
+- Áp vào đề tài cụ thể trên nhánh riêng (ngoài repo template)
