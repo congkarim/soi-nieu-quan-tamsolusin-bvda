@@ -1,15 +1,23 @@
-# Template luận văn — AI Project OS
+# Template luận văn — AI Project OS v2.0.0
 
-Template sạch để khởi tạo **đề tài mới**. Không chứa số liệu / bản thảo của đề tài ví dụ.
+Khung tái dùng để viết luận văn / đề tài y khoa theo **phase A–F**.
 
-## Bắt đầu
+## Khởi động
 
-1. Clone hoặc copy thư mục này thành repo riêng.
-2. Điền `start.md` và `docs/requirements/thong-tin-can-cung-cap.md`.
-3. Đọc `AGENTS.md` → `.ai/context.md` → task hiện tại.
-4. Xem `docs/requirements/huong-dan-clone-de-tai-moi.md`.
-5. Smoke-test: `./scripts/render-luan-van.sh --pre-data --pdf`
+1. Clone / copy template → đổi tên thư mục.
+2. Điền `docs/requirements/thong-tin-can-cung-cap.md` và `start.md`.
+3. Agent đọc `AGENTS.md` → `.ai/state.yaml` (nếu `active_phase` null thì **hỏi phase**).
+4. Xem bản đồ phase: `docs/requirements/ban-do-phase-a-f.md`.
 
-## Nguồn
+## Lệnh thường dùng
 
-Tách từ khung đã chín của dự án ví dụ (pipeline BSNT + skills ADR-019/020). Lịch sử Git bắt đầu lại từ commit template.
+```sh
+python3 scripts/check_state.py
+python3 scripts/stamp_provenance.py --check
+./scripts/render-luan-van.sh --sim --pdf
+```
+
+## Profile xuất bản
+
+- `--sim` (alias `--pre-data`): bản xem với `LOCK-SIM`
+- `--real` (alias `--final`): bản data thật với `LOCK-REAL` (Phase F)

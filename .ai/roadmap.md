@@ -8,7 +8,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 ## Chú giải trạng thái
 
-- Task: `TODO` / `PLANNING` / `DOING` / `VERIFYING` / `DONE` / `HANDOFF` / `BLOCKED` / `WAITING`
+- Task: `TODO` / `PLANNING` / `DONE` / `VERIFYING` / `DONE` / `HANDOFF` / `BLOCKED` / `WAITING`
 - Khóa dữ liệu: `OPEN` / `LOCKED` / `STALE` (xem `.ai/state.yaml`, ADR-029)
 
 ### Profile xuất bản (ADR-009 + ADR-030)
@@ -37,8 +37,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 | ID | Task | Trạng thái |
 | --- | --- | --- |
-| OS-T1 | Back-port khung + ADR-026…031 + state/agents/skills | `DOING` |
-| OS-T2 | Smoke test build SIM stub | `TODO` |
+| OS-T1 | Back-port khung + ADR-026…031 + state/agents/skills | `DONE` / `HANDOFF` |
+| OS-T2 | Smoke test build SIM stub | `DONE` |
 
 ## Nhật ký
 

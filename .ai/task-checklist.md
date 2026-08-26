@@ -1,7 +1,10 @@
-# Checklist Phase 0 — P0-T1
+# Checklist — OS-T1
 
-- [ ] Đã clone/copy từ template sạch (không copy repo ví dụ đầy đủ)
-- [ ] Đã điền hoặc đánh dấu TODO trong `start.md` / `thong-tin-can-cung-cap.md`
-- [ ] `.ai/context.md` phản ánh đúng thông tin đã có / chưa có
-- [ ] Smoke build PRE_DATA stub thành công
-- [ ] Grep không còn dấu vết đề tài ví dụ (thoát vị / Đông Anh / data_sim / …)
+- [x] Back-port + ADR-026…031
+- [x] ban-do-phase-a-f + roadmap A–F
+- [x] state.yaml + check_state.py
+- [x] agents registry
+- [x] phase skills + dieu-phoi-phase
+- [x] provenance / locks / inject / SIM|REAL profiles
+- [x] Smoke test SIM PDF + test âm STALE
+- [ ] Commit khi người dùng yêu cầu

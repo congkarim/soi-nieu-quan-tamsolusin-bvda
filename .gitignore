@@ -121,8 +121,11 @@ _minted*/
 output/
 dist/
 build/
-analysis/outputs/**
+analysis/outputs/*
 !analysis/outputs/README.md
+!analysis/outputs/*/
+!analysis/outputs/*/results.json
+!analysis/outputs/*/bang-*.md
 *.pdf
 *.docx
 # Cho phép mẫu/quy định chính thức trong templates và tài liệu yêu cầu/đạo đức

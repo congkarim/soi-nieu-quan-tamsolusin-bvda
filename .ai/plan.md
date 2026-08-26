@@ -1,6 +1,3 @@
-# Plan — P0-T1
+# Plan — OS-T1
 
-1. Điền thông tin đề tài mới (người dùng).
-2. Đồng bộ context / form thu thập.
-3. Smoke-test pipeline PRE_DATA.
-4. Chuyển P0-T2 khi đủ thông tin bắt buộc trước Phase 1.
+Hoàn tất khung template v2.0.0. Đề tài mẫu áp trên nhánh `os-v2-phase-a-f` của `nckh-dat-ong-sonde-da-day`.
