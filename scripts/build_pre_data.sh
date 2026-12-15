@@ -56,15 +56,14 @@ if [[ ! -f "$REFERENCE_DOC" ]] || [[ "${REBUILD_REFERENCE:-0}" == "1" ]]; then
   python3 "$ROOT/scripts/build_reference_docx.py"
 fi
 
-# Thứ tự front matter theo quy định BSNT (ADR-003): bìa → phụ bìa → cảm ơn → cam đoan
+# Thứ tự front matter đề tài cơ sở (ADR-032): bìa → danh mục viết tắt
+# (không phụ bìa, không lời cảm ơn, không lời cam đoan)
 FRONT=(
   manuscript/front-matter/bia.md
-  manuscript/front-matter/phu-bia.md
-  manuscript/front-matter/loi-cam-on.md
-  manuscript/front-matter/loi-cam-doan.md
+  manuscript/front-matter/danh-muc-viet-tat.md
 )
 
-# Mục lục: chỉ Đặt vấn đề → Kết luận/kiến nghị (không danh mục, TLTK, phụ lục)
+# Mục lục: Đặt vấn đề → Kết luận/Khuyến nghị; sau đó gắn thêm TLTK + Phụ lục
 TOC_SOURCES=(
   manuscript/chapters/01-mo-dau.md
   manuscript/chapters/02-tong-quan.md
@@ -74,10 +73,9 @@ TOC_SOURCES=(
   manuscript/chapters/06-ket-luan-kien-nghi.md
 )
 
-# Thân: danh mục → chương → TLTK (trước phụ lục) → phụ lục
-# Tóm tắt VI/EN: không ghép vào bản đóng quyển (PRE_DATA + P9-T2.12); dùng cho bài báo.
+# Thân sau mục lục: danh mục bảng/hình/biểu đồ → chương → TLTK → phụ lục
+# Tóm tắt VI/EN: không ghép vào bản đóng quyển; dùng cho bài báo.
 BODY_BEFORE_REFS=(
-  manuscript/front-matter/danh-muc-viet-tat.md
   manuscript/front-matter/danh-muc-bang.md
   manuscript/front-matter/danh-muc-hinh.md
   manuscript/front-matter/danh-muc-bieu-do.md
@@ -146,6 +144,9 @@ for line in lines:
     line = re.sub(r"\{#toc-[^}]+\}", "", line)
     if line.startswith("-") or line.startswith(" ") or line.strip() == "":
         out.append(line.rstrip())
+# Đề tài cơ sở: mục lục có TLTK và Phụ lục (không điền số trang in)
+out.append("- [TÀI LIỆU THAM KHẢO](#)")
+out.append("- [PHỤ LỤC](#)")
 dest.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
 print(f"TOC lines={sum(1 for x in out if x.startswith('-'))} → {dest}")
 PY

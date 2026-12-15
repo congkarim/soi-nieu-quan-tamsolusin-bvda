@@ -201,7 +201,10 @@ def toc_level_from_title(title: str) -> int:
         upper.startswith("ĐẶT VẤN ĐỀ")
         or upper.startswith("CHƯƠNG")
         or upper.startswith("KẾT LUẬN")
+        or upper.startswith("KHUYẾN NGHỊ")
         or upper.startswith("KIẾN NGHỊ")
+        or upper.startswith("TÀI LIỆU THAM KHẢO")
+        or upper.startswith("PHỤ LỤC")
     ):
         return 1
     # Mặc định coi như mục cấp 2 nếu bắt đầu bằng số chương
@@ -214,14 +217,13 @@ def toc_level_from_title(title: str) -> int:
 _TOC_LEFT_TWIPS = {1: 0, 2: 360, 3: 720}
 
 
-def set_toc_paragraph(p, title: str, page_num: int, doc: Document | None = None) -> None:
+def _prepare_toc_paragraph(p, title: str, doc: Document | None = None) -> str:
+    """Chuẩn hóa title + style/thụt lề dòng mục lục; trả về title đã làm sạch."""
     title = re.sub(r"\s+\d+\s*$", "", title).strip()
     title = re.sub(r"\.+$", "", title).strip()
     clear_paragraph_runs(p)
     strip_list_numbering(p)
-    ensure_right_dot_tab(p)
     pPr = p._p.get_or_add_pPr()
-    # Style không firstLine
     if doc is not None:
         try:
             st = doc.styles["LV_Body_NoIndent"]
@@ -233,6 +235,9 @@ def set_toc_paragraph(p, title: str, page_num: int, doc: Document | None = None)
         except KeyError:
             pass
     level = toc_level_from_title(title)
+    # Mục lục cấp 1 (CHƯƠNG / KL / KN / TLTK / PHỤ LỤC…): thống nhất chữ hoa Unicode
+    if level == 1:
+        title = title.upper()
     left = _TOC_LEFT_TWIPS.get(level, 0)
     ind = pPr.find(qn("w:ind"))
     if ind is not None:
@@ -241,6 +246,12 @@ def set_toc_paragraph(p, title: str, page_num: int, doc: Document | None = None)
     ind.set(qn("w:left"), str(left))
     ind.set(qn("w:firstLine"), "0")
     pPr.append(ind)
+    return title
+
+
+def set_toc_paragraph(p, title: str, page_num: int, doc: Document | None = None) -> None:
+    title = _prepare_toc_paragraph(p, title, doc)
+    ensure_right_dot_tab(p)
     r1 = OxmlElement("w:r")
     t1 = OxmlElement("w:t")
     t1.set(qn("xml:space"), "preserve")
@@ -255,6 +266,17 @@ def set_toc_paragraph(p, title: str, page_num: int, doc: Document | None = None)
     t2.text = str(page_num)
     r2.append(t2)
     p._p.append(r2)
+
+
+def set_toc_paragraph_title_only(p, title: str, doc: Document | None = None) -> None:
+    """Dòng mục lục không số trang (TLTK / Phụ lục)."""
+    title = _prepare_toc_paragraph(p, title, doc)
+    r1 = OxmlElement("w:r")
+    t1 = OxmlElement("w:t")
+    t1.set(qn("xml:space"), "preserve")
+    t1.text = title
+    r1.append(t1)
+    p._p.append(r1)
 
 
 def toc_title_from_paragraph(text: str) -> str | None:
@@ -336,6 +358,11 @@ def fill_toc(doc: Document, heading_map: dict[str, int]) -> tuple[int, list[str]
             continue
         # Bỏ dòng chỉ bullet rỗng
         if title in ("-", "•", "–"):
+            continue
+        title_u = title.upper()
+        # TLTK + Phụ lục: có trong mục lục nhưng không điền số trang in (ADR-032)
+        if title_u.startswith("TÀI LIỆU THAM KHẢO") or title_u.startswith("PHỤ LỤC"):
+            set_toc_paragraph_title_only(p, title, doc)
             continue
         pn = lookup_heading_page(title, heading_map)
         if pn is None:

@@ -2,15 +2,15 @@
 # Thứ tự ghép (tham chiếu)
 
 1. `front-matter/bia.md`
-2. `front-matter/phu-bia.md`
-3. `front-matter/loi-cam-on.md`
-4. `front-matter/loi-cam-doan.md`
-5. Mục lục (Pandoc `-s --toc` sinh trong build)
-6. `front-matter/danh-muc-viet-tat.md`
-7. `front-matter/danh-muc-bang.md`
-8. `front-matter/danh-muc-hinh.md`
-9. `front-matter/danh-muc-bieu-do.md`
-10. `chapters/01-mo-dau.md` … `06-ket-luan-kien-nghi.md`
-11. Phụ lục `I`–`IV` (số La Mã; không danh sách BN; không phụ lục đạo đức mặc định)
+2. `front-matter/danh-muc-viet-tat.md`
+3. Mục lục (Pandoc `-s --toc` sinh trong build; gắn thêm TLTK + Phụ lục)
+4. `front-matter/danh-muc-bang.md`
+5. `front-matter/danh-muc-hinh.md`
+6. `front-matter/danh-muc-bieu-do.md` (khung bảng 2 cột luôn có trong manuscript; chỉ omit khi in nếu chưa có dòng «Biểu đồ n.»)
+7. `chapters/01-mo-dau.md` … `06-ket-luan-kien-nghi.md` (Kết luận và Khuyến nghị tách heading)
+8. Tài liệu tham khảo (citeproc)
+9. Phụ lục `I`–`IV` (số La Mã; không danh sách BN; không phụ lục đạo đức mặc định)
+
+Không ghép: phụ bìa, lời cảm ơn, lời cam đoan (đề tài cơ sở — ADR-032).
 
 Script: `scripts/build_pre_data.sh`. Tóm tắt VI/EN: chỉ dùng cho `article/`.

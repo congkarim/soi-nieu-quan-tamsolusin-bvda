@@ -143,13 +143,135 @@ import textwrap
 dest = Path(__file__) if False else Path(__import__("sys").argv[1])
 
 # --- Stub manuscript ---
+# Chương 2: khung cố định + tóm lược vai trò (theo đề tài mẫu; không số liệu)
+ch2_body = textwrap.dedent("""\
+    # CHƯƠNG 2. ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU
+
+    *Vai trò (theo mẫu): khung phương pháp toàn bộ công trình.*
+
+    ## 2.1. Đối tượng nghiên cứu
+
+    *Vai trò (theo mẫu): mở đầu — định nghĩa quần thể (ai, nơi điều trị/can thiệp, khoảng thời gian chọn mẫu); chưa đi sâu tiêu chí.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.1.1. Tiêu chuẩn lựa chọn
+
+    *Vai trò (theo mẫu): liệt kê điều kiện đưa vào — lâm sàng/cận lâm sàng gợi ý, xác nhận chẩn đoán (tiêu chuẩn vàng của đề tài), yêu cầu hồ sơ đủ phần hành chính–lâm sàng–cận lâm sàng–can thiệp–hậu quả.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.1.2. Tiêu chuẩn loại trừ
+
+    *Vai trò (theo mẫu): hồ sơ/đối tượng thiếu dữ liệu theo mục tiêu; các loại trừ chuyên môn khác của đề tài.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.2. Thời gian và địa điểm nghiên cứu
+
+    *Vai trò (theo mẫu): mốc thời gian thu thập và địa điểm (cơ sở) thực hiện.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.3. Phương pháp nghiên cứu
+
+    *Vai trò (theo mẫu): nhóm các mục thiết kế–cỡ mẫu–các bước (có thể không có prose riêng ngoài heading).*
+
+    ### 2.3.1. Thiết kế nghiên cứu
+
+    *Vai trò (theo mẫu): nêu loại thiết kế (hồi cứu / tiến cứu / cắt ngang / kết hợp); mỗi phần thu thập cái gì, trên nhóm nào; mã bệnh hoặc nguồn chọn nếu có.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.3.2. Cỡ mẫu và phương pháp chọn mẫu
+
+    *Vai trò (theo mẫu): cách chọn (toàn bộ liên tiếp / xác suất / công thức); cỡ mẫu thực tế từng lớp dữ liệu (nằm viện, tái khám, theo dõi xa); có thể gắn Hình 2.1 sơ đồ nghiên cứu.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.3.3. Các bước tiến hành nghiên cứu
+
+    *Vai trò (theo mẫu): quy trình vận hành — trích hồ sơ → ghi vào bệnh án nghiên cứu / bước phỏng vấn, v.v.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.4. Biến số và chỉ số nghiên cứu
+
+    *Vai trò (theo mẫu): khung biến theo mục tiêu; thường trình bày bằng bảng biến (tên biến, định nghĩa, cách đo, phân loại).*
+
+    ### 2.4.1. Đặc điểm lâm sàng, cận lâm sàng
+
+    *Vai trò (theo mẫu): bảng/nhóm biến nền + lâm sàng + cận lâm sàng phục vụ mục tiêu 1.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.4.2. Đặc điểm can thiệp và kết quả gần
+
+    *Vai trò (theo mẫu): biến trong can thiệp/phẫu thuật và kết cục gần (vd. bảo tồn/cắt, thời gian nằm viện).*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.4.3. Kết quả theo dõi gần
+
+    *Vai trò (theo mẫu): biến tái khám ngắn hạn (lâm sàng, hình ảnh, chỉ số teo/biến chứng…); nêu rõ nhóm áp dụng.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.4.4. Kết quả theo dõi xa
+
+    *Vai trò (theo mẫu): biến theo dõi dài / khảo sát (chức năng, chất lượng sống, bộ câu hỏi…); nêu rõ nhóm áp dụng.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ### 2.4.5. Các yếu tố liên quan đến kết quả
+
+    *Vai trò (theo mẫu): định nghĩa kết cục chính; liệt kê yếu tố đưa vào phân tích liên quan / mô hình; lưu ý giới hạn diễn giải (quyết định lâm sàng ≠ sinh học thuần).*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.5. Quy trình kỹ thuật / can thiệp nghiên cứu
+
+    *Vai trò (theo mẫu): mô tả chuẩn hóa kỹ thuật đang nghiên cứu — vô cảm, tư thế, đường tiếp cận, các bước, tiêu chí quyết định trong can thiệp, cố định/phòng ngừa, hậu phẫu liên quan kỹ thuật.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.6. Phương pháp thu thập số liệu
+
+    *Vai trò (theo mẫu): nguồn dữ liệu từng giai đoạn (hồi cứu hồ sơ, tái khám, phỏng vấn…); ai thu thập; ghi vào đâu.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.7. Công cụ thu thập số liệu
+
+    *Vai trò (theo mẫu): bệnh án nghiên cứu, thang đo/bộ câu hỏi (nguồn, dịch/thẩm định nếu có), trỏ phụ lục mẫu.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.8. Phương pháp xử lý số liệu
+
+    *Vai trò (theo mẫu): phần mềm; mô tả biến định tính/định lượng; kiểm định so sánh; chiến lược đa biến/ROC nếu có; quy ước thiếu số liệu; ngưỡng p.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.9. Sai số và cách khống chế sai số
+
+    *Vai trò (theo mẫu): liệt kê loại sai số (thông tin hồi cứu, mất theo dõi, nhớ lại/phỏng vấn, đo lường…) và biện pháp khống chế tương ứng.*
+
+    TODO: Cần người dùng cung cấp.
+
+    ## 2.10. Đạo đức nghiên cứu
+
+    *Vai trò (theo mẫu): không can thiệp điều trị (nếu hồi cứu); đồng ý tham gia phần tiến cứu/phỏng vấn; quyền từ chối; mã hóa/bảo mật; trình bày tổng hợp không định danh; nêu duyệt hội đồng nếu có.*
+
+    TODO: Cần người dùng cung cấp.
+""")
 chapters = {
     "01-mo-dau.md": "# ĐẶT VẤN ĐỀ\n\nTODO: Cần người dùng cung cấp — đặt vấn đề và mục tiêu nghiên cứu.\n",
-    "02-tong-quan.md": "# Chương 1\n## TỔNG QUAN TÀI LIỆU\n\nTODO: Cần người dùng cung cấp — tổng quan tài liệu.\n",
-    "03-doi-tuong-phuong-phap.md": "# Chương 2\n## ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU\n\nTODO: Cần người dùng cung cấp — đối tượng và phương pháp.\n",
-    "04-ket-qua.md": "# Chương 3\n## KẾT QUẢ NGHIÊN CỨU\n\nTODO: Cần người dùng cung cấp — kết quả (không điền số demo).\n",
-    "05-ban-luan.md": "# Chương 4\n## BÀN LUẬN\n\nTODO: Cần người dùng cung cấp — bàn luận.\n",
-    "06-ket-luan-kien-nghi.md": "# Chương 5\n## KẾT LUẬN VÀ KIẾN NGHỊ\n\n### 5.1. Kết luận\n\nTODO: Cần người dùng cung cấp.\n\n### 5.2. Kiến nghị\n\nTODO: Cần người dùng cung cấp.\n",
+    "02-tong-quan.md": "# CHƯƠNG 1. TỔNG QUAN TÀI LIỆU\n\nTODO: Cần người dùng cung cấp — tổng quan tài liệu.\n",
+    "03-doi-tuong-phuong-phap.md": ch2_body,
+    "04-ket-qua.md": "# CHƯƠNG 3. KẾT QUẢ NGHIÊN CỨU\n\nTODO: Cần người dùng cung cấp — kết quả (không điền số demo).\n",
+    "05-ban-luan.md": "# CHƯƠNG 4. BÀN LUẬN\n\nTODO: Cần người dùng cung cấp — bàn luận.\n",
+    "06-ket-luan-kien-nghi.md": "# KẾT LUẬN\n\nTODO: Cần người dùng cung cấp.\n\n# KHUYẾN NGHỊ\n\nTODO: Cần người dùng cung cấp.\n",
 }
 ch_dir = dest / "manuscript" / "chapters"
 ch_dir.mkdir(parents=True, exist_ok=True)
@@ -175,13 +297,11 @@ fm.mkdir(parents=True, exist_ok=True)
 
     TODO: ĐỊA DANH - NĂM
 """), encoding="utf-8")
-(fm / "phu-bia.md").write_text(textwrap.dedent("""\
-    # PHỤ BÌA
-
-    TODO: Cần người dùng cung cấp — nội dung trang phụ bìa theo quy định đơn vị.
-"""), encoding="utf-8")
-(fm / "loi-cam-on.md").write_text("# LỜI CẢM ƠN\n\nTODO: Cần người dùng cung cấp.\n", encoding="utf-8")
-(fm / "loi-cam-doan.md").write_text("# LỜI CAM ĐOAN\n\nTODO: Cần người dùng cung cấp.\n", encoding="utf-8")
+# Đề tài cơ sở (ADR-032): không phụ bìa, không lời cảm ơn, không lời cam đoan
+for obsolete in ("phu-bia.md", "loi-cam-on.md", "loi-cam-doan.md"):
+    p = fm / obsolete
+    if p.exists():
+        p.unlink()
 (fm / "danh-muc-viet-tat.md").write_text(
     "# DANH MỤC CHỮ VIẾT TẮT\n\n| Viết tắt | Giải nghĩa |\n| --- | --- |\n| TODO | Cần người dùng cung cấp |\n",
     encoding="utf-8",
@@ -195,7 +315,7 @@ fm.mkdir(parents=True, exist_ok=True)
     encoding="utf-8",
 )
 (fm / "danh-muc-bieu-do.md").write_text(
-    "# DANH MỤC BIỂU ĐỒ\n\n<!-- Trống cho đến khi có biểu đồ thật. -->\n",
+    "# DANH MỤC BIỂU ĐỒ\n\n| Biểu đồ | Trang |\n| --- | --- |\n",
     encoding="utf-8",
 )
 (fm / "tom-tat-vi.md").write_text("# TÓM TẮT\n\nTODO: Cần người dùng cung cấp — tóm tắt tiếng Việt (dùng cho bài báo).\n", encoding="utf-8")
@@ -233,16 +353,16 @@ art.mkdir(parents=True, exist_ok=True)
     # Thứ tự ghép (tham chiếu)
 
     1. `front-matter/bia.md`
-    2. `front-matter/phu-bia.md`
-    3. `front-matter/loi-cam-on.md`
-    4. `front-matter/loi-cam-doan.md`
-    5. Mục lục (Pandoc `-s --toc` sinh trong build)
-    6. `front-matter/danh-muc-viet-tat.md`
-    7. `front-matter/danh-muc-bang.md`
-    8. `front-matter/danh-muc-hinh.md`
-    9. `front-matter/danh-muc-bieu-do.md`
-    10. `chapters/01-mo-dau.md` … `06-ket-luan-kien-nghi.md`
-    11. Phụ lục `I`–`IV` (số La Mã; không danh sách BN; không phụ lục đạo đức mặc định)
+    2. `front-matter/danh-muc-viet-tat.md`
+    3. Mục lục (Pandoc `-s --toc` sinh trong build; gắn thêm TLTK + Phụ lục)
+    4. `front-matter/danh-muc-bang.md`
+    5. `front-matter/danh-muc-hinh.md`
+    6. `front-matter/danh-muc-bieu-do.md`
+    7. `chapters/01-mo-dau.md` … `06-ket-luan-kien-nghi.md` (Kết luận và Khuyến nghị tách heading)
+    8. Tài liệu tham khảo (citeproc)
+    9. Phụ lục `I`–`IV` (số La Mã; không danh sách BN; không phụ lục đạo đức mặc định)
+
+    Không ghép: phụ bìa, lời cảm ơn, lời cam đoan (đề tài cơ sở — ADR-032).
 
     Script: `scripts/build_pre_data.sh`. Tóm tắt VI/EN: chỉ dùng cho `article/`.
 """), encoding="utf-8")
