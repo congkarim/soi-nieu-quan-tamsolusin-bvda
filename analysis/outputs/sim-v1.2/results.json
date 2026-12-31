@@ -14,12 +14,12 @@
   "ktc_mot_ty_le": "Wilson",
   "ktc_mot_trung_vi": "khoảng nhị thức theo thống kê thứ tự",
   "lam_tron": "một chữ số thập phân, nửa lên",
-  "so_bang": 18,
+  "so_bang": 19,
   "table_titles": {
     "3.1": "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào",
     "3.2": "Bảng 3.2. Đường kính lớn nhất sỏi lúc chọn trên CT tiết niệu không cản quang, gồm phân tầng dưới 5 mm và từ 5 mm đến dưới 10 mm",
-    "3.3": "Bảng 3.3. Tuổi và cỡ sỏi lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa",
-    "3.4": "Bảng 3.4. Tuổi và cỡ sỏi lúc chọn theo nhóm tuổi ở người bệnh sỏi niệu quản đoạn xa",
+    "3.3": "Bảng 3.3. Tuổi và đường kính lớn nhất lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa",
+    "3.4": "Bảng 3.4. Tuổi và đường kính lớn nhất lúc chọn theo nhóm tuổi ở người bệnh sỏi niệu quản đoạn xa",
     "3.5": "Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin",
     "3.6": "Bảng 3.6. Dùng thuốc giảm đau khi đau trong thời gian theo dõi",
     "3.7": "Bảng 3.7. Sỏi niệu quản đã ra trong 1 tháng dùng tamsulosin",
@@ -31,9 +31,10 @@
     "3.13": "Bảng 3.13. Số ngày đến khi sỏi ra, chung và theo tầng cỡ sỏi lúc chọn",
     "3.14": "Bảng 3.14. Phân bố thời điểm sỏi ra theo mốc tích lũy đến ngày 7, 14, 21 và 30",
     "3.15": "Bảng 3.15. Vị trí sỏi còn lại và thay đổi đoạn ở nhóm sỏi chưa ra sau 1 tháng",
-    "3.16": "Bảng 3.16. Cỡ sỏi và thay đổi cỡ khi chưa ra, chung và theo vị trí còn lại",
+    "3.16": "Bảng 3.16. Đường kính lớn nhất và thay đổi khi chưa ra, chung và theo vị trí còn lại",
     "3.17": "Bảng 3.17. Kết cục theo tầng cỡ sỏi lúc chọn: đã ra, còn đoạn xa, chuyển đoạn gần",
-    "3.18": "Bảng 3.18. Khoảng theo dõi từ lúc bắt đầu thuốc đến khi sỏi ra hoặc đến ngày CT"
+    "3.18": "Bảng 3.18. Khoảng theo dõi từ lúc bắt đầu thuốc đến khi sỏi ra hoặc đến ngày CT",
+    "3.19": "Bảng 3.19. Chiều dài và chiều rộng sỏi trên CT tiết niệu không cản quang"
   },
   "values": {
     "n_sim": 20,
@@ -219,7 +220,18 @@
     "theo_doi.du_30_hien_thi": "12/20 (60,0%)",
     "theo_doi.truoc_30_hien_thi": "8/20 (40,0%)",
     "n_pass_hien_thi": "8",
-    "n_fail_hien_thi": "12"
+    "n_fail_hien_thi": "12",
+    "do_ct.hai_chieu_luc_chon_hien_thi": "20/20 (100,0%)",
+    "do_ct.axb_luc_chon_hien_thi": "20/20 (100,0%)",
+    "do_ct.chieu_dai_hien_thi": "Trung vị (khoảng tứ phân vị): 4,9 (3,6–7,3)",
+    "do_ct.chieu_rong_hien_thi": "Trung vị (khoảng tứ phân vị): 3,2 (2,6–5,6)",
+    "do_ct.chieu_dai_ktc95": "3,6–7,2",
+    "do_ct.chieu_rong_ktc95": "2,6–5,6",
+    "do_ct.chieu_dai_ly_do": "|TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+    "do_ct.chieu_rong_ly_do": "|hệ số lệch| = 0,51 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+    "do_ct.hai_chieu_chua_ra_hien_thi": "12/12 (100,0%)",
+    "do_ct.chieu_dai_sau_hien_thi": "TB ± ĐLC: 5,3 ± 1,9",
+    "do_ct.chieu_rong_sau_hien_thi": "Trung vị (khoảng tứ phân vị): 3,0 (2,5–4,0)"
   },
   "tables": {
     "3.1": "bang-3-1-tuoi-gioi.md",
@@ -239,7 +251,8 @@
     "3.15": "bang-3-15-soi-chua-ra-vi-tri.md",
     "3.16": "bang-3-16-co-soi-chua-ra.md",
     "3.17": "bang-3-17-ket-cuc-theo-co.md",
-    "3.18": "bang-3-18-khoang-theo-doi.md"
+    "3.18": "bang-3-18-khoang-theo-doi.md",
+    "3.19": "bang-3-19-chieu-dai-rong-ct.md"
   },
   "figures": {
     "3.1": "hinh-3-1-tuoi.png",
@@ -278,6 +291,10 @@
     "khoang": "hinh-phan-bo-khoang.png",
     "khoang_pass": "hinh-phan-bo-khoang-pass.png",
     "khoang_fail": "hinh-phan-bo-khoang-fail.png",
+    "dai0": "hinh-phan-bo-dai0.png",
+    "rong0": "hinh-phan-bo-rong0.png",
+    "dai1": "hinh-phan-bo-dai1.png",
+    "rong1": "hinh-phan-bo-rong1.png",
     "tuoi_19_40": "hinh-phan-bo-tuoi-19-40.png",
     "co_19_40": "hinh-phan-bo-co-19-40.png",
     "tuoi_41_60": "hinh-phan-bo-tuoi-41-60.png",
@@ -310,6 +327,10 @@
     "khoang": true,
     "khoang_pass": true,
     "khoang_fail": false,
+    "dai0": true,
+    "rong0": true,
+    "dai1": false,
+    "rong1": true,
     "tuoi_19_40": true,
     "co_19_40": true,
     "tuoi_41_60": true,
@@ -509,6 +530,38 @@
       "so_dinh": 1,
       "ly_do": "biểu đồ không lệch theo quy tắc đã ghi",
       "hinh": "hinh-phan-bo-khoang-fail.png"
+    },
+    "dai0": {
+      "n": 20,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.3234,
+      "so_dinh": 2,
+      "ly_do": "|TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-dai0.png"
+    },
+    "rong0": {
+      "n": 20,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.5067,
+      "so_dinh": 2,
+      "ly_do": "|hệ số lệch| = 0,51 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-rong0.png"
+    },
+    "dai1": {
+      "n": 12,
+      "bieu_do_lech": false,
+      "he_so_lech": 0.395,
+      "so_dinh": 1,
+      "ly_do": "biểu đồ không lệch theo quy tắc đã ghi",
+      "hinh": "hinh-phan-bo-dai1.png"
+    },
+    "rong1": {
+      "n": 12,
+      "bieu_do_lech": true,
+      "he_so_lech": 1.2778,
+      "so_dinh": 2,
+      "ly_do": "|hệ số lệch| = 1,28 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-rong1.png"
     },
     "tuoi_19_40": {
       "n": 8,

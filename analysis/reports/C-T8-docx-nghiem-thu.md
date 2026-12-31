@@ -8,7 +8,7 @@ Trên {{VALUE:n_sim_hien_thi}} dòng mô phỏng, tuổi lúc chọn là {{VALUE
 
 {{TABLE:3.2}}
 
-Cỡ sỏi lúc chọn toàn mẫu: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}. Trung vị được giữ vì hình phân phối có hai đỉnh; chờ chủ nhiệm xác nhận. Tỷ lệ cỡ dưới 5 mm toàn mẫu {{VALUE:nen.co_duoi_5mm_hien_thi}} (KTC 95% Wilson {{VALUE:nen.co_duoi_5mm.ktc95_wilson}}).
+Cỡ sỏi lúc chọn toàn mẫu: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}. Trung vị được giữ vì hình phân phối lệch và có hai đỉnh; chủ nhiệm đã xác nhận. Tỷ lệ cỡ dưới 5 mm toàn mẫu {{VALUE:nen.co_duoi_5mm_hien_thi}} (KTC 95% Wilson {{VALUE:nen.co_duoi_5mm.ktc95_wilson}}).
 
 {{TABLE:3.3}}
 

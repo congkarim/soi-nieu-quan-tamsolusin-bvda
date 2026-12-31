@@ -22,4 +22,4 @@ Mỗi script nên ghi phiên bản package và đường dẫn input/output dẫ
 
 Kiểm bảng: `python3 scripts/check_results_tables.py`. Không thay `check_state.py`.
 
-`LOCK-SIM` `sim-v1.2` đã khóa sau C-T10. Bundle mô tả SIM nằm tại `analysis/outputs/sim-v1.2/`. Phân tích cỡ sỏi dùng đường kính lớn nhất. Mọi số là mô phỏng. Giữ bundle `sim-v1.0` và `sim-v1.1` làm lịch sử.
+`LOCK-SIM` `sim-v1.2` đã khóa. Bundle mô tả SIM nằm tại `analysis/outputs/sim-v1.2/`. C-T11 xuất 19 bảng, gồm Bảng 3.19 mô tả chiều dài và chiều rộng CT. Phân tích cỡ sỏi dùng đường kính lớn nhất. Mọi số là mô phỏng. Giữ bundle `sim-v1.0` và `sim-v1.1` làm lịch sử.

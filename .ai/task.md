@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T10`
+`C-T11`
 
 ## Phase
 
@@ -14,7 +14,7 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Sinh lại SIM `sim-v1.2` theo quy tắc đo sỏi, khóa lại, phân tích trên đường kính lớn nhất, lập kế hoạch trình bày bảng và biểu đồ chưa duyệt. Phase C vẫn `DOING`.
+Áp dụng danh mục đã duyệt: 18 bảng 3.1–3.18, 10 biểu đồ 3.1–3.10, thêm bảng mô tả chiều dài và chiều rộng CT. Phân tích vẫn dùng đường kính lớn nhất. Xuất bộ xem thử để chủ nhiệm duyệt cách trình bày. Phase C vẫn `DOING`.
 
 ## Ngoài phạm vi
 
@@ -26,4 +26,4 @@ Sinh lại SIM `sim-v1.2` theo quy tắc đo sỏi, khóa lại, phân tích tr�
 
 ## Việc tiếp theo
 
-- Chờ chủ nhiệm xác nhận kế hoạch trình bày. Không tự đóng phase C. Không tự mở D.
+- Chờ chủ nhiệm duyệt bộ xem thử. Không tự đóng phase C. Không tự mở D.

@@ -1,4 +1,4 @@
-Bảng 3.16. Cỡ sỏi và thay đổi cỡ khi chưa ra, chung và theo vị trí còn lại
+Bảng 3.16. Đường kính lớn nhất và thay đổi khi chưa ra, chung và theo vị trí còn lại
 
 | Nhóm chưa ra | n | Đường kính lớn nhất lúc chọn, mm | Đường kính lớn nhất sau theo dõi, mm | Thay đổi đường kính lớn nhất, mm | Cỡ giảm, n/N (%) | Không đổi, n/N (%) | Cỡ tăng, n/N (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -13,7 +13,7 @@ Trên {{VALUE:n_sim_hien_thi}} dòng mô phỏng, tuổi lúc chọn là {{VALUE
 
 {{TABLE:3.2}}
 
-Đường kính lớn nhất lúc chọn trên toàn mẫu là {{VALUE:nen.co_soi_hien_thi}}, nhỏ nhất–lớn nhất {{VALUE:nen.co_soi_min_max}} mm; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}. Cách tóm tắt trung vị được giữ vì hình `{{VALUE:nen.co_soi_hinh}}` cho thấy {{VALUE:nen.co_soi_ly_do_lech}}; việc đổi so với bảng C-T6 dùng trung bình và độ lệch chuẩn chờ chủ nhiệm xác nhận. Tỷ lệ cỡ dưới 5 mm trên toàn mẫu là {{VALUE:nen.co_duoi_5mm_hien_thi}} (KTC 95% Wilson {{VALUE:nen.co_duoi_5mm.ktc95_wilson}}). Hàng tầng chỉ mô tả trong tầng, không gắn KTC so sánh.
+Đường kính lớn nhất lúc chọn trên toàn mẫu là {{VALUE:nen.co_soi_hien_thi}}, nhỏ nhất–lớn nhất {{VALUE:nen.co_soi_min_max}} mm; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}. Cách tóm tắt trung vị được giữ vì hình `{{VALUE:nen.co_soi_hinh}}` cho thấy {{VALUE:nen.co_soi_ly_do_lech}}. Chủ nhiệm đã xác nhận đường kính lớn nhất dùng trung vị trên `sim-v1.2`. Tỷ lệ cỡ dưới 5 mm trên toàn mẫu là {{VALUE:nen.co_duoi_5mm_hien_thi}} (KTC 95% Wilson {{VALUE:nen.co_duoi_5mm.ktc95_wilson}}). Hàng tầng chỉ mô tả trong tầng, không gắn KTC so sánh.
 
 ## Bảng 3.3
 

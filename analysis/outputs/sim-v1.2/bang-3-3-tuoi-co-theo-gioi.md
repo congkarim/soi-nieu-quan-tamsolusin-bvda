@@ -1,4 +1,4 @@
-Bảng 3.3. Tuổi và cỡ sỏi lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa
+Bảng 3.3. Tuổi và đường kính lớn nhất lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa
 
 | Giới | n | Tuổi, năm tròn | Đường kính lớn nhất lúc chọn, mm | Cỡ < 5 mm, n/N (%) | Cỡ 5 đến < 10 mm, n/N (%) |
 | --- | --- | --- | --- | --- | --- |

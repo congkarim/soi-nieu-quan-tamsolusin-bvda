@@ -65,8 +65,8 @@ DEFAULT_CSV = ROOT / str(SIM_LOCK["source"])
 TABLES = [
     ("3.1", "bang-3-1-tuoi-gioi.md", "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào"),
     ("3.2", "bang-3-2-co-soi-luc-chon.md", "Bảng 3.2. Đường kính lớn nhất sỏi lúc chọn trên CT tiết niệu không cản quang, gồm phân tầng dưới 5 mm và từ 5 mm đến dưới 10 mm"),
-    ("3.3", "bang-3-3-tuoi-co-theo-gioi.md", "Bảng 3.3. Tuổi và cỡ sỏi lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa"),
-    ("3.4", "bang-3-4-tuoi-co-theo-nhom-tuoi.md", "Bảng 3.4. Tuổi và cỡ sỏi lúc chọn theo nhóm tuổi ở người bệnh sỏi niệu quản đoạn xa"),
+    ("3.3", "bang-3-3-tuoi-co-theo-gioi.md", "Bảng 3.3. Tuổi và đường kính lớn nhất lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa"),
+    ("3.4", "bang-3-4-tuoi-co-theo-nhom-tuoi.md", "Bảng 3.4. Tuổi và đường kính lớn nhất lúc chọn theo nhóm tuổi ở người bệnh sỏi niệu quản đoạn xa"),
     ("3.5", "bang-3-5-tuan-thu.md", "Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin"),
     ("3.6", "bang-3-6-giam-dau.md", "Bảng 3.6. Dùng thuốc giảm đau khi đau trong thời gian theo dõi"),
     ("3.7", "bang-3-7-soi-da-ra.md", "Bảng 3.7. Sỏi niệu quản đã ra trong 1 tháng dùng tamsulosin"),
@@ -78,9 +78,10 @@ TABLES = [
     ("3.13", "bang-3-13-so-ngay-soi-ra.md", "Bảng 3.13. Số ngày đến khi sỏi ra, chung và theo tầng cỡ sỏi lúc chọn"),
     ("3.14", "bang-3-14-moc-tich-luy.md", "Bảng 3.14. Phân bố thời điểm sỏi ra theo mốc tích lũy đến ngày 7, 14, 21 và 30"),
     ("3.15", "bang-3-15-soi-chua-ra-vi-tri.md", "Bảng 3.15. Vị trí sỏi còn lại và thay đổi đoạn ở nhóm sỏi chưa ra sau 1 tháng"),
-    ("3.16", "bang-3-16-co-soi-chua-ra.md", "Bảng 3.16. Cỡ sỏi và thay đổi cỡ khi chưa ra, chung và theo vị trí còn lại"),
+    ("3.16", "bang-3-16-co-soi-chua-ra.md", "Bảng 3.16. Đường kính lớn nhất và thay đổi khi chưa ra, chung và theo vị trí còn lại"),
     ("3.17", "bang-3-17-ket-cuc-theo-co.md", "Bảng 3.17. Kết cục theo tầng cỡ sỏi lúc chọn: đã ra, còn đoạn xa, chuyển đoạn gần"),
     ("3.18", "bang-3-18-khoang-theo-doi.md", "Bảng 3.18. Khoảng theo dõi từ lúc bắt đầu thuốc đến khi sỏi ra hoặc đến ngày CT"),
+    ("3.19", "bang-3-19-chieu-dai-rong-ct.md", "Bảng 3.19. Chiều dài và chiều rộng sỏi trên CT tiết niệu không cản quang"),
 ]
 
 def sha256_file(path: Path) -> str:
@@ -379,6 +380,10 @@ def collect_series(df: pd.DataFrame) -> dict[str, pd.Series]:
         "khoang": df["khoang_theo_doi"],
         "khoang_pass": passed["khoang_theo_doi"],
         "khoang_fail": unpassed["khoang_theo_doi"],
+        "dai0": df["chieu_dai_soi_luc_chon_mm"],
+        "rong0": df["chieu_rong_soi_luc_chon_mm"],
+        "dai1": unpassed["chieu_dai_soi_sau_theo_doi_mm"],
+        "rong1": unpassed["chieu_rong_soi_sau_theo_doi_mm"],
     }
     for key, label in [("19–40", "19_40"), ("41–60", "41_60"), ("≥ 61", "ge61")]:
         sub = df[df["nhom_tuoi"] == key]
@@ -395,6 +400,8 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "tuoi_nam",
         "gioi",
         "duong_kinh_lon_nhat_luc_chon_mm",
+        "chieu_dai_soi_luc_chon_mm",
+        "chieu_rong_soi_luc_chon_mm",
         "co_soi_luc_chon_mm",
         "soi_da_ra",
         "dung_giam_dau_khi_dau",
@@ -429,6 +436,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "co0": "Đường kính lớn nhất (mm)",
         "days": "Số ngày",
         "khoang": "Số ngày",
+        "dai0": "Chiều dài (mm)",
+        "rong0": "Chiều rộng (mm)",
+        "dai1": "Chiều dài (mm)",
+        "rong1": "Chiều rộng (mm)",
     }
     for key, series in series_map.items():
         fig_name = f"hinh-phan-bo-{key.replace('_', '-')}.png"
@@ -878,6 +889,53 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         n=n,
     )
 
+    dai0 = summaries["dai0"]
+    rong0 = summaries["rong0"]
+    dai1 = summaries["dai1"]
+    rong1 = summaries["rong1"]
+    n_axb0 = int(df["kich_thuoc_ct_luc_chon_nguyen_ban"].astype(str).str.contains("×").sum())
+    n_hai_chieu0 = int(
+        (
+            pd.to_numeric(df["chieu_dai_soi_luc_chon_mm"], errors="coerce").notna()
+            & pd.to_numeric(df["chieu_rong_soi_luc_chon_mm"], errors="coerce").notna()
+        ).sum()
+    )
+    n_hai_chieu1 = int(
+        (
+            pd.to_numeric(unpassed["chieu_dai_soi_sau_theo_doi_mm"], errors="coerce").notna()
+            & pd.to_numeric(unpassed["chieu_rong_soi_sau_theo_doi_mm"], errors="coerce").notna()
+        ).sum()
+    )
+    n_axb1 = int(unpassed["kich_thuoc_ct_sau_theo_doi_nguyen_ban"].astype(str).str.contains("×").sum())
+    tables["3.19"] = md_table(
+        titles["3.19"],
+        ["Chỉ số", "n", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
+        [
+            ["CT nguyên bản dạng A × B lúc chọn", str(n_axb0), n_mau(n_axb0, n), pct(n_axb0, n), "—", "—"],
+            ["Đủ chiều dài và chiều rộng lúc chọn", str(n_hai_chieu0), n_mau(n_hai_chieu0, n), pct(n_hai_chieu0, n), "—", "—"],
+            ["Chiều dài lúc chọn, toàn mẫu", str(dai0["n"]), n_mau(dai0["n"], n), "—", dai0["hien_thi"], ktc_median_cell(dai0, True)],
+            ["Chiều dài lúc chọn, nhỏ nhất–lớn nhất", str(dai0["n"]), n_mau(dai0["n"], n), "—", dai0["min_max"], "—"],
+            ["Chiều rộng lúc chọn, toàn mẫu", str(rong0["n"]), n_mau(rong0["n"], n), "—", rong0["hien_thi"], ktc_median_cell(rong0, True)],
+            ["Chiều rộng lúc chọn, nhỏ nhất–lớn nhất", str(rong0["n"]), n_mau(rong0["n"], n), "—", rong0["min_max"], "—"],
+            ["Đường kính lớn nhất lúc chọn, tham chiếu", str(co0["n"]), n_mau(co0["n"], n), "—", co0["hien_thi"], "—"],
+            ["Đủ chiều dài và chiều rộng khi chưa ra", str(n_hai_chieu1), n_mau(n_hai_chieu1, n_fail), pct(n_hai_chieu1, n_fail), "—", "—"],
+            ["CT nguyên bản dạng A × B khi chưa ra", str(n_axb1), n_mau(n_axb1, n_fail), pct(n_axb1, n_fail), "—", "—"],
+            ["Chiều dài sau theo dõi, nhóm chưa ra", str(dai1["n"]), n_mau(dai1["n"], n_fail), "—", dai1["hien_thi"], "—"],
+            ["Chiều rộng sau theo dõi, nhóm chưa ra", str(rong1["n"]), n_mau(rong1["n"], n_fail), "—", rong1["hien_thi"], "—"],
+        ],
+        extra=(
+            f"Mẫu số lúc chọn N = {n}. Mẫu số sau theo dõi là nhóm chưa ra n = {n_fail}. "
+            "Bảng này chỉ mô tả đo CT: mô tả nguyên bản, chiều dài, chiều rộng. "
+            "Nếu ghi A × B thì dài = số lớn, rộng = số nhỏ, đường kính lớn nhất = số lớn. Không lấy trung bình. "
+            "Phân tích kết quả vẫn dùng đường kính lớn nhất, xem Bảng 3.2 và Bảng 3.16. "
+            f"Chiều dài lúc chọn: {dai0['ly_do_lech']}. Hình: `{dai0['hinh_phan_bo']}`. "
+            f"Chiều rộng lúc chọn: {rong0['ly_do_lech']}. Hình: `{rong0['hinh_phan_bo']}`. "
+            "KTC 95% chỉ gắn hàng toàn mẫu lúc chọn khi dùng trung vị, không so sánh tầng. "
+            "Hình phân phối giữ trong bundle, không đưa vào danh mục biểu đồ luận văn."
+        ),
+        n=n,
+    )
+
     for key, fname, _title in TABLES:
         write_text(out_dir / fname, tables[key])
 
@@ -888,7 +946,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     save_hist(passed["so_ngay_den_khi_soi_ra"], "SIM — Số ngày đến khi sỏi ra", "Số ngày", out_dir / "hinh-3-5-so-ngay-soi-ra.png")
     save_bar(["Giữ đoạn xa", "Chuyển đoạn gần"], [n_xa, n_gan], "SIM — Vị trí còn lại khi sỏi chưa ra", out_dir / "hinh-3-6-doi-doan.png")
     save_hist(unpassed["co_soi_sau_theo_doi_mm"], "SIM — Đường kính lớn nhất còn lại sau 1 tháng (mm)", "Đường kính lớn nhất (mm)", out_dir / "hinh-3-7-co-soi-sau.png")
-    save_hist(unpassed["thay_doi_co_mm"], "SIM — Thay đổi cỡ sỏi khi chưa ra (mm)", "Thay đổi cỡ (mm)", out_dir / "hinh-3-8-doi-co.png")
+    save_hist(unpassed["thay_doi_co_mm"], "SIM — Thay đổi đường kính lớn nhất khi chưa ra (mm)", "Thay đổi đường kính lớn nhất (mm)", out_dir / "hinh-3-8-doi-co.png")
     save_bar(["Có giảm đau", "Không giảm đau"], [n_pain, n - n_pain], "SIM — Dùng giảm đau khi đau", out_dir / "hinh-3-9-giam-dau.png")
     save_bar(
         ["Đến ngày 7", "Đến ngày 14", "Đến ngày 21", "Đến ngày 30"],
@@ -1005,6 +1063,17 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     values["theo_doi.truoc_30_hien_thi"] = ty_le(n_truoc_30, n)
     values["n_pass_hien_thi"] = str(n_pass)
     values["n_fail_hien_thi"] = str(n_fail)
+    values["do_ct.hai_chieu_luc_chon_hien_thi"] = ty_le(n_hai_chieu0, n)
+    values["do_ct.axb_luc_chon_hien_thi"] = ty_le(n_axb0, n)
+    values["do_ct.chieu_dai_hien_thi"] = dai0["hien_thi"]
+    values["do_ct.chieu_rong_hien_thi"] = rong0["hien_thi"]
+    values["do_ct.chieu_dai_ktc95"] = ktc_median_cell(dai0, True)
+    values["do_ct.chieu_rong_ktc95"] = ktc_median_cell(rong0, True)
+    values["do_ct.chieu_dai_ly_do"] = str(dai0.get("ly_do_lech") or "")
+    values["do_ct.chieu_rong_ly_do"] = str(rong0.get("ly_do_lech") or "")
+    values["do_ct.hai_chieu_chua_ra_hien_thi"] = ty_le(n_hai_chieu1, n_fail)
+    values["do_ct.chieu_dai_sau_hien_thi"] = dai1["hien_thi"]
+    values["do_ct.chieu_rong_sau_hien_thi"] = rong1["hien_thi"]
 
     results = {
         "data_version": DATA_VERSION,
@@ -1048,10 +1117,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
 
 def write_report(results: dict, out_dir: Path) -> Path:
-    report = ROOT / "analysis" / "reports" / "C-T10-bang-ket-qua-sim.md"
+    report = ROOT / "analysis" / "reports" / "C-T11-bang-ket-qua-sim.md"
     n = results["n_sim"]
     lines = [
-        "# C-T10 — Bảng kết quả mô phỏng sim-v1.2 theo đường kính lớn nhất",
+        "# C-T11 — Bảng kết quả mô phỏng sim-v1.2 theo danh mục đã duyệt",
         "",
         footnote(n),
         "",

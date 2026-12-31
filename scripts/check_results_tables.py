@@ -251,6 +251,16 @@ def main() -> int:
                 fail(errs, f"{fname}: thiếu nhãn SIM / không phải cỡ mẫu nghiên cứu")
         if "Wilson" not in text and key in {"3.1", "3.2", "3.7"}:
             fail(errs, f"{fname}: thiếu tên phương pháp Wilson ở chú thích")
+        if key == "3.19":
+            if "Chiều dài" not in text or "Chiều rộng" not in text:
+                fail(errs, f"{fname}: thiếu chiều dài hoặc chiều rộng")
+            if "đường kính lớn nhất" not in text.lower() and "Đường kính lớn nhất" not in text:
+                fail(errs, f"{fname}: thiếu nhắc đường kính lớn nhất")
+            if "Không lấy trung bình" not in text and "không lấy trung bình" not in text.lower():
+                fail(errs, f"{fname}: thiếu quy tắc không lấy trung bình")
+            size_txt = str((results.get("values") or {}).get("nen.co_soi_hien_thi") or "")
+            if size_txt and size_txt not in text:
+                fail(errs, f"{fname}: hàng tham chiếu đường kính lớn nhất lệch Bảng 3.2")
         if key == "3.2":
             if "hinh-phan-bo-co0.png" not in text:
                 fail(errs, f"{fname}: thiếu tên hình phân phối đường kính lớn nhất")
@@ -288,22 +298,26 @@ def main() -> int:
                     fail(errs, f"{fname}: p-value trong hàng")
 
     # Token dry-run: mọi TABLE trong map giải được; VALUE nhận xét mẫu nếu có file
-    sample = ROOT / "analysis" / "reports" / "C-T8-nhan-xet-18-bang.md"
+    sample = ROOT / "analysis" / "reports" / "C-T11-xem-thu-bang-bieu.md"
     inject = ROOT / "scripts" / "inject_results.py"
     if not sample.is_file():
-        fail(errs, "thiếu analysis/reports/C-T8-nhan-xet-18-bang.md")
+        fail(errs, "thiếu analysis/reports/C-T11-xem-thu-bang-bieu.md")
     else:
         comment = sample.read_text(encoding="utf-8")
         if "SIM" not in comment:
-            fail(errs, "nhận xét 18 bảng thiếu nhãn SIM")
+            fail(errs, "xem thử thiếu nhãn SIM")
         if has_banned_p_value(comment):
-            fail(errs, "nhận xét 18 bảng có p-value")
-        for i in range(1, 19):
+            fail(errs, "xem thử có p-value")
+        for i in range(1, 20):
             token = "{{TABLE:3." + str(i) + "}}"
             if token not in comment:
-                fail(errs, f"nhận xét thiếu {token}")
-            if f"## Bảng 3.{i}" not in comment:
-                fail(errs, f"nhận xét thiếu mục Bảng 3.{i}")
+                fail(errs, f"xem thử thiếu {token}")
+        for i in range(1, 11):
+            fig = f"hinh-3-{i}-"
+            if fig not in comment:
+                fail(errs, f"xem thử thiếu hình 3.{i}")
+        if "hinh-phan-bo-" in comment:
+            fail(errs, "xem thử không được đưa hình phân phối vào danh mục luận văn")
         import subprocess
 
         proc = subprocess.run(
@@ -313,7 +327,17 @@ def main() -> int:
             text=True,
         )
         if proc.returncode != 0:
-            fail(errs, "inject dry-run nhận xét 18 bảng FAIL: " + (proc.stderr or proc.stdout).strip())
+            fail(errs, "inject dry-run xem thử FAIL: " + (proc.stderr or proc.stdout).strip())
+        hist = ROOT / "analysis" / "reports" / "C-T8-nhan-xet-18-bang.md"
+        if hist.is_file():
+            proc_hist = subprocess.run(
+                [sys.executable, str(inject), str(hist), "--dry-run"],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+            )
+            if proc_hist.returncode != 0:
+                fail(errs, "inject dry-run nhận xét C-T8 FAIL: " + (proc_hist.stderr or proc_hist.stdout).strip())
         docx_src = ROOT / "analysis" / "reports" / "C-T8-docx-nghiem-thu.md"
         if docx_src.is_file():
             proc2 = subprocess.run(
