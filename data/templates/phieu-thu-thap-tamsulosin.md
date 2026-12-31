@@ -1,8 +1,8 @@
-# Phiếu thu thập ẩn danh — C-T2
+# Phiếu thu thập ẩn danh — C-T9
 
 Đây là mẫu nhập liệu, không phải bệnh án người bệnh. Không ghi họ tên, số hồ sơ gốc, số điện thoại, địa chỉ, hay ngày sinh đầy đủ.
 
-Dictionary đã xác nhận tại C-T2. Không điền số liệu thật vào file Git.
+Dictionary đã xác nhận quy tắc đo sỏi tại C-T9. Không điền số liệu thật vào file Git.
 
 Mã nghiên cứu: `____________`  
 Nhãn dữ liệu: `SIM` / `THAT`
@@ -13,7 +13,11 @@ Nhãn dữ liệu: `SIM` / `THAT`
 - Giới: nam / nữ
 - Sỏi niệu quản đoạn xa: có / không
 - CT tiết niệu không cản quang lúc chọn: có / không
-- Cỡ sỏi lúc chọn (mm trên CT không cản quang, dưới 10): `____`
+- Kích thước CT lúc chọn nguyên bản: `____` (ghi đúng như CT, ví dụ `6` hoặc `6 × 4`)
+- Chiều dài lúc chọn (mm): `____` — A × B thì số lớn hơn; một kích thước thì để trống
+- Chiều rộng lúc chọn (mm): `____` — A × B thì số nhỏ hơn; một kích thước thì để trống
+- Đường kính lớn nhất lúc chọn (mm, dưới 10): `____` — biến phân tích chính
+- Không lấy trung bình hai kích thước. Không bịa số khi CT thiếu. Không rõ thì ghi cần xác minh.
 
 ## Tiêu chuẩn chọn
 
@@ -50,7 +54,10 @@ Nhãn dữ liệu: `SIM` / `THAT`
 ## Nếu sỏi chưa ra
 
 - Vị trí còn lại trên CT tiết niệu không cản quang: đoạn gần / đoạn xa
-- Cỡ sỏi trên CT không cản quang (mm): `____`
+- Kích thước CT sau theo dõi nguyên bản: `____`
+- Chiều dài sau theo dõi (mm): `____` hoặc để trống nếu CT chỉ một kích thước
+- Chiều rộng sau theo dõi (mm): `____` hoặc để trống nếu CT chỉ một kích thước
+- Đường kính lớn nhất sau theo dõi (mm): `____`
 
 ## Kết cục phụ
 

@@ -742,3 +742,33 @@ Phương án thứ hai. KTC 95% một tỷ lệ dùng Wilson, phù hợp n nhỏ
 
 Khi chủ nhiệm đổi kế hoạch thống kê ở Phase A và chấp nhận STALE khóa C.
 
+
+## ADR-034 — Đo sỏi CT: đường kính lớn nhất là biến phân tích chính
+
+- ID: `ADR-034`
+- Ngày: `2026-12-31`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm xác nhận quy tắc đo sỏi, yêu cầu mở khóa biến và SIM rồi khóa lại. CSV `sim-v1.0` chỉ có một số `co_soi_luc_chon_mm`, không có mô tả A × B.
+
+### Phương án được chọn
+
+- Ghi kích thước CT nguyên bản, chiều dài mm, chiều rộng mm, đường kính lớn nhất mm.
+- A × B: dài = số lớn hơn; rộng = số nhỏ hơn; đường kính lớn nhất = số lớn hơn.
+- Một kích thước: đường kính lớn nhất = số đó; chiều còn lại trống; không suy diễn.
+- Không trung bình hai kích thước; không bịa khi thiếu; không rõ thì cần xác minh.
+- Đường kính lớn nhất là biến phân tích chính. `co_soi_luc_chon_mm` giữ làm ánh xạ phân tích từ đường kính lớn nhất.
+- SIM hiện tại: nguyên bản và đường kính lớn nhất lấy từ giá trị hiện có; dài và rộng để trống.
+
+### Hệ quả
+
+- LOCK-VAR `var-v1.1`, LOCK-SIM `sim-v1.1` dẫn xuất từ `sim-v1.0`.
+- Phân tích bảng dùng đường kính lớn nhất.
+- Không bịa cặp kích thước trên SIM.
+
+### Điều kiện xem xét lại
+
+Khi có dữ liệu thật với mô tả CT A × B hoặc một kích thước, áp dụng cùng quy tắc; không đổi quy tắc im lặng.
+

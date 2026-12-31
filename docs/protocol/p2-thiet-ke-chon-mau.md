@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.0 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.1 locked=true synced=2026-12-31 -->
 # Thiết kế nghiên cứu và chọn mẫu
 
 Cập nhật lần cuối: `2026-12-31`  
@@ -45,7 +45,7 @@ Sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc k
 
 Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
 
-Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang.
+Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. Quy tắc đo ghi ở mục 8a.
 
 Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
 
@@ -70,6 +70,17 @@ Kế hoạch thống kê đã được người dùng đồng ý. Phân tích l�
 - Biến định lượng: mô tả bằng trung bình và độ lệch chuẩn, hoặc bằng trung vị nếu phân bố lệch.
 
 Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi mức ý nghĩa. Phân bố lệch đã xác nhận: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn.
+
+## 8a. Quy tắc đo kích thước sỏi trên CT
+
+Chủ nhiệm xác nhận ngày 2026-12-31:
+
+- Ghi kích thước CT nguyên bản, chiều dài mm, chiều rộng mm và đường kính lớn nhất mm.
+- CT dạng A × B: chiều dài = số lớn hơn, chiều rộng = số nhỏ hơn, đường kính lớn nhất = số lớn hơn.
+- CT chỉ một kích thước: đường kính lớn nhất = số đó; chiều còn lại để trống; không suy diễn.
+- Không lấy trung bình hai kích thước. Không bịa số khi CT thiếu. Không rõ thì đánh dấu cần xác minh, không đoán.
+- Đường kính lớn nhất là biến phân tích chính. Giữ dữ liệu CT gốc để đối chiếu.
+- Cỡ dưới 10 mm trên tiêu chuẩn chọn đọc theo đường kính lớn nhất.
 
 ## 9. Đạo đức nghiên cứu
 

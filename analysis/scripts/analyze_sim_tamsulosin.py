@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phân tích mô tả bản SIM sim-v1.0 cho đề tài tamsulosin.
+"""Phân tích mô tả bản SIM sim-v1.1 cho đề tài tamsulosin.
 
 Chỉ đọc CSV đã LOCK-SIM và dictionary đã LOCK-VAR.
 Không kiểm định so sánh. Không tính p-value. Không hồi quy. Không Kaplan–Meier.
@@ -45,14 +45,14 @@ from stats_mo_ta import (  # noqa: E402
     wilson_ci_pct,
 )
 
-DEFAULT_CSV = ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv"
+DEFAULT_CSV = ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv"
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
 DEFAULT_STATE = ROOT / ".ai" / "state.yaml"
-DATA_VERSION = "sim-v1.0"
+DATA_VERSION = "sim-v1.1"
 
 TABLES = [
     ("3.1", "bang-3-1-tuoi-gioi.md", "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào"),
-    ("3.2", "bang-3-2-co-soi-luc-chon.md", "Bảng 3.2. Cỡ sỏi lúc chọn trên CT tiết niệu không cản quang, gồm phân tầng dưới 5 mm và từ 5 mm đến dưới 10 mm"),
+    ("3.2", "bang-3-2-co-soi-luc-chon.md", "Bảng 3.2. Đường kính lớn nhất sỏi lúc chọn trên CT tiết niệu không cản quang, gồm phân tầng dưới 5 mm và từ 5 mm đến dưới 10 mm"),
     ("3.3", "bang-3-3-tuoi-co-theo-gioi.md", "Bảng 3.3. Tuổi và cỡ sỏi lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa"),
     ("3.4", "bang-3-4-tuoi-co-theo-nhom-tuoi.md", "Bảng 3.4. Tuổi và cỡ sỏi lúc chọn theo nhóm tuổi ở người bệnh sỏi niệu quản đoạn xa"),
     ("3.5", "bang-3-5-tuan-thu.md", "Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin"),
@@ -62,7 +62,7 @@ TABLES = [
     ("3.9", "bang-3-9-soi-da-ra-theo-gioi.md", "Bảng 3.9. Sỏi niệu quản đã ra theo giới trong 1 tháng dùng tamsulosin"),
     ("3.10", "bang-3-10-soi-da-ra-theo-co.md", "Bảng 3.10. Sỏi niệu quản đã ra theo tầng cỡ sỏi lúc chọn trong 1 tháng dùng tamsulosin"),
     ("3.11", "bang-3-11-soi-da-ra-theo-giam-dau.md", "Bảng 3.11. Sỏi niệu quản đã ra theo dùng giảm đau khi đau trong 1 tháng dùng tamsulosin"),
-    ("3.12", "bang-3-12-co-soi-theo-ket-cuc.md", "Bảng 3.12. Cỡ sỏi lúc chọn ở nhóm sỏi đã ra và nhóm sỏi chưa ra"),
+    ("3.12", "bang-3-12-co-soi-theo-ket-cuc.md", "Bảng 3.12. Đường kính lớn nhất lúc chọn ở nhóm sỏi đã ra và nhóm sỏi chưa ra"),
     ("3.13", "bang-3-13-so-ngay-soi-ra.md", "Bảng 3.13. Số ngày đến khi sỏi ra, chung và theo tầng cỡ sỏi lúc chọn"),
     ("3.14", "bang-3-14-moc-tich-luy.md", "Bảng 3.14. Phân bố thời điểm sỏi ra theo mốc tích lũy đến ngày 7, 14, 21 và 30"),
     ("3.15", "bang-3-15-soi-chua-ra-vi-tri.md", "Bảng 3.15. Vị trí sỏi còn lại và thay đổi đoạn ở nhóm sỏi chưa ra sau 1 tháng"),
@@ -280,8 +280,38 @@ def size_group(size: pd.Series) -> pd.Series:
     return pd.Series(np.where(size < 5, "< 5 mm", "5 đến < 10 mm"), index=size.index)
 
 
-def prepare(df: pd.DataFrame) -> pd.DataFrame:
+def bind_analysis_size(df: pd.DataFrame) -> pd.DataFrame:
+    """Đường kính lớn nhất là biến phân tích chính. Cột cũ phải bằng giá trị đó."""
     out = df.copy()
+    required = (
+        "kich_thuoc_ct_luc_chon_nguyen_ban",
+        "chieu_dai_soi_luc_chon_mm",
+        "chieu_rong_soi_luc_chon_mm",
+        "duong_kinh_lon_nhat_luc_chon_mm",
+        "co_soi_luc_chon_mm",
+    )
+    for col in required:
+        if col not in out.columns:
+            raise SystemExit(f"CSV thiếu cột {col}")
+    max0 = pd.to_numeric(out["duong_kinh_lon_nhat_luc_chon_mm"], errors="coerce")
+    old0 = pd.to_numeric(out["co_soi_luc_chon_mm"], errors="coerce")
+    if max0.isna().any():
+        raise SystemExit("Đường kính lớn nhất lúc chọn thiếu — không bịa số")
+    if not (max0 == old0).all():
+        raise SystemExit("co_soi_luc_chon_mm lệch duong_kinh_lon_nhat_luc_chon_mm")
+    out["co_soi_luc_chon_mm"] = max0
+    if "duong_kinh_lon_nhat_sau_theo_doi_mm" in out.columns:
+        max1 = pd.to_numeric(out["duong_kinh_lon_nhat_sau_theo_doi_mm"], errors="coerce")
+        old1 = pd.to_numeric(out["co_soi_sau_theo_doi_mm"], errors="coerce")
+        both = max1.notna() | old1.notna()
+        if both.any() and not (max1.fillna(-1) == old1.fillna(-1)).all():
+            raise SystemExit("co_soi_sau_theo_doi_mm lệch duong_kinh_lon_nhat_sau_theo_doi_mm")
+        out["co_soi_sau_theo_doi_mm"] = max1
+    return out
+
+
+def prepare(df: pd.DataFrame) -> pd.DataFrame:
+    out = bind_analysis_size(df)
     out["ngay_bd"] = pd.to_datetime(out["ngay_bat_dau_tamsulosin"])
     out["ngay_ra"] = pd.to_datetime(out["ngay_soi_ra"])
     out["ngay_ct"] = pd.to_datetime(out["ngay_ct_sau_1_thang"])
@@ -349,13 +379,20 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     if not (df["nhan_du_lieu"] == "SIM").all():
         raise SystemExit("CSV có dòng không gắn nhãn SIM")
     idx = dict_index(dictionary)
-    for col in ("tuoi_nam", "gioi", "co_soi_luc_chon_mm", "soi_da_ra", "dung_giam_dau_khi_dau"):
+    for col in (
+        "tuoi_nam",
+        "gioi",
+        "duong_kinh_lon_nhat_luc_chon_mm",
+        "co_soi_luc_chon_mm",
+        "soi_da_ra",
+        "dung_giam_dau_khi_dau",
+    ):
         if col not in df.columns:
             raise SystemExit(f"CSV thiếu cột {col}")
         if col not in idx:
             raise SystemExit(f"Dictionary thiếu biến {col}")
         thong_ke = str(idx[col].get("thong_ke") or "")
-        if col in ("tuoi_nam", "co_soi_luc_chon_mm") and "trung bình" not in thong_ke.lower() and "trung vị" not in thong_ke.lower():
+        if col in ("tuoi_nam", "duong_kinh_lon_nhat_luc_chon_mm", "co_soi_luc_chon_mm") and "trung bình" not in thong_ke.lower() and "trung vị" not in thong_ke.lower() and "phân tích chính" not in thong_ke.lower():
             raise SystemExit(f"Dictionary {col} không ghi thống kê định lượng đã khóa")
 
     df = prepare(df)
@@ -377,7 +414,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     phan_bo_files = {}
     xlabel = {
         "tuoi": "Tuổi (năm tròn)",
-        "co0": "Cỡ sỏi (mm)",
+        "co0": "Đường kính lớn nhất (mm)",
         "days": "Số ngày",
         "khoang": "Số ngày",
     }
@@ -457,7 +494,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         titles["3.2"],
         ["Chỉ số", "n", "n/N", "%", "Tóm tắt cỡ, mm", "KTC 95%"],
         [
-            ["Cỡ sỏi lúc chọn, toàn mẫu", str(n), n_mau(n, n), pct(n, n), co0["hien_thi"], ktc_median_cell(co0, True)],
+            ["Đường kính lớn nhất lúc chọn, toàn mẫu", str(n), n_mau(n, n), pct(n, n), co0["hien_thi"], ktc_median_cell(co0, True)],
             ["Nhỏ nhất–lớn nhất", str(n), n_mau(n, n), "—", co0["min_max"], "—"],
             [
                 "Cỡ dưới 5 mm, toàn mẫu",
@@ -473,7 +510,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ],
         extra=(
             f"Mẫu số N = {n}. Ngưỡng cỡ dưới 5 mm chỉ là cách trình bày, không phải biến khóa mới. "
-            f"Cỡ toàn mẫu dùng trung vị vì hình `{co0['hinh_phan_bo']}` có hai đỉnh "
+            f"Đường kính lớn nhất toàn mẫu dùng trung vị vì hình `{co0['hinh_phan_bo']}` có hai đỉnh "
             f"({co0['ly_do_lech']}). Đây là đổi cách tóm tắt so với bảng C-T6 dùng TB ± ĐLC; "
             "giữ trung vị chỉ khi hình hai đỉnh đã lưu, chờ chủ nhiệm xác nhận. "
             "KTC 95% trung vị và KTC 95% Wilson của tỷ lệ cỡ dưới 5 mm chỉ gắn hàng toàn mẫu, không so sánh tầng."
@@ -501,7 +538,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ])
     tables["3.3"] = md_table(
         titles["3.3"],
-        ["Giới", "n", "Tuổi, năm tròn", "Cỡ sỏi lúc chọn, mm", "Cỡ < 5 mm, n/N (%)", "Cỡ 5 đến < 10 mm, n/N (%)"],
+        ["Giới", "n", "Tuổi, năm tròn", "Đường kính lớn nhất lúc chọn, mm", "Cỡ < 5 mm, n/N (%)", "Cỡ 5 đến < 10 mm, n/N (%)"],
         sex_rows + [[
             "Chung",
             str(n),
@@ -537,7 +574,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ])
     tables["3.4"] = md_table(
         titles["3.4"],
-        ["Nhóm tuổi", "n", "Nam, n/N (%)", "Nữ, n/N (%)", "Tuổi", "Cỡ sỏi lúc chọn, mm", "Cỡ < 5 mm, n/N (%)"],
+        ["Nhóm tuổi", "n", "Nam, n/N (%)", "Nữ, n/N (%)", "Tuổi", "Đường kính lớn nhất lúc chọn, mm", "Cỡ < 5 mm, n/N (%)"],
         age_detail,
         extra="Mẫu số của mỗi hàng là số dòng trong nhóm tuổi đó. Nhóm tuổi chỉ là cách trình bày. Không so sánh giữa các nhóm tuổi.",
         n=n,
@@ -671,7 +708,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
     tables["3.12"] = md_table(
         titles["3.12"],
-        ["Nhóm kết cục", "n", "Cỡ sỏi lúc chọn, mm", "Nhỏ nhất–lớn nhất, mm", "Cỡ < 5 mm, n/N (%)", "Cỡ 5 đến < 10 mm, n/N (%)"],
+        ["Nhóm kết cục", "n", "Đường kính lớn nhất lúc chọn, mm", "Nhỏ nhất–lớn nhất, mm", "Cỡ < 5 mm, n/N (%)", "Cỡ 5 đến < 10 mm, n/N (%)"],
         [
             size_outcome_row("Sỏi đã ra", passed, co_pass),
             size_outcome_row("Sỏi chưa ra", unpassed, co_fail),
@@ -761,13 +798,13 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
     tables["3.16"] = md_table(
         titles["3.16"],
-        ["Nhóm chưa ra", "n", "Cỡ lúc chọn, mm", "Cỡ sau theo dõi, mm", "Thay đổi cỡ, mm", "Cỡ giảm, n/N (%)", "Không đổi, n/N (%)", "Cỡ tăng, n/N (%)"],
+        ["Nhóm chưa ra", "n", "Đường kính lớn nhất lúc chọn, mm", "Đường kính lớn nhất sau theo dõi, mm", "Thay đổi đường kính lớn nhất, mm", "Cỡ giảm, n/N (%)", "Không đổi, n/N (%)", "Cỡ tăng, n/N (%)"],
         [
             remain_row("Chung nhóm chưa ra", unpassed, "co_fail", "co_sau", "dco"),
             remain_row("Còn đoạn xa", xa, "co0_xa", "co_sau_xa", "dco_xa"),
             remain_row("Còn đoạn gần", gan, "co0_gan", "co_sau_gan", "dco_gan"),
         ],
-        extra="Mẫu số của mỗi hàng là số dòng trong nhóm vị trí đó. Cỡ và thay đổi cỡ đo trên CT tiết niệu không cản quang sau 1 tháng. Không so sánh giữa các hàng.",
+        extra="Mẫu số của mỗi hàng là số dòng trong nhóm vị trí đó. Phân tích dùng đường kính lớn nhất trên CT tiết niệu không cản quang. Không so sánh giữa các hàng.",
         n=n,
     )
 
@@ -834,11 +871,11 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
     save_hist(df["tuoi_nam"], "SIM — Tuổi năm tròn lúc chọn vào", "Tuổi (năm tròn)", out_dir / "hinh-3-1-tuoi.png")
     save_bar(["Nam", "Nữ"], [n_nam, n_nu], "SIM — Giới lúc chọn vào", out_dir / "hinh-3-2-gioi.png")
-    save_hist(df["co_soi_luc_chon_mm"], "SIM — Cỡ sỏi lúc chọn trên CT không cản quang (mm)", "Cỡ sỏi (mm)", out_dir / "hinh-3-3-co-soi-luc-chon.png")
+    save_hist(df["co_soi_luc_chon_mm"], "SIM — Đường kính lớn nhất lúc chọn trên CT không cản quang (mm)", "Đường kính lớn nhất (mm)", out_dir / "hinh-3-3-co-soi-luc-chon.png")
     save_bar(["Đã ra", "Chưa ra"], [n_pass, n_fail], "SIM — Sỏi đã ra trong 1 tháng", out_dir / "hinh-3-4-soi-da-ra.png")
     save_hist(passed["so_ngay_den_khi_soi_ra"], "SIM — Số ngày đến khi sỏi ra", "Số ngày", out_dir / "hinh-3-5-so-ngay-soi-ra.png")
     save_bar(["Giữ đoạn xa", "Chuyển đoạn gần"], [n_xa, n_gan], "SIM — Vị trí còn lại khi sỏi chưa ra", out_dir / "hinh-3-6-doi-doan.png")
-    save_hist(unpassed["co_soi_sau_theo_doi_mm"], "SIM — Cỡ sỏi còn lại sau 1 tháng (mm)", "Cỡ sỏi (mm)", out_dir / "hinh-3-7-co-soi-sau.png")
+    save_hist(unpassed["co_soi_sau_theo_doi_mm"], "SIM — Đường kính lớn nhất còn lại sau 1 tháng (mm)", "Đường kính lớn nhất (mm)", out_dir / "hinh-3-7-co-soi-sau.png")
     save_hist(unpassed["thay_doi_co_mm"], "SIM — Thay đổi cỡ sỏi khi chưa ra (mm)", "Thay đổi cỡ (mm)", out_dir / "hinh-3-8-doi-co.png")
     save_bar(["Có giảm đau", "Không giảm đau"], [n_pain, n - n_pain], "SIM — Dùng giảm đau khi đau", out_dir / "hinh-3-9-giam-dau.png")
     save_bar(
@@ -961,7 +998,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "profile": "SIM",
         "nhan": "SIM / mô phỏng",
         "canh_bao": footnote(n),
-        "source": "data/sim/tamsulosin-sim-v1.0.csv",
+        "source": "data/sim/tamsulosin-sim-v1.1.csv",
         "dictionary": "data/dictionaries/bien-so-tamsulosin.yaml",
         "seed": 20261231,
         "n_sim": n,
@@ -998,10 +1035,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
 
 def write_report(results: dict, out_dir: Path) -> Path:
-    report = ROOT / "analysis" / "reports" / "C-T7-bang-ket-qua-sim.md"
+    report = ROOT / "analysis" / "reports" / "C-T9-bang-ket-qua-sim.md"
     n = results["n_sim"]
     lines = [
-        "# C-T7 — Bảng kết quả mô phỏng",
+        "# C-T9 — Bảng kết quả mô phỏng theo đường kính lớn nhất",
         "",
         footnote(n),
         "",
@@ -1018,7 +1055,7 @@ def write_report(results: dict, out_dir: Path) -> Path:
         "",
     ]
     for _key, fname, title in TABLES:
-        lines.append(f"- {title} — `analysis/outputs/sim-v1.0/{fname}`")
+        lines.append(f"- {title} — `analysis/outputs/sim-v1.1/{fname}`")
     lines += ["", "## Nội dung bảng", ""]
     for _key, fname, title in TABLES:
         body = (out_dir / fname).read_text(encoding="utf-8")

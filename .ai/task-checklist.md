@@ -1,11 +1,10 @@
-# Checklist — C-T8
+# Checklist — C-T9
 
-- [x] PLAN-FIRST ghi trong `plan.md` trước khi sửa phân tích
-- [x] Chỉ đọc CSV đã LOCK-SIM; checksum khớp; không sửa dictionary
-- [x] Nhận xét token đủ 18 bảng; gắn nhãn SIM; không nhân quả; không so sánh tầng
-- [x] Bảng 3.2 hiện KTC 95% trung vị cỡ sỏi toàn mẫu
-- [x] Chú thích và báo cáo ghi trung vị cỡ sỏi theo hình hai đỉnh, chờ chủ nhiệm xác nhận
-- [x] DOCX nghiệm thu đủ 18 bảng và nhận xét; caption không Heading; không đưa vào bản nộp
-- [x] Symlink skill `.cursor` và `.agents` trỏ đúng `SKILL.md`
-- [x] `check_results_tables.py` + inject dry-run + `check_state.py` + provenance
-- [x] Commit `[C-T8] …`; push `main` không force
+- [x] PLAN-FIRST ghi trong `plan.md` trước khi sửa
+- [x] Ghi quy tắc đo vào protocol, dictionary, codebook, decisions
+- [x] Mở khóa VAR và SIM theo `lock_data.py`
+- [x] CSV dẫn xuất từ `sim-v1.0`; dài/rộng trống; không bịa A × B
+- [x] Khóa lại `var-v1.1` và `sim-v1.1`; checksum mới
+- [x] Phân tích lại trên đường kính lớn nhất; không p-value
+- [x] `check_state.py` + provenance + `check_results_tables.py`
+- [x] Commit `[C-T9] …`; push `main` không force

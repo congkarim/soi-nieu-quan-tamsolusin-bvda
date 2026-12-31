@@ -20,8 +20,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T8; đã bổ sung nhận xét 18 bảng và DOCX nghiệm thu SIM). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.0`). Khóa sim: `LOCKED` (`sim-v1.0`). Khóa real: `OPEN`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T9; quy tắc đo sỏi; khóa `var-v1.1` / `sim-v1.1`). Phase D–F: `TODO`.
+- Khóa variables: `LOCKED` (`var-v1.1`). Khóa sim: `LOCKED` (`sim-v1.1`). Khóa real: `OPEN`.
 
 ## Bảng các phase
 
@@ -77,6 +77,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T6 | Làm lại bảng kết quả mô phỏng | `DONE` / `HANDOFF` |
 | C-T7 | Nâng bảng kết quả và KTC 95% một ước lượng | `DONE` / `HANDOFF` |
 | C-T8 | Bổ sung nhận xét 18 bảng và DOCX nghiệm thu | `DONE` / `HANDOFF` |
+| C-T9 | Áp dụng quy tắc đo sỏi; khóa lại VAR/SIM | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -115,3 +116,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: C-T6 làm lại 18 bảng kết quả mô phỏng đủ dày từ CSV đã khóa; dấu phẩy thập phân; không p-value; chưa viết chương.
 - `2026-12-31`: C-T7 nâng skill và quy trình bảng; thêm KTC 95% một tỷ lệ Wilson và một trung vị; không kiểm định so sánh; chưa mở Phase D/E.
 - `2026-12-31`: C-T8 bổ sung nhận xét token đủ 18 bảng; DOCX nghiệm thu đủ 18 bảng; Bảng 3.2 hiện KTC 95% trung vị; chưa mở Phase D/E.
+- `2026-12-31`: C-T9 ghi quy tắc đo sỏi; mở khóa rồi khóa lại `var-v1.1` / `sim-v1.1`; dẫn xuất CSV không bịa A × B; phân tích lại trên đường kính lớn nhất; chưa mở Phase D/E.

@@ -2,7 +2,7 @@
 """Kiểm tra bảng kết quả trong bundle. Không thay scripts/check_state.py.
 
   python3 scripts/check_results_tables.py
-  python3 scripts/check_results_tables.py --data-version sim-v1.0
+  python3 scripts/check_results_tables.py --data-version sim-v1.1
 
 Cấm p-value. Cho phép KTC 95% một tỷ lệ / một trung vị đã xác nhận.
 Cấm KTC so sánh tầng.
@@ -178,6 +178,30 @@ def main() -> int:
     tables = results.get("tables") or {}
     profile = (binding.get("profile") or results.get("profile") or "").upper()
     counts = independent_counts(csv_path) if csv_path.is_file() else None
+    if csv_path.is_file():
+        df_size = pd.read_csv(csv_path)
+        need_cols = (
+            "kich_thuoc_ct_luc_chon_nguyen_ban",
+            "chieu_dai_soi_luc_chon_mm",
+            "chieu_rong_soi_luc_chon_mm",
+            "duong_kinh_lon_nhat_luc_chon_mm",
+            "co_soi_luc_chon_mm",
+        )
+        for col in need_cols:
+            if col not in df_size.columns:
+                fail(errs, f"CSV thiếu cột đo sỏi {col}")
+        if all(c in df_size.columns for c in need_cols):
+            max0 = pd.to_numeric(df_size["duong_kinh_lon_nhat_luc_chon_mm"], errors="coerce")
+            old0 = pd.to_numeric(df_size["co_soi_luc_chon_mm"], errors="coerce")
+            if max0.isna().any() or not (max0 == old0).all():
+                fail(errs, "ánh xạ co_soi_luc_chon_mm không bằng đường kính lớn nhất")
+            n_blank_dai = int(df_size["chieu_dai_soi_luc_chon_mm"].isna().sum())
+            n_blank_rong = int(df_size["chieu_rong_soi_luc_chon_mm"].isna().sum())
+            if n_blank_dai != len(df_size) or n_blank_rong != len(df_size):
+                fail(
+                    errs,
+                    f"SIM hiện tại phải để trống dài/rộng lúc chọn: dài trống {n_blank_dai}, rộng trống {n_blank_rong}, n={len(df_size)}",
+                )
     if counts and results.get("n_sim") != counts["n"]:
         fail(errs, f"n_sim {results.get('n_sim')} ≠ CSV {counts['n']}")
     values = results.get("values") or {}

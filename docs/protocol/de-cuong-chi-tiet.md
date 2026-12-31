@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.0 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.1 locked=true synced=2026-12-31 -->
 # Đề cương chi tiết
 
 Cập nhật lần cuối: `2026-12-31`  
@@ -48,7 +48,7 @@ Người bệnh sỏi niệu quản đoạn xa, cỡ dưới 10 mm, tại Bệnh
 
 - Tuổi: trên 18.
 - Giới: không cố định.
-- Cỡ sỏi: dưới 10 mm, lấy từ CT tiết niệu không cản quang.
+- Cỡ sỏi: dưới 10 mm, lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. CT dạng A × B: chiều dài là số lớn hơn, chiều rộng là số nhỏ hơn, đường kính lớn nhất là số lớn hơn. CT chỉ một kích thước: đường kính lớn nhất bằng số đó; chiều còn lại để trống; không suy diễn; không lấy trung bình hai kích thước. Giữ kích thước CT nguyên bản để đối chiếu.
 
 ## 6. Tiêu chuẩn chọn và tiêu chuẩn loại
 

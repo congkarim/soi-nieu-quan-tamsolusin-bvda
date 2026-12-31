@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T8`
+`C-T9`
 
 ## Phase
 
@@ -14,15 +14,15 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Hoàn thiện nghiệm thu bảng kết quả: nhận xét token đủ 18 bảng; DOCX nghiệm thu đủ 18 bảng; Bảng 3.2 hiện KTC 95% trung vị; ghi rõ trung vị cỡ sỏi theo hình hai đỉnh để chủ nhiệm xác nhận.
+Áp dụng quy tắc đo sỏi: mở khóa VAR/SIM, thêm biến đo CT, dẫn xuất CSV từ SIM hiện có, khóa lại, phân tích lại trên đường kính lớn nhất.
 
 ## Ngoài phạm vi
 
-- Viết chương kết quả vào manuscript.
-- Kiểm định so sánh / p-value / hồi quy / Kaplan–Meier / KTC so sánh tầng.
-- Dữ liệu thật.
-- Mở khóa hoặc sửa CSV / dictionary.
-- Đóng gói bản nộp Phase E.
+- Viết chương luận văn
+- Dữ liệu thật
+- Bịa kích thước A × B
+- p-value / so sánh tầng
+- Mở Phase D/E
 
 ## Việc tiếp theo
 

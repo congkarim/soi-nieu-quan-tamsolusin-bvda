@@ -1,21 +1,21 @@
-# Từ điển biến số — Phase C / C-T2
-# Nguồn: đề cương đã chốt + xác nhận người dùng ngày 2026-12-31.
-# Không thêm biến ngoài protocol.
+# Từ điển biến số — Phase C / C-T9
+# Nguồn: đề cương đã chốt + xác nhận người dùng + quy tắc đo sỏi chủ nhiệm 2026-12-31.
 # Không chứa dòng người bệnh.
 
 meta:
   de_tai: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
-  task: C-T2
+  task: C-T9
   trang_thai: CONFIRMED
   lock_var: LOCKED
-  version: var-v1.0
+  version: var-v1.1
   nguon:
     - docs/protocol/de-cuong-chi-tiet.md
     - docs/protocol/p1-van-de-pico-muc-tieu.md
     - docs/protocol/p2-thiet-ke-chon-mau.md
   nguyen_tac:
     - Chỉ biến suy ra được từ protocol đã xác nhận.
-    - Người dùng xác nhận không thêm biến ngoài protocol.
+    - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến đo CT do chủ nhiệm xác nhận ở C-T9.
+    - Đường kính lớn nhất là biến phân tích chính. Không lấy trung bình hai kích thước.
     - Không ghi cỡ mẫu nghiên cứu; đề cương không tính cỡ mẫu.
     - Dữ liệu mô phỏng chỉ để thực hành trình bày; không phải dữ liệu người bệnh.
 
@@ -25,6 +25,10 @@ cot_csv_thu_tu:
   - tuoi_nam
   - gioi
   - soi_nq_doan_xa
+  - kich_thuoc_ct_luc_chon_nguyen_ban
+  - chieu_dai_soi_luc_chon_mm
+  - chieu_rong_soi_luc_chon_mm
+  - duong_kinh_lon_nhat_luc_chon_mm
   - co_soi_luc_chon_mm
   - ct_khong_can_quang_luc_chon
   - tc_chon_soi_doan_xa_duoi_10mm
@@ -48,6 +52,10 @@ cot_csv_thu_tu:
   - ct_sau_1_thang_khong_con_soi_nq
   - soi_da_ra
   - vi_tri_soi_con_lai
+  - kich_thuoc_ct_sau_theo_doi_nguyen_ban
+  - chieu_dai_soi_sau_theo_doi_mm
+  - chieu_rong_soi_sau_theo_doi_mm
+  - duong_kinh_lon_nhat_sau_theo_doi_mm
   - co_soi_sau_theo_doi_mm
   - thay_doi_doan
   - thay_doi_co_mm
@@ -107,17 +115,54 @@ bien:
       0: Không
     bat_buoc: true
 
+  - ten: kich_thuoc_ct_luc_chon_nguyen_ban
+    nhan: Kích thước CT lúc chọn nguyên bản
+    kieu: string
+    vai_tro: doi_tuong
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    bat_buoc: true
+    ghi_chu: Giữ nguyên văn CT để đối chiếu. SIM hiện tại ghi một số vì CSV khóa không có mô tả A × B.
+
+  - ten: chieu_dai_soi_luc_chon_mm
+    nhan: Chiều dài sỏi lúc chọn
+    kieu: number
+    don_vi: mm
+    vai_tro: doi_tuong
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    cach_tinh: Khi CT dạng A × B, lấy số lớn hơn. Khi CT chỉ một kích thước, để trống; không suy diễn.
+    bat_buoc: false
+
+  - ten: chieu_rong_soi_luc_chon_mm
+    nhan: Chiều rộng sỏi lúc chọn
+    kieu: number
+    don_vi: mm
+    vai_tro: doi_tuong
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    cach_tinh: Khi CT dạng A × B, lấy số nhỏ hơn. Khi CT chỉ một kích thước, để trống; không suy diễn.
+    bat_buoc: false
+
+  - ten: duong_kinh_lon_nhat_luc_chon_mm
+    nhan: Đường kính lớn nhất lúc chọn
+    kieu: number
+    don_vi: mm
+    vai_tro: doi_tuong
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    cach_tinh: A × B thì lấy số lớn hơn; một kích thước thì lấy số đó. Không lấy trung bình hai kích thước.
+    mien_gia_tri: "> 0 và < 10"
+    thong_ke: Biến phân tích chính; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: true
+
   - ten: co_soi_luc_chon_mm
-    nhan: Cỡ sỏi lúc chọn
+    nhan: Cỡ sỏi lúc chọn — ánh xạ đường kính lớn nhất
     kieu: number
     don_vi: mm
     vai_tro: doi_tuong
     nguon_protocol: Cỡ dưới 10 mm, lấy từ CT tiết niệu không cản quang
-    cach_do: Cỡ tính bằng mm trên CT tiết niệu không cản quang
+    cach_do: Bằng duong_kinh_lon_nhat_luc_chon_mm
     mien_gia_tri: "> 0 và < 10"
     thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
     bat_buoc: true
-    ghi_chu: Người dùng xác nhận đơn vị mm trên CT không cản quang. Không thêm cách đo ngoài xác nhận này.
+    ghi_chu: Giữ cột cũ để bảng và script còn dùng được. Giá trị phải bằng đường kính lớn nhất. Không lấy trung bình hai kích thước.
 
   - ten: ct_khong_can_quang_luc_chon
     nhan: CT tiết niệu không cản quang lúc chọn
@@ -312,13 +357,49 @@ bien:
       "": Không áp dụng khi sỏi đã ra
     bat_buoc: false
 
+  - ten: kich_thuoc_ct_sau_theo_doi_nguyen_ban
+    nhan: Kích thước CT sau theo dõi nguyên bản
+    kieu: string
+    vai_tro: ket_cuc_soi_chua_ra
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    bat_buoc: false
+    ghi_chu: Để trống nếu sỏi đã ra. Giữ nguyên văn CT khi có.
+
+  - ten: chieu_dai_soi_sau_theo_doi_mm
+    nhan: Chiều dài sỏi sau theo dõi
+    kieu: number
+    don_vi: mm
+    vai_tro: ket_cuc_soi_chua_ra
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    cach_tinh: A × B thì số lớn hơn; một kích thước thì để trống
+    bat_buoc: false
+
+  - ten: chieu_rong_soi_sau_theo_doi_mm
+    nhan: Chiều rộng sỏi sau theo dõi
+    kieu: number
+    don_vi: mm
+    vai_tro: ket_cuc_soi_chua_ra
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    cach_tinh: A × B thì số nhỏ hơn; một kích thước thì để trống
+    bat_buoc: false
+
+  - ten: duong_kinh_lon_nhat_sau_theo_doi_mm
+    nhan: Đường kính lớn nhất sau theo dõi
+    kieu: number
+    don_vi: mm
+    vai_tro: ket_cuc_soi_chua_ra
+    nguon_protocol: docs/protocol/p2-thiet-ke-chon-mau.md mục 8a
+    cach_tinh: A × B thì số lớn hơn; một kích thước thì số đó; không trung bình
+    bat_buoc: false
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+
   - ten: co_soi_sau_theo_doi_mm
-    nhan: Cỡ sỏi sau theo dõi nếu sỏi chưa ra
+    nhan: Cỡ sỏi sau theo dõi — ánh xạ đường kính lớn nhất
     kieu: number
     don_vi: mm
     vai_tro: ket_cuc_soi_chua_ra
     nguon_protocol: Với sỏi chưa ra, ghi nhận thay đổi cỡ trên CT tiết niệu không cản quang
-    cach_do: Cỡ tính bằng mm trên CT tiết niệu không cản quang
+    cach_do: Bằng duong_kinh_lon_nhat_sau_theo_doi_mm khi có CT
     bat_buoc: false
     thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
 
@@ -341,7 +422,7 @@ bien:
     don_vi: mm
     vai_tro: dan_xuat
     nguon_protocol: Thay đổi cỡ trên CT tiết niệu không cản quang
-    cong_thuc: co_soi_sau_theo_doi_mm - co_soi_luc_chon_mm
+    cong_thuc: duong_kinh_lon_nhat_sau_theo_doi_mm - duong_kinh_lon_nhat_luc_chon_mm
     thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
     bat_buoc: false
 
@@ -374,3 +455,4 @@ thong_ke_da_xac_nhan:
   - Sỏi đã ra sau 1 tháng: số lượng và tỷ lệ.
   - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang.
   - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ cho thấy lệch.
+  - Cỡ sỏi phân tích theo đường kính lớn nhất. Không lấy trung bình hai kích thước CT.
