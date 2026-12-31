@@ -3,10 +3,10 @@ active_phase: C
 phases:
   A:
     status: DONE
-    gate_passed: "2026-12-31"
+    gate_passed: '2026-12-31'
   B:
     status: DONE
-    gate_passed: "2026-12-31"
+    gate_passed: '2026-12-31'
   C:
     status: DOING
     gate_passed: null
@@ -21,10 +21,10 @@ phases:
     gate_passed: null
 locks:
   variables:
-    status: OPEN
-    version: null
-    source: null
-    sha256: null
+    status: LOCKED
+    version: var-v1.0
+    source: data/dictionaries/bien-so-tamsulosin.yaml
+    sha256: a4197cabeb95e60636034d1c45cd31cdf5f08a6b8fa4558d1bd828da87bce230
   sim:
     status: OPEN
     version: null

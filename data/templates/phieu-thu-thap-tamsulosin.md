@@ -1,19 +1,19 @@
-# Phiếu thu thập ẩn danh — bản nháp C-T1
+# Phiếu thu thập ẩn danh — C-T2
 
 Đây là mẫu nhập liệu, không phải bệnh án người bệnh. Không ghi họ tên, số hồ sơ gốc, số điện thoại, địa chỉ, hay ngày sinh đầy đủ.
 
-`LOCK-VAR` chưa khóa. Phiếu này chờ người dùng xác nhận dictionary.
+Dictionary đã xác nhận tại C-T2. Không điền số liệu thật vào file Git.
 
 Mã nghiên cứu: `____________`  
 Nhãn dữ liệu: `SIM` / `THAT`
 
 ## Đối tượng
 
-- Tuổi (năm, trên 18): `____`
+- Tuổi theo năm tròn (trên 18): `____`
 - Giới: nam / nữ
 - Sỏi niệu quản đoạn xa: có / không
 - CT tiết niệu không cản quang lúc chọn: có / không
-- Cỡ sỏi lúc chọn (mm, dưới 10): `____`
+- Cỡ sỏi lúc chọn (mm trên CT không cản quang, dưới 10): `____`
 
 ## Tiêu chuẩn chọn
 
@@ -41,18 +41,17 @@ Nhãn dữ liệu: `SIM` / `THAT`
 ## Theo dõi
 
 - Sỏi ra trước hết 1 tháng: có / không
-- Ngày sỏi ra, nếu có: `YYYY-MM-DD`
+- Ngày sỏi ra, nếu có: `YYYY-MM-DD` (ngày người bệnh báo hoặc ngày khám)
 - Đã dừng tamsulosin khi sỏi ra sớm: có / không / không áp dụng
-- Ngày CT tiết niệu sau 1 tháng: `YYYY-MM-DD`
-- CT sau 1 tháng không còn sỏi niệu quản: có / không
+- Nếu sỏi đã ra: không bắt buộc CT sau 1 tháng
+- Nếu sỏi chưa ra: ngày CT tiết niệu không cản quang sau 1 tháng: `YYYY-MM-DD`
+- CT tiết niệu không cản quang sau 1 tháng không còn sỏi niệu quản: có / không / không áp dụng
 
 ## Nếu sỏi chưa ra
 
-- Vị trí còn lại: đoạn gần / đoạn xa
+- Vị trí còn lại trên CT tiết niệu không cản quang: đoạn gần / đoạn xa
 - Cỡ sỏi trên CT không cản quang (mm): `____`
 
 ## Kết cục phụ
 
 - Số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra: `____` hoặc không áp dụng
-
-Các ô đo lường chưa chốt ghi tại `data/dictionaries/codebook-tamsulosin.md` mục 5. Không điền số liệu thật vào file Git.

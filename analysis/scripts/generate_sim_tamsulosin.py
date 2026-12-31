@@ -73,19 +73,21 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
         change_seg = ""
         change_size: float | None = None
         stop_early = 0
-        ct_clear = 0
+        ct_clear: int | str = ""
+        ct_day = ""
         if passed:
             days = int(rng.integers(3, 31))
             day_out = start + timedelta(days=days)
             early = days < 30
             stop_early = 1 if early else 0
-            ct_clear = 1
+            # Sỏi đã ra: không bắt buộc CT sau 1 tháng.
         else:
             remain_loc = str(rng.choice(["doan_xa", "doan_gan"]))
             size1 = round(float(rng.uniform(2.0, 9.5)), 1)
             change_seg = "giu_doan_xa" if remain_loc == "doan_xa" else "chuyen_doan_gan"
             change_size = round(size1 - size0, 1)
-        ct_day = start + timedelta(days=30)
+            ct_day = _iso(start + timedelta(days=30))
+            ct_clear = 0
         rows.append(
             {
                 "ma_nc": f"SIM-{i:03d}",
@@ -112,7 +114,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "soi_ra_truoc_het_1_thang": int(early),
                 "ngay_soi_ra": _iso(day_out) if day_out else "",
                 "da_dung_tamsulosin_khi_soi_ra": stop_early,
-                "ngay_ct_sau_1_thang": _iso(ct_day),
+                "ngay_ct_sau_1_thang": ct_day,
                 "ct_sau_1_thang_khong_con_soi_nq": ct_clear,
                 "soi_da_ra": int(passed),
                 "vi_tri_soi_con_lai": remain_loc,

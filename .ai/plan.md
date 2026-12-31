@@ -1,29 +1,29 @@
-# Plan — C-T1
+# Plan — C-T2
 
 ## Mục tiêu
 
-Mở Phase C. Lập từ điển biến nháp từ protocol đã xác nhận. Khởi động dữ liệu mô phỏng thực hành trình bày. Không khóa khi người dùng chưa xác nhận.
+Cập nhật dictionary và codebook theo xác nhận người dùng. Khóa LOCK-VAR nếu cổng Phase C đủ. Không khóa SIM.
 
 ## Phạm vi
 
-Dictionary YAML, codebook, phiếu thu thập ẩn danh, script sinh SIM, README sim, cập nhật state và file quản lý `.ai/`.
+Dictionary YAML, codebook, phiếu thu thập, script SIM cho quy tắc CT khi sỏi đã ra, file quản lý `.ai/`.
 
 ## Ngoài phạm vi
 
-Khóa LOCK-VAR / LOCK-SIM; viết chương; phân tích kết quả; dữ liệu thật; p-value; bịa biến ngoài protocol.
+LOCK-SIM; viết chương; phân tích; dữ liệu thật; thêm biến ngoài protocol.
 
 ## Dữ kiện khóa
 
-PICO, thiết kế, tiêu chuẩn chọn/loại, can thiệp, kết cục, kế hoạch thống kê mô tả. Khóa dữ liệu `OPEN`.
+Protocol A. Xác nhận C-T2: nam/nu; tuổi năm tròn; cỡ mm trên CT không cản quang; không bắt buộc CT sau 1 tháng nếu sỏi đã ra; CT kết cục không cản quang; ngày sỏi ra theo người bệnh báo hoặc ngày khám; không thêm biến.
 
-## Phương án đã làm
+## Phương án
 
-Chỉ đưa vào dictionary biến suy ra từ protocol. Các biến lâm sàng chưa xác nhận để ngoài danh sách. SIM dùng seed và `n_sim` thực hành tạm, gắn `nhan_du_lieu=SIM`. CSV gitignore. Không chạy `lock_data.py`.
+Cập nhật quy tắc trên biến hiện có. Không thêm cột. YAML + codebook khớp thì chạy `lock_data.py variables`. Không chạy khóa SIM.
 
 ## Agent
 
-C1, C2. Chưa dùng C3 / C4.
+C1, C4. Không dùng C3. C2 chỉ chỉnh script để khớp quy tắc CT; không khóa SIM.
 
 ## Kiểm tra
 
-`check_state.py` PASS. `stamp_provenance.py --check` PASS (35 files). Cột CSV khớp dictionary. Khóa vẫn `OPEN`.
+YAML parse được. Codebook khớp YAML. `LOCK-VAR` = `LOCKED` (`var-v1.0`). `locks.sim` vẫn `OPEN`. `check_state.py` PASS. `stamp_provenance.py --check` PASS (35 files).

@@ -2,7 +2,7 @@
 
 Từ điển biến số Phase C.
 
-- `bien-so-tamsulosin.yaml`: bản nháp C-T1, chỉ biến suy ra từ protocol đã xác nhận.
+- `bien-so-tamsulosin.yaml`: dictionary C-T2 đã xác nhận quy tắc mã hóa.
 - `codebook-tamsulosin.md`: codebook đọc được.
 
-`LOCK-VAR` vẫn `OPEN`. Không khóa khi người dùng chưa xác nhận dictionary.
+Không thêm biến ngoài protocol. `LOCK-SIM` chưa chạy.

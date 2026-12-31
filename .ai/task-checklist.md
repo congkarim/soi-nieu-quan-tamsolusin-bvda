@@ -1,10 +1,10 @@
-# Checklist — C-T1
+# Checklist — C-T2
 
-- [x] Fetch `origin/main`; xác nhận HEAD `0a17f8143b013c542360383ba19cef1cec9886d0`
-- [x] Mở Phase C vì người dùng yêu cầu; Phase B đã `DONE`
-- [x] Lập dictionary / codebook / phiếu từ protocol đã xác nhận; ô chưa chốt giữ TODO
-- [x] Sinh dữ liệu mô phỏng thực hành; gắn nhãn SIM; không commit CSV
-- [x] Không khóa LOCK-VAR / LOCK-SIM; khóa vẫn `OPEN`
-- [x] Không viết chương; không bịa dữ liệu thật, tỷ lệ thật hay p-value
+- [x] Fetch `origin/main`; xác nhận HEAD `fcf829520adfbd4ad0e53daac9f2a2a6e8a43097`
+- [x] Ghi xác nhận người dùng vào dictionary và codebook
+- [x] Không thêm biến ngoài protocol
+- [x] Khóa LOCK-VAR chỉ khi cổng C1 đủ sau xác nhận
+- [x] Không khóa LOCK-SIM
+- [x] Không bịa dữ liệu thật; không viết chương
 - [x] `check_state.py` + `stamp_provenance.py --check`
-- [x] Commit `[C-T1] Khởi động từ điển biến và dữ liệu mô phỏng`; push `main` không force
+- [x] Commit `[C-T2] Xác nhận từ điển biến`; push `main` không force

@@ -11,10 +11,10 @@ Mỗi script nên ghi phiên bản package và đường dẫn input/output dẫ
 | `generate_sim_template.py` | Mẫu sinh CSV mô phỏng (đổi tên theo đề tài) |
 | `analyze_sim_template.py` | Mẫu phân tích SIM → `results.json` + bảng Markdown theo `data_version` |
 
-## Script đề tài C-T1
+## Script đề tài
 
 | Script | Mục đích |
 | --- | --- |
-| `generate_sim_tamsulosin.py` | Sinh CSV SIM thực hành theo dictionary nháp; không phân tích; không p-value |
+| `generate_sim_tamsulosin.py` | Sinh CSV SIM thực hành theo dictionary đã xác nhận; không phân tích; không p-value |
 
-Chưa khóa `LOCK-VAR` / `LOCK-SIM`. Chưa chạy phân tích và chưa tạo bundle `analysis/outputs/<data_version>/`.
+Chưa khóa `LOCK-SIM`. Chưa chạy phân tích và chưa tạo bundle `analysis/outputs/<data_version>/`.
