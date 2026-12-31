@@ -1,11 +1,11 @@
 ---
 name: bo-cuc-luan-van
-description: "Dùng khi người dùng yêu cầu chỉnh bố cục, dàn trang, trình bày bản in luận văn (PDF/DOCX): bìa, phụ bìa, mục lục, số trang, hình, bảng, TLTK, phụ lục. Skill bắt buộc PLAN-FIRST; chỉ sửa layout (Markdown cấu trúc, build script, reference.docx, YAML/post-process); không sửa số liệu hay nội dung khoa học. Áp dụng cho Cursor và Codex."
+description: "Dùng khi người dùng yêu cầu chỉnh bố cục, dàn trang, trình bày bản in luận văn (PDF/DOCX): bìa, mục lục, số trang, hình, bảng, TLTK, phụ lục. Skill bắt buộc PLAN-FIRST; chỉ sửa layout (Markdown cấu trúc, build script, reference.docx, YAML/post-process); không sửa số liệu hay nội dung khoa học. Áp dụng cho Cursor và Codex."
 ---
 
 # Bố cục luận văn — bản in PDF
 
-**Phiên bản skill:** `v1.2` (bảng nghiên cứu + mục lục không bullet + CHƯƠNG 5 KL/KN — P9-T2.1).
+**Phiên bản skill:** `v1.3` (đề tài cơ sở ADR-032: không phụ bìa / cảm ơn / cam đoan; Kết luận + Khuyến nghị tách; mục lục có TLTK + Phụ lục).
 
 ## 1. Mục tiêu
 
@@ -66,43 +66,41 @@ Chi tiết: `references/kien-truc-pipeline-layout.md`.
 
 Gate: `scripts/check_layout_only.py` so sánh text chuẩn hóa PDF trước/sau.
 
-## 6. Thứ tự khối khuyến nghị
+## 6. Thứ tự khối mặc định (đề tài cơ sở — ADR-032)
 
 1. Trang bìa  
-2. Phụ bìa  
-3. Lời cảm ơn → Lời cam đoan (đúng quy định; khối chữ ký phải)  
-4. Mục lục (**chỉ** Đặt vấn đề → Kết luận/kiến nghị; **có số trang**; **không bullet**)  
-5. Danh mục (viết tắt; bảng/hình nếu có mục — **bỏ trang trống**)  
-6. Đặt vấn đề + hệ thống số trang (Ả Rập từ đây; vị trí theo YAML đã chốt)  
-7. Chương 1–2 (hình, heading)  
-8. Chương 3 (bảng nghiên cứu)  
-9. Chương 4 + **CHƯƠNG 5** Kết luận / kiến nghị (có số chương)  
-10. Tài liệu tham khảo (trước phụ lục nếu quy định yêu cầu; **không số trang**)  
-11. Phụ lục (**không số trang**)  
-12. Tóm tắt VI/EN (nếu thuộc bản đóng quyển)  
-13. Rà soát cuối + checklist  
+2. Danh mục chữ viết tắt  
+3. Mục lục (Đặt vấn đề → Khuyến nghị; **có** dòng Tài liệu tham khảo và Phụ lục; số trang cho thân; TLTK/Phụ lục **không** điền số; **không bullet**)  
+4. Danh mục bảng / hình / biểu đồ (bỏ trang trống nếu không có mục)  
+5. Đặt vấn đề + hệ thống số trang (Ả Rập từ đây)  
+6. Chương 1–4  
+7. **Kết luận** và **Khuyến nghị** — hai heading cấp 1 riêng (không Chương 5)  
+8. Tài liệu tham khảo (**không số trang**)  
+9. Phụ lục (**không số trang**)  
+10. Rà soát cuối + checklist  
+
+**Không ghép mặc định:** phụ bìa, lời cảm ơn, lời cam đoan.
 
 Catalog lỗi: `references/loi-bo-cuc-thuong-gap.md`.  
-Quy ước front matter / số trang (v1.1): `references/front-matter-va-so-trang.md`.  
-Quy ước bảng / mục lục / CHƯƠNG 5 (v1.2): `references/bang-nghien-cuu-va-muc-luc.md`.
+Quy ước front matter / số trang: `references/front-matter-va-so-trang.md`.  
+Quy ước bảng / mục lục / Kết luận–Khuyến nghị: `references/bang-nghien-cuu-va-muc-luc.md`.
 
-## 6b. Front matter & số trang (v1.1)
+## 6b. Front matter & số trang
 
 Tóm tắt — chi tiết trong `references/front-matter-va-so-trang.md`:
 
-- Bìa: khung VML nét đôi; logo không firstLine; CN/TV 2 dòng căn giữa.
-- Cảm ơn/cam đoan: chữ ký căn phải ~1/3 khung.
+- Bìa: khung VML nét đôi; logo không firstLine; mốc hết bìa = `DANH MỤC CHỮ VIẾT TẮT`.
 - Danh mục bảng/hình: 2 cột, col1 căn đều; điền số bằng offset từ Đặt vấn đề.
 - Số trang in: thường `bottom_right`; thân Đặt vấn đề → trước TLTK; không số front/TOC/danh mục/TLTK/phụ lục.
 - Build: PDF → fill số → PDF lần 2; log Skip chỉ `>&2`.
 
-## 6c. Bảng nghiên cứu & mục lục (v1.2)
+## 6c. Bảng nghiên cứu & mục lục
 
 Tóm tắt — chi tiết trong `references/bang-nghien-cuu-va-muc-luc.md`:
 
 - Bảng: full khung chữ; cột số hẹp cố định căn giữa; cột chữ giãn; `vMerge` cột 1; caption+ghi chú `keepNext` tới bảng; khoảng sau bảng.
-- Mục lục: strip bullet Word (`numPr`); thụt lề theo cấp; leader + số trang.
-- KL/KN: `# CHƯƠNG 5. …` + `5.1` / `5.2` (đồng bộ pattern chương).
+- Mục lục: strip bullet Word (`numPr`); thụt lề theo cấp; leader + số trang (trừ TLTK/Phụ lục).
+- KL/KN: `# KẾT LUẬN` và `# KHUYẾN NGHỊ` (hai H1 riêng).
 
 ## 7. Quy trình một task nhỏ
 

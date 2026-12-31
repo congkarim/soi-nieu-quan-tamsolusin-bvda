@@ -34,6 +34,8 @@ MAJOR_PAGE_BREAK_PREFIXES = (
     "ĐẶT VẤN ĐỀ",
     "CHƯƠNG",
     "KẾT LUẬN",
+    "KHUYẾN NGHỊ",
+    "KIẾN NGHỊ",
     "TÀI LIỆU THAM KHẢO",
     "PHỤ LỤC",
 )
@@ -683,6 +685,7 @@ def _is_caption_keep_stop(text: str) -> bool:
         "CHƯƠNG",
         "ĐẶT VẤN ĐỀ",
         "KẾT LUẬN",
+        "KHUYẾN NGHỊ",
         "KIẾN NGHỊ",
         "TÀI LIỆU THAM KHẢO",
         "PHỤ LỤC",
@@ -1579,7 +1582,7 @@ def process(doc: Document, cfg: dict) -> dict:
     for sec in doc.sections:
         apply_margins(sec, page)
 
-    cover_end = cover_cfg.get("end_marker") or "LỜI CAM ĐOAN"
+    cover_end = cover_cfg.get("end_marker") or "DANH MỤC CHỮ VIẾT TẮT"
     body_start = pn_cfg.get("start_arabic_at") or "ĐẶT VẤN ĐỀ"
     body_end = pn_cfg.get("end_arabic_before") or "TÀI LIỆU THAM KHẢO"
     decimal = pn_cfg.get("body_format") or "decimal"

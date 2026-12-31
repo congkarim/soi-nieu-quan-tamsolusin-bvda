@@ -1,11 +1,8 @@
 <!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
-# Chương 5
-## KẾT LUẬN VÀ KIẾN NGHỊ
-
-### 5.1. Kết luận
+# KẾT LUẬN
 
 TODO: Cần người dùng cung cấp.
 
-### 5.2. Kiến nghị
+# KHUYẾN NGHỊ
 
 TODO: Cần người dùng cung cấp.

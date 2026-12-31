@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Tách template sạch từ repo ví dụ viet-luan-van-AI (không đụng nội dung khoa học repo nguồn).
-# Cách dùng (từ thư mục gốc repo ví dụ):
+# CẢNH BÁO: không chạy lại script này trên template hiện tại — DEST bị xóa rồi tạo lại.
+# Template OS v2 đã tách sẵn; đề tài mới clone/copy từ template, không extract lại.
+# Cách dùng lịch sử (từ thư mục gốc repo ví dụ):
 #   ./scripts/extract_luan_van_template.sh
 #   DEST=/path/to/luan-van-ai-template ./scripts/extract_luan_van_template.sh
 set -euo pipefail

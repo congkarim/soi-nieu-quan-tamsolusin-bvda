@@ -39,7 +39,9 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | --- | --- | --- |
 | OS-T1 | Back-port khung + ADR-026…031 + state/agents/skills | `DONE` / `HANDOFF` |
 | OS-T2 | Smoke test build SIM stub | `DONE` |
+| OS-T3 | Chốt ADR-032 + đồng bộ onboarding OS v2 trước clone đề tài mới | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
 - `2026-08-26`: Chuyển roadmap sang mô hình A–F (ADR-026); giữ pipeline MD→DOCX→PDF.
+- `2026-12-31`: OS-T3 — chốt ADR-032, đồng bộ onboarding A–F, sẵn sàng clone đề tài mới sang thư mục riêng.

@@ -39,7 +39,8 @@ cover:
   border_gap_pt: 3.0
   # Khoảng cách từ tên đề tài xuống khối chủ nhiệm/thành viên (cm)
   author_space_before_cm: 0.9
-  end_marker: "PHỤ BÌA"
+  # Hết trang bìa = heading đầu tiên sau bìa (đề tài cơ sở: danh mục viết tắt)
+  end_marker: "DANH MỤC CHỮ VIẾT TẮT"
 
 styles:
   Heading 1: LV_Heading_1

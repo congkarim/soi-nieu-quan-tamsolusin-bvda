@@ -1,6 +1,6 @@
-# Front matter và số trang (v1.1)
+# Front matter và số trang (v1.3)
 
-Quy ước đã chốt trên đề tài mẫu (P9-T2.1, 2026-08-15). Khi áp dụng đề tài khác: đối chiếu YAML/ADR repo trước; Bước 0 dò pipeline.
+Quy ước đề tài cơ sở (ADR-032). Khi áp dụng đề tài khác: đối chiếu YAML/ADR repo trước; Bước 0 dò pipeline.
 
 ## Bìa
 
@@ -8,11 +8,13 @@ Quy ước đã chốt trên đề tài mẫu (P9-T2.1, 2026-08-15). Khi áp d�
 - Khung: **hai** hình VML trong header (ngoài đậm, trong mỏng) — tránh `pgBorders` với LibreOffice.
 - Logo: bản crop cover; đoạn ảnh dùng style **không** `firstLine` (LV_Body có thụt 1 cm → logo lệch phải dù `jc=center`).
 - Khối chủ nhiệm / thành viên: **2 dòng** căn giữa khung (nhãn đậm + tên thường), cách tiêu đề đề tài một khoảng (`author_space_before_cm`).
+- `cover.end_marker`: **`DANH MỤC CHỮ VIẾT TẮT`** (không còn phụ bìa).
 
-## Cảm ơn / cam đoan
+## Không dùng mặc định
 
-- Khối chữ ký: bảng (hoặc khối) rộng ≥ ~1/3 khổ chữ (nới nếu dòng ngày dài), **căn phải trang**, chữ **căn giữa** trong khối.
-- Dòng ngày dạng: `Hà Nội, ngày …… tháng …… năm YYYY`.
+- Phụ bìa
+- Lời cảm ơn
+- Lời cam đoan
 
 ## Danh mục bảng / hình / biểu đồ
 
@@ -23,19 +25,20 @@ Quy ước đã chốt trên đề tài mẫu (P9-T2.1, 2026-08-15). Khi áp d�
 
 ## Mục lục
 
-- `TOC_SOURCES` chỉ: Đặt vấn đề → các chương → Kết luận / kiến nghị.
-- **Không** đưa danh mục VT/bảng/hình/biểu đồ, TLTK, phụ lục vào mục lục.
-- Mỗi dòng mục lục phải có số trang (leader chấm + số), khớp trang in.
+- `TOC_SOURCES`: Đặt vấn đề → các chương → Kết luận / Khuyến nghị.
+- Build gắn thêm dòng **Tài liệu tham khảo** và **Phụ lục**.
+- Thân mục lục: mỗi dòng có số trang (leader chấm + số).
+- TLTK và Phụ lục: có dòng, **không** điền số trang in.
 
 ## Số trang in trên trang
 
 | Phạm vi | Số trang |
 | --- | --- |
-| Bìa, phụ bìa, cảm ơn, cam đoan, mục lục, danh mục | Không |
-| Đặt vấn đề → hết Kết luận / kiến nghị | Ả Rập, bắt đầu 1 |
+| Bìa, mục lục, danh mục | Không |
+| Đặt vấn đề → hết Khuyến nghị | Ả Rập, bắt đầu 1 |
 | TLTK, phụ lục | Không |
 
-- Vị trí (override đề tài này so với BSNT “giữa trên”): **góc dưới bên phải** (`page_number.position: bottom_right`).
+- Vị trí: **góc dưới bên phải** (`page_number.position: bottom_right`).
 - Công thức điền số vào mục lục / danh mục:
 
 ```text

@@ -17,4 +17,4 @@ Gắn tool (symlink, ADR-020):
 5. Mỗi task nhỏ: build → soi PDF → sửa → rebuild → gate layout-only → cập nhật checklist.
 6. Bám quy định trình bày đã chốt trong repo (ví dụ BSNT thích ứng); chỗ lệch thì sửa và báo từng điểm. **Số trang:** theo `page_number.position` trong YAML dự án (đề tài này: dưới-phải — có thể khác BSNT “giữa trên”).
 7. Phạm vi mặc định: **chỉ luận văn**; bài báo để sau.
-8. Front matter / mục lục / danh mục: `references/front-matter-va-so-trang.md` (v1.1). Bảng nghiên cứu / mục lục không bullet / CHƯƠNG 5 KL/KN: `references/bang-nghien-cuu-va-muc-luc.md` (v1.2).
+8. Front matter / mục lục / danh mục: `references/front-matter-va-so-trang.md` (v1.3, ADR-032). Bảng nghiên cứu / mục lục / Kết luận–Khuyến nghị: `references/bang-nghien-cuu-va-muc-luc.md` (v1.3).

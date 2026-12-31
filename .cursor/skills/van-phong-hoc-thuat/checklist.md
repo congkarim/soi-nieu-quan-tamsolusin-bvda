@@ -181,7 +181,7 @@ Mỗi nhận định quan trọng phải trả lời được ít nhất một t
 * Kết quả tương đồng hay khác biệt với nghiên cứu nào?
 * Vì sao có sự tương đồng hoặc khác biệt?
 * Khác biệt về đối tượng, chỉ định, kỹ thuật, tiêu chí đánh giá hay thời gian theo dõi có thể ảnh hưởng thế nào?
-* Phát hiện này có ý nghĩa gì đối với thực hành tại Bệnh viện Đa khoa Đông Anh?
+* Phát hiện này có ý nghĩa gì đối với thực hành tại cơ sở của đề tài?
 * Có cách giải thích thay thế nào?
 * Hạn chế nào ảnh hưởng đến cách diễn giải?
 

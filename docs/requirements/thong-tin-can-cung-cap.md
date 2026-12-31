@@ -1,11 +1,11 @@
-<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
+<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Thông tin cần người dùng cung cấp
 
-Tài liệu này thuộc Phase 0. Không tự điền thay người dùng.
+Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay người dùng.
 
 Cập nhật lần cuối: `TODO`
 
-## Bắt buộc trước Phase 1
+## Bắt buộc trước khi đi sâu Phase A
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Cập nhật lần cuối: `TODO`
 | R4 | Tên dự án chính thức | TODO: Cần người dùng cung cấp | |
 | R4b | Thành viên nhóm nghiên cứu | TODO: Cần người dùng cung cấp | |
 
-## Bắt buộc trước thiết kế (Phase 3)
+## Bắt buộc trước thiết kế trong Phase A
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Cập nhật lần cuối: `TODO`
 | R8 | Nguồn đối tượng / dữ liệu | TODO: Cần người dùng cung cấp | |
 | R9 | Trạng thái đạo đức nghiên cứu | TODO: Cần người dùng cung cấp | |
 
-## Bắt buộc trước phân tích (Phase 5–6)
+## Bắt buộc trước Phase C (biến số & dữ liệu)
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Cập nhật lần cuối: `TODO`
 | R11 | Công cụ thống kê | Python (mặc định ADR-007) | Xác nhận lại nếu khác |
 | R12 | Kế hoạch thống kê / biến số | TODO: Cần người dùng cung cấp | |
 
-## Bắt buộc trước xuất bản (Phase 9)
+## Bắt buộc trước Phase E (đóng gói bản SIM)
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |

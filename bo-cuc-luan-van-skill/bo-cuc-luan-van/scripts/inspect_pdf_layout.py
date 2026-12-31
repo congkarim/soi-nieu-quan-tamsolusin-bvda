@@ -23,6 +23,8 @@ MARKER_RE = re.compile(
     r"ĐẶT VẤN ĐỀ|"
     r"CHƯƠNG\s+\d|"
     r"KẾT LUẬN|"
+    r"KHUYẾN NGHỊ|"
+    r"KIẾN NGHỊ|"
     r"TÀI LIỆU THAM KHẢO|"
     r"PHỤ LỤC|"
     r"Phụ lục\s+[IVXLC0-9]"

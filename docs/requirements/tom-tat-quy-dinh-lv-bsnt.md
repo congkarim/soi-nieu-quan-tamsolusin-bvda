@@ -1,4 +1,4 @@
-<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
+<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Tóm tắt quy định trình bày (từ mẫu BSNT)
 
 Nguồn: `templates/Quy-dinh-LV-BSNT.pdf`  
@@ -11,14 +11,13 @@ Trích bằng `pdftotext` ngày `2026-08-03`.
 - Yêu cầu nội dung và hình thức cho **luận văn thạc sĩ / bác sĩ nội trú**.
 - Mẫu bìa/phụ bìa trong phụ lục gắn với **Trường Đại học Y Hà Nội**.
 
-## Ghi chú dự án (đã xác nhận)
+## Ghi chú template (mặc định khung)
 
-- Bản nộp cuối gồm **bài báo** và **luận văn**.
-- Luận văn: hình thức giống thạc sĩ/BSNT ĐHYHN theo PDF này; **thay** tên cơ quan bằng **SỞ Y TẾ HÀ NỘI / BỆNH VIỆN ĐA KHOA ĐÔNG ANH**; **không có người hướng dẫn**.
-- Chi tiết thích ứng: `.ai/decisions.md` (ADR-003, ADR-004) và `.ai/context.md`.
-- Logo: `templates/branding/logo-bvdk-dong-anh.jpg`
-- Logo Sở Y tế Hà Nội: **không dùng** (người dùng xác nhận `2026-08-05`).
-- Chi tiết thích ứng: `.ai/decisions.md` (ADR-003, ADR-004) và `.ai/context.md`.
+- PDF này là **mẫu hình thức mặc định** kèm template (font, lề, cấu trúc chương). Đề tài mới xác nhận lại nếu đơn vị khác (R6 / R15).
+- Tên cơ quan, người hướng dẫn, và logo **không khóa** theo một bệnh viện. Điền theo đề tài mới; logo đặt tại `templates/branding/` khi người dùng cung cấp file.
+- ADR-003 ghi thích ứng lịch sử của một đề tài trước; trên template hiện tại không dùng các tên cơ quan đó làm mặc định vận hành.
+- Bố cục ghép mặc định đề tài cơ sở theo **ADR-032**: không phụ bìa / lời cảm ơn / lời cam đoan; danh mục viết tắt trước mục lục; Kết luận và Khuyến nghị tách heading. Thứ tự front matter trong PDF BSNT ở mục dưới chỉ là **nội dung gốc của PDF**, không phải thứ tự ghép của template.
+- Gói nộp (luận văn ± bài báo) xác nhận theo R14 / R16 của từng đề tài.
 
 ## Quy mô và cấu trúc (theo PDF)
 

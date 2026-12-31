@@ -16,14 +16,15 @@ Markdown (L1) ──► build script / Pandoc (L2) ──► reference.docx styl
 - Heading `#` / `##` quyết định mục lục và page-break major.
 - Caption bảng/hình, kích thước ảnh Pandoc `{width=…}`.
 - Danh mục bảng/hình: bảng 2 cột (tên đầy đủ \| ……); không nhét trang trống khi không có mục.
-- Kết luận/kiến nghị: `# CHƯƠNG 5. …` (+ mục `5.1` / `5.2`) nếu đánh số đồng bộ các chương.
+- Kết luận / khuyến nghị: hai H1 `# KẾT LUẬN` và `# KHUYẾN NGHỊ` (không Chương 5).
 - **Không** nhét số liệu mới; chỉ cấu trúc / xuống dòng / thứ tự đoạn trong phần.
 
 ## Lớp 2 — Build / ghép
 
 - Script kiểu `scripts/build_pre_data.sh`: mảng `FRONT`, `BODY`, TOC, bibliography.
 - Thứ tự file = thứ tự phần trong bản in.
-- **`TOC_SOURCES`:** chỉ Đặt vấn đề → chương → Kết luận/kiến nghị (không danh mục, TLTK, phụ lục).
+- **`FRONT` mặc định (ADR-032):** bìa → danh mục viết tắt (không phụ bìa / cảm ơn / cam đoan).
+- **`TOC_SOURCES`:** Đặt vấn đề → chương → Kết luận/Khuyến nghị; build gắn thêm dòng TLTK + Phụ lục.
 - **Danh mục đối tượng:** bỏ qua file không có dòng mục thật (`is_empty_object_list`).
 - Pandoc: `--reference-doc`, `--citeproc`, `--bibliography`, `--csl`, `--resource-path`.
 - Vị trí TLTK: heading + div `{#refs}` **trước phụ lục**.
@@ -46,17 +47,15 @@ MAKE_PDF=1:
 
 ## Lớp 4 — YAML + post-process
 
-- `templates/format-luan-van.yaml`: lề, số trang (`bottom_right` trên đề tài này), khung bìa, map style, bảng nghiên cứu (`width_mode`, cột số cố định, `merge_same_col1`, `space_after_table_pt`, …), widows.
-- `scripts/format_docx.py`: section breaks, footer/header PAGE, cover frame VML, major page breaks, keep-with-next (caption bảng → mọi ghi chú → `w:tbl`), khối chữ ký cảm ơn/cam đoan, `format_tables` (research), `format_front_list_tables`, glossary VT.
-- `scripts/fill_list_page_numbers.py`: điền số danh mục + mục lục; **strip `w:numPr`** trên TOC; thụt lề theo cấp heading.
+- `templates/format-luan-van.yaml`: lề, số trang (`bottom_right`), khung bìa, `cover.end_marker: DANH MỤC CHỮ VIẾT TẮT`, map style, bảng nghiên cứu, widows.
+- `scripts/format_docx.py`: section breaks, footer/header PAGE, cover frame VML, major page breaks (gồm `KHUYẾN NGHỊ`), keep-with-next caption bảng, `format_tables`, `format_front_list_tables`, glossary VT.
+- `scripts/fill_list_page_numbers.py`: điền số danh mục + mục lục; **strip `w:numPr`**; thụt lề theo cấp; TLTK/Phụ lục title-only (không số).
 
 ### Cảnh báo
 
 `page_break_before` theo prefix text (`CHƯƠNG`, `DANH MỤC`, …) **không** được áp vào dòng mục lục — phải loại trừ đoạn thuộc khối TOC / style TOC.
 
 Logo / drawing trên bìa: sau `map_styles` phải siết lại `LV_Body_NoIndent` (tránh firstLine).
-
-Kết luận/kiến nghị: ưu tiên heading `# CHƯƠNG 5. …` (L1) để đồng bộ mục lục và `LV_Chapter`.
 
 ## Nguyên tắc chọn lớp
 

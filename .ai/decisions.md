@@ -663,3 +663,41 @@ Giảm sửa nhầm; giữ đồng nhất dữ liệu giữa phase.
 ### Điều kiện xem xét lại
 
 Khi có UI chọn phase tường minh trong IDE.
+
+
+## ADR-032 — Bố cục mặc định đề tài cơ sở
+
+- ID: `ADR-032`
+- Ngày: `2026-12-15`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Template hay dùng cho đề tài cơ sở. Người dùng xác nhận không cần phụ bìa, lời cảm ơn, lời cam đoan; muốn khớp trình tự luận văn mẫu (bỏ các phần đó): danh mục viết tắt trước mục lục; Kết luận và Khuyến nghị là hai heading riêng; mục lục có Tài liệu tham khảo và Phụ lục.
+
+### Các phương án
+
+- Giữ thứ tự BSNT đầy đủ (phụ bìa + cảm ơn + cam đoan + Chương 5 KL/KN).
+- Chỉ bỏ cảm ơn/cam đoan, giữ phụ bìa và Chương 5.
+- Khớp trình tự mẫu đề tài cơ sở: bỏ phụ bìa / cảm ơn / cam đoan; viết tắt trước mục lục; KL + Khuyến nghị tách; mục lục có TLTK + Phụ lục.
+
+### Phương án được chọn
+
+Phương án thứ ba. ADR-003 (thích ứng BSNT / Đông Anh về cơ quan, font, lề) giữ nguyên như lịch sử; ADR này ghi **mặc định ghép** của template đề tài cơ sở.
+
+### Lý do
+
+Đúng xác nhận người dùng; giảm trang front matter không dùng; khớp bố cục thực tế các đề tài cơ sở đã nộp.
+
+### Hệ quả
+
+- `scripts/build_pre_data.sh`: FRONT = bìa + danh mục viết tắt; danh mục bảng/hình/biểu đồ sau mục lục.
+- Không stub / không ghép `phu-bia.md`, `loi-cam-on.md`, `loi-cam-doan.md`.
+- `06-ket-luan-kien-nghi.md`: `# KẾT LUẬN` và `# KHUYẾN NGHỊ`.
+- Mục lục gắn thêm TLTK + Phụ lục; không điền số trang in cho hai dòng đó.
+- `cover.end_marker` = `DANH MỤC CHỮ VIẾT TẮT`.
+- Skill bố cục v1.3 + checklist/catalog lỗi cập nhật theo quy ước này.
+
+### Điều kiện xem xét lại
+
+Khi đơn vị đào tạo bắt buộc phụ bìa / cảm ơn / cam đoan / đánh số Chương 5 cho KL–KN.

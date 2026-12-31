@@ -1,6 +1,6 @@
 # bo-cuc-luan-van skill
 
-**Phiên bản:** `v1.2` (chốt sau P9-T2.1 — bảng nghiên cứu, keep caption, mục lục không bullet, CHƯƠNG 5 KL/KN; 2026-08-15)
+**Phiên bản:** `v1.3` (ADR-032 đề tài cơ sở — không phụ bìa/cảm ơn/cam đoan; Kết luận + Khuyến nghị tách; mục lục có TLTK + Phụ lục; 2026-12-15)
 
 Skill dùng chung cho Cursor và Codex: chỉnh **bố cục / dàn trang / trình bày** bản in luận văn (PDF chuẩn in), không sửa nội dung khoa học.
 
@@ -43,3 +43,4 @@ Rà soát PDF bản in FINAL: mục lục, số trang, bảng Chương 3. Plan t
 
 - `v1.1` — `references/front-matter-va-so-trang.md` (bìa, chữ ký, danh mục, số trang).
 - `v1.2` — `references/bang-nghien-cuu-va-muc-luc.md` (bảng nghiên cứu, mục lục, CHƯƠNG 5).
+- `v1.3` — ADR-032 đề tài cơ sở: không phụ bìa/cảm ơn/cam đoan; Kết luận + Khuyến nghị tách; mục lục có TLTK + Phụ lục.
