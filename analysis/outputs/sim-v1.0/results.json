@@ -9,6 +9,26 @@
   "n_sim_khong_phai_co_mau_nghien_cuu": true,
   "analyzed_on": "2026-12-31",
   "khong_kiem_dinh_so_sanh": true,
+  "so_bang": 17,
+  "table_titles": {
+    "3.1": "Bảng 3.1. Phân bố tuổi và giới của người bệnh sỏi niệu quản đoạn xa dùng tamsulosin 0,4 mg/ngày — dữ liệu SIM / mô phỏng, thời điểm chọn vào",
+    "3.2": "Bảng 3.2. Cỡ sỏi lúc chọn trên CT tiết niệu không cản quang ở người bệnh sỏi niệu quản đoạn xa — dữ liệu SIM / mô phỏng, thời điểm chọn vào",
+    "3.3": "Bảng 3.3. Phân tầng cỡ sỏi lúc chọn dưới 5 mm và từ 5 mm đến dưới 10 mm — dữ liệu SIM / mô phỏng, thời điểm chọn vào",
+    "3.4": "Bảng 3.4. Tiêu chuẩn chọn của người bệnh sỏi niệu quản đoạn xa dùng tamsulosin — dữ liệu SIM / mô phỏng, thời điểm chọn vào",
+    "3.5": "Bảng 3.5. Tiêu chuẩn loại của người bệnh sỏi niệu quản đoạn xa dùng tamsulosin — dữ liệu SIM / mô phỏng, thời điểm chọn vào",
+    "3.6": "Bảng 3.6. Can thiệp tamsulosin 0,4 mg/ngày dạng Harnal Ocas ở người bệnh sỏi niệu quản đoạn xa — dữ liệu SIM / mô phỏng, trong 1 tháng điều trị",
+    "3.7": "Bảng 3.7. Dùng thuốc giảm đau khi đau ở người bệnh sỏi niệu quản đoạn xa dùng tamsulosin — dữ liệu SIM / mô phỏng, trong thời gian theo dõi",
+    "3.8": "Bảng 3.8. Sỏi niệu quản đã ra sau dùng tamsulosin 0,4 mg/ngày — dữ liệu SIM / mô phỏng, trong 1 tháng",
+    "3.9": "Bảng 3.9. Sỏi niệu quản đã ra theo giới — dữ liệu SIM / mô phỏng, trong 1 tháng dùng tamsulosin",
+    "3.10": "Bảng 3.10. Sỏi niệu quản đã ra theo tầng cỡ sỏi lúc chọn — dữ liệu SIM / mô phỏng, trong 1 tháng dùng tamsulosin",
+    "3.11": "Bảng 3.11. Sỏi ra trước hết 1 tháng và dừng tamsulosin — dữ liệu SIM / mô phỏng, trước ngày thứ 30",
+    "3.12": "Bảng 3.12. Số ngày từ lúc bắt đầu tamsulosin đến khi sỏi ra — dữ liệu SIM / mô phỏng, ở người có sỏi đã ra",
+    "3.13": "Bảng 3.13. Phân tầng số ngày đến khi sỏi ra trong 14 ngày đầu và từ ngày 15 đến hết 1 tháng — dữ liệu SIM / mô phỏng, ở người có sỏi đã ra",
+    "3.14": "Bảng 3.14. Vị trí sỏi còn lại trên CT tiết niệu không cản quang — dữ liệu SIM / mô phỏng, sau 1 tháng, ở người sỏi chưa ra",
+    "3.15": "Bảng 3.15. Thay đổi đoạn gần–đoạn xa khi sỏi chưa ra — dữ liệu SIM / mô phỏng, sau 1 tháng dùng tamsulosin",
+    "3.16": "Bảng 3.16. Cỡ sỏi còn lại trên CT tiết niệu không cản quang — dữ liệu SIM / mô phỏng, sau 1 tháng, ở người sỏi chưa ra",
+    "3.17": "Bảng 3.17. Thay đổi cỡ sỏi khi chưa ra so với lúc chọn — dữ liệu SIM / mô phỏng, sau 1 tháng trên CT tiết niệu không cản quang"
+  },
   "values": {
     "n_sim": 20,
     "nen.tuoi": {
@@ -24,18 +44,6 @@
       "phuong_phap": "trung_vi",
       "tom_tat": "SIM trung vị 45.5 (khoảng tứ phân vị 32.0–65.2)"
     },
-    "nen.gioi_nam": {
-      "n": 8,
-      "mau_so": 20,
-      "ty_le_pct": 40.0,
-      "nhan": "SIM / mô phỏng"
-    },
-    "nen.gioi_nu": {
-      "n": 12,
-      "mau_so": 20,
-      "ty_le_pct": 60.0,
-      "nhan": "SIM / mô phỏng"
-    },
     "nen.co_soi_luc_chon_mm": {
       "n": 20,
       "min": 3.0,
@@ -49,24 +57,9 @@
       "phuong_phap": "trung_binh_do_lech_chuan",
       "tom_tat": "SIM trung bình 5.8 ± 1.6"
     },
-    "nen.giam_dau": {
-      "n": 9,
-      "mau_so": 20,
-      "ty_le_pct": 45.0,
-      "nhan": "SIM / mô phỏng"
-    },
-    "ket_cuc.soi_da_ra": {
-      "n": 8,
-      "mau_so": 20,
-      "ty_le_pct": 40.0,
-      "nhan": "SIM / mô phỏng"
-    },
-    "ket_cuc.soi_chua_ra": {
-      "n": 12,
-      "mau_so": 20,
-      "ty_le_pct": 60.0,
-      "nhan": "SIM / mô phỏng"
-    },
+    "ket_cuc.soi_da_ra.n": 8,
+    "ket_cuc.soi_chua_ra.n": 12,
+    "ket_cuc.soi_ra_som.n": 8,
     "ket_cuc.so_ngay_den_khi_soi_ra": {
       "n": 8,
       "min": 4.0,
@@ -79,18 +72,6 @@
       "bieu_do_lech": true,
       "phuong_phap": "trung_vi",
       "tom_tat": "SIM trung vị 19.0 (khoảng tứ phân vị 13.5–21.8)"
-    },
-    "chua_ra.giu_doan_xa": {
-      "n": 8,
-      "mau_so": 12,
-      "ty_le_pct": 66.7,
-      "nhan": "SIM / mô phỏng"
-    },
-    "chua_ra.chuyen_doan_gan": {
-      "n": 4,
-      "mau_so": 12,
-      "ty_le_pct": 33.3,
-      "nhan": "SIM / mô phỏng"
     },
     "chua_ra.co_soi_sau_mm": {
       "n": 12,
@@ -120,10 +101,23 @@
     }
   },
   "tables": {
-    "3.1": "bang-3-1-nen.md",
-    "3.2": "bang-3-2-soi-da-ra.md",
-    "3.3": "bang-3-3-so-ngay.md",
-    "3.4": "bang-3-4-soi-chua-ra.md"
+    "3.1": "bang-3-1-tuoi-gioi.md",
+    "3.2": "bang-3-2-co-soi-luc-chon.md",
+    "3.3": "bang-3-3-tang-co-soi.md",
+    "3.4": "bang-3-4-tieu-chuan-chon.md",
+    "3.5": "bang-3-5-tieu-chuan-loai.md",
+    "3.6": "bang-3-6-can-thiep.md",
+    "3.7": "bang-3-7-giam-dau.md",
+    "3.8": "bang-3-8-soi-da-ra.md",
+    "3.9": "bang-3-9-soi-da-ra-theo-gioi.md",
+    "3.10": "bang-3-10-soi-da-ra-theo-co.md",
+    "3.11": "bang-3-11-soi-ra-som.md",
+    "3.12": "bang-3-12-so-ngay-soi-ra.md",
+    "3.13": "bang-3-13-tang-so-ngay.md",
+    "3.14": "bang-3-14-vi-tri-soi-chua-ra.md",
+    "3.15": "bang-3-15-doi-doan.md",
+    "3.16": "bang-3-16-co-soi-chua-ra.md",
+    "3.17": "bang-3-17-doi-co.md"
   },
   "figures": {
     "3.1": "hinh-3-1-tuoi.png",
@@ -133,7 +127,9 @@
     "3.5": "hinh-3-5-so-ngay-soi-ra.png",
     "3.6": "hinh-3-6-doi-doan.png",
     "3.7": "hinh-3-7-co-soi-sau.png",
-    "3.8": "hinh-3-8-doi-co.png"
+    "3.8": "hinh-3-8-doi-co.png",
+    "3.9": "hinh-3-9-giam-dau.png",
+    "3.10": "hinh-3-10-soi-ra-som.png"
   },
   "phan_bo_theo_bieu_do": {
     "tuoi_nam": true,

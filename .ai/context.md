@@ -44,6 +44,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T2: người dùng xác nhận mã giới nam/nu, tuổi năm tròn, cỡ sỏi mm trên CT không cản quang, không bắt buộc CT sau 1 tháng nếu sỏi đã ra, CT kết cục là CT tiết niệu không cản quang, thời điểm sỏi ra theo ngày người bệnh báo hoặc ngày khám, không thêm biến ngoài protocol. Cập nhật dictionary và codebook. Đã khóa LOCK-VAR `var-v1.0`. Chưa khóa LOCK-SIM. Chưa viết chương.
 - C-T3: người dùng yêu cầu tiếp tục. Sinh CSV SIM từ dictionary đã khóa, seed `20261231`, `n_sim=20` không phải cỡ mẫu nghiên cứu. Đã khóa LOCK-SIM `sim-v1.0`. Không bịa dữ liệu thật. Không viết chương. Chưa phân tích.
 - C-T4: phân tích mô tả trên CSV đã LOCK-SIM. Bảng và hình gắn nhãn SIM / mô phỏng. Không kiểm định so sánh, không p-value. Không viết chương. Không trình bày tỷ lệ SIM như kết quả thật.
+- C-T5: người dùng thấy kết quả mô phỏng quá nông. Dựng lại 17 bảng kết quả hẹp từ CSV đã LOCK-SIM. Tiêu đề ghi kết cục, quần thể, nhãn SIM và thời điểm. Không kiểm định so sánh, không p-value. Không viết chương. Không trình bày tỷ lệ SIM như kết quả thật.
 
 ## Ngoài phạm vi
 

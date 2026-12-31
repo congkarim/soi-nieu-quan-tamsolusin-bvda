@@ -1,20 +1,20 @@
-# Plan — C-T4
+# Plan — C-T5
 
 ## Mục tiêu
 
-Phân tích mô tả bản SIM đã khóa. Xuất bảng và hình có nhãn SIM.
+Dựng lại trình bày kết quả mô phỏng vì bộ 4 bảng C-T4 quá nông. Ít nhất 15 bảng hẹp từ CSV đã khóa.
 
 ## Phạm vi
 
-Script analyze, bundle `analysis/outputs/sim-v1.0/`, báo cáo `analysis/reports/`, file quản lý `.ai/`.
+Script analyze, bundle `analysis/outputs/sim-v1.0/`, báo cáo `analysis/reports/C-T5-bang-ket-qua-sim.md`, file quản lý `.ai/`. Hình chỉ cập nhật khi cần khớp bảng mới về giảm đau và sỏi ra sớm.
 
 ## Ngoài phạm vi
 
-Viết chương; p-value; dữ liệu thật; sửa CSV/dictionary đã khóa.
+Viết chương; p-value; dữ liệu thật; sửa CSV/dictionary đã khóa; biến ngoài protocol.
 
 ## Dữ kiện khóa
 
-LOCK-VAR `var-v1.0`. LOCK-SIM `sim-v1.0`, n=20, seed 20261231. Kế hoạch thống kê mô tả đã xác nhận.
+LOCK-VAR `var-v1.0`. LOCK-SIM `sim-v1.0`, n=20, seed 20261231. Kế hoạch thống kê mô tả đã xác nhận. Tầng tuổi 19–40 / 41–60 / ≥61, cỡ <5 mm / 5–<10 mm, giới nam/nữ, số ngày ≤14 / 15–30 chỉ vì bản SIM có dòng ở mỗi tầng.
 
 ## Agent
 
@@ -22,4 +22,4 @@ C3.
 
 ## Kiểm tra
 
-Checksum CSV khớp LOCK-SIM. `results.json` có values/tables. Hình có tiêu đề SIM. `check_state.py` PASS. Provenance PASS.
+Checksum CSV khớp LOCK-SIM. Có ≥15 bảng, mỗi bảng gắn nhãn SIM. Không p-value. `check_state.py` PASS. Provenance PASS.
