@@ -87,4 +87,4 @@ Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số cỡ mẫu 
 - Số phê duyệt đạo đức.
 - Thành viên nhóm khác (R4b).
 
-Thiết kế chi tiết ngoài các điểm đã xác nhận thuộc task A2.
+Thiết kế nghiên cứu đã ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` (A-T4). Các ô chưa chốt giữ TODO tại file đó.

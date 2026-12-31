@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T3 chốt tiêu chuẩn chọn và loại). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T4 soạn thiết kế nghiên cứu; ô chưa chốt giữ TODO). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -49,6 +49,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T1 | Bootstrap đề tài: clone, điền thông tin đã xác nhận, smoke SIM stub | `DONE` / `HANDOFF` |
 | A-T2 | Điền các ô thông tin người dùng đã xác nhận; ô chưa trả lời giữ TODO | `DONE` / `HANDOFF` |
 | A-T3 | Soạn vấn đề nghiên cứu và PICO; chốt mục tiêu cụ thể và tiêu chuẩn chọn/loại | `DONE` / `HANDOFF` |
+| A-T4 | Soạn thiết kế nghiên cứu; ô chưa chốt giữ TODO | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -64,3 +65,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T3 đổi tên đề tài sang sỏi niệu quản đoạn xa, bỏ nhóm so sánh; cỡ sỏi giữ dưới 10 mm; mục tiêu cụ thể giữ đề xuất; khóa vẫn `OPEN`, không đánh STALE; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T3 chốt mục tiêu cụ thể; không đưa CT hay cỡ sỏi vào câu mục tiêu; PICO giữ CT và cỡ dưới 10 mm; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T3 chốt tiêu chuẩn chọn và loại; trích nhãn Anh và Hoa Kỳ đã xác minh; không tuyên bố nhãn Việt Nam; Phase A vẫn `DOING`.
+- `2026-12-31`: A-T4 soạn thiết kế nghiên cứu tiến cứu một nhóm; không nhóm so sánh; chọn mẫu thuận tiện không số; CT sau 1 tháng; thống kê và cỡ mẫu giữ TODO; không bịa kiểm định hay số đạo đức; chưa tạo đề cương chi tiết; Phase A vẫn `DOING`.

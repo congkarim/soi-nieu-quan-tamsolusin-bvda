@@ -12,7 +12,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 
 ## Vấn đề cần giải quyết
 
-Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Đã xác nhận: sỏi niệu quản đoạn xa, cỡ dưới 10 mm, không có nhóm so sánh, định nghĩa sỏi đã ra trên CT tiết niệu sau 1 tháng, chọn mẫu thuận tiện. Mục tiêu cụ thể đã xác nhận. Tiêu chuẩn chọn và loại đã xác nhận, ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Cỡ mẫu chưa có số. Không suy diễn.
+Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Thiết kế ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã xác nhận: tiến cứu; sỏi niệu quản đoạn xa, cỡ dưới 10 mm; một nhóm dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng; không có nhóm so sánh; định nghĩa sỏi đã ra trên CT tiết niệu sau 1 tháng, nếu chưa ra thì ghi nhận thay đổi vị trí trên CT; chọn mẫu thuận tiện. Mục tiêu cụ thể đã xác nhận. Tiêu chuẩn chọn và loại đã xác nhận, ghi tại file PICO. Cỡ mẫu chưa có số. Thống kê chưa biết. Đạo đức chờ phê duyệt. Dữ liệu hiện dùng mô phỏng. Không suy diễn.
 
 ## Người sử dụng
 
@@ -30,6 +30,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
 - A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO.
 - A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi, định nghĩa kết cục và chọn mẫu thuận tiện. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Mục tiêu cụ thể đã chốt. Tiêu chuẩn chọn và tiêu chuẩn loại đã chốt. Chưa sang Phase B/C.
+- A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Ô chưa chốt giữ TODO. Không bịa cỡ mẫu, kiểm định, số đạo đức hay biến chưa xác nhận. Chưa sang Phase B/C. Chưa tạo `de-cuong-chi-tiet.md`.
 
 ## Ngoài phạm vi
 

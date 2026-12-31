@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T3`
+`A-T4`
 
 ## Phase
 
@@ -14,26 +14,31 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi tiêu chuẩn chọn và tiêu chuẩn loại người dùng đã xác nhận vào file PICO. Giữ Phase A.
+Soạn thiết kế nghiên cứu từ thông tin đã xác nhận. Ô chưa chốt giữ TODO. Giữ Phase A.
 
 ## Kết quả
 
-- Ghi tiêu chuẩn chọn: sỏi niệu quản đoạn xa dưới 10 mm; còn chỉ định điều trị nội khoa, không có chỉ định lấy sỏi; tamsulosin 0,4 mg mỗi ngày trong 1 tháng; tại Bệnh viện Đa khoa Đông Anh trong thời gian nghiên cứu.
-- Ghi tiêu chuẩn loại: chỉ định lấy sỏi; nhiễm khuẩn tiết niệu, đau không kiểm soát, hoặc chức năng thận xấu đi; sỏi từ 10 mm trở lên hoặc không phải đoạn xa; quá mẫn tamsulosin, tiền sử hạ huyết áp tư thế, hoặc suy gan nặng.
-- Trích SmPC Flomaxtra XL tại Anh và nhãn Hoa Kỳ Synthon cho quá mẫn. Không tuyên bố nhãn Việt Nam.
-- Không thêm ngất khi đi tiểu. Không bịa tiêu chuẩn khác.
-- Không thêm `library.bib`.
-- Cập nhật `.ai/context.md`.
-- Khóa vẫn `OPEN`. Không mở Phase C.
+- Tạo `docs/protocol/p2-thiet-ke-chon-mau.md`.
+- Thiết kế đã xác nhận: tiến cứu; sỏi niệu quản đoạn xa dưới 10 mm; một nhóm; tamsulosin 0,4 mg mỗi ngày trong 1 tháng; không nhóm so sánh.
+- Chọn mẫu đã xác nhận: thuận tiện. Không ghi số cỡ mẫu.
+- Kết cục đã xác nhận: CT tiết niệu sau 1 tháng; nếu sỏi chưa ra thì ghi nhận thay đổi vị trí trên CT.
+- Tiêu chuẩn chọn và loại: dẫn chiếu file PICO đã khóa; không thêm tiêu chuẩn mới.
+- Dữ liệu: mô phỏng đến khi có dữ liệu thật. Profile SIM. Không mở Phase F.
+- Thống kê: chưa biết, giữ TODO. Không bịa kiểm định.
+- Đạo đức: chờ phê duyệt. Không bịa số phê duyệt.
+- Không gắn nhãn RCT. Không bịa biến số chưa xác nhận.
+- Cập nhật `.ai/context.md` phần vấn đề / thiết kế.
+- Không thêm tài liệu vào thư mục tham khảo. Không viết chương. Không tạo `de-cuong-chi-tiet.md`.
 
 ## Ngoài phạm vi
 
 - Viết chương luận văn.
-- Tìm / thêm tài liệu khoa học vào thư mục tham khảo.
-- Bịa cỡ mẫu, tỷ lệ, p-value, citation, thành viên nhóm chưa nêu tên.
+- Tìm / thêm tài liệu khoa học.
+- Bịa cỡ mẫu, tỷ lệ, p-value, kiểm định, citation, số đạo đức, biến số chưa xác nhận.
 - Sang Phase B/C.
+- Chốt đề cương chi tiết (A3).
 
 ## Việc tiếp theo
 
-- Xác nhận cỡ mẫu, R12, thành viên khác, và R13–R17 khi tới hạn. Dữ liệu thật báo sau; chưa mở Phase F.
-- Rồi A2: thiết kế chi tiết còn lại (vẫn Phase A). Chưa sang B/C.
+- Người dùng xác nhận cỡ mẫu, R12, cách đo CT, dạng bào chế / thời điểm uống / thuốc dùng kèm, tuổi–giới, thành viên khác, và R13–R17 khi tới hạn. Dữ liệu thật báo sau; chưa mở Phase F.
+- Rồi A3: dàn ý đề cương chi tiết (`docs/protocol/de-cuong-chi-tiet.md`), vẫn Phase A. Chưa sang B/C.
