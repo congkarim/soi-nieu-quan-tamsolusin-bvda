@@ -39,7 +39,8 @@ Skill điều phối: `dieu-phoi-phase` — đọc `.ai/state.yaml`, hỏi khi `
 | D5 | `D5-ban-luan.md` | results + matrix |
 | D6 | `D6-ket-luan-kien-nghi.md` | D4–D5 + mục tiêu |
 
-Lớp cắt ngang văn phong: skill `van-phong-hoc-thuat`.
+Lớp cắt ngang văn phong: skill `van-phong-hoc-thuat`.  
+Lớp cắt ngang bảng kết quả: skill `medical-results-tables-expert` (C3 sinh bundle; D4 nhận xét token; E1 QC bảng).
 
 ## Phase E — Đóng gói SIM
 

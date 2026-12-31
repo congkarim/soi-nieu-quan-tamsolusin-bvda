@@ -1,4 +1,4 @@
-# Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin
+Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin
 
 | Nội dung tuân thủ | n đạt hoặc có | n/N | % |
 | --- | --- | --- | --- |
@@ -17,4 +17,4 @@
 
 Đây là bảng kiểm tra tuân thủ lúc chọn và trong điều trị, không phải kết cục. Mẫu số N = 20.
 
-Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.0`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value, không khoảng tin cậy so sánh. Không dùng để kết luận.
+Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.0`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.

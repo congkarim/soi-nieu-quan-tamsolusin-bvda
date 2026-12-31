@@ -67,6 +67,7 @@ table:
   tbl_layout: fixed
   numeric_col_width_cm: 1.8
   numeric_col_width_max_cm: 2.4
+  numeric_col_width_range_cm: 3.2
   merge_same_col1: true
   numeric_center: true
   valign_center: true

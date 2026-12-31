@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Phân tích mô tả bản SIM sim-v1.0 cho đề tài tamsulosin.
 
-Chỉ đọc CSV đã LOCK-SIM. Không kiểm định so sánh. Không tính p-value.
+Chỉ đọc CSV đã LOCK-SIM và dictionary đã LOCK-VAR.
+Không kiểm định so sánh. Không tính p-value. Không hồi quy. Không Kaplan–Meier.
+KTC 95% chỉ cho một tỷ lệ (Wilson) hoặc một trung vị (khoảng nhị thức), không so sánh tầng.
 Mọi số là mô phỏng — không phải kết quả nghiên cứu thật.
 
 Ví dụ:
@@ -13,6 +15,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -23,51 +26,29 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import yaml
+from scipy.stats import skew as scipy_skew
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_CSV = ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv"
-DEFAULT_STATE = ROOT / ".ai" / "state.yaml"
-DATA_VERSION = "sim-v1.0"
-FOOTNOTE = (
-    "Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.0`. "
-    "n = 20 không phải cỡ mẫu nghiên cứu. "
-    "Không kiểm định so sánh, không p-value, không khoảng tin cậy so sánh. "
-    "Không dùng để kết luận."
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from stats_mo_ta import (  # noqa: E402
+    MEDIAN_CI_NAME,
+    WILSON_NAME,
+    median_ci_order,
+    median_ci_text,
+    n_mau,
+    pct,
+    vn_num,
+    wilson_ci,
+    wilson_ci_pct,
 )
 
-# Quyết định lệch sau khi xem biểu đồ tần suất từng chuỗi.
-# True = biểu đồ lệch, dùng trung vị (khoảng tứ phân vị).
-SKEW = {
-    "tuoi": True,
-    "co0": False,
-    "tuoi_nam": False,  # hai cụm, trung bình gần trung vị, không lệch một phía
-    "tuoi_nu": True,
-    "co_nam": True,
-    "co_nu": True,
-    "tuoi_19_40": False,
-    "tuoi_41_60": True,
-    "tuoi_ge61": False,
-    "co_19_40": False,
-    "co_41_60": True,
-    "co_ge61": False,
-    "co_lt5": True,  # lệch trái, dồn về 4,4–4,8 mm
-    "co_ge5": False,  # trung bình gần trung vị, không lệch một phía
-    "co_pass": True,  # hai cụm, không đối xứng
-    "co_fail": False,
-    "days": True,
-    "days_lt5": True,
-    "days_ge5": True,  # n = 3, ba giá trị trải rộng
-    "co_sau": True,
-    "dco": True,
-    "co_sau_xa": True,
-    "co_sau_gan": False,
-    "dco_xa": False,
-    "dco_gan": False,
-    "co0_xa": True,  # hai cụm, khoảng trống giữa
-    "co0_gan": False,
-    "khoang": True,
-    "khoang_pass": True,
-}
+DEFAULT_CSV = ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv"
+DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
+DEFAULT_STATE = ROOT / ".ai" / "state.yaml"
+DATA_VERSION = "sim-v1.0"
 
 TABLES = [
     ("3.1", "bang-3-1-tuoi-gioi.md", "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào"),
@@ -90,7 +71,6 @@ TABLES = [
     ("3.18", "bang-3-18-khoang-theo-doi.md", "Bảng 3.18. Khoảng theo dõi từ lúc bắt đầu thuốc đến khi sỏi ra hoặc đến ngày CT"),
 ]
 
-
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -99,7 +79,7 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def verify_lock(csv_path: Path) -> None:
+def verify_lock(csv_path: Path) -> dict:
     with DEFAULT_STATE.open(encoding="utf-8") as f:
         state = yaml.safe_load(f)
     sim = (state.get("locks") or {}).get("sim") or {}
@@ -112,66 +92,42 @@ def verify_lock(csv_path: Path) -> None:
         raise SystemExit("Checksum CSV lệch LOCK-SIM")
     if sim.get("depends_on") != var.get("version"):
         raise SystemExit("LOCK-SIM depends_on không khớp LOCK-VAR")
-    dict_path = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-    if sha256_file(dict_path) != var.get("sha256"):
+    if sha256_file(DEFAULT_DICT) != var.get("sha256"):
         raise SystemExit("Checksum dictionary lệch LOCK-VAR")
+    return state
 
 
-def vn(x: float, digits: int = 1) -> str:
-    return f"{x:.{digits}f}".replace(".", ",")
+def load_dictionary() -> dict:
+    data = yaml.safe_load(DEFAULT_DICT.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or "bien" not in data:
+        raise SystemExit("Dictionary không đọc được")
+    return data
 
 
-def pct(k: int, n: int) -> str:
-    if n == 0:
-        return "—"
-    return vn(100.0 * k / n)
+def dict_index(dictionary: dict) -> dict[str, dict]:
+    return {item["ten"]: item for item in dictionary.get("bien") or [] if "ten" in item}
 
 
-def n_mau(k: int, n: int) -> str:
-    return f"{k}/{n}"
+def footnote(n: int) -> str:
+    return (
+        f"Chú thích: Số liệu SIM / mô phỏng từ bộ `{DATA_VERSION}`. "
+        f"n = {n} không phải cỡ mẫu nghiên cứu. "
+        "Không kiểm định so sánh, không p-value. "
+        f"KTC 95% một tỷ lệ: phương pháp {WILSON_NAME}. "
+        f"KTC 95% một trung vị: {MEDIAN_CI_NAME}. "
+        "KTC không dùng để so sánh tầng. "
+        "Không dùng để kết luận."
+    )
 
 
-def summarize(series: pd.Series, key: str, min_max_digits: int = 1) -> dict:
-    s = pd.to_numeric(series, errors="coerce").dropna()
-    n = int(s.shape[0])
-    skewed = bool(SKEW[key])
-    if n == 0:
-        return {"n": 0, "tom_tat": "—", "bieu_do_lech": skewed}
-    q1 = float(s.quantile(0.25))
-    q3 = float(s.quantile(0.75))
-    out = {
-        "n": n,
-        "min": float(s.min()),
-        "max": float(s.max()),
-        "mean": float(s.mean()),
-        "sd": float(s.std(ddof=1)) if n > 1 else 0.0,
-        "median": float(s.median()),
-        "q1": q1,
-        "q3": q3,
-        "bieu_do_lech": skewed,
-        "phuong_phap": "trung_vi" if skewed else "trung_binh_do_lech_chuan",
-    }
-    if skewed:
-        out["tom_tat"] = f"{vn(out['median'])} ({vn(q1)}–{vn(q3)})"
-        out["phuong_phap_chu"] = "Trung vị (khoảng tứ phân vị)"
-    else:
-        out["tom_tat"] = f"{vn(out['mean'])} ± {vn(out['sd'])}"
-        out["phuong_phap_chu"] = "TB ± ĐLC"
-    if min_max_digits == 0:
-        out["min_max"] = f"{int(out['min'])}–{int(out['max'])}"
-    else:
-        out["min_max"] = f"{vn(out['min'], min_max_digits)}–{vn(out['max'], min_max_digits)}"
-    return out
-
-
-def md_table(title: str, headers: list[str], rows: list[list[str]], extra: str | None = None) -> str:
+def md_table(title: str, headers: list[str], rows: list[list[str]], extra: str | None, n: int) -> str:
     line = "| " + " | ".join(headers) + " |"
     sep = "| " + " | ".join("---" for _ in headers) + " |"
     body = ["| " + " | ".join(r) + " |" for r in rows]
-    parts = [f"# {title}", "", line, sep, *body, ""]
+    parts = [title, "", line, sep, *body, ""]
     if extra:
         parts.extend([extra, ""])
-    parts.extend([FOOTNOTE, ""])
+    parts.extend([footnote(n), ""])
     return "\n".join(parts)
 
 
@@ -182,7 +138,8 @@ def write_text(path: Path, text: str) -> None:
 def save_hist(series: pd.Series, title: str, xlabel: str, path: Path) -> None:
     s = pd.to_numeric(series, errors="coerce").dropna()
     fig, ax = plt.subplots(figsize=(7.4, 4.5))
-    ax.hist(s, bins=min(8, max(4, int(np.sqrt(len(s)) + 1))), color="#4C78A8", edgecolor="white")
+    bins = min(8, max(4, int(np.sqrt(max(len(s), 1)) + 1)))
+    ax.hist(s, bins=bins, color="#4C78A8", edgecolor="white")
     ax.set_title(title)
     ax.set_xlabel(xlabel)
     ax.set_ylabel("Số dòng SIM")
@@ -201,6 +158,114 @@ def save_bar(labels: list[str], values: list[int], title: str, path: Path) -> No
     fig.tight_layout()
     fig.savefig(path, dpi=140)
     plt.close(fig)
+
+
+def decide_skew(series: pd.Series) -> dict:
+    """Quyết định lệch theo hình phân phối đã lưu.
+
+    Quy tắc vận hành ghi lại được, đối chiếu hình đã lưu:
+    - n ≤ 8: biểu đồ khó đọc đối xứng → trung vị
+    - |hệ số lệch mẫu| ≥ 0,5 → trung vị
+    - |trung bình − trung vị| / ĐLC ≥ 0,25 → trung vị
+    - biểu đồ từ hai đỉnh trở lên → trung vị
+    - còn lại: trung bình ± ĐLC
+    """
+    s = pd.to_numeric(series, errors="coerce").dropna()
+    n = int(s.shape[0])
+    if n == 0:
+        return {"n": 0, "bieu_do_lech": True, "he_so_lech": None, "so_dinh": 0, "ly_do": "không có số"}
+    mean = float(s.mean())
+    median = float(s.median())
+    sd = float(s.std(ddof=1)) if n > 1 else 0.0
+    if n <= 2 or float(s.nunique()) <= 1 or sd == 0.0:
+        g1 = None
+    else:
+        g1 = float(scipy_skew(s.to_numpy(), bias=False))
+    bins = min(8, max(4, int(np.sqrt(max(n, 1)) + 1)))
+    counts, _edges = np.histogram(s.to_numpy(), bins=bins)
+    peaks = 0
+    for i, c in enumerate(counts):
+        left = counts[i - 1] if i > 0 else -1
+        right = counts[i + 1] if i < len(counts) - 1 else -1
+        # Đỉnh chặt: cao hơn hai bên, tránh đếm mặt bằng thành nhiều đỉnh.
+        if c > 0 and c > left and c > right:
+            peaks += 1
+    reasons = []
+    skewed = False
+    if n <= 8:
+        skewed = True
+        reasons.append(f"n = {n} ≤ 8")
+    if g1 is not None and abs(g1) >= 0.5:
+        skewed = True
+        reasons.append(f"|hệ số lệch| = {vn_num(abs(g1), 2)} ≥ 0,50")
+    if sd > 0 and abs(mean - median) / sd >= 0.25:
+        skewed = True
+        reasons.append("|TB − trung vị| / ĐLC ≥ 0,25")
+    if n > 8 and peaks >= 2:
+        skewed = True
+        reasons.append(f"biểu đồ có {peaks} đỉnh")
+    if not reasons:
+        reasons.append("biểu đồ không lệch theo quy tắc đã ghi")
+    return {
+        "n": n,
+        "bieu_do_lech": skewed,
+        "he_so_lech": None if g1 is None else round(g1, 4),
+        "so_dinh": peaks,
+        "ly_do": "; ".join(reasons),
+    }
+
+
+def summarize(series: pd.Series, key: str, decision: dict, min_max_digits: int = 1) -> dict:
+    s = pd.to_numeric(series, errors="coerce").dropna()
+    n = int(s.shape[0])
+    skewed = bool(decision.get("bieu_do_lech"))
+    if n == 0:
+        return {"n": 0, "tom_tat": "—", "hien_thi": "—", "bieu_do_lech": skewed, "khoa": key}
+    q1 = float(s.quantile(0.25))
+    q3 = float(s.quantile(0.75))
+    out = {
+        "khoa": key,
+        "n": n,
+        "min": float(s.min()),
+        "max": float(s.max()),
+        "mean": float(s.mean()),
+        "sd": float(s.std(ddof=1)) if n > 1 else 0.0,
+        "median": float(s.median()),
+        "q1": q1,
+        "q3": q3,
+        "bieu_do_lech": skewed,
+        "ly_do_lech": decision.get("ly_do"),
+        "he_so_lech": decision.get("he_so_lech"),
+        "hinh_phan_bo": f"hinh-phan-bo-{key.replace('_', '-')}.png",
+        "phuong_phap": "trung_vi" if skewed else "trung_binh_do_lech_chuan",
+    }
+    if skewed:
+        out["tom_tat"] = f"{vn_num(out['median'])} ({vn_num(q1)}–{vn_num(q3)})"
+        out["phuong_phap_chu"] = "Trung vị (khoảng tứ phân vị)"
+        ci = median_ci_order(s)
+        if ci:
+            out["ktc_trung_vi"] = {
+                "lo": ci[0],
+                "hi": ci[1],
+                "phuong_phap": MEDIAN_CI_NAME,
+                "hien_thi": median_ci_text(s),
+            }
+    else:
+        out["tom_tat"] = f"{vn_num(out['mean'])} ± {vn_num(out['sd'])}"
+        out["phuong_phap_chu"] = "TB ± ĐLC"
+    out["hien_thi"] = f"{out['phuong_phap_chu']}: {out['tom_tat']}"
+    if min_max_digits == 0:
+        out["min_max"] = f"{int(out['min'])}–{int(out['max'])}"
+    else:
+        out["min_max"] = f"{vn_num(out['min'], min_max_digits)}–{vn_num(out['max'], min_max_digits)}"
+    return out
+
+
+def ktc_median_cell(summary: dict, allow: bool) -> str:
+    if not allow or not summary.get("bieu_do_lech"):
+        return "—"
+    info = summary.get("ktc_trung_vi") or {}
+    return info.get("hien_thi") or "—"
 
 
 def age_group(age: pd.Series) -> pd.Series:
@@ -240,9 +305,59 @@ def stratum_outcome_rows(df: pd.DataFrame, col: str, order: list[tuple[str, str]
     return rows
 
 
-def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
+def collect_series(df: pd.DataFrame) -> dict[str, pd.Series]:
+    passed = df[df["soi_da_ra"] == 1]
+    unpassed = df[df["soi_da_ra"] == 0]
+    xa = unpassed[unpassed["vi_tri_soi_con_lai"] == "doan_xa"]
+    gan = unpassed[unpassed["vi_tri_soi_con_lai"] == "doan_gan"]
+    nam = df[df["gioi"] == "nam"]
+    nu = df[df["gioi"] == "nu"]
+    out: dict[str, pd.Series] = {
+        "tuoi": df["tuoi_nam"],
+        "co0": df["co_soi_luc_chon_mm"],
+        "tuoi_nam": nam["tuoi_nam"],
+        "tuoi_nu": nu["tuoi_nam"],
+        "co_nam": nam["co_soi_luc_chon_mm"],
+        "co_nu": nu["co_soi_luc_chon_mm"],
+        "days": passed["so_ngay_den_khi_soi_ra"],
+        "days_lt5": passed.loc[passed["tang_co"] == "< 5 mm", "so_ngay_den_khi_soi_ra"],
+        "days_ge5": passed.loc[passed["tang_co"] == "5 đến < 10 mm", "so_ngay_den_khi_soi_ra"],
+        "co_lt5": df.loc[df["tang_co"] == "< 5 mm", "co_soi_luc_chon_mm"],
+        "co_ge5": df.loc[df["tang_co"] == "5 đến < 10 mm", "co_soi_luc_chon_mm"],
+        "co_pass": passed["co_soi_luc_chon_mm"],
+        "co_fail": unpassed["co_soi_luc_chon_mm"],
+        "co_sau": unpassed["co_soi_sau_theo_doi_mm"],
+        "dco": unpassed["thay_doi_co_mm"],
+        "co_sau_xa": xa["co_soi_sau_theo_doi_mm"],
+        "co_sau_gan": gan["co_soi_sau_theo_doi_mm"],
+        "dco_xa": xa["thay_doi_co_mm"],
+        "dco_gan": gan["thay_doi_co_mm"],
+        "co0_xa": xa["co_soi_luc_chon_mm"],
+        "co0_gan": gan["co_soi_luc_chon_mm"],
+        "khoang": df["khoang_theo_doi"],
+        "khoang_pass": passed["khoang_theo_doi"],
+        "khoang_fail": unpassed["khoang_theo_doi"],
+    }
+    for key, label in [("19–40", "19_40"), ("41–60", "41_60"), ("≥ 61", "ge61")]:
+        sub = df[df["nhom_tuoi"] == key]
+        out[f"tuoi_{label}"] = sub["tuoi_nam"]
+        out[f"co_{label}"] = sub["co_soi_luc_chon_mm"]
+    return out
+
+
+def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     if not (df["nhan_du_lieu"] == "SIM").all():
         raise SystemExit("CSV có dòng không gắn nhãn SIM")
+    idx = dict_index(dictionary)
+    for col in ("tuoi_nam", "gioi", "co_soi_luc_chon_mm", "soi_da_ra", "dung_giam_dau_khi_dau"):
+        if col not in df.columns:
+            raise SystemExit(f"CSV thiếu cột {col}")
+        if col not in idx:
+            raise SystemExit(f"Dictionary thiếu biến {col}")
+        thong_ke = str(idx[col].get("thong_ke") or "")
+        if col in ("tuoi_nam", "co_soi_luc_chon_mm") and "trung bình" not in thong_ke.lower() and "trung vị" not in thong_ke.lower():
+            raise SystemExit(f"Dictionary {col} không ghi thống kê định lượng đã khóa")
+
     df = prepare(df)
     n = int(len(df))
     passed = df[df["soi_da_ra"] == 1]
@@ -252,13 +367,40 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
     xa = unpassed[unpassed["vi_tri_soi_con_lai"] == "doan_xa"]
     gan = unpassed[unpassed["vi_tri_soi_con_lai"] == "doan_gan"]
 
-    tuoi = summarize(df["tuoi_nam"], "tuoi", min_max_digits=0)
-    co0 = summarize(df["co_soi_luc_chon_mm"], "co0")
-    days = summarize(passed["so_ngay_den_khi_soi_ra"], "days")
-    days_lt5 = summarize(passed.loc[passed["tang_co"] == "< 5 mm", "so_ngay_den_khi_soi_ra"], "days_lt5")
-    days_ge5 = summarize(passed.loc[passed["tang_co"] == "5 đến < 10 mm", "so_ngay_den_khi_soi_ra"], "days_ge5")
-    khoang = summarize(df["khoang_theo_doi"], "khoang")
-    khoang_pass = summarize(passed["khoang_theo_doi"], "khoang_pass")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for old in list(out_dir.glob("bang-*.md")) + list(out_dir.glob("hinh-*.png")):
+        old.unlink()
+
+    series_map = collect_series(df)
+    decisions = {}
+    summaries = {}
+    phan_bo_files = {}
+    xlabel = {
+        "tuoi": "Tuổi (năm tròn)",
+        "co0": "Cỡ sỏi (mm)",
+        "days": "Số ngày",
+        "khoang": "Số ngày",
+    }
+    for key, series in series_map.items():
+        fig_name = f"hinh-phan-bo-{key.replace('_', '-')}.png"
+        save_hist(
+            series,
+            f"SIM — Phân phối {key}",
+            xlabel.get(key, key),
+            out_dir / fig_name,
+        )
+        decisions[key] = decide_skew(series)
+        decisions[key]["hinh"] = fig_name
+        summaries[key] = summarize(series, key, decisions[key], min_max_digits=0 if key.startswith("tuoi") else 1)
+        phan_bo_files[key] = fig_name
+
+    tuoi = summaries["tuoi"]
+    co0 = summaries["co0"]
+    days = summaries["days"]
+    days_lt5 = summaries["days_lt5"]
+    days_ge5 = summaries["days_ge5"]
+    khoang = summaries["khoang"]
+    khoang_pass = summaries["khoang_pass"]
 
     n_nam = int((df["gioi"] == "nam").sum())
     n_nu = int((df["gioi"] == "nu").sum())
@@ -272,10 +414,6 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
     n_early = int((df["soi_ra_truoc_het_1_thang"] == 1).sum())
     n_stop = int((df["da_dung_tamsulosin_khi_soi_ra"] == 1).sum())
 
-    out_dir.mkdir(parents=True, exist_ok=True)
-    for old in out_dir.glob("bang-*.md"):
-        old.unlink()
-
     titles = {k: t for k, _, t in TABLES}
     files = {k: f for k, f, _ in TABLES}
 
@@ -287,33 +425,49 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
     tables = {}
     tables["3.1"] = md_table(
         titles["3.1"],
-        ["Đặc điểm", "n", "n/N", "%", "Tóm tắt"],
+        ["Đặc điểm", "n", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            ["Tuổi, năm tròn", str(tuoi["n"]), n_mau(tuoi["n"], n), "—", f"{tuoi['phuong_phap_chu']}: {tuoi['tom_tat']}"],
-            ["Tuổi nhỏ nhất–lớn nhất", str(tuoi["n"]), n_mau(tuoi["n"], n), "—", tuoi["min_max"]],
-            *[[f"Nhóm {r[0]}", r[1], r[2], r[3], "—"] for r in age_rows],
-            ["Giới nam", str(n_nam), n_mau(n_nam, n), pct(n_nam, n), "—"],
-            ["Giới nữ", str(n_nu), n_mau(n_nu, n), pct(n_nu, n), "—"],
-            ["Tổng số dòng", str(n), n_mau(n, n), pct(n, n), "—"],
+            [
+                "Tuổi, năm tròn",
+                str(tuoi["n"]),
+                n_mau(tuoi["n"], n),
+                "—",
+                tuoi["hien_thi"],
+                ktc_median_cell(tuoi, True),
+            ],
+            ["Tuổi nhỏ nhất–lớn nhất", str(tuoi["n"]), n_mau(tuoi["n"], n), "—", tuoi["min_max"], "—"],
+            *[[f"Nhóm {r[0]}", r[1], r[2], r[3], "—", "—"] for r in age_rows],
+            ["Giới nam", str(n_nam), n_mau(n_nam, n), pct(n_nam, n), "—", wilson_ci_pct(n_nam, n)],
+            ["Giới nữ", str(n_nu), n_mau(n_nu, n), pct(n_nu, n), "—", wilson_ci_pct(n_nu, n)],
         ],
-        extra="Mẫu số N = 20 dòng SIM lúc chọn vào. Tuổi toàn mẫu dùng trung vị vì biểu đồ lệch.",
+        extra=(
+            f"Mẫu số N = {n}. Nhóm tuổi 19–40 / 41–60 / ≥ 61 chỉ là cách trình bày, không phải biến khóa mới trong dictionary. "
+            "KTC 95% Wilson gắn tỷ lệ giới trên toàn mẫu. Không gắn KTC cho nhóm tuổi trình bày, không so sánh tầng. "
+            f"Tuổi toàn mẫu: {tuoi['ly_do_lech']}. Hình: `{tuoi['hinh_phan_bo']}`."
+        ),
+        n=n,
     )
 
     size_lt5 = df[df["tang_co"] == "< 5 mm"]
     size_ge5 = df[df["tang_co"] == "5 đến < 10 mm"]
-    co_lt5 = summarize(size_lt5["co_soi_luc_chon_mm"], "co_lt5")
-    co_ge5 = summarize(size_ge5["co_soi_luc_chon_mm"], "co_ge5")
+    co_lt5 = summaries["co_lt5"]
+    co_ge5 = summaries["co_ge5"]
+    n_ct0 = int((df["ct_khong_can_quang_luc_chon"] == 1).sum())
     tables["3.2"] = md_table(
         titles["3.2"],
         ["Chỉ số", "n", "n/N", "%", "Tóm tắt cỡ, mm"],
         [
-            ["Cỡ sỏi lúc chọn, toàn mẫu", str(n), n_mau(n, n), pct(n, n), f"{co0['phuong_phap_chu']}: {co0['tom_tat']}"],
+            ["Cỡ sỏi lúc chọn, toàn mẫu", str(n), n_mau(n, n), pct(n, n), co0["hien_thi"]],
             ["Nhỏ nhất–lớn nhất", str(n), n_mau(n, n), "—", co0["min_max"]],
-            ["Đo trên CT tiết niệu không cản quang", str(int((df["ct_khong_can_quang_luc_chon"] == 1).sum())), n_mau(int((df["ct_khong_can_quang_luc_chon"] == 1).sum()), n), pct(int((df["ct_khong_can_quang_luc_chon"] == 1).sum()), n), "—"],
-            ["Tầng dưới 5 mm", str(n_lt5), n_mau(n_lt5, n), pct(n_lt5, n), f"{co_lt5['phuong_phap_chu']}: {co_lt5['tom_tat']}"],
-            ["Tầng từ 5 mm đến dưới 10 mm", str(n_ge5), n_mau(n_ge5, n), pct(n_ge5, n), f"{co_ge5['phuong_phap_chu']}: {co_ge5['tom_tat']}"],
+            ["Đo trên CT tiết niệu không cản quang", str(n_ct0), n_mau(n_ct0, n), pct(n_ct0, n), "—"],
+            ["Tầng dưới 5 mm", str(n_lt5), n_mau(n_lt5, n), pct(n_lt5, n), co_lt5["hien_thi"]],
+            ["Tầng từ 5 mm đến dưới 10 mm", str(n_ge5), n_mau(n_ge5, n), pct(n_ge5, n), co_ge5["hien_thi"]],
         ],
-        extra="Mẫu số N = 20 dòng SIM lúc chọn vào. Cỡ toàn mẫu dùng TB ± ĐLC vì biểu đồ không lệch. Tầng dưới 5 mm dùng trung vị vì biểu đồ lệch trái.",
+        extra=(
+            f"Mẫu số N = {n}. Ngưỡng cỡ dưới 5 mm chỉ là cách trình bày, không phải biến khóa mới. "
+            f"Cỡ toàn mẫu: {co0['ly_do_lech']}. Hình: `{co0['hinh_phan_bo']}`."
+        ),
+        n=n,
     )
 
     sex_rows = []
@@ -323,14 +477,14 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
     ]:
         sub = df[df["gioi"] == gioi]
         ns = int(len(sub))
-        tsum = summarize(sub["tuoi_nam"], tuoi_key, min_max_digits=0)
-        csum = summarize(sub["co_soi_luc_chon_mm"], co_key)
+        tsum = summaries[tuoi_key]
+        csum = summaries[co_key]
         k_lt5 = int((sub["tang_co"] == "< 5 mm").sum())
         sex_rows.append([
             label,
             str(ns),
-            f"{tsum['phuong_phap_chu']}: {tsum['tom_tat']}",
-            f"{csum['phuong_phap_chu']}: {csum['tom_tat']}",
+            tsum["hien_thi"],
+            csum["hien_thi"],
             f"{n_mau(k_lt5, ns)} ({pct(k_lt5, ns)})",
             f"{n_mau(ns - k_lt5, ns)} ({pct(ns - k_lt5, ns)})",
         ])
@@ -340,12 +494,13 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         sex_rows + [[
             "Chung",
             str(n),
-            f"{tuoi['phuong_phap_chu']}: {tuoi['tom_tat']}",
-            f"{co0['phuong_phap_chu']}: {co0['tom_tat']}",
+            tuoi["hien_thi"],
+            co0["hien_thi"],
             f"{n_mau(n_lt5, n)} ({pct(n_lt5, n)})",
             f"{n_mau(n_ge5, n)} ({pct(n_ge5, n)})",
         ]],
-        extra="Chỉ đếm mô tả theo giới. Mẫu số N của mỗi hàng là số dòng trong giới đó. Không so sánh giữa nam và nữ.",
+        extra="Chỉ đếm mô tả theo giới. Mẫu số của mỗi hàng là số dòng trong giới đó. Không so sánh giữa nam và nữ. Không gắn KTC so sánh tầng.",
+        n=n,
     )
 
     age_detail = []
@@ -357,23 +512,24 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         sub = df[df["nhom_tuoi"] == key]
         ns = int(len(sub))
         nam = int((sub["gioi"] == "nam").sum())
-        tsum = summarize(sub["tuoi_nam"], tuoi_key, min_max_digits=0)
-        csum = summarize(sub["co_soi_luc_chon_mm"], co_key)
+        tsum = summaries[tuoi_key]
+        csum = summaries[co_key]
         k_lt5 = int((sub["tang_co"] == "< 5 mm").sum())
         age_detail.append([
             label,
             str(ns),
             f"{n_mau(nam, ns)} ({pct(nam, ns)})",
             f"{n_mau(ns - nam, ns)} ({pct(ns - nam, ns)})",
-            f"{tsum['phuong_phap_chu']}: {tsum['tom_tat']}",
-            f"{csum['phuong_phap_chu']}: {csum['tom_tat']}",
+            tsum["hien_thi"],
+            csum["hien_thi"],
             f"{n_mau(k_lt5, ns)} ({pct(k_lt5, ns)})",
         ])
     tables["3.4"] = md_table(
         titles["3.4"],
         ["Nhóm tuổi", "n", "Nam, n/N (%)", "Nữ, n/N (%)", "Tuổi", "Cỡ sỏi lúc chọn, mm", "Cỡ < 5 mm, n/N (%)"],
         age_detail,
-        extra="Mẫu số N của mỗi hàng là số dòng trong nhóm tuổi đó. Nhóm tuổi chỉ dùng vì bản SIM có dòng ở cả ba nhóm.",
+        extra="Mẫu số của mỗi hàng là số dòng trong nhóm tuổi đó. Nhóm tuổi chỉ là cách trình bày. Không so sánh giữa các nhóm tuổi.",
+        n=n,
     )
 
     def flag_row(label: str, series: pd.Series, yes: int) -> list[str]:
@@ -397,47 +553,62 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
             flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1),
             flag_row("Dùng thuốc hỗ trợ tống sỏi khác", df["dung_thuoc_ho_tro_tong_soi_khac"], 1),
         ],
-        extra="Đây là bảng kiểm tra tuân thủ lúc chọn và trong điều trị, không phải kết cục. Mẫu số N = 20.",
+        extra=f"Đây là bảng kiểm tra tuân thủ lúc chọn và trong điều trị, không phải kết cục. Mẫu số N = {n}.",
+        n=n,
     )
 
     pain_rows = [
-        ["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n)],
-        ["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n)],
+        ["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n), f"N = {n}"],
+        ["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n), f"N = {n}"],
     ]
     for gioi, label in [("nam", "Nam có dùng giảm đau"), ("nu", "Nữ có dùng giảm đau")]:
         sub = df[df["gioi"] == gioi]
         k = int((sub["dung_giam_dau_khi_dau"] == 1).sum())
-        pain_rows.append([label, str(k), n_mau(k, len(sub)), pct(k, len(sub))])
+        ns = int(len(sub))
+        pain_rows.append([label, str(k), n_mau(k, ns), pct(k, ns), f"n tầng = {ns}"])
     for key, label in [("19–40", "Nhóm 19–40 năm có dùng giảm đau"), ("41–60", "Nhóm 41–60 năm có dùng giảm đau"), ("≥ 61", "Nhóm ≥ 61 năm có dùng giảm đau")]:
         sub = df[df["nhom_tuoi"] == key]
         k = int((sub["dung_giam_dau_khi_dau"] == 1).sum())
-        pain_rows.append([label, str(k), n_mau(k, len(sub)), pct(k, len(sub))])
+        ns = int(len(sub))
+        pain_rows.append([label, str(k), n_mau(k, ns), pct(k, ns), f"n tầng = {ns}"])
     for key, label in [("< 5 mm", "Cỡ dưới 5 mm có dùng giảm đau"), ("5 đến < 10 mm", "Cỡ từ 5 mm đến dưới 10 mm có dùng giảm đau")]:
         sub = df[df["tang_co"] == key]
         k = int((sub["dung_giam_dau_khi_dau"] == 1).sum())
-        pain_rows.append([label, str(k), n_mau(k, len(sub)), pct(k, len(sub))])
+        ns = int(len(sub))
+        pain_rows.append([label, str(k), n_mau(k, ns), pct(k, ns), f"n tầng = {ns}"])
     tables["3.6"] = md_table(
         titles["3.6"],
-        ["Dùng giảm đau khi đau", "n", "n/N", "%"],
+        ["Dùng giảm đau khi đau", "n", "n/N", "%", "Mẫu số"],
         pain_rows,
-        extra="Hàng toàn mẫu dùng mẫu số N = 20. Hàng theo giới, nhóm tuổi và tầng cỡ dùng mẫu số là số dòng trong tầng đó.",
+        extra="Hàng toàn mẫu dùng mẫu số toàn bộ. Hàng tầng dùng mẫu số tầng. Không so sánh giữa các tầng.",
+        n=n,
     )
 
+    def outcome_row(label: str, k: int, denom: int, mau_so: str, with_ci: bool) -> list[str]:
+        ci = wilson_ci_pct(k, denom) if with_ci else "—"
+        return [label, str(k), n_mau(k, denom), pct(k, denom), mau_so, ci]
+
+    n_early_pass = int((passed["soi_ra_truoc_het_1_thang"] == 1).sum())
+    n_ct_remain = int((unpassed["ct_sau_1_thang_khong_con_soi_nq"] == 0).sum())
     tables["3.7"] = md_table(
         titles["3.7"],
-        ["Kết cục trong 1 tháng", "n", "n/N", "%"],
+        ["Kết cục trong 1 tháng", "n", "n/N", "%", "Mẫu số", "KTC 95% tỷ lệ"],
         [
-            ["Sỏi đã ra", str(n_pass), n_mau(n_pass, n), pct(n_pass, n)],
-            ["Sỏi chưa ra", str(n_fail), n_mau(n_fail, n), pct(n_fail, n)],
-            ["Sỏi ra trước hết 1 tháng", str(n_early), n_mau(n_early, n), pct(n_early, n)],
-            ["Đã dừng tamsulosin khi sỏi ra sớm", str(n_stop), n_mau(n_stop, n), pct(n_stop, n)],
-            ["Trong nhóm đã ra: ra trước hết 1 tháng", str(int((passed['soi_ra_truoc_het_1_thang']==1).sum())), n_mau(int((passed['soi_ra_truoc_het_1_thang']==1).sum()), n_pass), pct(int((passed['soi_ra_truoc_het_1_thang']==1).sum()), n_pass)],
-            ["Trong nhóm đã ra: không chụp CT sau 1 tháng", str(n_pass - n_ct_pass), n_mau(n_pass - n_ct_pass, n_pass), pct(n_pass - n_ct_pass, n_pass)],
-            ["Trong nhóm chưa ra: có CT tiết niệu không cản quang sau 1 tháng", str(n_ct_fail), n_mau(n_ct_fail, n_fail), pct(n_ct_fail, n_fail)],
-            ["Trong nhóm chưa ra: CT còn sỏi niệu quản", str(int((unpassed['ct_sau_1_thang_khong_con_soi_nq']==0).sum())), n_mau(int((unpassed['ct_sau_1_thang_khong_con_soi_nq']==0).sum()), n_fail), pct(int((unpassed['ct_sau_1_thang_khong_con_soi_nq']==0).sum()), n_fail)],
-            ["Tổng số dòng", str(n), n_mau(n, n), pct(n, n)],
+            outcome_row("Sỏi đã ra", n_pass, n, f"N = {n}", True),
+            outcome_row("Sỏi chưa ra", n_fail, n, f"N = {n}", True),
+            outcome_row("Sỏi ra trước hết 1 tháng", n_early, n, f"N = {n}", True),
+            outcome_row("Đã dừng tamsulosin khi sỏi ra sớm", n_stop, n, f"N = {n}", False),
+            outcome_row("Trong nhóm đã ra: ra trước hết 1 tháng", n_early_pass, n_pass, f"n đã ra = {n_pass}", False),
+            outcome_row("Trong nhóm đã ra: không chụp CT sau 1 tháng", n_pass - n_ct_pass, n_pass, f"n đã ra = {n_pass}", False),
+            outcome_row("Trong nhóm chưa ra: có CT tiết niệu không cản quang sau 1 tháng", n_ct_fail, n_fail, f"n chưa ra = {n_fail}", False),
+            outcome_row("Trong nhóm chưa ra: CT còn sỏi niệu quản", n_ct_remain, n_fail, f"n chưa ra = {n_fail}", False),
         ],
-        extra="Hàng toàn mẫu dùng mẫu số N = 20. Hàng trong nhóm đã ra dùng mẫu số 8. Hàng trong nhóm chưa ra dùng mẫu số 12. Sỏi đã ra ghi theo ngày người bệnh báo hoặc ngày khám khi ra sớm; CT sau 1 tháng không bắt buộc nếu sỏi đã ra.",
+        extra=(
+            f"Hàng toàn mẫu dùng mẫu số N = {n}. Hàng trong nhóm dùng mẫu số nhóm. "
+            f"KTC 95% Wilson chỉ gắn cho tỷ lệ trên toàn bộ {n} dòng, không dùng để so sánh. "
+            "Sỏi đã ra ghi theo ngày người bệnh báo hoặc ngày khám khi ra sớm; CT sau 1 tháng không bắt buộc nếu sỏi đã ra."
+        ),
+        n=n,
     )
 
     outcome_headers = ["Tầng", "n tầng", "Sỏi đã ra, n/N", "Sỏi đã ra, %", "Sỏi chưa ra, n/N", "Sỏi chưa ra, %"]
@@ -445,19 +616,22 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         titles["3.8"],
         outcome_headers,
         stratum_outcome_rows(df, "nhom_tuoi", [("19–40", "19–40 năm"), ("41–60", "41–60 năm"), ("≥ 61", "≥ 61 năm")]),
-        extra="Mẫu số N của mỗi hàng là số dòng trong nhóm tuổi đó. Chỉ đếm mô tả, không so sánh giữa các nhóm tuổi.",
+        extra="Mẫu số của mỗi hàng là số dòng trong nhóm tuổi đó. Chỉ đếm mô tả, không so sánh giữa các nhóm tuổi. Không gắn KTC so sánh tầng.",
+        n=n,
     )
     tables["3.9"] = md_table(
         titles["3.9"],
         outcome_headers,
         stratum_outcome_rows(df, "gioi", [("nam", "Nam"), ("nu", "Nữ")]),
-        extra="Mẫu số N của mỗi hàng là số dòng trong giới đó. Chỉ đếm mô tả, không so sánh giữa nam và nữ.",
+        extra="Mẫu số của mỗi hàng là số dòng trong giới đó. Chỉ đếm mô tả, không so sánh giữa nam và nữ. Không gắn KTC so sánh tầng.",
+        n=n,
     )
     tables["3.10"] = md_table(
         titles["3.10"],
         outcome_headers,
         stratum_outcome_rows(df, "tang_co", [("< 5 mm", "Dưới 5 mm"), ("5 đến < 10 mm", "Từ 5 mm đến dưới 10 mm")]),
-        extra="Mẫu số N của mỗi hàng là số dòng trong tầng cỡ đó. Chỉ đếm mô tả, không so sánh giữa hai tầng cỡ.",
+        extra="Mẫu số của mỗi hàng là số dòng trong tầng cỡ đó. Chỉ đếm mô tả, không so sánh giữa hai tầng cỡ. Không gắn KTC so sánh tầng.",
+        n=n,
     )
     df = df.copy()
     df["tang_giam_dau"] = np.where(df["dung_giam_dau_khi_dau"] == 1, "Có giảm đau", "Không giảm đau")
@@ -465,22 +639,25 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         titles["3.11"],
         outcome_headers,
         stratum_outcome_rows(df, "tang_giam_dau", [("Có giảm đau", "Có dùng giảm đau khi đau"), ("Không giảm đau", "Không dùng giảm đau")]),
-        extra="Mẫu số N của mỗi hàng là số dòng trong tầng dùng giảm đau. Chỉ đếm mô tả, không so sánh giữa hai tầng.",
+        extra="Mẫu số của mỗi hàng là số dòng trong tầng dùng giảm đau. Chỉ đếm mô tả, không so sánh giữa hai tầng. Không gắn KTC so sánh tầng.",
+        n=n,
     )
 
-    co_pass = summarize(passed["co_soi_luc_chon_mm"], "co_pass")
-    co_fail = summarize(unpassed["co_soi_luc_chon_mm"], "co_fail")
+    co_pass = summaries["co_pass"]
+    co_fail = summaries["co_fail"]
+
     def size_outcome_row(label: str, sub: pd.DataFrame, summary: dict) -> list[str]:
         ns = int(len(sub))
         k = int((sub["tang_co"] == "< 5 mm").sum())
         return [
             label,
             str(ns),
-            f"{summary['phuong_phap_chu']}: {summary['tom_tat']}",
+            summary["hien_thi"],
             summary["min_max"],
             f"{n_mau(k, ns)} ({pct(k, ns)})",
             f"{n_mau(ns - k, ns)} ({pct(ns - k, ns)})",
         ]
+
     tables["3.12"] = md_table(
         titles["3.12"],
         ["Nhóm kết cục", "n", "Cỡ sỏi lúc chọn, mm", "Nhỏ nhất–lớn nhất, mm", "Cỡ < 5 mm, n/N (%)", "Cỡ 5 đến < 10 mm, n/N (%)"],
@@ -489,18 +666,24 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
             size_outcome_row("Sỏi chưa ra", unpassed, co_fail),
             size_outcome_row("Chung", df, co0),
         ],
-        extra="Mẫu số N của mỗi hàng là số dòng trong nhóm kết cục đó. Chỉ mô tả cỡ lúc chọn theo nhóm, không so sánh.",
+        extra="Mẫu số của mỗi hàng là số dòng trong nhóm kết cục đó. Chỉ mô tả cỡ lúc chọn theo nhóm, không so sánh. Không gắn KTC so sánh tầng.",
+        n=n,
     )
 
     tables["3.13"] = md_table(
         titles["3.13"],
-        ["Nhóm sỏi đã ra", "n", "Số ngày đến khi sỏi ra", "Nhỏ nhất–lớn nhất, ngày"],
+        ["Nhóm sỏi đã ra", "n", "Số ngày đến khi sỏi ra", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày"],
         [
-            ["Chung", str(days["n"]), f"{days['phuong_phap_chu']}: {days['tom_tat']}", days["min_max"]],
-            ["Cỡ lúc chọn dưới 5 mm", str(days_lt5["n"]), f"{days_lt5['phuong_phap_chu']}: {days_lt5['tom_tat']}", days_lt5["min_max"]],
-            ["Cỡ lúc chọn từ 5 mm đến dưới 10 mm", str(days_ge5["n"]), f"{days_ge5['phuong_phap_chu']}: {days_ge5['tom_tat']}", days_ge5["min_max"]],
+            ["Chung", str(days["n"]), days["hien_thi"], ktc_median_cell(days, True), days["min_max"]],
+            ["Cỡ lúc chọn dưới 5 mm", str(days_lt5["n"]), days_lt5["hien_thi"], "—", days_lt5["min_max"]],
+            ["Cỡ lúc chọn từ 5 mm đến dưới 10 mm", str(days_ge5["n"]), days_ge5["hien_thi"], "—", days_ge5["min_max"]],
         ],
-        extra="Chỉ tính trên dòng sỏi đã ra. Mẫu số là số dòng đã ra trong từng nhóm. Biểu đồ số ngày lệch nên dùng trung vị.",
+        extra=(
+            f"Chỉ tính trên dòng sỏi đã ra. Mẫu số là số dòng đã ra trong từng nhóm. "
+            f"KTC 95% trung vị ({MEDIAN_CI_NAME}) chỉ gắn hàng chung, không so sánh tầng. "
+            f"Số ngày chung: {days['ly_do_lech']}."
+        ),
+        n=n,
     )
 
     days_s = pd.to_numeric(passed["so_ngay_den_khi_soi_ra"], errors="coerce")
@@ -520,37 +703,46 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         prev = k
     tables["3.14"] = md_table(
         titles["3.14"],
-        ["Mốc", "Số sỏi đã ra tích lũy", "n/N toàn bộ", "% tích lũy trên N = 20", "n/N trong số đã ra", "% trong số đã ra", "Số mới ra trong khoảng"],
+        ["Mốc", "Số sỏi đã ra tích lũy", "n/N toàn bộ", "% tích lũy trên toàn bộ", "n/N trong số đã ra", "% trong số đã ra", "Số mới ra trong khoảng"],
         cum_rows,
-        extra="Mẫu số toàn bộ N = 20. Mẫu số trong số đã ra là 8. Số mới ra là hiệu giữa hai mốc liên tiếp; mốc ngày 7 lấy từ ngày 0.",
+        extra=(
+            f"Mẫu số toàn bộ N = {n}. Mẫu số trong số đã ra là {n_pass}. "
+            "Số mới ra là hiệu giữa hai mốc liên tiếp; mốc ngày 7 lấy từ ngày 0. "
+            "Đây là đếm tích lũy, không phải Kaplan–Meier."
+        ),
+        n=n,
     )
 
     tables["3.15"] = md_table(
         titles["3.15"],
-        ["Vị trí còn lại và thay đổi đoạn", "n", "n/N chưa ra", "% trong nhóm chưa ra", "n/N toàn bộ", "% trên N = 20"],
+        ["Vị trí còn lại và thay đổi đoạn", "n", "n/N chưa ra", "% trong nhóm chưa ra", "n/N toàn bộ", "% trên toàn bộ"],
         [
             ["Còn đoạn xa, giữ đoạn xa", str(n_xa), n_mau(n_xa, n_fail), pct(n_xa, n_fail), n_mau(n_xa, n), pct(n_xa, n)],
             ["Chuyển sang đoạn gần", str(n_gan), n_mau(n_gan, n_fail), pct(n_gan, n_fail), n_mau(n_gan, n), pct(n_gan, n)],
             ["Tổng sỏi chưa ra", str(n_fail), n_mau(n_fail, n_fail), pct(n_fail, n_fail), n_mau(n_fail, n), pct(n_fail, n)],
             ["Sỏi đã ra, không áp dụng vị trí còn lại", str(n_pass), "—", "—", n_mau(n_pass, n), pct(n_pass, n)],
         ],
-        extra="Lúc chọn, mọi dòng đều là sỏi đoạn xa. Vì vậy vị trí còn lại đoạn xa trùng với giữ đoạn xa, và đoạn gần trùng với chuyển đoạn gần. Hai biến được gộp một bảng, không tách thành hai bảng cùng phân bố. Mẫu số nhóm chưa ra là 12.",
+        extra=(
+            f"Lúc chọn, mọi dòng đều là sỏi đoạn xa. Vì vậy vị trí còn lại đoạn xa trùng với giữ đoạn xa, "
+            f"và đoạn gần trùng với chuyển đoạn gần. Hai biến được gộp một bảng. Mẫu số nhóm chưa ra là {n_fail}."
+        ),
+        n=n,
     )
 
     def remain_row(label: str, sub: pd.DataFrame, key_base: str, key_sau: str, key_d: str) -> list[str]:
         ns = int(len(sub))
-        base = summarize(sub["co_soi_luc_chon_mm"], key_base)
-        sau = summarize(sub["co_soi_sau_theo_doi_mm"], key_sau)
-        dlt = summarize(sub["thay_doi_co_mm"], key_d)
+        base = summaries[key_base]
+        sau = summaries[key_sau]
+        dlt = summaries[key_d]
         giam = int((sub["thay_doi_co_mm"] < 0).sum())
         tang = int((sub["thay_doi_co_mm"] > 0).sum())
         giu = int((sub["thay_doi_co_mm"] == 0).sum())
         return [
             label,
             str(ns),
-            f"{base['phuong_phap_chu']}: {base['tom_tat']}",
-            f"{sau['phuong_phap_chu']}: {sau['tom_tat']}",
-            f"{dlt['phuong_phap_chu']}: {dlt['tom_tat']}",
+            base["hien_thi"],
+            sau["hien_thi"],
+            dlt["hien_thi"],
             f"{n_mau(giam, ns)} ({pct(giam, ns)})",
             f"{n_mau(giu, ns)} ({pct(giu, ns)})",
             f"{n_mau(tang, ns)} ({pct(tang, ns)})",
@@ -564,7 +756,8 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
             remain_row("Còn đoạn xa", xa, "co0_xa", "co_sau_xa", "dco_xa"),
             remain_row("Còn đoạn gần", gan, "co0_gan", "co_sau_gan", "dco_gan"),
         ],
-        extra="Mẫu số N của mỗi hàng là số dòng trong nhóm vị trí đó. Cỡ và thay đổi cỡ đo trên CT tiết niệu không cản quang sau 1 tháng.",
+        extra="Mẫu số của mỗi hàng là số dòng trong nhóm vị trí đó. Cỡ và thay đổi cỡ đo trên CT tiết niệu không cản quang sau 1 tháng. Không so sánh giữa các hàng.",
+        n=n,
     )
 
     ket_rows = []
@@ -592,22 +785,37 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         titles["3.17"],
         ["Tầng cỡ lúc chọn", "n tầng", "Đã ra, n/N (%)", "Chưa ra, còn đoạn xa, n/N (%)", "Chưa ra, chuyển đoạn gần, n/N (%)"],
         ket_rows,
-        extra="Mẫu số N của mỗi hàng là số dòng trong tầng cỡ đó. Ba cột kết cục cộng đủ n tầng. Chỉ đếm mô tả.",
+        extra="Mẫu số của mỗi hàng là số dòng trong tầng cỡ đó. Ba cột kết cục cộng đủ n tầng. Chỉ đếm mô tả.",
+        n=n,
     )
 
     n_du_30 = int((df["khoang_theo_doi"] == 30).sum())
     n_truoc_30 = int((df["khoang_theo_doi"] < 30).sum())
+    fail_days = unpassed["khoang_theo_doi"]
+    fail_unique = sorted({int(x) for x in fail_days.tolist()})
+    if len(fail_unique) == 1:
+        fail_tom_tat = f"{vn_num(fail_unique[0])} ở cả {n_fail} dòng"
+        fail_minmax = f"{vn_num(fail_unique[0])}–{vn_num(fail_unique[0])}"
+    else:
+        fail_sum = summaries["khoang_fail"]
+        fail_tom_tat = fail_sum["hien_thi"]
+        fail_minmax = fail_sum["min_max"]
     tables["3.18"] = md_table(
         titles["3.18"],
-        ["Khoảng theo dõi", "n", "Tóm tắt, ngày", "Nhỏ nhất–lớn nhất, ngày", "n/N", "%"],
+        ["Khoảng theo dõi", "n", "Tóm tắt, ngày", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày", "n/N", "%"],
         [
-            ["Toàn bộ: đến ngày sỏi ra hoặc ngày CT", str(n), f"{khoang['phuong_phap_chu']}: {khoang['tom_tat']}", khoang["min_max"], n_mau(n, n), pct(n, n)],
-            ["Nhóm đã ra: đến ngày sỏi ra", str(n_pass), f"{khoang_pass['phuong_phap_chu']}: {khoang_pass['tom_tat']}", khoang_pass["min_max"], n_mau(n_pass, n), pct(n_pass, n)],
-            ["Nhóm chưa ra: đến ngày CT sau 1 tháng", str(n_fail), "30,0 ở cả 12 dòng", "30,0–30,0", n_mau(n_fail, n), pct(n_fail, n)],
-            ["Theo dõi đủ 30 ngày", str(n_du_30), "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
-            ["Kết thúc trước 30 ngày vì sỏi đã ra", str(n_truoc_30), "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
+            ["Toàn bộ: đến ngày sỏi ra hoặc ngày CT", str(n), khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), pct(n, n)],
+            ["Nhóm đã ra: đến ngày sỏi ra", str(n_pass), khoang_pass["hien_thi"], "—", khoang_pass["min_max"], n_mau(n_pass, n), pct(n_pass, n)],
+            ["Nhóm chưa ra: đến ngày CT sau 1 tháng", str(n_fail), fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), pct(n_fail, n)],
+            ["Theo dõi đủ 30 ngày", str(n_du_30), "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
+            ["Kết thúc trước 30 ngày vì sỏi đã ra", str(n_truoc_30), "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
         ],
-        extra="Khoảng theo dõi suy ra từ ngày bắt đầu thuốc đến ngày sỏi ra nếu đã ra, hoặc đến ngày CT nếu chưa ra. Đây là biến dẫn xuất từ các cột ngày đã khóa, không thêm biến mới. Biểu đồ khoảng toàn mẫu lệch nên dùng trung vị.",
+        extra=(
+            "Khoảng theo dõi suy ra từ ngày bắt đầu thuốc đến ngày sỏi ra nếu đã ra, hoặc đến ngày CT nếu chưa ra. "
+            "Đây là biến dẫn xuất từ các cột ngày đã khóa, không thêm biến mới. "
+            f"KTC 95% trung vị chỉ gắn hàng toàn bộ khi dùng trung vị. {khoang['ly_do_lech']}."
+        ),
+        n=n,
     )
 
     for key, fname, _title in TABLES:
@@ -628,32 +836,67 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
         "SIM — Số sỏi đã ra tích lũy theo mốc ngày",
         out_dir / "hinh-3-10-moc-tich-luy.png",
     )
-    old_early = out_dir / "hinh-3-10-soi-ra-som.png"
-    if old_early.exists():
-        old_early.unlink()
+
+    ci_pass = wilson_ci(n_pass, n)
+    values = {
+        "n_sim": n,
+        "n_sim_hien_thi": str(n),
+        "nen.tuoi": {k: tuoi[k] for k in tuoi if k != "hinh_phan_bo"} | {"hinh_phan_bo": tuoi["hinh_phan_bo"]},
+        "nen.tuoi_hien_thi": tuoi["hien_thi"],
+        "nen.co_soi_luc_chon_mm": co0,
+        "nen.co_soi_hien_thi": co0["hien_thi"],
+        "ket_cuc.soi_da_ra.n": n_pass,
+        "ket_cuc.soi_da_ra_hien_thi": f"{n_mau(n_pass, n)} ({pct(n_pass, n)}%)",
+        "ket_cuc.soi_da_ra.ktc95_wilson": wilson_ci_pct(n_pass, n),
+        "ket_cuc.soi_chua_ra.n": n_fail,
+        "ket_cuc.soi_chua_ra_hien_thi": f"{n_mau(n_fail, n)} ({pct(n_fail, n)}%)",
+        "ket_cuc.so_ngay_den_khi_soi_ra": days,
+        "ket_cuc.so_ngay_hien_thi": days["hien_thi"],
+        "theo_doi.khoang": khoang,
+        "theo_doi.khoang_hien_thi": khoang["hien_thi"],
+        "nen.nam.n": n_nam,
+        "nen.nu.n": n_nu,
+        "nen.nam_hien_thi": f"{n_mau(n_nam, n)} ({pct(n_nam, n)}%)",
+        "nen.nu_hien_thi": f"{n_mau(n_nu, n)} ({pct(n_nu, n)}%)",
+        "nen.nam.ktc95_wilson": wilson_ci_pct(n_nam, n),
+        "nen.nu.ktc95_wilson": wilson_ci_pct(n_nu, n),
+        "nen.giam_dau.n": n_pain,
+        "nen.giam_dau_hien_thi": f"{n_mau(n_pain, n)} ({pct(n_pain, n)}%)",
+        "nen.giam_dau.ktc95_wilson": wilson_ci_pct(n_pain, n),
+        "nen.co_duoi_5mm_hien_thi": f"{n_mau(n_lt5, n)} ({pct(n_lt5, n)}%)",
+        "ket_cuc.soi_chua_ra.ktc95_wilson": wilson_ci_pct(n_fail, n),
+        "ket_cuc.con_doan_xa_hien_thi": f"{n_mau(n_xa, n_fail)} ({pct(n_xa, n_fail)}%) trong nhóm chưa ra",
+        "ket_cuc.chuyen_doan_gan_hien_thi": f"{n_mau(n_gan, n_fail)} ({pct(n_gan, n_fail)}%) trong nhóm chưa ra",
+        "chua_ra.co_luc_chon_hien_thi": co_fail["hien_thi"],
+        "chua_ra.co_sau_hien_thi": summaries["co_sau"]["hien_thi"],
+        "chua_ra.thay_doi_co_hien_thi": summaries["dco"]["hien_thi"],
+    }
+    if days.get("ktc_trung_vi"):
+        values["ket_cuc.so_ngay_ktc95"] = days["ktc_trung_vi"]["hien_thi"]
+    if tuoi.get("ktc_trung_vi"):
+        values["nen.tuoi_ktc95"] = tuoi["ktc_trung_vi"]["hien_thi"]
+    if khoang.get("ktc_trung_vi"):
+        values["theo_doi.khoang_ktc95"] = khoang["ktc_trung_vi"]["hien_thi"]
 
     results = {
         "data_version": DATA_VERSION,
         "profile": "SIM",
         "nhan": "SIM / mô phỏng",
-        "canh_bao": FOOTNOTE,
+        "canh_bao": footnote(n),
         "source": "data/sim/tamsulosin-sim-v1.0.csv",
+        "dictionary": "data/dictionaries/bien-so-tamsulosin.yaml",
         "seed": 20261231,
         "n_sim": n,
         "n_sim_khong_phai_co_mau_nghien_cuu": True,
         "analyzed_on": date.today().isoformat(),
         "khong_kiem_dinh_so_sanh": True,
+        "khong_p_value": True,
+        "ktc_mot_ty_le": WILSON_NAME,
+        "ktc_mot_trung_vi": MEDIAN_CI_NAME,
+        "lam_tron": "một chữ số thập phân, nửa lên",
         "so_bang": len(TABLES),
         "table_titles": {k: t for k, _, t in TABLES},
-        "values": {
-            "n_sim": n,
-            "nen.tuoi": tuoi,
-            "nen.co_soi_luc_chon_mm": co0,
-            "ket_cuc.soi_da_ra.n": n_pass,
-            "ket_cuc.soi_chua_ra.n": n_fail,
-            "ket_cuc.so_ngay_den_khi_soi_ra": days,
-            "theo_doi.khoang": khoang,
-        },
+        "values": values,
         "tables": files,
         "figures": {
             "3.1": "hinh-3-1-tuoi.png",
@@ -667,24 +910,31 @@ def analyze(df: pd.DataFrame, out_dir: Path) -> dict:
             "3.9": "hinh-3-9-giam-dau.png",
             "3.10": "hinh-3-10-moc-tich-luy.png",
         },
-        "phan_bo_theo_bieu_do": SKEW,
+        "hinh_phan_bo": phan_bo_files,
+        "phan_bo_theo_bieu_do": {k: bool(v["bieu_do_lech"]) for k, v in decisions.items()},
+        "quyet_dinh_lech": decisions,
+        "wilson_ci_soi_da_ra": None if ci_pass is None else {"lo": ci_pass[0], "hi": ci_pass[1]},
     }
     write_text(out_dir / "results.json", json.dumps(results, ensure_ascii=False, indent=2) + "\n")
     return results
 
 
 def write_report(results: dict, out_dir: Path) -> Path:
-    report = ROOT / "analysis" / "reports" / "C-T6-bang-ket-qua-sim.md"
+    report = ROOT / "analysis" / "reports" / "C-T7-bang-ket-qua-sim.md"
+    n = results["n_sim"]
     lines = [
-        "# C-T6 — Bảng kết quả mô phỏng",
+        "# C-T7 — Bảng kết quả mô phỏng",
         "",
-        FOOTNOTE,
+        footnote(n),
         "",
         f"- Nguồn khóa: `{results['source']}`",
-        f"- Seed: `{results['seed']}`; n_sim = 20 — không phải cỡ mẫu nghiên cứu",
-        "- Không kiểm định so sánh. Không có p-value.",
+        f"- Dictionary: `{results['dictionary']}`",
+        f"- Seed: `{results['seed']}`; n_sim = {n} — không phải cỡ mẫu nghiên cứu",
+        "- Không kiểm định so sánh. Không có p-value. Không hồi quy. Không Kaplan–Meier.",
+        f"- KTC 95% một tỷ lệ: {WILSON_NAME}. KTC 95% một trung vị: {MEDIAN_CI_NAME}. Không so sánh tầng.",
+        f"- Làm tròn: {results['lam_tron']}.",
         f"- Số bảng: {results['so_bang']}",
-        "- Tiêu đề bảng không gắn chữ SIM; nhãn SIM nằm ở chú thích dưới mỗi bảng.",
+        "- Hình phân phối từng chuỗi: `hinh-phan-bo-*.png` trong cùng bundle.",
         "",
         "## Danh mục bảng",
         "",
@@ -694,9 +944,8 @@ def write_report(results: dict, out_dir: Path) -> Path:
     lines += ["", "## Nội dung bảng", ""]
     for _key, fname, title in TABLES:
         body = (out_dir / fname).read_text(encoding="utf-8")
-        # Bỏ dòng tiêu đề trong file bảng để báo cáo không lặp “Bảng 3.x. Bảng 3.x”.
         body_lines = body.splitlines()
-        if body_lines and body_lines[0].startswith("# "):
+        if body_lines and body_lines[0].startswith("Bảng "):
             body_lines = body_lines[1:]
         lines.append(f"## {title}")
         lines.append("")
@@ -712,8 +961,9 @@ def main() -> int:
     ap.add_argument("--out-dir", type=Path, default=ROOT / "analysis" / "outputs" / DATA_VERSION)
     args = ap.parse_args()
     verify_lock(args.infile)
+    dictionary = load_dictionary()
     df = pd.read_csv(args.infile)
-    results = analyze(df, args.out_dir)
+    results = analyze(df, args.out_dir, dictionary)
     report = write_report(results, args.out_dir)
     print("CẢNH BÁO: mọi số là SIM / mô phỏng — không phải kết quả nghiên cứu thật.")
     print(f"Wrote {results['so_bang']} tables to {args.out_dir}")

@@ -2,13 +2,18 @@
   "data_version": "sim-v1.0",
   "profile": "SIM",
   "nhan": "SIM / mô phỏng",
-  "canh_bao": "Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.0`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value, không khoảng tin cậy so sánh. Không dùng để kết luận.",
+  "canh_bao": "Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.0`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.",
   "source": "data/sim/tamsulosin-sim-v1.0.csv",
+  "dictionary": "data/dictionaries/bien-so-tamsulosin.yaml",
   "seed": 20261231,
   "n_sim": 20,
   "n_sim_khong_phai_co_mau_nghien_cuu": true,
   "analyzed_on": "2026-12-31",
   "khong_kiem_dinh_so_sanh": true,
+  "khong_p_value": true,
+  "ktc_mot_ty_le": "Wilson",
+  "ktc_mot_trung_vi": "khoảng nhị thức theo thống kê thứ tự",
+  "lam_tron": "một chữ số thập phân, nửa lên",
   "so_bang": 18,
   "table_titles": {
     "3.1": "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào",
@@ -32,7 +37,9 @@
   },
   "values": {
     "n_sim": 20,
+    "n_sim_hien_thi": "20",
     "nen.tuoi": {
+      "khoa": "tuoi",
       "n": 20,
       "min": 24.0,
       "max": 79.0,
@@ -42,12 +49,24 @@
       "q1": 32.0,
       "q3": 65.25,
       "bieu_do_lech": true,
+      "ly_do_lech": "biểu đồ có 2 đỉnh",
+      "he_so_lech": 0.4604,
       "phuong_phap": "trung_vi",
-      "tom_tat": "45,5 (32,0–65,2)",
+      "tom_tat": "45,5 (32,0–65,3)",
       "phuong_phap_chu": "Trung vị (khoảng tứ phân vị)",
-      "min_max": "24–79"
+      "ktc_trung_vi": {
+        "lo": 33.0,
+        "hi": 65.0,
+        "phuong_phap": "khoảng nhị thức theo thống kê thứ tự",
+        "hien_thi": "33,0–65,0"
+      },
+      "hien_thi": "Trung vị (khoảng tứ phân vị): 45,5 (32,0–65,3)",
+      "min_max": "24–79",
+      "hinh_phan_bo": "hinh-phan-bo-tuoi.png"
     },
+    "nen.tuoi_hien_thi": "Trung vị (khoảng tứ phân vị): 45,5 (32,0–65,3)",
     "nen.co_soi_luc_chon_mm": {
+      "khoa": "co0",
       "n": 20,
       "min": 3.0,
       "max": 8.1,
@@ -56,15 +75,30 @@
       "median": 6.0,
       "q1": 4.574999999999999,
       "q3": 7.1,
-      "bieu_do_lech": false,
-      "phuong_phap": "trung_binh_do_lech_chuan",
-      "tom_tat": "5,8 ± 1,6",
-      "phuong_phap_chu": "TB ± ĐLC",
+      "bieu_do_lech": true,
+      "ly_do_lech": "biểu đồ có 2 đỉnh",
+      "he_so_lech": -0.2041,
+      "hinh_phan_bo": "hinh-phan-bo-co0.png",
+      "phuong_phap": "trung_vi",
+      "tom_tat": "6,0 (4,6–7,1)",
+      "phuong_phap_chu": "Trung vị (khoảng tứ phân vị)",
+      "ktc_trung_vi": {
+        "lo": 4.6,
+        "hi": 7.1,
+        "phuong_phap": "khoảng nhị thức theo thống kê thứ tự",
+        "hien_thi": "4,6–7,1"
+      },
+      "hien_thi": "Trung vị (khoảng tứ phân vị): 6,0 (4,6–7,1)",
       "min_max": "3,0–8,1"
     },
+    "nen.co_soi_hien_thi": "Trung vị (khoảng tứ phân vị): 6,0 (4,6–7,1)",
     "ket_cuc.soi_da_ra.n": 8,
+    "ket_cuc.soi_da_ra_hien_thi": "8/20 (40,0%)",
+    "ket_cuc.soi_da_ra.ktc95_wilson": "21,9–61,3",
     "ket_cuc.soi_chua_ra.n": 12,
+    "ket_cuc.soi_chua_ra_hien_thi": "12/20 (60,0%)",
     "ket_cuc.so_ngay_den_khi_soi_ra": {
+      "khoa": "days",
       "n": 8,
       "min": 4.0,
       "max": 24.0,
@@ -74,12 +108,24 @@
       "q1": 13.5,
       "q3": 21.75,
       "bieu_do_lech": true,
+      "ly_do_lech": "n = 8 ≤ 8; |hệ số lệch| = 0,92 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "he_so_lech": -0.9194,
+      "hinh_phan_bo": "hinh-phan-bo-days.png",
       "phuong_phap": "trung_vi",
       "tom_tat": "19,0 (13,5–21,8)",
       "phuong_phap_chu": "Trung vị (khoảng tứ phân vị)",
+      "ktc_trung_vi": {
+        "lo": 4.0,
+        "hi": 24.0,
+        "phuong_phap": "khoảng nhị thức theo thống kê thứ tự",
+        "hien_thi": "4,0–24,0"
+      },
+      "hien_thi": "Trung vị (khoảng tứ phân vị): 19,0 (13,5–21,8)",
       "min_max": "4,0–24,0"
     },
+    "ket_cuc.so_ngay_hien_thi": "Trung vị (khoảng tứ phân vị): 19,0 (13,5–21,8)",
     "theo_doi.khoang": {
+      "khoa": "khoang",
       "n": 20,
       "min": 4.0,
       "max": 30.0,
@@ -89,11 +135,41 @@
       "q1": 21.0,
       "q3": 30.0,
       "bieu_do_lech": true,
+      "ly_do_lech": "|hệ số lệch| = 1,55 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "he_so_lech": -1.5518,
+      "hinh_phan_bo": "hinh-phan-bo-khoang.png",
       "phuong_phap": "trung_vi",
       "tom_tat": "30,0 (21,0–30,0)",
       "phuong_phap_chu": "Trung vị (khoảng tứ phân vị)",
+      "ktc_trung_vi": {
+        "lo": 21.0,
+        "hi": 30.0,
+        "phuong_phap": "khoảng nhị thức theo thống kê thứ tự",
+        "hien_thi": "21,0–30,0"
+      },
+      "hien_thi": "Trung vị (khoảng tứ phân vị): 30,0 (21,0–30,0)",
       "min_max": "4,0–30,0"
-    }
+    },
+    "theo_doi.khoang_hien_thi": "Trung vị (khoảng tứ phân vị): 30,0 (21,0–30,0)",
+    "nen.nam.n": 8,
+    "nen.nu.n": 12,
+    "nen.nam_hien_thi": "8/20 (40,0%)",
+    "nen.nu_hien_thi": "12/20 (60,0%)",
+    "nen.nam.ktc95_wilson": "21,9–61,3",
+    "nen.nu.ktc95_wilson": "38,7–78,1",
+    "nen.giam_dau.n": 9,
+    "nen.giam_dau_hien_thi": "9/20 (45,0%)",
+    "nen.giam_dau.ktc95_wilson": "25,8–65,8",
+    "nen.co_duoi_5mm_hien_thi": "8/20 (40,0%)",
+    "ket_cuc.soi_chua_ra.ktc95_wilson": "38,7–78,1",
+    "ket_cuc.con_doan_xa_hien_thi": "8/12 (66,7%) trong nhóm chưa ra",
+    "ket_cuc.chuyen_doan_gan_hien_thi": "4/12 (33,3%) trong nhóm chưa ra",
+    "chua_ra.co_luc_chon_hien_thi": "Trung vị (khoảng tứ phân vị): 6,6 (5,0–6,9)",
+    "chua_ra.co_sau_hien_thi": "Trung vị (khoảng tứ phân vị): 5,1 (3,8–7,5)",
+    "chua_ra.thay_doi_co_hien_thi": "TB ± ĐLC: -0,6 ± 2,0",
+    "ket_cuc.so_ngay_ktc95": "4,0–24,0",
+    "nen.tuoi_ktc95": "33,0–65,0",
+    "theo_doi.khoang_ktc95": "21,0–30,0"
   },
   "tables": {
     "3.1": "bang-3-1-tuoi-gioi.md",
@@ -127,35 +203,314 @@
     "3.9": "hinh-3-9-giam-dau.png",
     "3.10": "hinh-3-10-moc-tich-luy.png"
   },
+  "hinh_phan_bo": {
+    "tuoi": "hinh-phan-bo-tuoi.png",
+    "co0": "hinh-phan-bo-co0.png",
+    "tuoi_nam": "hinh-phan-bo-tuoi-nam.png",
+    "tuoi_nu": "hinh-phan-bo-tuoi-nu.png",
+    "co_nam": "hinh-phan-bo-co-nam.png",
+    "co_nu": "hinh-phan-bo-co-nu.png",
+    "days": "hinh-phan-bo-days.png",
+    "days_lt5": "hinh-phan-bo-days-lt5.png",
+    "days_ge5": "hinh-phan-bo-days-ge5.png",
+    "co_lt5": "hinh-phan-bo-co-lt5.png",
+    "co_ge5": "hinh-phan-bo-co-ge5.png",
+    "co_pass": "hinh-phan-bo-co-pass.png",
+    "co_fail": "hinh-phan-bo-co-fail.png",
+    "co_sau": "hinh-phan-bo-co-sau.png",
+    "dco": "hinh-phan-bo-dco.png",
+    "co_sau_xa": "hinh-phan-bo-co-sau-xa.png",
+    "co_sau_gan": "hinh-phan-bo-co-sau-gan.png",
+    "dco_xa": "hinh-phan-bo-dco-xa.png",
+    "dco_gan": "hinh-phan-bo-dco-gan.png",
+    "co0_xa": "hinh-phan-bo-co0-xa.png",
+    "co0_gan": "hinh-phan-bo-co0-gan.png",
+    "khoang": "hinh-phan-bo-khoang.png",
+    "khoang_pass": "hinh-phan-bo-khoang-pass.png",
+    "khoang_fail": "hinh-phan-bo-khoang-fail.png",
+    "tuoi_19_40": "hinh-phan-bo-tuoi-19-40.png",
+    "co_19_40": "hinh-phan-bo-co-19-40.png",
+    "tuoi_41_60": "hinh-phan-bo-tuoi-41-60.png",
+    "co_41_60": "hinh-phan-bo-co-41-60.png",
+    "tuoi_ge61": "hinh-phan-bo-tuoi-ge61.png",
+    "co_ge61": "hinh-phan-bo-co-ge61.png"
+  },
   "phan_bo_theo_bieu_do": {
     "tuoi": true,
-    "co0": false,
-    "tuoi_nam": false,
+    "co0": true,
+    "tuoi_nam": true,
     "tuoi_nu": true,
     "co_nam": true,
-    "co_nu": true,
-    "tuoi_19_40": false,
-    "tuoi_41_60": true,
-    "tuoi_ge61": false,
-    "co_19_40": false,
-    "co_41_60": true,
-    "co_ge61": false,
-    "co_lt5": true,
-    "co_ge5": false,
-    "co_pass": true,
-    "co_fail": false,
+    "co_nu": false,
     "days": true,
     "days_lt5": true,
     "days_ge5": true,
+    "co_lt5": true,
+    "co_ge5": true,
+    "co_pass": true,
+    "co_fail": true,
     "co_sau": true,
-    "dco": true,
+    "dco": false,
     "co_sau_xa": true,
-    "co_sau_gan": false,
-    "dco_xa": false,
-    "dco_gan": false,
+    "co_sau_gan": true,
+    "dco_xa": true,
+    "dco_gan": true,
     "co0_xa": true,
-    "co0_gan": false,
+    "co0_gan": true,
     "khoang": true,
-    "khoang_pass": true
+    "khoang_pass": true,
+    "khoang_fail": false,
+    "tuoi_19_40": true,
+    "co_19_40": false,
+    "tuoi_41_60": true,
+    "co_41_60": true,
+    "tuoi_ge61": true,
+    "co_ge61": true
+  },
+  "quyet_dinh_lech": {
+    "tuoi": {
+      "n": 20,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.4604,
+      "so_dinh": 2,
+      "ly_do": "biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-tuoi.png"
+    },
+    "co0": {
+      "n": 20,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.2041,
+      "so_dinh": 2,
+      "ly_do": "biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-co0.png"
+    },
+    "tuoi_nam": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.0722,
+      "so_dinh": 0,
+      "ly_do": "n = 8 ≤ 8",
+      "hinh": "hinh-phan-bo-tuoi-nam.png"
+    },
+    "tuoi_nu": {
+      "n": 12,
+      "bieu_do_lech": true,
+      "he_so_lech": 1.1047,
+      "so_dinh": 2,
+      "ly_do": "|hệ số lệch| = 1,10 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-tuoi-nu.png"
+    },
+    "co_nam": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.6744,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |hệ số lệch| = 0,67 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-co-nam.png"
+    },
+    "co_nu": {
+      "n": 12,
+      "bieu_do_lech": false,
+      "he_so_lech": 0.054,
+      "so_dinh": 1,
+      "ly_do": "biểu đồ không lệch theo quy tắc đã ghi",
+      "hinh": "hinh-phan-bo-co-nu.png"
+    },
+    "days": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.9194,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |hệ số lệch| = 0,92 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-days.png"
+    },
+    "days_lt5": {
+      "n": 5,
+      "bieu_do_lech": true,
+      "he_so_lech": -1.5757,
+      "so_dinh": 2,
+      "ly_do": "n = 5 ≤ 8; |hệ số lệch| = 1,58 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-days-lt5.png"
+    },
+    "days_ge5": {
+      "n": 3,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.647,
+      "so_dinh": 1,
+      "ly_do": "n = 3 ≤ 8; |hệ số lệch| = 0,65 ≥ 0,50",
+      "hinh": "hinh-phan-bo-days-ge5.png"
+    },
+    "co_lt5": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.765,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |hệ số lệch| = 0,76 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-co-lt5.png"
+    },
+    "co_ge5": {
+      "n": 12,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.6487,
+      "so_dinh": 2,
+      "ly_do": "|hệ số lệch| = 0,65 ≥ 0,50; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-co-ge5.png"
+    },
+    "co_pass": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.3502,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-co-pass.png"
+    },
+    "co_fail": {
+      "n": 12,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.0379,
+      "so_dinh": 2,
+      "ly_do": "|TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-co-fail.png"
+    },
+    "co_sau": {
+      "n": 12,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.5894,
+      "so_dinh": 1,
+      "ly_do": "|hệ số lệch| = 0,59 ≥ 0,50",
+      "hinh": "hinh-phan-bo-co-sau.png"
+    },
+    "dco": {
+      "n": 12,
+      "bieu_do_lech": false,
+      "he_so_lech": 0.24,
+      "so_dinh": 1,
+      "ly_do": "biểu đồ không lệch theo quy tắc đã ghi",
+      "hinh": "hinh-phan-bo-dco.png"
+    },
+    "co_sau_xa": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.621,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |hệ số lệch| = 0,62 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-co-sau-xa.png"
+    },
+    "co_sau_gan": {
+      "n": 4,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.374,
+      "so_dinh": 0,
+      "ly_do": "n = 4 ≤ 8",
+      "hinh": "hinh-phan-bo-co-sau-gan.png"
+    },
+    "dco_xa": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.0002,
+      "so_dinh": 0,
+      "ly_do": "n = 8 ≤ 8",
+      "hinh": "hinh-phan-bo-dco-xa.png"
+    },
+    "dco_gan": {
+      "n": 4,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.1025,
+      "so_dinh": 2,
+      "ly_do": "n = 4 ≤ 8",
+      "hinh": "hinh-phan-bo-dco-gan.png"
+    },
+    "co0_xa": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.5449,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |hệ số lệch| = 0,54 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-co0-xa.png"
+    },
+    "co0_gan": {
+      "n": 4,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.0522,
+      "so_dinh": 2,
+      "ly_do": "n = 4 ≤ 8",
+      "hinh": "hinh-phan-bo-co0-gan.png"
+    },
+    "khoang": {
+      "n": 20,
+      "bieu_do_lech": true,
+      "he_so_lech": -1.5518,
+      "so_dinh": 2,
+      "ly_do": "|hệ số lệch| = 1,55 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-khoang.png"
+    },
+    "khoang_pass": {
+      "n": 8,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.9194,
+      "so_dinh": 2,
+      "ly_do": "n = 8 ≤ 8; |hệ số lệch| = 0,92 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-khoang-pass.png"
+    },
+    "khoang_fail": {
+      "n": 12,
+      "bieu_do_lech": false,
+      "he_so_lech": null,
+      "so_dinh": 1,
+      "ly_do": "biểu đồ không lệch theo quy tắc đã ghi",
+      "hinh": "hinh-phan-bo-khoang-fail.png"
+    },
+    "tuoi_19_40": {
+      "n": 9,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.0635,
+      "so_dinh": 2,
+      "ly_do": "|TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh",
+      "hinh": "hinh-phan-bo-tuoi-19-40.png"
+    },
+    "co_19_40": {
+      "n": 9,
+      "bieu_do_lech": false,
+      "he_so_lech": -0.0534,
+      "so_dinh": 1,
+      "ly_do": "biểu đồ không lệch theo quy tắc đã ghi",
+      "hinh": "hinh-phan-bo-co-19-40.png"
+    },
+    "tuoi_41_60": {
+      "n": 5,
+      "bieu_do_lech": true,
+      "he_so_lech": 1.0363,
+      "so_dinh": 2,
+      "ly_do": "n = 5 ≤ 8; |hệ số lệch| = 1,04 ≥ 0,50",
+      "hinh": "hinh-phan-bo-tuoi-41-60.png"
+    },
+    "co_41_60": {
+      "n": 5,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.4512,
+      "so_dinh": 2,
+      "ly_do": "n = 5 ≤ 8; |TB − trung vị| / ĐLC ≥ 0,25",
+      "hinh": "hinh-phan-bo-co-41-60.png"
+    },
+    "tuoi_ge61": {
+      "n": 6,
+      "bieu_do_lech": true,
+      "he_so_lech": -0.0609,
+      "so_dinh": 2,
+      "ly_do": "n = 6 ≤ 8",
+      "hinh": "hinh-phan-bo-tuoi-ge61.png"
+    },
+    "co_ge61": {
+      "n": 6,
+      "bieu_do_lech": true,
+      "he_so_lech": 0.5582,
+      "so_dinh": 1,
+      "ly_do": "n = 6 ≤ 8; |hệ số lệch| = 0,56 ≥ 0,50",
+      "hinh": "hinh-phan-bo-co-ge61.png"
+    }
+  },
+  "wilson_ci_soi_da_ra": {
+    "lo": 0.21880653237281705,
+    "hi": 0.6134184992377469
   }
 }

@@ -10,6 +10,6 @@ analysis/outputs/<data_version>/
 
 `data_version` phải khớp `manuscript_binding.data_version` trong `.ai/state.yaml`.
 
-Bundle hiện tại: `analysis/outputs/sim-v1.0/` — toàn bộ số, bảng và hình là **SIM / mô phỏng**. Bundle C-T6 có 18 bảng `bang-3-1` đến `bang-3-18` và hình `hinh-3-1` đến `hinh-3-10`. Không phải kết quả nghiên cứu thật.
+Bundle hiện tại: `analysis/outputs/sim-v1.0/` — toàn bộ số, bảng và hình là **SIM / mô phỏng**. Bundle C-T7 có 18 bảng `bang-3-1` đến `bang-3-18`, hình `hinh-3-1` đến `hinh-3-10`, và hình phân phối `hinh-phan-bo-*.png` dùng chọn TB ± ĐLC hay trung vị. Không phải kết quả nghiên cứu thật. Không tạo kho kết quả thứ hai.
 
 Thư mục này gitignore nội dung chạy (giữ README). Khi đề tài cần commit bundle đã QC, stage có chủ đích từng file.

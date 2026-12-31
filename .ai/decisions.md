@@ -705,3 +705,40 @@ Phương án thứ ba. ADR-003 (thích ứng BSNT / Đông Anh về cơ quan, fo
 ### Điều kiện xem xét lại
 
 Khi đơn vị đào tạo bắt buộc phụ bìa / cảm ơn / cam đoan / đánh số Chương 5 cho KL–KN.
+
+
+## ADR-033 — KTC 95% một tỷ lệ hoặc một trung vị, không so sánh tầng
+
+- ID: `ADR-033`
+- Ngày: `2026-12-31`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Protocol đã khóa một nhóm mô tả, không kiểm định so sánh, không p-value. Chủ nhiệm xác nhận `add_ci`: được thêm khoảng tin cậy 95% cho một tỷ lệ hoặc một trung vị khi vẫn không dùng để so sánh tầng. Không mở Phase A.
+
+### Các phương án
+
+- Giữ C-T6: mô tả, không KTC.
+- Thêm KTC 95% một tỷ lệ / một trung vị, cấm so sánh tầng.
+- Mở kiểm định, hồi quy hoặc Kaplan–Meier.
+
+### Phương án được chọn
+
+Phương án thứ hai. KTC 95% một tỷ lệ dùng Wilson, phù hợp n nhỏ; ghi tên phương pháp ở chú thích. KTC 95% một trung vị dùng khoảng nhị thức theo thống kê thứ tự. Không gắn KTC để so sánh tầng. Không p-value, không hồi quy, không Kaplan–Meier.
+
+### Lý do
+
+Đúng xác nhận chủ nhiệm; giữ thiết kế một nhóm; KTC một ước lượng không phải kiểm định so sánh.
+
+### Hệ quả
+
+- Bảng toàn nhóm được gắn KTC 95% khi ước lượng một tỷ lệ hoặc một trung vị.
+- Bảng cắt tầng giữ đếm mô tả, chú thích không so sánh, không cột KTC so sánh.
+- `scripts/check_results_tables.py` cấm p-value và cấm KTC so sánh tầng; cho phép KTC đã xác nhận.
+- Không sửa protocol Phase A, dictionary, hay CSV.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi kế hoạch thống kê ở Phase A và chấp nhận STALE khóa C.
+

@@ -6,6 +6,7 @@
 ## inputs
 - Manuscript đã QC
 - Skill `bo-cuc-luan-van`
+- Quy chuẩn caption bảng: `medical-results-tables-expert` (caption không phải heading)
 - `LOCK-SIM`
 
 ## outputs

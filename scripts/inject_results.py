@@ -57,7 +57,15 @@ def inject(text: str, results: dict, bundle: Path) -> tuple[str, list[str]]:
             errs.append(f"VALUE không có trong results.json: {key}")
             return m.group(0)
         val = values[key]
-        return "—" if val is None else str(val)
+        if val is None:
+            return "—"
+        if isinstance(val, dict):
+            hien = val.get("hien_thi")
+            if hien is None:
+                errs.append(f"VALUE là object không có hien_thi: {key}")
+                return m.group(0)
+            return str(hien)
+        return str(val)
 
     def repl_table(m: re.Match) -> str:
         key = m.group(1).strip()

@@ -6,6 +6,8 @@ Use when the user works on Phase D (Viết chương) of a medical thesis under A
 
 Soạn từng chương Markdown; D4 chỉ dùng token từ results.json.
 
+Khi viết nhận xét bảng Kết quả, đọc skill `medical-results-tables-expert`. Không gõ số tay. Không mở Phase D chỉ vì skill bảng đã có.
+
 ## PLAN-FIRST (bắt buộc)
 
 Trước mọi sửa nội dung, nêu ngắn: mục tiêu, phạm vi, ngoài phạm vi, dữ kiện bị khóa, agent hợp đồng sẽ dùng (`.ai/agents/`), cách kiểm tra sau sửa.

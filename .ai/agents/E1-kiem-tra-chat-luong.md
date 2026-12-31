@@ -10,7 +10,7 @@
 - Báo cáo QC trong `docs/quality/`
 
 ## nguon_su_that
-- `check_state.py`, `stamp_provenance.py --check`, inject dry-run
+- `check_state.py`, `stamp_provenance.py --check`, inject dry-run, `check_results_tables.py`
 
 ## du_kien_bi_khoa
 - Build bị chặn nếu STALE

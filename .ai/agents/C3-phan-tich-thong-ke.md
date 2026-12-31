@@ -1,7 +1,7 @@
 # Agent `C3-phan-tich-thong-ke` — Phân tích → results bundle
 
 - **Phase:** C
-- **Skill:** `phase-c-skill` (xem `.cursor/skills/`)
+- **Skill:** `phase-c-skill` + `medical-results-tables-expert` (xem `.cursor/skills/`)
 
 ## inputs
 - CSV sim (hoặc processed thật ở F)
@@ -27,3 +27,4 @@
 
 ## gate
 - `results.json` có values/tables; tái lập từ CSV + seed
+- `python3 scripts/check_results_tables.py` PASS; không thay `check_state.py`

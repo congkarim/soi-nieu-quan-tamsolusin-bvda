@@ -6,6 +6,8 @@ Use when the user works on Phase E (Đóng gói bản SIM) of a medical thesis u
 
 QC, bố cục, xuất PDF/DOCX profile SIM.
 
+QC bảng: `scripts/check_results_tables.py` và skill `medical-results-tables-expert`. Layout vẫn theo `bo-cuc-luan-van`. Không mở Phase E chỉ vì có DOCX nghiệm thu bảng.
+
 ## PLAN-FIRST (bắt buộc)
 
 Trước mọi sửa nội dung, nêu ngắn: mục tiêu, phạm vi, ngoài phạm vi, dữ kiện bị khóa, agent hợp đồng sẽ dùng (`.ai/agents/`), cách kiểm tra sau sửa.

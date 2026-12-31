@@ -137,6 +137,7 @@ Không đánh dấu task là `DONE` nếu chưa đủ:
 | --- | --- |
 | `dieu-phoi-phase` | Đầu phiên / không rõ phase |
 | `phase-A` … `phase-F` | Làm việc trong phase tương ứng |
+| `medical-results-tables-expert` | Thiết kế / sinh / kiểm bảng kết quả; tách năng lực thiết kế khác với cổng thống kê đề tài |
 | `medical-thesis-review` | Rà soát / phản biện chương đã có |
 | `van-phong-hoc-thuat` | Soạn / biên tập văn phong |
 | `bo-cuc-luan-van` | Bố cục / dàn trang / bản in |

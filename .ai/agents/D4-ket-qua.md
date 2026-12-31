@@ -1,7 +1,7 @@
 # Agent `D4-ket-qua` — Viết Kết quả (token)
 
 - **Phase:** D
-- **Skill:** `phase-d-skill` (xem `.cursor/skills/`)
+- **Skill:** `phase-d-skill` + `medical-results-tables-expert` (xem `.cursor/skills/`)
 
 ## inputs
 - `analysis/outputs/<data_version>/results.json`

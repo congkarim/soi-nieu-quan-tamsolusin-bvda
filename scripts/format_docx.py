@@ -452,6 +452,10 @@ def _is_numeric_cell(text: str) -> bool:
         return True
     if re.fullmatch(r"\d+\s*\(\s*\d+([.,]\d+)?%?\s*\)", t):
         return True
+    if re.fullmatch(r"\d+\s*/\s*\d+", t):
+        return True
+    if re.fullmatch(r"\d+([.,]\d+)?\s*[–-]\s*\d+([.,]\d+)?", t):
+        return True
     if re.fullmatch(r"\d+([.,]\d+)?\s*±\s*\d+([.,]\d+)?", t):
         return True
     # Ít chữ cái liên tiếp (≥4) → nghiêng về số
@@ -464,7 +468,7 @@ def _header_suggests_numeric(header: str) -> bool:
     h = (header or "").strip().lower()
     if not h:
         return False
-    if h in ("n", "%", "p", "nr", "or", "rr", "hr", "ktc 95%", "ktc95%"):
+    if h in ("n", "%", "p", "nr", "or", "rr", "hr", "ktc 95%", "ktc95%", "n/n", "mẫu số"):
         return True
     if re.fullmatch(r"n\s*(\(.*\))?", h):
         return True
@@ -472,9 +476,30 @@ def _header_suggests_numeric(header: str) -> bool:
         return True
     if h in ("n đánh giá được", "n bên đánh giá được", "n biến cố", "n/n (%)", "n/n(%)"):
         return True
+    if h.startswith("ktc"):
+        return True
+    if "n/n" in h or h.endswith(", %") or h.endswith("%"):
+        return True
     if "p-value" in h or h == "p value":
         return True
     return False
+
+
+def _header_suggests_summary(header: str) -> bool:
+    h = (header or "").strip().lower()
+    if not h:
+        return False
+    return any(
+        key in h
+        for key in (
+            "tóm tắt",
+            "tuổi",
+            "cỡ sỏi",
+            "số ngày",
+            "thay đổi cỡ",
+            "khoảng tứ phân vị",
+        )
+    )
 
 
 def _detect_numeric_columns(table, *, force_col0_text: bool = True) -> list[bool]:
@@ -488,6 +513,9 @@ def _detect_numeric_columns(table, *, force_col0_text: bool = True) -> list[bool
             flags.append(False)
             continue
         hdr = _cell_plain_text(rows[0].cells[ci]) if ci < len(rows[0].cells) else ""
+        if _header_suggests_summary(hdr):
+            flags.append(False)
+            continue
         body_vals = []
         for ri, row in enumerate(rows):
             if ri == 0:
@@ -499,8 +527,11 @@ def _detect_numeric_columns(table, *, force_col0_text: bool = True) -> list[bool
         if not nonempty:
             flags.append(_header_suggests_numeric(hdr))
             continue
-        # Cột có ô mô tả dài → luôn cột chữ (không cố định hẹp)
-        if any(len(v) > 48 for v in nonempty):
+        if _header_suggests_summary(hdr):
+            flags.append(False)
+            continue
+        # Cột tóm tắt dài giữ cột chữ, trừ khi toàn ô là số / n/N / KTC ngắn.
+        if any(len(v) > 48 for v in nonempty) and not all(_is_numeric_cell(v) for v in nonempty):
             flags.append(False)
             continue
         ok = sum(1 for v in nonempty if _is_numeric_cell(v))
@@ -521,6 +552,9 @@ def _numeric_col_width_dxa(table, col_idx: int, table_cfg: dict) -> int:
             continue
         max_len = max(max_len, len(_cell_plain_text(row.cells[col_idx])))
     extra = max(0, max_len - 4) * 0.12
+    # Cột n/N hoặc KTC cần rộng hơn cột n/% thuần.
+    if max_len >= 9:
+        vmax = max(vmax, float(table_cfg.get("numeric_col_width_range_cm", 3.2)))
     cm = min(vmax, max(base, base + extra))
     return _cm_to_dxa(cm)
 
