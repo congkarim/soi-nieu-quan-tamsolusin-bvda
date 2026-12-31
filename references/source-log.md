@@ -1,10 +1,10 @@
-# Source log — B-T3
+# Source log — B-T4
 
 Ngày chạy: `2026-12-31` (UTC+7).  
 Protocol: `references/chien-luoc-tim-kiem.md`.  
 Chỉ ghi số kết quả và quyết định sau khi mở nguồn. Snippet không dùng làm bằng chứng.
 
-B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID còn `pending` sau B-T2.
+B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID còn `pending` sau B-T2. B-T4 ghi quyết định người dùng bỏ qua bài tiếng Việt khi toàn văn không lấy được.
 
 ## 1. Lần tìm
 
@@ -18,28 +18,29 @@ B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID c
 | S6 | Web | Nghiên cứu Việt Nam tamsulosin sỏi niệu quản | — | Thử lại toàn văn pending |
 | S7 | Tái mở | MEDLINE/PMC/Springer các PMID đưa vào bib B-T2 | — | Chỉ bib sau khi mở |
 | S8 | NCBI E-utilities PubMed MEDLINE | 30 PMID `pending` sau B-T2 | 30 bản ghi MEDLINE | B-T3; chỉ bib khi xác minh và liên quan sỏi ra / tamsulosin / MET |
+| S9 | Quyết định người dùng B-T4 | Bỏ qua bài tiếng Việt khi toàn văn không lấy được | — | Không mở lại toàn văn đã thất bại; không trích; gỡ bib nếu chỉ có danh mục/mục lục |
 
 ## 2. Sàng lọc
 
-Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; `pending` = tiêu đề khớp hoặc danh mục đã thấy nhưng chưa mở đủ để bib/trích kết quả; `exclude` = loại theo protocol; `trung` = đã có ở B-T1 hoặc trùng DOI.
+Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; `pending` = tiêu đề khớp hoặc danh mục đã thấy nhưng chưa mở đủ để bib/trích kết quả; `skip` = người dùng bỏ qua vì toàn văn không lấy được; `exclude` = loại theo protocol; `trung` = đã có ở B-T1 hoặc trùng DOI.
 
 ### 2.1. Nguồn B-T1 giữ nguyên
 
 | Ref ID | Nguồn | Quyết định | Bib key | Xác minh B-T2 |
 | --- | --- | --- | --- | --- |
-| R01–R15 | EAU, VUNA, RCT/tổng quan then chốt, Đà Nẵng 2023 | include | xem B-T1 | Không mở lại toàn bộ; giữ bib B-T1 |
-| R16 | Bùi Văn Chiến 2014 | pending | buichien2014tamsulosin | Mở lại Detail/4920. HMTU 2014 chỉ thấy số 1 và số 4; số 12 (943) chưa mở |
-| R17 | Đàm Trung Kiên HMU | pending | damkien2020tamsulosin | Mục lục mở lại; PDF Restricted Access |
-| R18 | Trịnh Anh Tuấn luận văn HMU | pending | trinhtuan2020luanvan | Mục lục mở lại; PDF Restricted Access |
-| R19 | Trịnh Anh Tuấn bài tạp chí 2020 | pending | — | Mở lại thuvienso.net; trang nhà xuất bản chưa mở. Không bib |
-| R20 | Lê Đình Khánh Huế 2016 | pending | — | CSDL Huế vẫn ghi tên tạp chí `Tạp chí Trong nước`. Thông báo thư viện Thái Bình nêu Tạp chí Y học Việt Nam tập 445, trang 94, nhưng không phải trang nhà xuất bản. Không bib |
+| R01–R15 | EAU, VUNA, RCT/tổng quan then chốt, Đà Nẵng 2023 | include | xem B-T1 | B-T4 mở lại PDF VUNA và trang tạp chí Đà Nẵng; các nguồn B-T1 khác giữ bib |
+| R16 | Bùi Văn Chiến 2014 | skip | — | Toàn văn không lấy được. Gỡ `buichien2014tamsulosin`. Không trích |
+| R17 | Đàm Trung Kiên HMU | skip | — | PDF Restricted Access. Gỡ `damkien2020tamsulosin`. Không trích |
+| R18 | Trịnh Anh Tuấn luận văn HMU | skip | — | PDF Restricted Access. Gỡ `trinhtuan2020luanvan`. Không trích |
+| R19 | Trịnh Anh Tuấn bài tạp chí 2020 | skip | — | Trang nhà xuất bản chưa mở. Không bib. Không trích |
+| R20 | Lê Đình Khánh Huế 2016 | skip | — | Không có trang nhà xuất bản đã mở. Không bib. Không trích |
 | R21 | Nguyễn Đức Cường 2010 | exclude | — | Sau tán sỏi ngoài cơ thể |
-| R22 | Mai Hoàng Dương BSNT 2017 | pending | — | Mở danh mục humed; toàn văn chưa mở |
+| R22 | Mai Hoàng Dương BSNT 2017 | skip | — | Chỉ danh mục; toàn văn chưa mở. Không bib. Không trích |
 | R23 | Khalid BMC Urol 2026 | include | khalid2026silodosin | MEDLINE PMID 43035721 + trang Springer + PMC |
 | R24 | Hasan Urol Int 2026 | include | hasan2026cetirizine | MEDLINE PMID 42900654. PMID 43109749 cùng DOI, không tạo bib thứ hai |
 | R25 | Ilic Healthcare 2026 | exclude | — | Trẻ em; MEDLINE PMID 43028653 |
 | R26 | Park Vet Sci 2026 | exclude | — | Chó; MEDLINE PMID 41600725 |
-| R27 | nckh.net | pending | — | WebFetch 403; curl 403. `CHƯA XÁC MINH` |
+| R27 | nckh.net | skip | — | 403; toàn văn không lấy được. `CHƯA XÁC MINH`. Không bib. Không trích |
 | R28 | BV Đa khoa Đông Anh | exclude | — | Không tìm thấy nguồn công khai |
 
 ### 2.2. PubMed S1 — 90 PMID
@@ -170,23 +171,28 @@ Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; 
 | 16574310 | include | porpiglia2006steroids | Trùng S1 |
 | 16317534 | include | autorino2005tamsulosin | Trùng S1 |
 
-## 3. Đếm tạm danh mục bib
+## 3. Đếm danh mục bib sau B-T4
 
-- Tổng entry `library.bib`: 83
-- Tiếng Việt: 5 (`vuna2015soi`, `dang2023tamsulosin`, `buichien2014tamsulosin`, `damkien2020tamsulosin`, `trinhtuan2020luanvan`) → 5/83 ≈ 6,0%
-- Chưa đạt ≥ 20% tiếng Việt. Phase B chưa đóng; không thêm nguồn tiếng Việt khi toàn văn chưa mở.
-- Sau B-T2, tiếng Việt là 5/54; B-T3 không thêm nguồn tiếng Việt.
+- Tổng entry `library.bib`: 80
+- Tiếng Việt đã xác minh: 2 (`vuna2015soi`, `dang2023tamsulosin`) → 2/80 = 2,5%
+- Sau B-T2, tiếng Việt tạm là 5/54, gồm 3 entry chỉ có danh mục hoặc mục lục. B-T3 giữ 5/83.
+- B-T4 gỡ 3 entry đó theo quyết định bỏ qua toàn văn chưa lấy được.
+- ADR-008 yêu cầu tiếng Việt ≥ 20% danh mục cuối. 2/80 chưa đạt. Không dùng bài chưa lấy toàn văn để đủ tỷ lệ.
 
-## 4. Toàn văn pending đã thử lại
+## 4. Toàn văn tiếng Việt không lấy được — đã bỏ qua
 
-| Nguồn | Kết quả mở |
-| --- | --- |
-| HMU hmu/993 PDF | Restricted Access |
-| HMU hmu/3439 PDF | Restricted Access |
-| Duy Tân Bùi 2014 | Danh mục mở; toàn văn không có trên trang |
-| HMTU Y học thực hành 2014 | Trang bộ sưu tập chỉ liệt kê số 1 và số 4 |
-| thuvienso Trịnh 2020 | Bản trích thứ cấp; không dùng số liệu làm bằng chứng bib |
-| CSDL Huế 22409 | Vẫn `Tạp chí Trong nước`; không toàn văn |
-| humed danh mục BSNT 2017 | Có tên đề tài Mai Hoàng Dương; không toàn văn |
-| nckh.net | 403 |
-| scholar.dlu.edu.vn handle 223733 | Timeout 504 |
+| Nguồn | Kết quả mở trước B-T4 | Quyết định B-T4 |
+| --- | --- | --- |
+| HMU hmu/993 PDF | Restricted Access | skip; gỡ bib |
+| HMU hmu/3439 PDF | Restricted Access | skip; gỡ bib |
+| Duy Tân Bùi 2014 | Danh mục mở; toàn văn không có trên trang | skip; gỡ bib |
+| HMTU Y học thực hành 2014 | Trang bộ sưu tập chỉ liệt kê số 1 và số 4 | skip |
+| thuvienso Trịnh 2020 | Bản trích thứ cấp; không dùng làm bằng chứng | skip; không bib |
+| CSDL Huế 22409 | Vẫn `Tạp chí Trong nước`; không toàn văn | skip; không bib |
+| humed danh mục BSNT 2017 | Có tên đề tài Mai Hoàng Dương; không toàn văn | skip; không bib |
+| nckh.net | 403 | skip; không bib |
+| scholar.dlu.edu.vn handle 223733 | Timeout 504 | skip; không bib |
+
+## 5. Quyết định người dùng
+
+Người dùng chọn bỏ qua bài tiếng Việt khi toàn văn không lấy được. Phase B chỉ dùng nguồn đã xác minh. Không trích toàn văn chưa mở. Cổng B không đóng vì ADR-008 chưa đạt và không được bù bằng bài chưa xác minh.

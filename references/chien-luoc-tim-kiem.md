@@ -39,15 +39,15 @@ Loại khi:
 
 ## 4. Tỷ lệ tiếng Việt
 
-Danh mục cuối dùng/trích dẫn: tiếng Việt ≥ 20% (ADR-008). B-T1 chưa đóng Phase B; đếm tạm ghi ở `source-log.md`.
+Danh mục cuối dùng/trích dẫn: tiếng Việt ≥ 20% (ADR-008). B-T4 chỉ đếm nguồn đã xác minh; đếm ghi ở `source-log.md`.
 
 ## 5. Cổng tìm
 
-| Cổng | Việc | Trạng thái B-T3 |
+| Cổng | Việc | Trạng thái B-T4 |
 | --- | --- | --- |
 | PubMed / NCBI E-utilities | Thử nghiệm, tổng quan quốc tế | Đã sàng đủ 90 + 28 PMID; B-T3 mở MEDLINE 30 PMID pending |
 | Uroweb / PDF EAU 2026 | Hướng dẫn | Đã mở ở B-T1 |
-| Tạp chí / kho Việt Nam | Bài và luận văn trong nước | Toàn văn pending vẫn chưa mở; không trích khi chưa xác minh |
+| Tạp chí / kho Việt Nam | Bài và luận văn trong nước | Người dùng bỏ qua bài khi toàn văn không lấy được; không trích |
 | Google Scholar / web | Phát hiện ứng viên | Đã dùng để tìm URL; không dùng snippet làm bằng chứng |
 
 Query đã chạy ghi tại `source-log.md`.

@@ -1,13 +1,13 @@
-# Evidence matrix — B-T3
+# Evidence matrix — B-T4
 
 Ngày: `2026-12-31`. Mỗi dòng có status. Chỉ khẳng định nội dung đã đọc trên nguồn đã mở. Phase B chưa `DONE`.
 
-Các dòng R01–R18 giữ từ B-T1. Dòng R23–R62 thêm ở B-T2. Dòng R63–R91 thêm ở B-T3 sau khi mở MEDLINE.
+Các dòng R01–R15 giữ từ B-T1, chỉ nguồn đã xác minh. Dòng R23–R62 thêm ở B-T2. Dòng R63–R91 thêm ở B-T3 sau khi mở MEDLINE. B-T4 bỏ qua bài tiếng Việt khi toàn văn không lấy được; không trích các toàn văn đó.
 
 | Ref ID | Bib key | Thiết kế | Quần thể đã đọc | Can thiệp đã đọc | Kết cục đã đọc | Kết quả đã đọc trên nguồn | Status | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R01 | eau2026urolithiasis | Hướng dẫn | Sỏi niệu quản người lớn, MET | Thuốc chẹn alpha, off label | Chỉ định MET | Khuyến cáo mạnh MET thuốc chẹn alpha cho sỏi đoạn xa 5–10 mm; mục khác ghi (distal) > 5 mm | verified | Liều 0,4 mg và 1 tháng không thấy trên nguồn EAU đã mở |
-| R02 | vuna2015soi | Hướng dẫn | Sỏi niệu quản | Tamsulosin / thuốc chẹn α | Tống sỏi | Tamsulosin dùng phổ biến nhất; khám lại sau 2 tuần; thời gian tối đa 30 ngày theo hầu hết nghiên cứu | verified | Hướng dẫn 2015 |
+| R02 | vuna2015soi | Hướng dẫn | Sỏi niệu quản | Tamsulosin / thuốc chẹn α | Tống sỏi | Tamsulosin dùng phổ biến nhất; khám lại sau 2 tuần; thời gian tối đa 30 ngày theo hầu hết nghiên cứu | verified | PDF mở lại B-T4; hướng dẫn 2015 |
 | R03 | pickard2015suspend | RCT đa trung tâm | Người lớn 18–65; một sỏi niệu quản trên CT | Tamsulosin 400 µg, tối đa 4 tuần | Không cần can thiệp thêm trong 4 tuần | Không khác giả dược | verified | Không chỉ đoạn xa |
 | R04 | furyk2016dust | RCT | Người lớn; sỏi đoạn xa ≤ 10 mm trên CT | Tamsulosin 0,4 mg, 28 ngày | Sỏi đã ra trên CT ngày 28 | Không lợi ích chung; phân nhóm 5–10 mm cao hơn giả dược | verified | |
 | R05 | ye2018tamsulosin | RCT | 3296 người phân tích chính; sỏi đoạn xa | Tamsulosin 0,4 mg, 4 tuần | Sỏi ra, CT âm tính, 28 ngày | 86% so với 79%; lợi ích sỏi > 5 mm | verified | |
@@ -20,10 +20,14 @@ Các dòng R01–R18 giữ từ B-T1. Dòng R23–R62 thêm ở B-T2. Dòng R63�
 | R12 | cui2019tamsulosin | Tổng quan | 56 RCT, 9395 người | Tamsulosin | Tỷ lệ sỏi ra | RR 1,44; lợi ích sỏi > 5 mm | verified | |
 | R13 | sun2019tamsulosin | Tổng quan | 49 nghiên cứu | Tamsulosin | Sạch sỏi | Tóm tắt: 80,5% so với 70,5% | verified_metadata | Số người bệnh `CHƯA XÁC MINH`: tóm tắt 6436, mục 3.1 PMC 8987 |
 | R14 | yang2026tamsulosin | Tổng quan | 42 RCT, 7117 người | Tamsulosin 0,2 hoặc 0,4 mg/ngày vs giả dược | Tỷ lệ sỏi ra | RR 1,42 | verified | Đa số mô tả là sỏi đoạn xa trên trang bài |
-| R15 | dang2023tamsulosin | Tiến cứu một nhóm | 45 người; sỏi đoạn chậu 5–9 mm; BV Đà Nẵng | Harnal Ocas 0,4 mg, 4 tuần | Sỏi ra khỏi niệu quản trong 4 tuần | 75,5% sau 4 tuần | verified | Không nhóm chứng; đánh giá lại bằng KUB và siêu âm, CT dùng lúc chẩn đoán |
-| R16 | buichien2014tamsulosin | `CHƯA XÁC MINH` | Sỏi 1/3 dưới | Tamsulosin | `CHƯA XÁC MINH` | Danh mục nêu giảm đau, giảm thời gian, tăng tống sỏi | pending | Toàn văn chưa mở |
-| R17 | damkien2020tamsulosin | `CHƯA XÁC MINH` | Sỏi 1/3 dưới | Tamsulosin | `CHƯA XÁC MINH` | Mục lục nêu hai mục tiêu đánh giá kết quả và yếu tố liên quan | pending | PDF khóa |
-| R18 | trinhtuan2020luanvan | `CHƯA XÁC MINH` | Sỏi 1/3 dưới sau tamsulosin thất bại | Nội soi tán sỏi ngược dòng | Kết quả tán sỏi | Không phải kết cục đào thải khi đang dùng thuốc | pending | PDF khóa; gần đề tài ở mức hạn chế |
+| R15 | dang2023tamsulosin | Tiến cứu một nhóm | 45 người; sỏi đoạn chậu 5–9 mm; BV Đà Nẵng | Tamsulosin 0,4 mg/ngày, 4 tuần | Thành công sau 4 tuần | 75,5% sau 4 tuần; 71,1% sau 2 tuần | verified | Trang tạp chí mở lại B-T4. Không nhóm chứng. Đánh giá lại bằng KUB và siêu âm; CT không cản quang lúc chẩn đoán. Tóm tắt không ghi tên biệt dược |
+| R16 | — | — | — | — | — | Không trích. Toàn văn không lấy được | skip | Người dùng bỏ qua Bùi Văn Chiến 2014; đã gỡ bib |
+| R17 | — | — | — | — | — | Không trích. PDF khóa | skip | Người dùng bỏ qua Đàm Trung Kiên; đã gỡ bib |
+| R18 | — | — | — | — | — | Không trích. PDF khóa | skip | Người dùng bỏ qua luận văn Trịnh Anh Tuấn; đã gỡ bib |
+| R19 | — | — | — | — | — | Không trích. Trang nhà xuất bản chưa mở | skip | Bài tạp chí Trịnh 2020; không bib |
+| R20 | — | — | — | — | — | Không trích. Không có trang nhà xuất bản đã mở | skip | Lê Đình Khánh Huế 2016; không bib |
+| R22 | — | — | — | — | — | Không trích. Chỉ danh mục | skip | Mai Hoàng Dương 2017; không bib |
+| R27 | — | — | — | — | — | Không trích. Trang 403 | skip | nckh.net; `CHƯA XÁC MINH`; không bib |
 | R23 | khalid2026silodosin | RCT đa trung tâm | 336 người lớn; một sỏi đoạn xa 5–10 mm; Pakistan | Silodosin vs tamsulosin; theo dõi 30 ngày | Tỷ lệ sỏi ra lúc 4 tuần | Tamsulosin 92/170 (54,12%); silodosin 112/166 (67,47%) | verified | CT KUB lúc chọn; không phải nghiên cứu một nhóm |
 | R24 | hasan2026cetirizine | RCT | Sỏi đoạn xa 5–10 mm | Tamsulosin 0,4 mg; cetirizine; phối hợp; giảm đau khi cần | Tỷ lệ sỏi ra | Tóm tắt: 67%, 55%, 85,8%, 25% lần lượt nhóm A–D | verified | PMID 42900654; ahead of print |
 | R29 | mohsenirad2026tolterodine | RCT | 120 người; sỏi đoạn xa 4–10 mm | Tamsulosin 0,4 mg vs tamsulosin + tolterodine, đến 4 tuần | Tỷ lệ sỏi ra | 66,7% (40/60) so với 83,3% (50/60) | verified | |
