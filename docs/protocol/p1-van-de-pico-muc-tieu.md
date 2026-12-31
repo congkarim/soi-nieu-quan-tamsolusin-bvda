@@ -13,7 +13,7 @@ Tên đề tài chính thức: **Đánh giá hiệu quả đào thải sỏi ni�
 
 Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; không có nhóm so sánh; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu.
 
-Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận, ghi ở mục 4. Mục tiêu cụ thể đã được người dùng xác nhận. Kế hoạch thống kê chưa biết.
+Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận, ghi ở mục 4. Mục tiêu cụ thể đã được người dùng xác nhận. Kế hoạch thống kê mô tả đã được người dùng đồng ý, ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` mục 8. Không dùng kiểm định so sánh.
 
 Dữ liệu hiện dùng để hiểu cách trình bày kết quả là dữ liệu mô phỏng; dữ liệu thật sẽ báo sau. Đạo đức nghiên cứu đang chờ phê duyệt, giai đoạn xét đề cương; chưa có số phê duyệt.
 
@@ -83,7 +83,7 @@ Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không t
 - Thuốc dùng kèm.
 - Xử trí khi sỏi ra trước hết 1 tháng.
 - Kết cục phụ.
-- Kế hoạch thống kê và kiểm định (R12).
+- Cách xác định phân bố lệch khi mô tả biến định lượng.
 - Số phê duyệt đạo đức.
 - Thành viên nhóm khác (R4b).
 

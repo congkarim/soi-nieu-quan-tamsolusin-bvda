@@ -1,12 +1,12 @@
 # Plan — A-T4
 
-Ghi các chi tiết thiết kế người dùng vừa xác nhận. Không ghi kế hoạch thống kê như đã chốt.
+Ghi kế hoạch thống kê người dùng đã đồng ý. Không thêm kiểm định so sánh.
 
-Phạm vi: `docs/protocol/p2-thiet-ke-chon-mau.md`, đồng bộ các ô đã xác nhận trong `docs/protocol/p1-van-de-pico-muc-tieu.md`, `.ai/context.md`, `.ai/task.md` / checklist / roadmap / plan. Giữ Phase A.
+Phạm vi: `docs/protocol/p2-thiet-ke-chon-mau.md`, đồng bộ `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/requirements/thong-tin-can-cung-cap.md` mục R12, `.ai/context.md`, `.ai/task.md` / checklist / roadmap / plan. Giữ Phase A.
 
-Chỉ ghi: tuyển liên tiếp người đủ tiêu chuẩn chọn, thay chọn mẫu thuận tiện; tuổi trên 18, giới không cố định; viên nén bao phim Harnal Ocas, một viên mỗi sáng trước bữa ăn; thay đổi vị trí sỏi trên CT phân loại đoạn gần và đoạn xa; cỡ sỏi lấy từ CT tiết niệu không cản quang; lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu, không ghi số.
+Chỉ ghi: mô tả số lượng và tỷ lệ sỏi đã ra sau 1 tháng; với sỏi chưa ra, mô tả thay đổi giữa đoạn gần và đoạn xa cùng thay đổi cỡ trên CT không cản quang; biến định lượng dùng trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch; không kiểm định so sánh vì nghiên cứu một nhóm.
 
-Giữ TODO: kế hoạch thống kê và kiểm định (R12); thuốc dùng kèm; xử trí khi sỏi ra trước hết 1 tháng; kết cục phụ; số phê duyệt đạo đức; khoa tuyển; tên gọi thiết kế theo mẫu đơn vị.
+Không thêm kiểm định, mức ý nghĩa, hay cách xác định phân bố lệch khi chưa được cung cấp. Bộ biến số chi tiết vẫn thuộc Phase C.
 
 Không thêm `library.bib`. Không viết chương. Không tạo `de-cuong-chi-tiet.md`. Phase B/C chưa mở.
 

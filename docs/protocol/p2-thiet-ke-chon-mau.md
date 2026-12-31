@@ -64,7 +64,13 @@ Bộ biến số chi tiết thuộc Phase C. Task này không lập dictionary v
 
 ## 8. Kế hoạch thống kê
 
-Kế hoạch thống kê và kiểm định: chưa biết. `TODO: Cần người dùng cung cấp`. Không ghi kế hoạch thống kê như đã chốt. Không bịa kiểm định, mức ý nghĩa, hay phần mềm phân tích ngoài mặc định đã ghi trong hồ sơ đề tài.
+Kế hoạch thống kê đã được người dùng đồng ý. Phân tích là mô tả, trên một nhóm.
+
+- Sỏi đã ra sau 1 tháng: mô tả số lượng và tỷ lệ.
+- Sỏi chưa ra: mô tả thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ sỏi trên CT tiết niệu không cản quang.
+- Biến định lượng: mô tả bằng trung bình và độ lệch chuẩn, hoặc bằng trung vị nếu phân bố lệch.
+
+Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi mức ý nghĩa. Cách xác định phân bố lệch: `TODO: Cần người dùng cung cấp`.
 
 ## 9. Đạo đức nghiên cứu
 
@@ -76,7 +82,7 @@ Kế hoạch thống kê và kiểm định: chưa biết. `TODO: Cần người
 - Khoa hoặc bộ phận tuyển người bệnh.
 - Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng.
 - Kết cục phụ.
-- Kế hoạch thống kê và kiểm định (R12).
+- Cách xác định phân bố lệch khi mô tả biến định lượng.
 - Số phê duyệt đạo đức.
 - Bộ biến số chi tiết (Phase C).
 

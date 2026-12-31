@@ -31,7 +31,7 @@ Cập nhật lần cuối: `2026-12-31`
 | --- | --- | --- | --- |
 | R10 | Dữ liệu hiện có | Dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau | Profile SIM; chưa có dữ liệu thật; không mở Phase F |
 | R11 | Công cụ thống kê | Python (mặc định ADR-007) | Xác nhận lại nếu khác |
-| R12 | Kế hoạch thống kê / biến số | Chưa biết | TODO: Cần người dùng cung cấp |
+| R12 | Kế hoạch thống kê / biến số | Kế hoạch thống kê mô tả đã đồng ý: số lượng và tỷ lệ sỏi đã ra sau 1 tháng; với sỏi chưa ra, mô tả thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang; biến định lượng dùng trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch; không kiểm định so sánh vì một nhóm | Bộ biến số chi tiết thuộc Phase C. Cách xác định phân bố lệch: TODO: Cần người dùng cung cấp |
 
 ## Bắt buộc trước Phase E (đóng gói bản SIM)
 
