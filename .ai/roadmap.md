@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T5 chốt thuốc kèm, sỏi ra sớm, kết cục phụ và cách mô tả). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T5 đã chốt dàn ý đề cương; cổng mẫu đơn vị còn TODO). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -50,7 +50,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T2 | Điền các ô thông tin người dùng đã xác nhận; ô chưa trả lời giữ TODO | `DONE` / `HANDOFF` |
 | A-T3 | Soạn vấn đề nghiên cứu và PICO; chốt mục tiêu cụ thể và tiêu chuẩn chọn/loại | `DONE` / `HANDOFF` |
 | A-T4 | Soạn thiết kế nghiên cứu; chốt kế hoạch thống kê mô tả; ô chưa chốt giữ TODO | `DONE` / `HANDOFF` |
-| A-T5 | Soạn dàn ý đề cương chi tiết; ô chưa chốt giữ TODO | `DONE` / `HANDOFF` |
+| A-T5 | Soạn dàn ý đề cương chi tiết; chốt dàn ý; ô để trống có chủ đích giữ nguyên | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -72,3 +72,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T5 soạn dàn ý đề cương chi tiết từ dữ kiện đã xác nhận; ô chưa chốt giữ TODO; không bịa cỡ mẫu, kiểm định, citation hay số đạo đức; chưa đánh Phase A `DONE`; chưa sang B/C.
 - `2026-12-31`: A-T5 ghi nơi tuyển là người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh; số phê duyệt đạo đức để trống có chủ đích để điền tay sau; chưa chốt thuốc dùng kèm, sỏi ra sớm, kết cục phụ, cách xác định phân bố lệch; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T5 chốt thuốc dùng kèm chỉ giảm đau khi đau, không thuốc hỗ trợ tống sỏi khác; sỏi ra trước 1 tháng thì dừng tamsulosin và ghi thời điểm ra; kết cục phụ là số ngày đến khi sỏi ra; phân bố lệch dùng trung vị khi biểu đồ lệch, nếu không thì trung bình và độ lệch chuẩn; số phê duyệt vẫn để trống; Phase A vẫn `DOING`.
+- `2026-12-31`: A-T5 chốt dàn ý đề cương theo yêu cầu người dùng; giữ số phê duyệt đạo đức để trống; chưa đánh Phase A `DONE` vì mẫu đơn vị và cách gọi loại thiết kế còn TODO; chưa sang B.

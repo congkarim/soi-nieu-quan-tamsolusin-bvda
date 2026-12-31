@@ -5,7 +5,9 @@ Cập nhật lần cuối: `2026-12-31`
 Task: `A-T5`  
 Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md` và `docs/protocol/p2-thiet-ke-chon-mau.md`. Chỉ ghi dữ kiện đã xác nhận. Ô chưa chốt giữ `TODO: Cần người dùng cung cấp`.
 
-Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: `TODO: Cần người dùng cung cấp` (chưa có file mẫu trong repo). Dàn ý này bám các mục đã chốt ở Phase A. Chưa đánh dấu đã chốt.
+Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: `TODO: Cần người dùng cung cấp` (chưa có file mẫu trong repo). Dàn ý này bám các mục đã chốt ở Phase A.
+
+Trạng thái dàn ý: đã chốt / đã xác nhận theo yêu cầu người dùng ngày `2026-12-31`. Các ô để trống có chủ đích vẫn giữ, gồm số quyết định phê duyệt đạo đức.
 
 ## 1. Thông tin đề tài
 
@@ -127,14 +129,14 @@ Không dùng kiểm định so sánh vì nghiên cứu một nhóm. Không ghi m
 
 Hiện dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả. Dữ liệu thật sẽ báo sau.
 
-## 15. Những gì chưa chốt
+## 15. Ô để trống sau khi chốt dàn ý
+
+Dàn ý đã chốt. Các ô sau vẫn để trống có chủ đích hoặc chờ bước sau; không bịa nội dung.
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Cách gọi loại thiết kế theo mẫu đơn vị.
 - Thành viên nhóm khác.
 - Mẫu trình bày của đơn vị.
 - Nhãn tamsulosin tại Việt Nam: `CHƯA XÁC MINH`.
-- Bộ biến số chi tiết.
-- Tổng quan tài liệu và danh mục tham khảo.
-
-Dàn ý này chưa được xác nhận chốt. Các ô trên giữ TODO cho đến khi người dùng cung cấp hoặc đồng ý.
+- Bộ biến số chi tiết: bước biến số và dữ liệu.
+- Tổng quan tài liệu và danh mục tham khảo: bước tài liệu.

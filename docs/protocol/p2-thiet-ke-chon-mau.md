@@ -81,4 +81,4 @@ Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Bộ biến số chi tiết (Phase C).
 
-Dàn ý đề cương chi tiết đã soạn tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô chưa chốt giữ TODO tại file đó. Đề cương chưa đánh dấu đã chốt.
+Dàn ý đề cương chi tiết đã chốt tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô để trống có chủ đích vẫn giữ tại file đó, gồm số phê duyệt đạo đức.

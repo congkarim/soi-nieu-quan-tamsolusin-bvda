@@ -83,4 +83,4 @@ Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không t
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Thành viên nhóm khác (R4b).
 
-Thiết kế nghiên cứu đã ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` (A-T4). Dàn ý đề cương chi tiết đã soạn tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô chưa chốt giữ TODO.
+Thiết kế nghiên cứu đã ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` (A-T4). Dàn ý đề cương chi tiết đã chốt tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô để trống có chủ đích vẫn giữ, gồm số phê duyệt đạo đức.

@@ -31,7 +31,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO.
 - A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi và định nghĩa kết cục. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Mục tiêu cụ thể đã chốt. Tiêu chuẩn chọn và tiêu chuẩn loại đã chốt. Chưa sang Phase B/C.
 - A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã ghi tuyển liên tiếp, tuổi trên 18, giới không cố định, Harnal Ocas, cách đo CT, lấy hết người đủ tiêu chuẩn và không tính cỡ mẫu. Kế hoạch thống kê mô tả đã đồng ý; không kiểm định so sánh. Ô chưa chốt giữ TODO. Chưa sang Phase B/C.
-- A-T5: soạn dàn ý đề cương chi tiết tại `docs/protocol/de-cuong-chi-tiet.md` từ dữ kiện đã xác nhận. Đã ghi nơi tuyển là người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Số phê duyệt đạo đức để trống có chủ đích để điền tay sau. Đã chốt thuốc dùng kèm, xử trí sỏi ra sớm, kết cục phụ là số ngày đến khi sỏi ra, và cách mô tả khi phân bố lệch theo biểu đồ. Chưa đánh Phase A `DONE`. Chưa sang Phase B/C.
+- A-T5: soạn dàn ý đề cương chi tiết tại `docs/protocol/de-cuong-chi-tiet.md` từ dữ kiện đã xác nhận. Đã ghi nơi tuyển là người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Số phê duyệt đạo đức để trống có chủ đích để điền tay sau. Đã chốt thuốc dùng kèm, xử trí sỏi ra sớm, kết cục phụ là số ngày đến khi sỏi ra, và cách mô tả khi phân bố lệch theo biểu đồ. Người dùng yêu cầu khóa dàn ý; file đã đánh dấu đã chốt. Chưa đánh Phase A `DONE` vì mẫu đơn vị và cách gọi loại thiết kế theo mẫu đơn vị còn TODO. Chưa sang Phase B/C.
 
 ## Ngoài phạm vi
 
