@@ -11,7 +11,9 @@ Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/tho
 
 Tên đề tài chính thức nêu nhu cầu đánh giá tại đơn vị: **Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.**
 
-Hồ sơ đề tài hiện có liều dùng, thời gian dùng thuốc, kết cục trên tên, địa điểm và thiết kế tiến cứu. Vị trí sỏi, kích thước sỏi, tiêu chuẩn chọn đối tượng, định nghĩa vận hành của đào thải, nhóm so sánh, cỡ mẫu và kế hoạch thống kê chưa được người dùng xác nhận. Những ô đó giữ `TODO: Cần người dùng cung cấp`.
+Người dùng đã xác nhận thêm: sỏi ở cả ba vị trí niệu quản; cỡ sỏi dưới 10 mm; so sánh một nhóm dùng phác đồ thuốc hiện tại của khoa Ngoại tổng hợp với một nhóm dùng thuốc nghiên cứu; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi; chọn mẫu thuận tiện.
+
+Tiêu chuẩn chọn, tiêu chuẩn loại và mục tiêu cụ thể chưa được người dùng đồng ý. Các mục đó giữ đề xuất / `TODO: Cần người dùng cung cấp`. Không tự thêm tiêu chuẩn chọn hoặc loại. Cỡ mẫu chưa có số. Kế hoạch thống kê chưa biết.
 
 Dữ liệu hiện dùng để hiểu cách trình bày kết quả là dữ liệu mô phỏng; dữ liệu thật sẽ báo sau. Đạo đức nghiên cứu đang chờ phê duyệt, giai đoạn xét đề cương; chưa có số phê duyệt.
 
@@ -19,24 +21,30 @@ File này chưa đưa bằng chứng đã công bố. Việc rà tài liệu thu
 
 ## 2. Câu hỏi nghiên cứu
 
-Câu hỏi bám tên đề tài đã chốt:
+Câu hỏi bám tên đề tài đã chốt và các yếu tố PICO đã xác nhận:
 
-Tại Bệnh viện Đa khoa Đông Anh, hiệu quả đào thải sỏi niệu quản khi người bệnh được dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng như thế nào?
+Tại Bệnh viện Đa khoa Đông Anh, hiệu quả đào thải sỏi niệu quản ở cả ba vị trí, cỡ dưới 10 mm, khi so sánh nhóm dùng phác đồ thuốc hiện tại của khoa Ngoại tổng hợp với nhóm dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng như thế nào?
 
-Phạm vi quần thể chi tiết vẫn chờ xác nhận: vị trí sỏi, kích thước sỏi, tuổi và tiêu chuẩn chọn là `TODO: Cần người dùng cung cấp`.
+Tuổi và tiêu chuẩn chọn đầy đủ vẫn chờ xác nhận: `TODO: Cần người dùng cung cấp`.
 
 ## 3. PICO
 
 | Thành phần | Nội dung đã xác nhận | Chưa xác nhận |
 | --- | --- | --- |
-| P — Người bệnh | Người bệnh sỏi niệu quản tại Bệnh viện Đa khoa Đông Anh | Tuổi, giới, vị trí sỏi, kích thước sỏi, tiêu chuẩn chọn và loại: `TODO: Cần người dùng cung cấp` |
-| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng | Dạng bào chế, thời điểm uống, thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng: `TODO: Cần người dùng cung cấp` |
-| C — So sánh | Thiết kế đã xác nhận: tiến cứu | Nhóm chứng, giả dược, chăm sóc thường quy, hoặc chỉ một nhóm dùng thuốc: `TODO: Cần người dùng cung cấp` |
-| O — Kết cục | Hiệu quả đào thải sỏi niệu quản, theo tên đề tài, trong khung 1 tháng | Định nghĩa đào thải thành công, cách xác nhận sỏi đã ra, mốc đánh giá trong 1 tháng, kết cục phụ: `TODO: Cần người dùng cung cấp` |
+| P — Người bệnh | Người bệnh sỏi niệu quản tại Bệnh viện Đa khoa Đông Anh; sỏi ở cả ba vị trí niệu quản; cỡ sỏi dưới 10 mm | Tuổi, giới: `TODO: Cần người dùng cung cấp`. Tiêu chuẩn chọn và loại: đề xuất / TODO, chờ người dùng đồng ý |
+| I — Can thiệp | Nhóm dùng thuốc nghiên cứu: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng | Dạng bào chế, thời điểm uống, thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng: `TODO: Cần người dùng cung cấp` |
+| C — So sánh | Một nhóm dùng phác đồ thuốc hiện tại của khoa Ngoại tổng hợp; một nhóm dùng thuốc nghiên cứu. Thiết kế đã xác nhận: tiến cứu | Chi tiết phác đồ thuốc hiện tại của khoa Ngoại tổng hợp: `TODO: Cần người dùng cung cấp` |
+| O — Kết cục | Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản. Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi | Cách đo trên CT và kết cục phụ khác: `TODO: Cần người dùng cung cấp` |
 
 Thời gian nghiên cứu đã xác nhận: 01/2026 đến 08/2027. Địa điểm đã xác nhận: Bệnh viện Đa khoa Đông Anh.
 
-## 4. Mục tiêu
+## 4. Chọn mẫu
+
+Chọn mẫu đã xác nhận: chọn mẫu thuận tiện.
+
+Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số cỡ mẫu khi chưa được cung cấp.
+
+## 5. Mục tiêu
 
 ### Mục tiêu chung
 
@@ -44,17 +52,19 @@ Thời gian nghiên cứu đã xác nhận: 01/2026 đến 08/2027. Địa đi�
 
 ### Mục tiêu cụ thể
 
-`TODO: Cần người dùng cung cấp`. Người dùng chưa tách mục tiêu phụ. Không tự thêm mục tiêu về yếu tố liên quan, thời gian đào thải, giảm đau hay tác dụng không mong muốn.
+Đề xuất / `TODO: Cần người dùng cung cấp`. Chưa ghi mục tiêu cụ thể như đã chốt. Chờ người dùng đồng ý.
 
-## 5. Những gì chưa chốt ở task này
+## 6. Những gì chưa chốt ở task này
 
-- Vị trí sỏi, kích thước sỏi, tiêu chuẩn chọn và loại.
-- Định nghĩa vận hành của đào thải và cách xác nhận kết cục.
-- Nhóm so sánh.
+- Tiêu chuẩn chọn và loại: đề xuất / TODO, chờ người dùng đồng ý.
+- Mục tiêu cụ thể: đề xuất / TODO, chờ người dùng đồng ý.
+- Tuổi, giới.
+- Dạng bào chế, thời điểm uống, thuốc dùng kèm.
+- Chi tiết phác đồ thuốc hiện tại của khoa Ngoại tổng hợp.
+- Cách đo thay đổi vị trí sỏi trên CT.
 - Cỡ mẫu.
 - Kế hoạch thống kê và kiểm định (R12).
-- Mục tiêu cụ thể.
 - Số phê duyệt đạo đức.
 - Thành viên nhóm khác (R4b).
 
-Thiết kế chi tiết và chọn mẫu thuộc task A2, sau khi các ô PICO bắt buộc được xác nhận hoặc giữ TODO có chủ đích.
+Thiết kế chi tiết ngoài các điểm đã xác nhận thuộc task A2.

@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T3 soạn vấn đề nghiên cứu và PICO). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T3 soạn vấn đề nghiên cứu và PICO; đã ghi vị trí sỏi, cỡ sỏi, so sánh, định nghĩa kết cục và chọn mẫu thuận tiện). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -48,7 +48,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | --- | --- | --- |
 | A-T1 | Bootstrap đề tài: clone, điền thông tin đã xác nhận, smoke SIM stub | `DONE` / `HANDOFF` |
 | A-T2 | Điền các ô thông tin người dùng đã xác nhận; ô chưa trả lời giữ TODO | `DONE` / `HANDOFF` |
-| A-T3 | Soạn vấn đề nghiên cứu và PICO; ô chưa xác nhận giữ TODO | `DONE` / `HANDOFF` |
+| A-T3 | Soạn vấn đề nghiên cứu và PICO; ghi nhận vị trí sỏi, cỡ sỏi, so sánh, định nghĩa kết cục và chọn mẫu thuận tiện; ô chưa xác nhận giữ TODO | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -60,3 +60,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T2 ghi R10 dữ liệu mô phỏng (profile SIM, dữ liệu thật báo sau) và R12 chưa biết; Phase A vẫn `DOING`; không mở Phase F.
 - `2026-12-31`: A-T2 chốt tên đề tài chính thức trùng tên tạm; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T3 soạn vấn đề nghiên cứu và PICO; ô chưa xác nhận giữ TODO; Phase A vẫn `DOING`; chưa sang B/C.
+- `2026-12-31`: A-T3 ghi nhận vị trí sỏi cả ba vị trí, cỡ dưới 10 mm, so sánh hai nhóm, định nghĩa kết cục trên CT tiết niệu, chọn mẫu thuận tiện; tiêu chuẩn chọn/loại và mục tiêu cụ thể giữ đề xuất / TODO; không ghi số cỡ mẫu; Phase A vẫn `DOING`.

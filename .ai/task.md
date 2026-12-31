@@ -14,16 +14,17 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận. Ô PICO chưa chốt giữ TODO. Giữ Phase A.
+Soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận. Ghi nhận các ô người dùng vừa chốt. Ô chưa chốt giữ TODO hoặc đề xuất chờ đồng ý. Giữ Phase A.
 
 ## Kết quả
 
-- Tạo `docs/protocol/p1-van-de-pico-muc-tieu.md`: vấn đề, câu hỏi, PICO, mục tiêu chung.
-- P đã xác nhận: người bệnh sỏi niệu quản tại Bệnh viện Đa khoa Đông Anh. Tuổi, giới, vị trí sỏi, kích thước sỏi, tiêu chuẩn chọn/loại giữ TODO.
-- I đã xác nhận: tamsulosin 0,4 mg mỗi ngày trong 1 tháng. Dạng bào chế, thời điểm uống, thuốc dùng kèm giữ TODO.
-- C: thiết kế tiến cứu đã xác nhận; nhóm so sánh giữ TODO.
-- O đã xác nhận: hiệu quả đào thải sỏi niệu quản trong khung 1 tháng. Định nghĩa vận hành và cách xác nhận giữ TODO.
-- Mục tiêu chung trùng tên đề tài. Mục tiêu cụ thể giữ TODO.
+- Cập nhật `docs/protocol/p1-van-de-pico-muc-tieu.md`.
+- P đã xác nhận: người bệnh sỏi niệu quản tại Bệnh viện Đa khoa Đông Anh; cả ba vị trí niệu quản; cỡ dưới 10 mm. Tuổi, giới giữ TODO. Tiêu chuẩn chọn và loại giữ đề xuất / TODO, chờ người dùng đồng ý.
+- I đã xác nhận: nhóm thuốc nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng. Dạng bào chế, thời điểm uống, thuốc dùng kèm giữ TODO.
+- C đã xác nhận: một nhóm dùng phác đồ thuốc hiện tại của khoa Ngoại tổng hợp; một nhóm dùng thuốc nghiên cứu. Chi tiết phác đồ hiện tại giữ TODO.
+- O đã xác nhận: sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu chưa ra thì dùng CT để đo và ghi nhận thay đổi vị trí sỏi. Cách đo trên CT giữ TODO.
+- Chọn mẫu đã xác nhận: thuận tiện. Không ghi số cỡ mẫu.
+- Mục tiêu chung trùng tên đề tài. Mục tiêu cụ thể giữ đề xuất / TODO, chờ người dùng đồng ý.
 - Cập nhật `.ai/context.md` phần vấn đề / mục tiêu.
 - Không thêm tài liệu vào thư mục tham khảo. Không bịa cỡ mẫu, kiểm định, p-value, số phê duyệt đạo đức.
 
@@ -31,11 +32,11 @@ Soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận. Ô P
 
 - Viết chương luận văn.
 - Tìm / thêm tài liệu khoa học.
-- Thiết kế chi tiết và chọn mẫu (A2).
+- Chốt tiêu chuẩn chọn, tiêu chuẩn loại, mục tiêu cụ thể khi người dùng chưa đồng ý.
 - Bịa cỡ mẫu, tỷ lệ, p-value, citation, thành viên nhóm chưa nêu tên.
 - Sang Phase B/C.
 
 ## Việc tiếp theo
 
-- Người dùng xác nhận các ô PICO còn TODO, thành viên khác, R12, và R13–R17 khi tới hạn. Dữ liệu thật báo sau; chưa mở Phase F.
-- Rồi A2: thiết kế và chọn mẫu (vẫn Phase A). Chưa sang B/C.
+- Người dùng đồng ý hoặc sửa tiêu chuẩn chọn, tiêu chuẩn loại, mục tiêu cụ thể; xác nhận cỡ mẫu, R12, thành viên khác, và R13–R17 khi tới hạn. Dữ liệu thật báo sau; chưa mở Phase F.
+- Rồi A2: thiết kế chi tiết còn lại (vẫn Phase A). Chưa sang B/C.
