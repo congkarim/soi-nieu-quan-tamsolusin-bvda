@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T4`
+`A-T5`
 
 ## Phase
 
@@ -14,30 +14,26 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi kế hoạch thống kê mô tả người dùng đã đồng ý. Không thêm kiểm định so sánh. Giữ Phase A.
+Soạn dàn ý đề cương chi tiết tại `docs/protocol/de-cuong-chi-tiet.md` từ dữ kiện đã xác nhận. Ô chưa chốt giữ TODO. Giữ Phase A.
 
 ## Kết quả
 
-- Cập nhật `docs/protocol/p2-thiet-ke-chon-mau.md` mục kế hoạch thống kê; đồng bộ PICO, R12 và `.ai/context.md`.
-- Sỏi đã ra sau 1 tháng: mô tả số lượng và tỷ lệ.
-- Sỏi chưa ra: mô tả thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ trên CT không cản quang.
-- Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch.
-- Không kiểm định so sánh vì nghiên cứu một nhóm.
-- Cách xác định phân bố lệch giữ TODO.
-- Bộ biến số chi tiết vẫn thuộc Phase C.
-- Đạo đức: chờ phê duyệt. Không bịa số phê duyệt.
-- Không thêm tài liệu vào thư mục tham khảo. Không viết chương. Không tạo `de-cuong-chi-tiet.md`.
+- Tạo `docs/protocol/de-cuong-chi-tiet.md`.
+- Ghép vấn đề, câu hỏi, PICO, mục tiêu, tiêu chuẩn chọn và loại, thiết kế, can thiệp, kết cục, chọn mẫu, khung biến xác nhận, thống kê mô tả và đạo đức từ `p1` và `p2`.
+- Không bịa cỡ mẫu, kiểm định, citation, số phê duyệt đạo đức.
+- TODO còn lại: thuốc dùng kèm; xử trí khi sỏi ra trước hết 1 tháng; kết cục phụ; số phê duyệt đạo đức; khoa hoặc bộ phận tuyển người bệnh; cách gọi loại thiết kế theo mẫu đơn vị; cách xác định phân bố lệch; thành viên nhóm khác.
+- Đề cương chưa đánh dấu đã chốt. Phase A vẫn `DOING`.
 
 ## Ngoài phạm vi
 
 - Viết chương luận văn.
 - Tìm / thêm tài liệu khoa học.
-- Thêm kiểm định so sánh, mức ý nghĩa, p-value, citation, số đạo đức.
+- Bịa cỡ mẫu, tỷ lệ, p-value, citation, số đạo đức.
 - Lập dictionary biến số (Phase C).
 - Sang Phase B/C.
-- Chốt đề cương chi tiết (A3).
+- Đánh Phase A `DONE` khi đề cương còn TODO và chưa được xác nhận chốt.
 
 ## Việc tiếp theo
 
-- Người dùng xác nhận cách xác định phân bố lệch nếu cần, thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng, kết cục phụ, thành viên khác, và R13–R17 khi tới hạn. Dữ liệu thật báo sau; chưa mở Phase F.
-- Rồi A3: dàn ý đề cương chi tiết (`docs/protocol/de-cuong-chi-tiet.md`), vẫn Phase A. Chưa sang B/C.
+- Người dùng xác nhận hoặc sửa dàn ý; cung cấp thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng, kết cục phụ, số phê duyệt đạo đức, khoa hoặc bộ phận tuyển người bệnh, và các ô TODO còn lại.
+- Chưa sang B/C. Dữ liệu thật báo sau; chưa mở Phase F.

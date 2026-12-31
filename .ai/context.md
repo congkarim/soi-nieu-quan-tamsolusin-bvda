@@ -30,7 +30,8 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
 - A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO.
 - A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi và định nghĩa kết cục. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Mục tiêu cụ thể đã chốt. Tiêu chuẩn chọn và tiêu chuẩn loại đã chốt. Chưa sang Phase B/C.
-- A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã ghi tuyển liên tiếp, tuổi trên 18, giới không cố định, Harnal Ocas, cách đo CT, lấy hết người đủ tiêu chuẩn và không tính cỡ mẫu. Kế hoạch thống kê mô tả đã đồng ý; không kiểm định so sánh. Ô chưa chốt giữ TODO. Chưa sang Phase B/C. Chưa tạo `de-cuong-chi-tiet.md`.
+- A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã ghi tuyển liên tiếp, tuổi trên 18, giới không cố định, Harnal Ocas, cách đo CT, lấy hết người đủ tiêu chuẩn và không tính cỡ mẫu. Kế hoạch thống kê mô tả đã đồng ý; không kiểm định so sánh. Ô chưa chốt giữ TODO. Chưa sang Phase B/C.
+- A-T5: soạn dàn ý đề cương chi tiết tại `docs/protocol/de-cuong-chi-tiet.md` từ dữ kiện đã xác nhận. Ô chưa chốt giữ TODO. Chưa đánh Phase A `DONE`. Chưa sang Phase B/C.
 
 ## Ngoài phạm vi
 

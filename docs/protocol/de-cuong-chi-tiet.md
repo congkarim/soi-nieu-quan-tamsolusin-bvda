@@ -1,0 +1,144 @@
+<!-- provenance: phase=A profile=SIM data_version=none locked=false synced=2026-12-31 -->
+# Đề cương chi tiết
+
+Cập nhật lần cuối: `2026-12-31`  
+Task: `A-T5`  
+Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md` và `docs/protocol/p2-thiet-ke-chon-mau.md`. Chỉ ghi dữ kiện đã xác nhận. Ô chưa chốt giữ `TODO: Cần người dùng cung cấp`.
+
+Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: `TODO: Cần người dùng cung cấp` (chưa có file mẫu trong repo). Dàn ý này bám các mục đã chốt ở Phase A. Chưa đánh dấu đã chốt.
+
+## 1. Thông tin đề tài
+
+- Loại công trình: đề tài cơ sở.
+- Chuyên ngành: Thận Tiết niệu.
+- Tên đề tài: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
+- Chủ nhiệm: BS CKI Nguyễn Chúc Công.
+- Thành viên nhóm khác: `TODO: Cần người dùng cung cấp`.
+- Cơ quan cấp trên: Sở Y tế Hà Nội.
+- Đơn vị: Bệnh viện Đa khoa Đông Anh.
+- Địa điểm nghiên cứu: Bệnh viện Đa khoa Đông Anh.
+- Thời gian nghiên cứu: 01/2026 đến 08/2027.
+- Khoa hoặc bộ phận tuyển người bệnh: `TODO: Cần người dùng cung cấp`.
+
+## 2. Đặt vấn đề
+
+Đề tài nhằm đánh giá, tại Bệnh viện Đa khoa Đông Anh, hiệu quả đào thải sỏi niệu quản đoạn xa khi người bệnh dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
+
+Tổng quan tài liệu thuộc bước tìm tài liệu sau khi đề cương được rà. File này không viết tổng quan và không thêm tài liệu tham khảo.
+
+## 3. Câu hỏi nghiên cứu
+
+Tại Bệnh viện Đa khoa Đông Anh, hiệu quả đào thải sỏi niệu quản đoạn xa, cỡ dưới 10 mm, khi người bệnh dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng như thế nào?
+
+## 4. Mục tiêu
+
+### 4.1. Mục tiêu chung
+
+Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
+
+### 4.2. Mục tiêu cụ thể
+
+Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
+
+## 5. Đối tượng nghiên cứu
+
+Người bệnh sỏi niệu quản đoạn xa, cỡ dưới 10 mm, tại Bệnh viện Đa khoa Đông Anh.
+
+- Tuổi: trên 18.
+- Giới: không cố định.
+- Cỡ sỏi: dưới 10 mm, lấy từ CT tiết niệu không cản quang.
+
+## 6. Tiêu chuẩn chọn và tiêu chuẩn loại
+
+Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4.
+
+### 6.1. Tiêu chuẩn chọn
+
+- Sỏi niệu quản đoạn xa, cỡ dưới 10 mm trên CT tiết niệu không cản quang.
+- Tuổi trên 18.
+- Còn chỉ định điều trị nội khoa, không có chỉ định lấy sỏi.
+- Dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
+- Điều trị tại Bệnh viện Đa khoa Đông Anh trong thời gian nghiên cứu 01/2026 đến 08/2027.
+
+### 6.2. Tiêu chuẩn loại
+
+- Có chỉ định lấy sỏi: khả năng sỏi tự ra thấp, đau kéo dài dù đã giảm đau đủ, tắc nghẽn kéo dài, hoặc suy thận.
+- Nhiễm khuẩn tiết niệu, đau không kiểm soát được, hoặc chức năng thận xấu đi.
+- Sỏi từ 10 mm trở lên, hoặc không phải sỏi niệu quản đoạn xa.
+- Quá mẫn với tamsulosin, tiền sử hạ huyết áp tư thế, hoặc suy gan nặng.
+
+Nguồn đối chiếu tiêu chuẩn loại liên quan thuốc đã ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Nhãn sản phẩm tamsulosin đang dùng tại Bệnh viện Đa khoa Đông Anh và nhãn đang lưu hành tại Việt Nam: `CHƯA XÁC MINH`.
+
+## 7. Thiết kế nghiên cứu
+
+Nghiên cứu tiến cứu, một nhóm, không có nhóm so sánh. Người bệnh trong nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
+
+Cách gọi loại thiết kế theo mẫu đơn vị: `TODO: Cần người dùng cung cấp`. Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
+
+## 8. Can thiệp
+
+- Hoạt chất và liều: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
+- Dạng bào chế và cách dùng: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
+- Thuốc dùng kèm: `TODO: Cần người dùng cung cấp`.
+- Xử trí khi sỏi ra trước hết 1 tháng: `TODO: Cần người dùng cung cấp`.
+
+## 9. Theo dõi và kết cục
+
+Sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản.
+
+Nếu sỏi chưa ra, dùng kết quả CT để ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa. Cỡ sỏi lấy từ CT tiết niệu không cản quang; với sỏi chưa ra, ghi nhận thay đổi cỡ trên CT không cản quang.
+
+Kết cục phụ: `TODO: Cần người dùng cung cấp`.
+
+## 10. Chọn mẫu và cỡ mẫu
+
+Tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn. Lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
+
+## 11. Khung biến
+
+Chỉ ghi các mục đã xác nhận. Bộ biến số chi tiết, bảng mã biến và phiếu thu thập thuộc bước biến số và dữ liệu sau này. File này không lập từ điển biến số chi tiết.
+
+| Mục đã xác nhận | Nội dung |
+| --- | --- |
+| Đối tượng | Tuổi trên 18; giới không cố định; sỏi niệu quản đoạn xa |
+| Cỡ sỏi lúc chọn | Dưới 10 mm trên CT tiết niệu không cản quang |
+| Can thiệp | Tamsulosin 0,4 mg mỗi ngày trong 1 tháng; Harnal Ocas, một viên mỗi sáng, trước bữa ăn |
+| Kết cục sau 1 tháng | Sỏi đã ra khi CT tiết niệu không còn sỏi niệu quản |
+| Sỏi chưa ra | Phân loại đoạn gần và đoạn xa; thay đổi cỡ trên CT tiết niệu không cản quang |
+
+Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng và kết cục phụ: `TODO: Cần người dùng cung cấp`.
+
+## 12. Kế hoạch thống kê
+
+Phân tích mô tả, trên một nhóm.
+
+- Sỏi đã ra sau 1 tháng: số lượng và tỷ lệ.
+- Sỏi chưa ra: thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ trên CT tiết niệu không cản quang.
+- Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch.
+
+Không dùng kiểm định so sánh vì nghiên cứu một nhóm. Không ghi mức ý nghĩa. Cách xác định phân bố lệch: `TODO: Cần người dùng cung cấp`.
+
+## 13. Đạo đức nghiên cứu
+
+Đang chờ phê duyệt nghiên cứu; giai đoạn xét đề cương nghiên cứu. Số quyết định phê duyệt: chưa có. `TODO: Cần người dùng cung cấp` khi có văn bản.
+
+## 14. Dữ liệu hiện dùng để trình bày
+
+Hiện dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả. Dữ liệu thật sẽ báo sau.
+
+## 15. Những gì chưa chốt
+
+- Thuốc dùng kèm.
+- Xử trí khi sỏi ra trước hết 1 tháng.
+- Kết cục phụ.
+- Số phê duyệt đạo đức.
+- Khoa hoặc bộ phận tuyển người bệnh.
+- Cách gọi loại thiết kế theo mẫu đơn vị.
+- Cách xác định phân bố lệch khi mô tả biến định lượng.
+- Thành viên nhóm khác.
+- Mẫu trình bày của đơn vị.
+- Nhãn tamsulosin tại Việt Nam: `CHƯA XÁC MINH`.
+- Bộ biến số chi tiết.
+- Tổng quan tài liệu và danh mục tham khảo.
+
+Dàn ý này chưa được xác nhận chốt. Các ô trên giữ TODO cho đến khi người dùng cung cấp hoặc đồng ý.

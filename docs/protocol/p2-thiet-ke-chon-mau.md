@@ -86,4 +86,4 @@ Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi 
 - Số phê duyệt đạo đức.
 - Bộ biến số chi tiết (Phase C).
 
-Dàn ý đề cương chi tiết (`docs/protocol/de-cuong-chi-tiet.md`) thuộc task A3, sau khi các điểm thiết kế bắt buộc đã đủ.
+Dàn ý đề cương chi tiết đã soạn tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô chưa chốt giữ TODO tại file đó. Đề cương chưa đánh dấu đã chốt.

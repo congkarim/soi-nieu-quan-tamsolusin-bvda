@@ -1,14 +1,10 @@
-# Checklist — A-T4
+# Checklist — A-T5
 
-- [x] Ghi kế hoạch thống kê mô tả như đã đồng ý
-- [x] Sỏi đã ra sau 1 tháng: số lượng và tỷ lệ
-- [x] Sỏi chưa ra: mô tả thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang
-- [x] Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch
-- [x] Không thêm kiểm định so sánh; nghiên cứu một nhóm
-- [x] Cách xác định phân bố lệch giữ TODO
-- [x] Cập nhật file thiết kế, PICO, R12 và `.ai/context.md`
-- [x] Không thêm tài liệu vào thư mục tham khảo; không viết chương; không tạo `de-cuong-chi-tiet.md`
-- [x] Không bịa p-value, số phê duyệt đạo đức, bộ biến số Phase C
+- [x] Soạn `docs/protocol/de-cuong-chi-tiet.md` từ dữ kiện đã xác nhận; không suy diễn
+- [x] Ghi PICO, mục tiêu, tiêu chuẩn chọn và loại, thiết kế, chọn mẫu, thống kê mô tả
+- [x] Không bịa cỡ mẫu, kiểm định, citation, số phê duyệt đạo đức
+- [x] Giữ TODO: thuốc dùng kèm; xử trí khi sỏi ra trước hết 1 tháng; kết cục phụ; số phê duyệt đạo đức; khoa hoặc bộ phận tuyển người bệnh
+- [x] Không thêm tài liệu vào thư mục tham khảo; không viết chương; không viết tổng quan tài liệu
 - [x] Giữ Phase A: `active_phase: A`, phase A `DOING`, B–F `TODO`, khóa `OPEN`
 - [x] `check_state.py` + `stamp_provenance.py --check` (stamp lại nếu cần)
-- [x] Commit `[A-T4]` trên repo đề tài; không sửa / push template
+- [x] Commit `[A-T5]` trên repo đề tài; push `main` không force
