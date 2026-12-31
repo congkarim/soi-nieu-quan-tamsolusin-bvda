@@ -8,4 +8,4 @@ Kiểm tra: `check_state.py`, provenance.
 
 Ngoài phạm vi: viết chương, tìm tài liệu, PICO / chọn mẫu, bịa số liệu / thành viên / tên chính thức / số phê duyệt.
 
-Thông tin đã chốt ở A-T2: R3 Thận Tiết niệu; chủ nhiệm BS CKI Nguyễn Chúc Công; cơ quan cấp trên Sở Y tế Hà Nội; năm bìa 2027; R6 mẫu của BV Đa khoa Đông Anh (file/path TODO); R7 thời gian 01/2026 đến 08/2027; R8 tiến cứu; R9 chờ phê duyệt / xét đề cương. Còn TODO: R4 tên chính thức (đang dùng tên tạm), R4b thành viên khác, R6 file/path, địa danh bìa, R10, R12, R13–R17.
+Thông tin đã chốt ở A-T2: R3 Thận Tiết niệu; chủ nhiệm BS CKI Nguyễn Chúc Công; cơ quan cấp trên Sở Y tế Hà Nội; năm bìa 2027; R6 mẫu của BV Đa khoa Đông Anh (file/path TODO); R7 thời gian 01/2026 đến 08/2027; R8 tiến cứu; R9 chờ phê duyệt / xét đề cương; R10 dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả, dữ liệu thật báo sau, giữ profile SIM. R12: chưa biết, giữ TODO. Còn TODO: R4 tên chính thức (đang dùng tên tạm), R4b thành viên khác, R6 file/path, địa danh bìa, R12, R13–R17.

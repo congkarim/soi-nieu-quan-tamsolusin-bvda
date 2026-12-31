@@ -1,7 +1,9 @@
 # Checklist — A-T2
 
 - [x] Điền các ô R* / `start.md` / `.ai/context.md` / stub bìa bằng thông tin người dùng đã xác nhận
-- [x] Giữ TODO cho ô chưa trả lời (R4 chính thức, R4b thành viên khác, R6 file/path, R10, R12, R13–R17, địa danh bìa)
+- [x] Ghi R10: dữ liệu mô phỏng để hiểu cách trình bày kết quả; dữ liệu thật báo sau; giữ profile SIM; không mở Phase F
+- [x] R12 giữ TODO / chưa biết; không bịa kiểm định hay cỡ mẫu
+- [x] Giữ TODO cho ô chưa trả lời (R4 chính thức, R4b thành viên khác, R6 file/path, R12, R13–R17, địa danh bìa)
 - [x] Không bịa số phê duyệt, cỡ mẫu, thành viên, tên chính thức
 - [x] Giữ Phase A: `active_phase: A`, phase A `DOING`, B–F `TODO`, khóa `OPEN`
 - [x] `check_state.py` + `stamp_provenance.py --check` (stamp lại nếu cần)

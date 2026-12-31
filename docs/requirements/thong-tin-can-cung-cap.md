@@ -29,9 +29,9 @@ Cập nhật lần cuối: `2026-12-31`
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
-| R10 | Dữ liệu hiện có | TODO: Cần người dùng cung cấp | |
+| R10 | Dữ liệu hiện có | Dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau | Profile SIM; chưa có dữ liệu thật; không mở Phase F |
 | R11 | Công cụ thống kê | Python (mặc định ADR-007) | Xác nhận lại nếu khác |
-| R12 | Kế hoạch thống kê / biến số | TODO: Cần người dùng cung cấp | |
+| R12 | Kế hoạch thống kê / biến số | Chưa biết | TODO: Cần người dùng cung cấp |
 
 ## Bắt buộc trước Phase E (đóng gói bản SIM)
 

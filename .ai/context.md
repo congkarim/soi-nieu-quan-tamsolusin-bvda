@@ -64,7 +64,9 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Nguồn dữ liệu (R8): tiến cứu.
 - Đạo đức (R9): chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Số phê duyệt: chưa có.
 - Tên đề tài chính thức: chưa chốt; đang dùng tên tạm.
-- R10 dữ liệu hiện có, R12 kế hoạch thống kê, R13–R17, cỡ mẫu: `TODO: Cần người dùng cung cấp`.
+- R10 dữ liệu hiện có: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F.
+- R12 kế hoạch thống kê / biến số: chưa biết. `TODO: Cần người dùng cung cấp`. Không bịa kiểm định hay cỡ mẫu.
+- R13–R17, cỡ mẫu: `TODO: Cần người dùng cung cấp`.
 - Xem `docs/requirements/thong-tin-can-cung-cap.md`. Ô chưa được người dùng cung cấp giữ `TODO`.
 
 ## Các lệnh thường dùng

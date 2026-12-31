@@ -26,7 +26,9 @@ A — Vấn đề & đề cương
 - R7: địa điểm Bệnh viện Đa khoa Đông Anh; thời gian 01/2026 đến 08/2027.
 - R8: tiến cứu.
 - R9: chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Không ghi số phê duyệt.
-- R10, R12, R13–R17 giữ TODO.
+- R10: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau. Profile SIM; không mở Phase F.
+- R12: chưa biết; giữ TODO. Không bịa kiểm định hay cỡ mẫu.
+- R13–R17 giữ TODO.
 - Cập nhật `docs/requirements/thong-tin-can-cung-cap.md`, `.ai/context.md`, `start.md`, stub bìa.
 
 ## Ngoài phạm vi
@@ -39,5 +41,5 @@ A — Vấn đề & đề cương
 
 ## Việc tiếp theo
 
-- Người dùng xác nhận tên đề tài chính thức, thành viên khác, R10, R12 (và R13–R17 khi tới hạn).
+- Người dùng xác nhận tên đề tài chính thức, thành viên khác, R12 (và R13–R17 khi tới hạn). Dữ liệu thật báo sau; chưa mở Phase F.
 - Rồi mới vào vấn đề / PICO (vẫn Phase A). Chưa sang B/C.
