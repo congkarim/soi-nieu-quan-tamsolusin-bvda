@@ -24,12 +24,12 @@ Trên đề tài vừa clone, phase thao tác mặc định để bootstrap là 
 
 Điền vào `docs/requirements/thong-tin-can-cung-cap.md`. Ô chưa biết giữ `TODO: Cần người dùng cung cấp`.
 
-- Ý tưởng nghiên cứu: `[DÁN Ý TƯỞNG TẠI ĐÂY]`
-- Loại công trình: `[đề tài cơ sở / luận văn / khác]`
-- Lĩnh vực: `[chuyên ngành]`
-- Tên đề tài chính thức: `[nếu đã có]`
-- Đơn vị / cơ quan: `[nếu đã biết; nếu chưa: CHƯA CÓ]`
-- Dữ liệu hiện có: `[chưa có / có đề cương / có Excel / mô tả]`
+- Ý tưởng nghiên cứu: đánh giá hiệu quả đào thải sỏi niệu quản khi dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng
+- Loại công trình: đề tài cơ sở
+- Lĩnh vực: `TODO: Cần người dùng cung cấp`
+- Tên đề tài chính thức: `TODO: Cần người dùng cung cấp` (tên tạm: Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh)
+- Đơn vị / cơ quan: Bệnh viện Đa khoa Đông Anh
+- Dữ liệu hiện có: `TODO: Cần người dùng cung cấp`
 
 ---
 

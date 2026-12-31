@@ -1,9 +1,8 @@
-# Checklist — OS-T3
+# Checklist — A-T1
 
-- [x] Giữ / rà diff ADR-032 (layout, skill v1.3, stub chương 06, xóa front-matter thừa)
-- [x] Viết lại onboarding OS v2 A–F (`start.md`, hướng dẫn clone, form R*, pipeline, README, tóm tắt BSNT)
-- [x] Gỡ tham chiếu vận hành đề tài cũ; symlink `van-phong-hoc-thuat`
-- [x] Cập nhật task / roadmap / plan; giữ `active_phase: null`
-- [x] `check_state.py` + `stamp_provenance.py --check`
-- [x] Smoke SIM PDF stub + grep leftover + đối chiếu bố cục
-- [x] Commit `[OS-T3]` khi đủ Definition of Done
+- [x] Clone template sang thư mục đề tài mới; gỡ remote `origin` của template
+- [x] Điền form R* / `start.md` / `.ai/context.md` / stub bìa bằng thông tin đã xác nhận; ô chưa biết giữ TODO
+- [x] Mở Phase A: `active_phase: A`, phase A `DOING`, B–F `TODO`, khóa `OPEN`
+- [x] `check_state.py` + `stamp_provenance.py --check` (stamp lại nếu cần)
+- [x] Smoke SIM PDF stub + grep không mang file/số liệu đề tài cũ
+- [x] Commit `[A-T1]` trên repo đề tài; không commit / push template

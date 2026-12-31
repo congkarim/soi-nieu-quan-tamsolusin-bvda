@@ -1,4 +1,4 @@
-<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-12-31 -->
+<!-- provenance: phase=A profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Tóm tắt quy định trình bày (từ mẫu BSNT)
 
 Nguồn: `templates/Quy-dinh-LV-BSNT.pdf`  

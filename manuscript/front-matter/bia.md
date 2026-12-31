@@ -1,13 +1,13 @@
-<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
+<!-- provenance: phase=A profile=SIM data_version=none locked=false synced=2026-12-31 -->
 <!-- Trang bìa — điền cơ quan / đề tài / tác giả của đề tài mới. -->
 
 TODO: CƠ QUAN CẤP TRÊN
 
-**TODO: CƠ QUAN THỰC HIỆN**
+**Bệnh viện Đa khoa Đông Anh**
 
 **ĐỀ TÀI**
 
-### TODO: Cần người dùng cung cấp — TÊN ĐỀ TÀI
+### Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
 
 **Chủ nhiệm đề tài:** TODO: Cần người dùng cung cấp
 

@@ -1,4 +1,4 @@
-<!-- provenance: phase=OS profile=SIM data_version=none locked=false synced=2026-08-26 -->
+<!-- provenance: phase=A profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Quy tắc an toàn nghiên cứu
 
 Áp dụng cho dự án luận văn / đề tài nghiên cứu y khoa dùng khung AI Project OS.  
