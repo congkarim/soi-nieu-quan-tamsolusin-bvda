@@ -1,38 +1,49 @@
-# Plan — C-T11
+# Plan — C-T12
 
 ## Mục tiêu
 
-Áp dụng danh mục bảng và biểu đồ chủ nhiệm đã duyệt trên `sim-v1.2`. Thêm bảng mô tả chiều dài và chiều rộng CT. Xuất bộ xem thử trình bày. Không đóng phase C.
+Áp dụng định nghĩa chủ nhiệm đã chốt: chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Cập nhật đề cương và từ điển, sinh `sim-v1.3`, khóa lại, phân tích lại, xuất bộ xem thử LV-1 đến LV-7. Không đóng phase C.
 
 ## Phạm vi
 
-- Giữ 18 bảng 3.1–3.18 và 10 biểu đồ 3.1–3.10
-- Thêm Bảng 3.19 mô tả kích thước CT nguyên bản, chiều dài và chiều rộng
-- Phân tích vẫn dùng đường kính lớn nhất
-- Bảng cắt tầng giữ như đếm mô tả; nhóm tuổi và ngưỡng dưới 5 mm chỉ là cách trình bày
-- Tuổi TB ± ĐLC; đường kính lớn nhất trung vị trên `sim-v1.2`
-- Hình phân phối giữ trong bundle, không đưa hết vào bộ xem thử luận văn
-- Không p-value; mọi số gắn SIM
+- Sửa PICO, p2, đề cương, dictionary, codebook, phiếu cho khớp định nghĩa CT
+- Ghi ADR quyết định
+- Mở khóa VAR và SIM; giữ `sim-v1.0`, `sim-v1.1`, `sim-v1.2`
+- Sinh `sim-v1.3` nhãn SIM; n không phải cỡ mẫu; dòng đã ra có CT xác nhận
+- Ngày báo vẫn ghi để dừng thuốc; số ngày tống sỏi lấy ngày CT xác nhận
+- Người báo ra nhưng không có CT: không ghi đã ra; không bịa CT
+- Đơn vị phân tích: người bệnh; biến cỡ chính: đường kính lớn nhất; quy tắc A × B giữ nguyên
+- Bộ xem thử gọn LV-1 đến LV-7; bảng cắt tầng giữ kiểm toán nội bộ
+- Không p-value
 
 ## Ngoài phạm vi
 
-Đóng phase C; mở D/E; viết chương; dữ liệu thật; p-value; so sánh tầng; đổi khóa SIM/VAR; sửa `sim-v1.0` / `sim-v1.1`.
+Đóng phase C; mở D/E; viết chương; dữ liệu thật; p-value; so sánh tầng; sửa CSV lịch sử `sim-v1.0` / `sim-v1.1` / `sim-v1.2`.
 
 ## Dữ kiện khóa trước sửa
 
 - `active_phase` C; Phase C `DOING`
-- LOCK-VAR `var-v1.1` sha256 `8cccccbc96192881000515695e92e2e24c72dc3f2d750e35400256d007c69720`
-- LOCK-SIM `sim-v1.2` sha256 `804eee30c07d29696ecf9e47ae70179bab4b48bdabe8d1c2154f671536f093c6`
-- LOCK-REAL `OPEN`
+- Trước sửa: LOCK-VAR `var-v1.1`; LOCK-SIM `sim-v1.2`; LOCK-REAL `OPEN`
+- Sau khóa: LOCK-VAR `var-v1.2`; LOCK-SIM `sim-v1.3` seed `2026123113` n=20; LOCK-REAL `OPEN`
 
 ## PLAN-FIRST
 
-Phase chính: C. Agent: C3 phân tích bundle. Không mở khóa vì không đổi CSV/dictionary. Không đóng phase C.
+Yêu cầu chạm đề cương và dữ liệu. Phase chính: C, vì việc khóa VAR/SIM, sinh SIM và phân tích. Cập nhật file đề cương theo xác nhận chủ nhiệm, không mở lại cổng A, không đổi `active_phase`. Agent: A cập nhật protocol, C1 dictionary, C2 sinh SIM, C3 phân tích, C4 khóa.
+
+Định nghĩa áp dụng:
+
+- Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản
+- Người báo ra trước 1 tháng: CT ngay khi báo
+- Người chưa báo ra: CT ở mốc 1 tháng
+- Kết cục phụ lấy ngày CT xác nhận, không lấy ngày báo
+- Ngày báo vẫn ghi để dừng thuốc
+- Báo ra nhưng không có CT: không ghi đã ra; không bịa CT
+
+Thêm biến `ngay_bao_soi_ra` vì định nghĩa mới bắt buộc tách ngày báo và ngày CT. `ngay_soi_ra` đổi nghĩa thành ngày CT xác nhận sỏi đã ra.
 
 ## Kiểm tra
 
-- `check_state.py` PASS; provenance PASS 35 file; `check_results_tables.py` PASS `sim-v1.2`, 19 bảng
-- Bundle: 19 bảng `bang-3-1`–`bang-3-19`; 10 hình `hinh-3-1`–`hinh-3-10`; hình phân phối `hinh-phan-bo-*.png` trong bundle
-- Xem thử: `analysis/reports/C-T11-xem-thu-bang-bieu.md`, `analysis/reports/C-T11-xem-thu-da-inject.md`, `output/C-T11-xem-thu-bang-bieu.docx`
-- Checksum SIM và dictionary không đổi
+- `check_state.py`, provenance, `check_results_tables.py`
+- Checksum `sim-v1.0` / `v1.1` / `v1.2` giữ nguyên
+- Mọi dòng `soi_da_ra=1` trên `sim-v1.3` có CT xác nhận không còn sỏi
 - Phase C vẫn `DOING`

@@ -7,10 +7,10 @@ không dùng để kết luận. CSV ghi vào data/sim/ và không commit.
 Không chạy phân tích, không tính p-value.
 
 Ví dụ:
-  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2026123110 --n 20 \\
-    --out data/sim/tamsulosin-sim-v1.2.csv
+  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2026123113 --n 20 \\
+    --out data/sim/tamsulosin-sim-v1.3.csv
 
-Không ghi đè sim-v1.0 hoặc sim-v1.1.
+Không ghi đè sim-v1.0, sim-v1.1 hoặc sim-v1.2.
 """
 
 from __future__ import annotations
@@ -26,11 +26,12 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.2.csv"
+DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.3.csv"
 SIM_LABEL = "SIM"
 PROTECTED_OUT = {
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv").resolve(),
+    (ROOT / "data" / "sim" / "tamsulosin-sim-v1.2.csv").resolve(),
 }
 
 
@@ -95,34 +96,35 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
         size0_ct = sinh_kich_thuoc_axb(rng, 3.0, 9.5)
         size0 = float(size0_ct["max"])
         start = start0 + timedelta(days=int(rng.integers(0, 200)))
-        # Xác suất giả định 0,5 — chỉ để có cả hai nhánh kết cục trên bản SIM.
-        passed = bool(rng.random() < 0.5)
         analgesic = bool(rng.random() < 0.5)
-        early = False
-        day_out: date | None = None
-        days: int | None = None
+        # Xác suất giả định — chỉ để có nhánh báo sớm / chưa báo và CT còn sỏi trên bản SIM.
+        reported_early = bool(rng.random() < 0.45)
+        report_day: date | None = None
+        early = reported_early
+        stop_early = 1 if reported_early else 0
+        if reported_early:
+            report_offset = int(rng.integers(4, 30))
+            report_day = start + timedelta(days=report_offset)
+            ct_date = report_day  # CT ngay khi báo
+            ct_clear_flag = bool(rng.random() < 0.65)
+        else:
+            ct_date = start + timedelta(days=30)
+            ct_clear_flag = bool(rng.random() < 0.35)
+        passed = ct_clear_flag
+        day_out: date | None = ct_date if passed else None
+        days: int | None = (ct_date - start).days if passed else None
         remain_loc = ""
-        size1: float | None = None
         size1_ct: dict[str, object] | None = None
         change_seg = ""
         change_size: float | None = None
-        stop_early = 0
-        ct_clear: int | str = ""
-        ct_day = ""
-        if passed:
-            days = int(rng.integers(3, 31))
-            day_out = start + timedelta(days=days)
-            early = days < 30
-            stop_early = 1 if early else 0
-            # Sỏi đã ra: không bắt buộc CT sau 1 tháng.
-        else:
+        ct_clear: int | str = 1 if passed else 0
+        ct_day = _iso(ct_date)
+        if not passed:
             remain_loc = str(rng.choice(["doan_xa", "doan_gan"]))
             size1_ct = sinh_kich_thuoc_axb(rng, 2.0, 9.5)
             size1 = float(size1_ct["max"])
             change_seg = "giu_doan_xa" if remain_loc == "doan_xa" else "chuyen_doan_gan"
             change_size = round(size1 - size0, 1)
-            ct_day = _iso(start + timedelta(days=30))
-            ct_clear = 0
         rows.append(
             {
                 "ma_nc": f"SIM-{i:03d}",
@@ -151,6 +153,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "dung_thuoc_ho_tro_tong_soi_khac": 0,
                 "ngay_bat_dau_tamsulosin": _iso(start),
                 "soi_ra_truoc_het_1_thang": int(early),
+                "ngay_bao_soi_ra": _iso(report_day) if report_day else "",
                 "ngay_soi_ra": _iso(day_out) if day_out else "",
                 "da_dung_tamsulosin_khi_soi_ra": stop_early,
                 "ngay_ct_sau_1_thang": ct_day,
@@ -167,12 +170,20 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "so_ngay_den_khi_soi_ra": "" if days is None else days,
             }
         )
+    for row in rows:
+        if int(row["soi_da_ra"]) == 1:
+            if not row["ngay_ct_sau_1_thang"] or int(row["ct_sau_1_thang_khong_con_soi_nq"]) != 1:
+                raise SystemExit("Dòng đã ra thiếu CT xác nhận")
+            if row["ngay_soi_ra"] != row["ngay_ct_sau_1_thang"]:
+                raise SystemExit("Ngày đã ra phải bằng ngày CT xác nhận")
+        if row["ngay_bao_soi_ra"] and not row["ngay_ct_sau_1_thang"] and int(row["soi_da_ra"]) == 1:
+            raise SystemExit("Báo ra nhưng không có CT thì không ghi đã ra")
     return rows
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sinh CSV SIM thực hành trình bày")
-    ap.add_argument("--seed", type=int, default=2026123110)
+    ap.add_argument("--seed", type=int, default=2026123113)
     ap.add_argument(
         "--n",
         type=int,

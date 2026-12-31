@@ -190,6 +190,26 @@ def main() -> int:
         for col in need_cols:
             if col not in df_size.columns:
                 fail(errs, f"CSV thiếu cột đo sỏi {col}")
+        if "ngay_bao_soi_ra" in df_size.columns:
+            passed = df_size["soi_da_ra"] == 1
+            ct_day = df_size["ngay_ct_sau_1_thang"]
+            ct_clear = pd.to_numeric(df_size["ct_sau_1_thang_khong_con_soi_nq"], errors="coerce")
+            if (passed & ct_day.isna()).any():
+                fail(errs, "dòng đã ra thiếu CT xác nhận")
+            if (passed & (ct_clear != 1)).any():
+                fail(errs, "dòng đã ra không có CT xác nhận không còn sỏi niệu quản")
+            ngay_ra = pd.to_datetime(df_size["ngay_soi_ra"], errors="coerce")
+            ngay_ct = pd.to_datetime(ct_day, errors="coerce")
+            if (passed & (ngay_ra != ngay_ct)).any():
+                fail(errs, "ngày đã ra không bằng ngày CT xác nhận")
+            start = pd.to_datetime(df_size["ngay_bat_dau_tamsulosin"], errors="coerce")
+            days = pd.to_numeric(df_size["so_ngay_den_khi_soi_ra"], errors="coerce")
+            expect_days = (ngay_ct - start).dt.days
+            if (passed & (days != expect_days)).any():
+                fail(errs, "số ngày tống sỏi không lấy ngày CT xác nhận")
+            bao = pd.to_datetime(df_size["ngay_bao_soi_ra"], errors="coerce")
+            if ((bao.notna() & ngay_ct.isna()) & passed).any():
+                fail(errs, "báo ra nhưng không có CT vẫn ghi đã ra")
         if all(c in df_size.columns for c in need_cols):
             max0 = pd.to_numeric(df_size["duong_kinh_lon_nhat_luc_chon_mm"], errors="coerce")
             old0 = pd.to_numeric(df_size["co_soi_luc_chon_mm"], errors="coerce")
@@ -297,25 +317,29 @@ def main() -> int:
                 if has_banned_p_value(joined):
                     fail(errs, f"{fname}: p-value trong hàng")
 
-    # Token dry-run: mọi TABLE trong map giải được; VALUE nhận xét mẫu nếu có file
-    sample = ROOT / "analysis" / "reports" / "C-T11-xem-thu-bang-bieu.md"
+    # Token dry-run: bộ gọn C-T12; giữ inject lịch sử C-T11 nếu file còn
+    sample = ROOT / "analysis" / "reports" / "C-T12-xem-thu-lv.md"
     inject = ROOT / "scripts" / "inject_results.py"
     if not sample.is_file():
-        fail(errs, "thiếu analysis/reports/C-T11-xem-thu-bang-bieu.md")
+        fail(errs, "thiếu analysis/reports/C-T12-xem-thu-lv.md")
     else:
         comment = sample.read_text(encoding="utf-8")
         if "SIM" not in comment:
             fail(errs, "xem thử thiếu nhãn SIM")
+        if "không phải cỡ mẫu nghiên cứu" not in comment:
+            fail(errs, "xem thử thiếu chú thích n không phải cỡ mẫu nghiên cứu")
         if has_banned_p_value(comment):
             fail(errs, "xem thử có p-value")
-        for i in range(1, 20):
-            token = "{{TABLE:3." + str(i) + "}}"
+        for i in range(1, 8):
+            token = "{{TABLE:LV-" + str(i) + "}}"
             if token not in comment:
                 fail(errs, f"xem thử thiếu {token}")
-        for i in range(1, 11):
-            fig = f"hinh-3-{i}-"
-            if fig not in comment:
-                fail(errs, f"xem thử thiếu hình 3.{i}")
+        for key in ("LV-1", "LV-2", "LV-3", "LV-4", "LV-5", "LV-6", "LV-7"):
+            if key not in tables:
+                fail(errs, f"results.json thiếu bảng {key}")
+        for banned in ("{{TABLE:3.3}}", "{{TABLE:3.4}}", "{{TABLE:3.8}}", "{{TABLE:3.9}}", "{{TABLE:3.10}}", "{{TABLE:3.11}}", "{{TABLE:3.12}}", "{{TABLE:3.17}}"):
+            if banned in comment:
+                fail(errs, f"xem thử gọn không được đưa bảng cắt tầng {banned}")
         if "hinh-phan-bo-" in comment:
             fail(errs, "xem thử không được đưa hình phân phối vào danh mục luận văn")
         import subprocess
@@ -327,7 +351,17 @@ def main() -> int:
             text=True,
         )
         if proc.returncode != 0:
-            fail(errs, "inject dry-run xem thử FAIL: " + (proc.stderr or proc.stdout).strip())
+            fail(errs, "inject dry-run xem thử C-T12 FAIL: " + (proc.stderr or proc.stdout).strip())
+        hist_preview = ROOT / "analysis" / "reports" / "C-T11-xem-thu-bang-bieu.md"
+        if hist_preview.is_file() and dv == "sim-v1.2":
+            proc_hist_preview = subprocess.run(
+                [sys.executable, str(inject), str(hist_preview), "--dry-run"],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+            )
+            if proc_hist_preview.returncode != 0:
+                fail(errs, "inject dry-run xem thử C-T11 FAIL: " + (proc_hist_preview.stderr or proc_hist_preview.stdout).strip())
         hist = ROOT / "analysis" / "reports" / "C-T8-nhan-xet-18-bang.md"
         if hist.is_file():
             proc_hist = subprocess.run(

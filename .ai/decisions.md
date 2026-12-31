@@ -772,3 +772,35 @@ Chủ nhiệm xác nhận quy tắc đo sỏi, yêu cầu mở khóa biến và 
 
 Khi có dữ liệu thật với mô tả CT A × B hoặc một kích thước, áp dụng cùng quy tắc; không đổi quy tắc im lặng.
 
+
+## ADR-035 — Sỏi đã ra chỉ khi CT tiết niệu không cản quang xác nhận
+
+- ID: `ADR-035`
+- Ngày: `2026-12-31`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Đề cương cũ gắn sỏi đã ra với CT sau 1 tháng. Dictionary C-T2 cho ghi đã ra theo ngày người bệnh báo hoặc ngày khám, không bắt buộc CT. Chủ nhiệm đã chốt định nghĩa và cho áp dụng.
+
+### Phương án được chọn
+
+- Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản.
+- Người báo sỏi ra trước 1 tháng: chụp CT ngay khi báo.
+- Người chưa báo ra: CT ở mốc 1 tháng.
+- Kết cục phụ số ngày tống sỏi lấy ngày CT xác nhận, không lấy ngày báo.
+- Ngày báo vẫn ghi để dừng thuốc, không thay CT.
+- Người báo ra nhưng không có CT: không ghi đã ra. Không bịa CT.
+- Đơn vị phân tích: người bệnh. Biến cỡ chính: đường kính lớn nhất. Quy tắc A × B giữ nguyên.
+- Thêm biến `ngay_bao_soi_ra` để tách ngày báo khỏi ngày CT. Giữ tên cột CT cũ; đổi nhãn thành CT kết cục.
+
+### Hệ quả
+
+- LOCK-VAR `var-v1.2`, LOCK-SIM `sim-v1.3`. Giữ `sim-v1.0`, `sim-v1.1`, `sim-v1.2`.
+- Dòng SIM đã ra phải có CT xác nhận.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi lịch CT hoặc định nghĩa sỏi đã ra; không đổi im lặng.
+

@@ -1,21 +1,24 @@
-# Từ điển biến số — Phase C / C-T9
-# Nguồn: đề cương đã chốt + xác nhận người dùng + quy tắc đo sỏi chủ nhiệm 2026-12-31.
+# Từ điển biến số — Phase C / C-T12
+# Nguồn: đề cương đã chốt + xác nhận người dùng + quy tắc đo sỏi chủ nhiệm 2026-12-31
+# + định nghĩa sỏi đã ra chỉ khi CT xác nhận, chủ nhiệm chốt 2026-12-31.
 # Không chứa dòng người bệnh.
 
 meta:
   de_tai: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
-  task: C-T9
+  task: C-T12
   trang_thai: CONFIRMED
   lock_var: LOCKED
-  version: var-v1.1
+  version: var-v1.2
   nguon:
     - docs/protocol/de-cuong-chi-tiet.md
     - docs/protocol/p1-van-de-pico-muc-tieu.md
     - docs/protocol/p2-thiet-ke-chon-mau.md
   nguyen_tac:
     - Chỉ biến suy ra được từ protocol đã xác nhận.
-    - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến đo CT do chủ nhiệm xác nhận ở C-T9.
+    - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến đo CT do chủ nhiệm xác nhận ở C-T9 và biến ngày báo sỏi ra do chủ nhiệm chốt ở C-T12.
     - Đường kính lớn nhất là biến phân tích chính. Không lấy trung bình hai kích thước.
+    - Đơn vị phân tích là người bệnh.
+    - Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Ngày báo không thay CT.
     - Không ghi cỡ mẫu nghiên cứu; đề cương không tính cỡ mẫu.
     - Dữ liệu mô phỏng chỉ để thực hành trình bày; không phải dữ liệu người bệnh.
 
@@ -46,6 +49,7 @@ cot_csv_thu_tu:
   - dung_thuoc_ho_tro_tong_soi_khac
   - ngay_bat_dau_tamsulosin
   - soi_ra_truoc_het_1_thang
+  - ngay_bao_soi_ra
   - ngay_soi_ra
   - da_dung_tamsulosin_khi_soi_ra
   - ngay_ct_sau_1_thang
@@ -285,65 +289,77 @@ bien:
     nhan: Ngày bắt đầu dùng tamsulosin
     kieu: date
     vai_tro: theo_doi
-    nguon_protocol: Kết cục phụ là số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+    nguon_protocol: Kết cục phụ là số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra
     dinh_dang: YYYY-MM-DD
     bat_buoc: true
 
   - ten: soi_ra_truoc_het_1_thang
-    nhan: Sỏi ra trước hết 1 tháng
+    nhan: Người bệnh báo sỏi ra trước hết 1 tháng
     kieu: binary
     vai_tro: theo_doi
-    nguon_protocol: Nếu sỏi ra trước hết 1 tháng thì dừng tamsulosin và ghi thời điểm sỏi ra
-    gia_tri: {1: Có, 0: Không}
+    nguon_protocol: Nếu người bệnh báo sỏi ra trước hết 1 tháng thì dừng tamsulosin và ghi ngày báo
+    gia_tri: {1: Có báo ra trước hết 1 tháng, 0: Không báo ra trước hết 1 tháng}
     bat_buoc: true
+    ghi_chu: Ngày báo dùng để dừng thuốc và chỉ định CT ngay khi báo. Không dùng ngày báo để ghi sỏi đã ra.
 
-  - ten: ngay_soi_ra
-    nhan: Ngày ghi nhận sỏi ra
+  - ten: ngay_bao_soi_ra
+    nhan: Ngày người bệnh báo sỏi ra
     kieu: date
     vai_tro: theo_doi
-    nguon_protocol: Ghi thời điểm sỏi ra
+    nguon_protocol: Ngày báo vẫn ghi để dừng thuốc, không thay CT
     dinh_dang: YYYY-MM-DD
     bat_buoc: false
-    cach_ghi: Ngày người bệnh báo sỏi ra, hoặc ngày khám
-    ghi_chu: Để trống nếu sỏi chưa ra. Người dùng xác nhận ghi theo ngày người bệnh báo hoặc ngày khám. Không thêm biến nguồn ngày.
+    cach_ghi: Ngày người bệnh báo sỏi ra
+    ghi_chu: Để trống nếu người bệnh không báo sỏi ra. Ngày báo không thay CT xác nhận và không dùng làm mốc kết cục phụ.
+
+  - ten: ngay_soi_ra
+    nhan: Ngày CT xác nhận sỏi đã ra
+    kieu: date
+    vai_tro: ket_cuc_phu
+    nguon_protocol: Kết cục phụ lấy ngày CT xác nhận, không lấy ngày báo
+    dinh_dang: YYYY-MM-DD
+    bat_buoc: false
+    cach_ghi: Ngày CT tiết niệu không cản quang xác nhận không còn sỏi niệu quản
+    ghi_chu: Bằng ngày CT kết cục khi soi_da_ra=1. Để trống nếu chưa có CT xác nhận không còn sỏi. Không lấy ngày báo.
 
   - ten: da_dung_tamsulosin_khi_soi_ra
-    nhan: Đã dừng tamsulosin khi sỏi ra sớm
+    nhan: Đã dừng tamsulosin khi người bệnh báo sỏi ra sớm
     kieu: binary
     vai_tro: theo_doi
-    nguon_protocol: Nếu sỏi ra trước hết 1 tháng thì dừng tamsulosin
+    nguon_protocol: Nếu người bệnh báo sỏi ra trước hết 1 tháng thì dừng tamsulosin
     gia_tri: {1: Đã dừng, 0: Không áp dụng hoặc chưa dừng}
     bat_buoc: false
+    ghi_chu: Dừng thuốc theo ngày báo. Dừng thuốc không thay CT xác nhận sỏi đã ra.
 
   - ten: ngay_ct_sau_1_thang
-    nhan: Ngày CT tiết niệu không cản quang sau 1 tháng dùng thuốc
+    nhan: Ngày CT tiết niệu không cản quang kết cục
     kieu: date
     vai_tro: ket_cuc
-    nguon_protocol: CT tiết niệu sau 1 tháng dùng thuốc
+    nguon_protocol: Báo ra trước 1 tháng thì CT ngay khi báo; chưa báo ra thì CT ở mốc 1 tháng
     cach_do: CT tiết niệu không cản quang
     dinh_dang: YYYY-MM-DD
     bat_buoc: false
-    ghi_chu: Không bắt buộc CT sau 1 tháng nếu sỏi đã ra. Bắt buộc khi sỏi chưa ra, để đánh giá vị trí và cỡ.
+    ghi_chu: Giữ tên cột cũ để bảng và script còn dùng được. Ngày này là ngày CT kết cục, không bắt buộc luôn là sau 1 tháng. Người báo ra trước 1 tháng thì CT ngay khi báo. Người chưa báo ra thì CT ở mốc 1 tháng. Để trống nếu chưa chụp; không bịa ngày CT.
 
   - ten: ct_sau_1_thang_khong_con_soi_nq
-    nhan: CT tiết niệu không cản quang sau 1 tháng không còn sỏi niệu quản
+    nhan: CT tiết niệu không cản quang kết cục không còn sỏi niệu quản
     kieu: binary
     vai_tro: ket_cuc_chinh
-    nguon_protocol: Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản
+    nguon_protocol: Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản
     cach_do: CT tiết niệu không cản quang
     gia_tri: {1: Không còn sỏi niệu quản, 0: Còn sỏi niệu quản}
     bat_buoc: false
-    ghi_chu: Để trống nếu sỏi đã ra và không chụp CT sau 1 tháng.
+    ghi_chu: Để trống nếu chưa có CT. Không ghi 1 khi thiếu CT.
 
   - ten: soi_da_ra
     nhan: Sỏi đã ra
     kieu: binary
     vai_tro: ket_cuc_chinh
-    nguon_protocol: Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản
+    nguon_protocol: Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản
     gia_tri: {1: Đã ra, 0: Chưa ra}
     thong_ke: Số lượng và tỷ lệ
     bat_buoc: true
-    ghi_chu: "Nếu sỏi đã ra theo ngày người bệnh báo hoặc ngày khám: soi_da_ra=1 và không bắt buộc CT sau 1 tháng. Nếu sỏi chưa ra: đánh giá bằng CT tiết niệu không cản quang sau 1 tháng; không còn sỏi niệu quản thì soi_da_ra=1."
+    ghi_chu: "soi_da_ra=1 chỉ khi CT kết cục xác nhận không còn sỏi niệu quản. Người báo ra nhưng không có CT: soi_da_ra=0; không bịa CT. Ngày báo không làm soi_da_ra=1."
 
   - ten: vi_tri_soi_con_lai
     nhan: Vị trí sỏi còn lại trên CT tiết niệu không cản quang
@@ -427,7 +443,7 @@ bien:
     bat_buoc: false
 
   - ten: so_ngay_den_khi_soi_ra
-    nhan: Số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+    nhan: Số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra
     kieu: integer
     don_vi: ngày
     vai_tro: ket_cuc_phu
@@ -435,10 +451,11 @@ bien:
     cong_thuc: ngay_soi_ra - ngay_bat_dau_tamsulosin
     thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
     bat_buoc: false
-    ghi_chu: Để trống nếu sỏi chưa ra.
+    ghi_chu: ngay_soi_ra là ngày CT xác nhận. Không lấy ngày báo. Để trống nếu sỏi chưa ra hoặc chưa có CT xác nhận.
 
 khong_dua_vao_dictionary:
-  - Người dùng xác nhận không thêm biến ngoài protocol.
+  - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến ngày báo sỏi ra bắt buộc để tách khỏi ngày CT xác nhận.
+  - Siêu âm hoặc phương tiện xác nhận sỏi ra khác CT tiết niệu không cản quang
   - Bên sỏi trái/phải
   - Số viên sỏi hoặc sỏi hai bên
   - Mức độ ứ nước thận
@@ -452,7 +469,8 @@ khong_dua_vao_dictionary:
 
 thong_ke_da_xac_nhan:
   - Một nhóm; không kiểm định so sánh; không ghi mức ý nghĩa; không p-value.
-  - Sỏi đã ra sau 1 tháng: số lượng và tỷ lệ.
-  - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang.
+  - Sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản: số lượng và tỷ lệ.
+  - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi đường kính lớn nhất trên CT không cản quang.
   - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ cho thấy lệch.
   - Cỡ sỏi phân tích theo đường kính lớn nhất. Không lấy trung bình hai kích thước CT.
+  - Đơn vị phân tích: người bệnh. Kết cục phụ lấy ngày CT xác nhận, không lấy ngày báo.

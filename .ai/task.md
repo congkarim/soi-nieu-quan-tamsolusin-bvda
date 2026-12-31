@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T11`
+`C-T12`
 
 ## Phase
 
@@ -10,11 +10,11 @@ C — Biến số & dữ liệu
 
 ## Trạng thái
 
-`DONE` / `HANDOFF`
+`DONE`
 
 ## Mục tiêu
 
-Áp dụng danh mục đã duyệt: 18 bảng 3.1–3.18, 10 biểu đồ 3.1–3.10, thêm bảng mô tả chiều dài và chiều rộng CT. Phân tích vẫn dùng đường kính lớn nhất. Xuất bộ xem thử để chủ nhiệm duyệt cách trình bày. Phase C vẫn `DOING`.
+Áp dụng định nghĩa sỏi đã ra chỉ khi CT xác nhận. Cập nhật đề cương và từ điển, sinh `sim-v1.3`, khóa lại, phân tích lại, xuất bộ xem thử LV-1 đến LV-7. Phase C vẫn `DOING`.
 
 ## Ngoài phạm vi
 
@@ -26,4 +26,4 @@ C — Biến số & dữ liệu
 
 ## Việc tiếp theo
 
-- Chờ chủ nhiệm duyệt bộ xem thử. Không tự đóng phase C. Không tự mở D.
+- Chờ chủ nhiệm duyệt bộ xem thử. Không tự đóng phase C.

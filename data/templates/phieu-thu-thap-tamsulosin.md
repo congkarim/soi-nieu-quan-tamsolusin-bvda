@@ -1,8 +1,10 @@
-# Phiếu thu thập ẩn danh — C-T9
+# Phiếu thu thập ẩn danh — C-T12
 
 Đây là mẫu nhập liệu, không phải bệnh án người bệnh. Không ghi họ tên, số hồ sơ gốc, số điện thoại, địa chỉ, hay ngày sinh đầy đủ.
 
-Dictionary đã xác nhận quy tắc đo sỏi tại C-T9. Không điền số liệu thật vào file Git.
+Dictionary đã xác nhận quy tắc đo sỏi tại C-T9 và định nghĩa sỏi đã ra chỉ khi CT xác nhận tại C-T12. Không điền số liệu thật vào file Git.
+
+Đơn vị phân tích: người bệnh.
 
 Mã nghiên cứu: `____________`  
 Nhãn dữ liệu: `SIM` / `THAT`
@@ -42,16 +44,19 @@ Nhãn dữ liệu: `SIM` / `THAT`
 - Dùng thuốc giảm đau khi đau: có / không
 - Dùng thuốc hỗ trợ tống sỏi khác: có / không
 
-## Theo dõi
+## Theo dõi và CT kết cục
 
-- Sỏi ra trước hết 1 tháng: có / không
-- Ngày sỏi ra, nếu có: `YYYY-MM-DD` (ngày người bệnh báo hoặc ngày khám)
-- Đã dừng tamsulosin khi sỏi ra sớm: có / không / không áp dụng
-- Nếu sỏi đã ra: không bắt buộc CT sau 1 tháng
-- Nếu sỏi chưa ra: ngày CT tiết niệu không cản quang sau 1 tháng: `YYYY-MM-DD`
-- CT tiết niệu không cản quang sau 1 tháng không còn sỏi niệu quản: có / không / không áp dụng
+- Người bệnh báo sỏi ra trước hết 1 tháng: có / không
+- Ngày báo sỏi ra, nếu có: `YYYY-MM-DD` — ghi để dừng thuốc; ngày báo không thay CT
+- Đã dừng tamsulosin khi báo ra sớm: có / không / không áp dụng
+- Nếu báo ra trước 1 tháng: chụp CT tiết niệu không cản quang ngay khi báo
+- Nếu chưa báo ra: chụp CT tiết niệu không cản quang ở mốc 1 tháng
+- Ngày CT kết cục: `YYYY-MM-DD` hoặc để trống nếu chưa chụp; không bịa ngày CT
+- CT tiết niệu không cản quang kết cục không còn sỏi niệu quản: có / không / chưa có CT
+- Sỏi đã ra: chỉ ghi đã ra khi CT xác nhận không còn sỏi niệu quản
+- Nếu báo ra nhưng không có CT: không ghi đã ra
 
-## Nếu sỏi chưa ra
+## Nếu CT còn sỏi
 
 - Vị trí còn lại trên CT tiết niệu không cản quang: đoạn gần / đoạn xa
 - Kích thước CT sau theo dõi nguyên bản: `____`
@@ -61,4 +66,6 @@ Nhãn dữ liệu: `SIM` / `THAT`
 
 ## Kết cục phụ
 
-- Số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra: `____` hoặc không áp dụng
+- Ngày CT xác nhận sỏi đã ra: `YYYY-MM-DD` hoặc không áp dụng
+- Số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra: `____` hoặc không áp dụng
+- Không lấy ngày báo làm mốc kết cục phụ

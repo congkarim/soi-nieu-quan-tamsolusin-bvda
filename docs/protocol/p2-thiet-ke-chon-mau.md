@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.2 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.3 locked=true synced=2026-12-31 -->
 # Thiết kế nghiên cứu và chọn mẫu
 
 Cập nhật lần cuối: `2026-12-31`  
@@ -37,17 +37,19 @@ Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal O
 
 Thuốc dùng kèm đã xác nhận: chỉ dùng thuốc giảm đau theo thực hành hiện tại khi người bệnh đau; không dùng thuốc hỗ trợ tống sỏi khác.
 
-Xử trí khi sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi thời điểm sỏi ra.
+Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
 
 ## 5. Theo dõi và kết cục trên CT
 
-Sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản.
+Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản.
 
-Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
+Người báo sỏi ra trước 1 tháng: chụp CT tiết niệu không cản quang ngay khi báo. Người chưa báo ra: chụp CT tiết niệu không cản quang ở mốc 1 tháng. Người báo ra nhưng không có CT: không ghi đã ra; không bịa CT.
 
-Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. Quy tắc đo ghi ở mục 8a.
+Nếu CT còn sỏi, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
 
-Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
+Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. Quy tắc đo ghi ở mục 8a. Đơn vị phân tích: người bệnh.
+
+Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra. Không lấy ngày báo làm mốc kết cục phụ. Không thêm mốc theo dõi ngoài lịch CT đã xác nhận.
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
@@ -65,7 +67,7 @@ Bộ biến số chi tiết thuộc Phase C. Task này không lập dictionary v
 
 Kế hoạch thống kê đã được người dùng đồng ý. Phân tích là mô tả, trên một nhóm.
 
-- Sỏi đã ra sau 1 tháng: mô tả số lượng và tỷ lệ.
+- Sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản: mô tả số lượng và tỷ lệ.
 - Sỏi chưa ra: mô tả thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ sỏi trên CT tiết niệu không cản quang.
 - Biến định lượng: mô tả bằng trung bình và độ lệch chuẩn, hoặc bằng trung vị nếu phân bố lệch.
 

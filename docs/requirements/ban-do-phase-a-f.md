@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.2 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.3 locked=true synced=2026-12-31 -->
 # Bản đồ phase A–F
 
 Áp dụng AI Project OS v2.0.0 (ADR-026). Tài liệu này là nguồn ánh xạ và định tuyến sửa đổi.
