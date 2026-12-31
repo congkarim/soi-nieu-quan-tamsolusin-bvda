@@ -18,7 +18,8 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 
 - Nghiên cứu viên / học viên thực hiện đề tài.
 - Coding agent (Cursor/Codex).
-- Người hướng dẫn / chủ nhiệm / thành viên nhóm: `TODO: Cần người dùng cung cấp`.
+- Chủ nhiệm đề tài: BS CKI Nguyễn Chúc Công.
+- Thành viên nhóm khác: `TODO: Cần người dùng cung cấp`.
 
 ## Phạm vi
 
@@ -27,13 +28,14 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Pipeline xuất bản: Markdown → Pandoc → DOCX; PDF qua LibreOffice khi cần.
 - Profile SIM / REAL (alias PRE_DATA / FINAL_REAL_DATA).
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
+- A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO. Tên đề tài chính thức chưa chốt.
 
 ## Ngoài phạm vi
 
 - Tự tạo số liệu / tài liệu tham khảo / kết luận giả.
 - Tư vấn điều trị thay người có thẩm quyền.
 - Tự nộp công trình hộ người dùng.
-- Viết chương, tìm tài liệu, bịa cỡ mẫu / tỷ lệ / p-value / thời gian nghiên cứu / thành viên nhóm trong A-T1.
+- Viết chương, tìm tài liệu, bịa cỡ mẫu / tỷ lệ / p-value / citation / thành viên nhóm chưa được nêu tên.
 
 ## Nguyên tắc thiết kế
 
@@ -47,15 +49,23 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - AI Project OS `v2.0.0`.
 - Phân tích: Python (ADR-007); không dùng SPSS mặc định (R11).
 - Pipeline: ADR-006 / ADR-009 / ADR-010 / ADR-028–030.
-- Mẫu hình thức: `TODO: Cần người dùng cung cấp` (R6). Template kèm mẫu BSNT (`templates/Quy-dinh-LV-BSNT.pdf`) — xác nhận lại nếu đơn vị dùng mẫu khác.
+- Mẫu hình thức (R6): của Bệnh viện Đa khoa Đông Anh. File/path: `TODO: Cần người dùng cung cấp` (chưa có file mẫu trong repo).
+- Template vẫn kèm mẫu BSNT (`templates/Quy-dinh-LV-BSNT.pdf`); R15 font/lề/cấu trúc chưa xác nhận.
 
 ## Thông tin nghiên cứu hiện có
 
 - Loại công trình: đề tài cơ sở.
+- Chuyên ngành (R3): Thận Tiết niệu.
+- Chủ nhiệm: BS CKI Nguyễn Chúc Công. Thành viên khác (R4b): `TODO: Cần người dùng cung cấp`.
+- Cơ quan cấp trên trên bìa: Sở Y tế Hà Nội. Đơn vị: Bệnh viện Đa khoa Đông Anh.
+- Năm trên bìa: 2027. Địa danh trên bìa: `TODO: Cần người dùng cung cấp`.
 - Địa điểm: Bệnh viện Đa khoa Đông Anh.
-- Thời gian nghiên cứu: `TODO: Cần người dùng cung cấp`.
-- Chuyên ngành (R3), thành viên (R4b), nguồn dữ liệu, đạo đức, cỡ mẫu: `TODO: Cần người dùng cung cấp`.
-- Xem `docs/requirements/thong-tin-can-cung-cap.md`. Mọi ô bắt buộc còn `TODO` cho đến khi người dùng cung cấp.
+- Thời gian nghiên cứu: 01/2026 đến 08/2027.
+- Nguồn dữ liệu (R8): tiến cứu.
+- Đạo đức (R9): chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Số phê duyệt: chưa có.
+- Tên đề tài chính thức: chưa chốt; đang dùng tên tạm.
+- R10 dữ liệu hiện có, R12 kế hoạch thống kê, R13–R17, cỡ mẫu: `TODO: Cần người dùng cung cấp`.
+- Xem `docs/requirements/thong-tin-can-cung-cap.md`. Ô chưa được người dùng cung cấp giữ `TODO`.
 
 ## Các lệnh thường dùng
 

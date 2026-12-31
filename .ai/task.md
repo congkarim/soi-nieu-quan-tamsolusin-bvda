@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T1`
+`A-T2`
 
 ## Phase
 
@@ -14,27 +14,30 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Bootstrap đề tài mới từ template: clone sang thư mục riêng, gỡ remote template, điền thông tin đã xác nhận, mở Phase A, smoke SIM stub.
+Điền các ô thông tin Phase A mà người dùng đã xác nhận; ô chưa trả lời giữ TODO. Chưa vào vấn đề / PICO. Giữ Phase A.
 
 ## Kết quả
 
-- Clone template sang `/agent/repos/soi-nieu-quan-tamsolusin-bvda`; gỡ remote `origin`.
-- Điền R1, R2, R4 (tên tạm), R5, R7 (địa điểm); R11 giữ Python mặc định. Ô chưa biết giữ TODO.
-- Cập nhật `.ai/context.md`, `start.md`, stub bìa (cơ quan + tên đề tài).
-- `.ai/state.yaml`: `active_phase: A`, phase A `DOING`, B–F `TODO`, khóa `OPEN`.
-- `python3 scripts/check_state.py`: PASS.
-- `python3 scripts/stamp_provenance.py --check`: PASS (32 files) sau khi stamp lại `phase=A`.
-- `./scripts/render-luan-van.sh --sim --pdf`: DONE; PDF stub có tên đề tài và BV Đông Anh; chủ nhiệm / thành viên / năm còn TODO.
-- Grep leftover đề tài cũ trên manuscript / pipeline vận hành: không còn TVB / thoát vị / Nguyễn Chúc / DOT-2026 / data_sim / 455-QD / 38 BN / FREEZE-2026. Không có xlsx/csv. PDF track: quy định / tạp chí trong `templates/`.
+- R3 chuyên ngành: Thận Tiết niệu.
+- Chủ nhiệm: BS CKI Nguyễn Chúc Công. Thành viên khác (R4b) giữ TODO.
+- Bìa: cơ quan cấp trên Sở Y tế Hà Nội; năm 2027; địa danh giữ TODO.
+- R4 tên chính thức chưa chốt; giữ tên tạm.
+- R6: mẫu trình bày của Bệnh viện Đa khoa Đông Anh; file/path giữ TODO.
+- R7: địa điểm Bệnh viện Đa khoa Đông Anh; thời gian 01/2026 đến 08/2027.
+- R8: tiến cứu.
+- R9: chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Không ghi số phê duyệt.
+- R10, R12, R13–R17 giữ TODO.
+- Cập nhật `docs/requirements/thong-tin-can-cung-cap.md`, `.ai/context.md`, `start.md`, stub bìa.
 
 ## Ngoài phạm vi
 
 - Viết chương luận văn.
 - Tìm / thêm tài liệu khoa học, PICO đầy đủ, thiết kế chọn mẫu.
-- Bịa cỡ mẫu, tỷ lệ, p-value, citation, thời gian nghiên cứu, thành viên nhóm.
+- Bịa cỡ mẫu, tỷ lệ, p-value, citation, thành viên nhóm chưa nêu tên, tên đề tài chính thức.
 - Copy nội dung từ đề tài cũ.
-- Tạo remote GitHub.
+- Sang Phase B/C.
 
 ## Việc tiếp theo
 
-- A-T2: xác nhận R3 / R4b / R7 thời gian / R6 / R8–R9 còn thiếu, rồi mới vào vấn đề / PICO (vẫn Phase A). Chưa sang B/C.
+- Người dùng xác nhận tên đề tài chính thức, thành viên khác, R10, R12 (và R13–R17 khi tới hạn).
+- Rồi mới vào vấn đề / PICO (vẫn Phase A). Chưa sang B/C.

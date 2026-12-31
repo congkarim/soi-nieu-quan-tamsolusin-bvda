@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T1 bootstrap). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T2 điền ô đã xác nhận). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -47,6 +47,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | ID | Task | Trạng thái |
 | --- | --- | --- |
 | A-T1 | Bootstrap đề tài: clone, điền thông tin đã xác nhận, smoke SIM stub | `DONE` / `HANDOFF` |
+| A-T2 | Điền các ô thông tin người dùng đã xác nhận; ô chưa trả lời giữ TODO | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -54,3 +55,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: OS-T3 — chốt ADR-032, đồng bộ onboarding A–F, sẵn sàng clone đề tài mới sang thư mục riêng.
 - `2026-12-31`: Clone đề tài tamsulosin tại BV Đông Anh; mở A-T1 bootstrap Phase A.
 - `2026-12-31`: A-T1 xong bootstrap; Phase A vẫn `DOING`; B–F `TODO`; khóa `OPEN`.
+- `2026-12-31`: A-T2 điền ô đã xác nhận; tên chính thức chưa chốt; Phase A vẫn `DOING`; B–F `TODO`.

@@ -1,11 +1,11 @@
-# Plan — A-T1
+# Plan — A-T2
 
-Bootstrap đề tài cơ sở tamsulosin tại Bệnh viện Đa khoa Đông Anh từ template sạch.
+Điền các ô thông tin Phase A đã được người dùng xác nhận trên đề tài tamsulosin tại Bệnh viện Đa khoa Đông Anh.
 
-Phạm vi: clone sang thư mục riêng; gỡ remote template; điền thông tin đã xác nhận; mở Phase A; smoke SIM stub chưa có số liệu.
+Phạm vi: form R*, `.ai/context.md`, `start.md` (placeholder còn lại), stub bìa; ghi nhận task A-T2. Giữ Phase A.
 
-Kiểm tra: `check_state.py`, provenance, smoke `./scripts/render-luan-van.sh --sim --pdf`, grep leftover đề tài cũ.
+Kiểm tra: `check_state.py`, provenance.
 
-Ngoài phạm vi: viết chương, tìm tài liệu, PICO / chọn mẫu, bịa số liệu hoặc thành viên, tạo remote GitHub.
+Ngoài phạm vi: viết chương, tìm tài liệu, PICO / chọn mẫu, bịa số liệu / thành viên / tên chính thức / số phê duyệt.
 
-Thông tin đã chốt: R1 chủ đề; R2 đề tài cơ sở; R4 tên tạm; R5 / R7 địa điểm BV Đông Anh; chính tả hồ sơ `tamsulosin`. Còn TODO: R3, R4b, R6, R7 thời gian, R8–R10, R12–R17 (R11 Python mặc định).
+Thông tin đã chốt ở A-T2: R3 Thận Tiết niệu; chủ nhiệm BS CKI Nguyễn Chúc Công; cơ quan cấp trên Sở Y tế Hà Nội; năm bìa 2027; R6 mẫu của BV Đa khoa Đông Anh (file/path TODO); R7 thời gian 01/2026 đến 08/2027; R8 tiến cứu; R9 chờ phê duyệt / xét đề cương. Còn TODO: R4 tên chính thức (đang dùng tên tạm), R4b thành viên khác, R6 file/path, địa danh bìa, R10, R12, R13–R17.

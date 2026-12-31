@@ -11,19 +11,19 @@ Cập nhật lần cuối: `2026-12-31`
 | --- | --- | --- | --- |
 | R1 | Ý tưởng nghiên cứu ban đầu | Đánh giá hiệu quả đào thải sỏi niệu quản khi dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng | Chính tả hoạt chất trên hồ sơ: tamsulosin |
 | R2 | Loại công trình | Đề tài cơ sở | |
-| R3 | Lĩnh vực / chuyên ngành | TODO: Cần người dùng cung cấp | Chủ đề sỏi niệu quản; chuyên ngành chưa xác nhận |
+| R3 | Lĩnh vực / chuyên ngành | Thận Tiết niệu | |
 | R4 | Tên dự án chính thức | Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh | Tên tạm (R4); chưa chốt tên chính thức |
-| R4b | Thành viên nhóm nghiên cứu | TODO: Cần người dùng cung cấp | |
+| R4b | Thành viên nhóm nghiên cứu | Chủ nhiệm: BS CKI Nguyễn Chúc Công. Thành viên khác: TODO: Cần người dùng cung cấp | Chỉ chủ nhiệm đã được xác nhận |
 
 ## Bắt buộc trước thiết kế trong Phase A
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
 | R5 | Đơn vị đào tạo / cơ quan | Bệnh viện Đa khoa Đông Anh | |
-| R6 | Mẫu trình bày luận văn | TODO: Cần người dùng cung cấp | |
-| R7 | Địa điểm–thời gian dự kiến | Địa điểm: Bệnh viện Đa khoa Đông Anh. Thời gian: TODO: Cần người dùng cung cấp | Thời gian nghiên cứu chưa xác nhận |
-| R8 | Nguồn đối tượng / dữ liệu | TODO: Cần người dùng cung cấp | |
-| R9 | Trạng thái đạo đức nghiên cứu | TODO: Cần người dùng cung cấp | |
+| R6 | Mẫu trình bày luận văn | Của Bệnh viện Đa khoa Đông Anh | Chưa có file mẫu; đường dẫn file: TODO: Cần người dùng cung cấp |
+| R7 | Địa điểm–thời gian dự kiến | Địa điểm: Bệnh viện Đa khoa Đông Anh. Thời gian: 01/2026 đến 08/2027 | |
+| R8 | Nguồn đối tượng / dữ liệu | Tiến cứu | |
+| R9 | Trạng thái đạo đức nghiên cứu | Chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu | Chưa có số quyết định phê duyệt |
 
 ## Bắt buộc trước Phase C (biến số & dữ liệu)
 
