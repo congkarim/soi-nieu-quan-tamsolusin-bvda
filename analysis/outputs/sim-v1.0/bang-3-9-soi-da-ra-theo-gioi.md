@@ -1,11 +1,11 @@
-# Bảng 3.9. Sỏi niệu quản đã ra theo giới — dữ liệu SIM / mô phỏng, trong 1 tháng dùng tamsulosin
+# Bảng 3.9. Sỏi niệu quản đã ra theo giới trong 1 tháng dùng tamsulosin
 
-> **SIM / mô phỏng:** Mọi số trong bảng và hình này lấy từ dữ liệu mô phỏng `sim-v1.0`. Không phải kết quả nghiên cứu thật. Không dùng để kết luận.
+| Tầng | n tầng | Sỏi đã ra, n/N | Sỏi đã ra, % | Sỏi chưa ra, n/N | Sỏi chưa ra, % |
+| --- | --- | --- | --- | --- | --- |
+| Nam | 8 | 5/8 | 62,5 | 3/8 | 37,5 |
+| Nữ | 12 | 3/12 | 25,0 | 9/12 | 75,0 |
+| Chung | 20 | 8/20 | 40,0 | 12/20 | 60,0 |
 
-| Giới | Sỏi đã ra / số dòng SIM trong tầng | Nhãn |
-| --- | --- | --- |
-| Nam | SIM 5/8 (62.5%) | SIM / mô phỏng |
-| Nữ | SIM 3/12 (25.0%) | SIM / mô phỏng |
-| Chung | SIM 8/20 (40.0%) | SIM / mô phỏng |
+Mẫu số N của mỗi hàng là số dòng trong giới đó. Chỉ đếm mô tả, không so sánh giữa nam và nữ.
 
-Đếm mô tả trong từng tầng của bản SIM. Không so sánh giữa các tầng. Không phải kết quả nghiên cứu thật.
+Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.0`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value, không khoảng tin cậy so sánh. Không dùng để kết luận.

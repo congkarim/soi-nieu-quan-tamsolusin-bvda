@@ -1,12 +1,13 @@
-# Checklist — C-T5
+# Checklist — C-T6
 
-- [x] Fetch `origin/main`; xác nhận HEAD `b7ac74f5b23106e288aea6e9bca658fa269dc5cc`
-- [x] Chỉ đọc CSV đã LOCK-SIM; checksum khớp
-- [x] Dựng ít nhất 15 bảng kết quả hẹp từ biến đã xác nhận
-- [x] Tiêu đề bảng ghi kết cục, quần thể, nhãn SIM / mô phỏng và thời điểm
-- [x] Có bảng nền, tiêu chuẩn chọn/loại, cỡ sỏi, sỏi đã ra, số ngày, sỏi ra sớm, giảm đau, và với sỏi chưa ra thì đoạn và đổi cỡ
-- [x] Tầng lâm sàng chỉ khi dữ liệu khóa hỗ trợ; không kiểm định so sánh; không p-value
-- [x] Cập nhật hình để khớp bảng khi cần
-- [x] Không viết chương; không trình bày tỷ lệ SIM như kết quả thật
+- [x] Fetch `origin/main`; HEAD trước sửa `ba9985d32e0984adf355b861cbdc70c5adb7ea26`
+- [x] PLAN-FIRST ghi trong `plan.md` trước khi sửa phân tích
+- [x] Chỉ đọc CSV đã LOCK-SIM; checksum khớp; không sửa dictionary
+- [x] Dựng 18 bảng đủ dày theo danh mục C-T6
+- [x] Tiêu đề dạng `Bảng 3.x. …`, không gắn SIM vào tiêu đề
+- [x] Chú thích dưới bảng: SIM, n=20 không phải cỡ mẫu nghiên cứu, không kiểm định, không dùng để kết luận
+- [x] Dấu phẩy thập phân; một chữ số cho mm và ngày liên tục; tỷ lệ một chữ số
+- [x] TB±ĐLC hoặc trung vị (khoảng tứ phân vị) theo biểu đồ lệch
+- [x] Không kiểm định; không p-value; không viết chương
 - [x] `check_state.py` + `stamp_provenance.py --check`
-- [x] Commit `[C-T5] Bổ sung bảng kết quả mô phỏng`; push `main` không force
+- [x] Commit `[C-T6] Làm lại bảng kết quả mô phỏng`; push `main` không force

@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T5; đã bổ sung 17 bảng kết quả SIM `sim-v1.0`). Phase D–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T6; đã làm lại 18 bảng kết quả SIM `sim-v1.0`). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.0`). Khóa sim: `LOCKED` (`sim-v1.0`). Khóa real: `OPEN`.
 
 ## Bảng các phase
@@ -74,6 +74,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T3 | Khóa dữ liệu mô phỏng | `DONE` / `HANDOFF` |
 | C-T4 | Phân tích mô tả dữ liệu mô phỏng | `DONE` / `HANDOFF` |
 | C-T5 | Bổ sung bảng kết quả mô phỏng | `DONE` / `HANDOFF` |
+| C-T6 | Làm lại bảng kết quả mô phỏng | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -109,3 +110,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: C-T3 sinh CSV SIM từ LOCK-VAR; khóa LOCK-SIM `sim-v1.0` seed `20261231` n=`20`; chưa phân tích; chưa viết chương.
 - `2026-12-31`: C-T4 phân tích mô tả bản SIM; bảng/hình gắn nhãn SIM; không p-value; chưa viết chương.
 - `2026-12-31`: C-T5 bổ sung 17 bảng kết quả mô phỏng từ CSV đã khóa; mọi số gắn nhãn SIM; không p-value; chưa viết chương.
+- `2026-12-31`: C-T6 làm lại 18 bảng kết quả mô phỏng đủ dày từ CSV đã khóa; dấu phẩy thập phân; không p-value; chưa viết chương.
