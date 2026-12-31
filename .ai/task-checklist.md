@@ -1,12 +1,9 @@
-# Checklist — B-T6
+# Checklist — B-T7
 
-- [x] Fetch `origin/main`; xác nhận HEAD `47beaded3f1a7ee0cfad02725f734f22c7c35c18`
-- [x] Giữ `active_phase: B`, `phases.B.status=DOING`
-- [x] Tìm lại bài tiếng Việt; chỉ giữ nguồn đã mở toàn văn hoặc trang tạp chí chính thức
-- [x] Không trích bản ghi chỉ có danh mục
-- [x] Giữ mọi nguồn tiếng Việt đã xác minh; rút `library.bib` còn tối đa 30
-- [x] Cập nhật matrix và gap cho khớp danh mục giữ
-- [x] Kiểm tra cổng B; để mở nếu ADR-008 chưa đạt
-- [x] Không viết chương; không sang Phase C; khóa vẫn `OPEN`
+- [x] Fetch `origin/main`; xác nhận HEAD `172b7278c0a7adb771a6cec47583ba62cab12dce`
+- [x] Ghi waiver: người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30
+- [x] Đối chiếu `library.bib` 30 entry, matrix, gap, citation giải được
+- [x] Đóng cổng B chỉ khi các mục đó đủ
+- [x] Không bịa nguồn; không sang Phase C; khóa vẫn `OPEN`
 - [x] `check_state.py` + `stamp_provenance.py --check`
-- [ ] Commit `[B-T6] Tìm lại nguồn tiếng Việt đã xác minh`; push nhánh làm việc
+- [x] Commit `[B-T7] Đóng phase B theo chấp nhận của người dùng`; push `main` không force

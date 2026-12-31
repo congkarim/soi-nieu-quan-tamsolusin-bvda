@@ -285,6 +285,10 @@ Khớp chỉ đạo người dùng (`2026-08-04`); cân bằng nền tảng lý 
 
 Khi đơn vị đào tạo / tạp chí áp đặt hạn năm hoặc tỷ lệ ngôn ngữ khác; hoặc khi thiếu nguồn tiếng Việt sau tìm kiếm đầy đủ trên cổng đã chốt.
 
+### Waiver đề tài này — B-T7
+
+Ngày `2026-12-31`. Người dùng chấp nhận đóng cổng Phase B của đề tài này dù danh mục đã xác minh có 3/30 nguồn tiếng Việt = 10%, dưới mức ≥ 20%. Waiver chỉ áp dụng cho lần đóng cổng này. Không đổi quy tắc ADR-008 thành mức mới. Không thêm nguồn chưa xác minh để đủ tỷ lệ.
+
 
 ## ADR-009 — Hai profile xuất bản PRE_DATA / FINAL_REAL_DATA và ý nghĩa “DONE khung”
 

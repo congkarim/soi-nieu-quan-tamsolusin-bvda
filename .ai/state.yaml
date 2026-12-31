@@ -5,8 +5,8 @@ phases:
     status: DONE
     gate_passed: "2026-12-31"
   B:
-    status: DOING
-    gate_passed: null
+    status: DONE
+    gate_passed: "2026-12-31"
   C:
     status: TODO
     gate_passed: null

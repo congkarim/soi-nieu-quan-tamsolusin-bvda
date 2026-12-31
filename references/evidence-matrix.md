@@ -1,8 +1,8 @@
-# Evidence matrix — B-T6
+# Evidence matrix — B-T7
 
-Ngày: `2026-12-31`. Mỗi dòng có status. Chỉ khẳng định nội dung đã đọc trên nguồn đã mở. Phase B chưa `DONE`.
+Ngày: `2026-12-31`. Mỗi dòng có status. Chỉ khẳng định nội dung đã đọc trên nguồn đã mở.
 
-B-T6 tìm lại nguồn tiếng Việt trước khi chốt danh mục tối đa 30. Giữ mọi nguồn tiếng Việt đã xác minh, rồi EAU 2026, RCT và tổng quan then chốt về tamsulosin MET. Nguồn đã xác minh nhưng kém liên quan hơn được gỡ khỏi bib; không dùng làm trích dẫn danh mục cuối. Dòng skip tiếng Việt giữ nguyên khi chưa mở được trang tạp chí hoặc toàn văn chính thức.
+Danh mục giữ 30 khóa từ B-T6. B-T7 không thêm nguồn. Người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Dòng skip tiếng Việt giữ nguyên khi chưa mở được trang tạp chí hoặc toàn văn chính thức.
 
 | Ref ID | Bib key | Thiết kế | Quần thể đã đọc | Can thiệp đã đọc | Kết cục đã đọc | Kết quả đã đọc trên nguồn | Status | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

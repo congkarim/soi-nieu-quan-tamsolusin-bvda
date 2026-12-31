@@ -1,7 +1,7 @@
-# Khoảng trống nghiên cứu — B-T6
+# Khoảng trống nghiên cứu — B-T7
 
 Ngày: `2026-12-31`.  
-Chỉ nêu khoảng trống gắn nguồn còn trong danh mục đã xác minh. Phase B chưa đóng cổng, chưa viết chương.
+Chỉ nêu khoảng trống gắn nguồn còn trong danh mục đã xác minh. Chưa viết chương.
 
 ## 1. Những gì y văn đã xác minh cho thấy
 
@@ -13,8 +13,6 @@ Chỉ nêu khoảng trống gắn nguồn còn trong danh mục đã xác minh. 
 - Bài Đà Nẵng 2023: tiến cứu một nhóm, Harnal Ocas 0,4 mg uống lúc 20 giờ, 4 tuần, sỏi đoạn chậu 5–9 mm; thành công 75,5% sau 4 tuần trên 45 người. Đánh giá lại bằng KUB và siêu âm.
 - Bài Trịnh Anh Tuấn và Vũ Nguyễn Khải Ca 2020: tiến cứu một nhóm, tamsulosin 0,4 mg uống lúc 20 giờ, tối đa 2 tuần, sỏi niệu quản 1/3 dưới 5–10 mm trên siêu âm; sỏi đã ra 63,2% trên 152 người. Đánh giá bằng người bệnh tự báo và không thấy sỏi trên siêu âm và KUB.
 
-B-T6 giữ 3 nguồn tiếng Việt đã xác minh. Gap không dựa vào toàn văn hoặc danh mục chưa mở được trang chính thức.
-
 ## 2. Khoảng trống so với đề cương đã khóa
 
 Đề tài đã khóa: tiến cứu, mô tả, một nhóm, sỏi niệu quản đoạn xa < 10 mm trên CT không cản quang, tamsulosin 0,4 mg mỗi ngày trong 1 tháng, Harnal Ocas, CT sau 1 tháng, Bệnh viện Đa khoa Đông Anh.
@@ -24,7 +22,7 @@ B-T6 giữ 3 nguồn tiếng Việt đã xác minh. Gap không dựa vào toàn 
 3. **Mốc đánh giá và cách xác nhận sỏi ra chưa trùng hết.** Đề tài dùng CT tiết niệu sau 1 tháng.
 4. **Cỡ sỏi đề tài là dưới 10 mm, gồm cả sỏi ≤ 5 mm.** Bài Đà Nẵng lấy 5–9 mm. Bài Hà Nội 2020 lấy 5–10 mm trên siêu âm.
 5. **EAU 2026 không nêu liều 0,4 mg và thời gian 1 tháng** trên các trang/PDF đã mở.
-6. **Tỷ lệ tiếng Việt chưa đạt ADR-008.** Danh mục B-T6 có 3/30 nguồn tiếng Việt đã xác minh = 10%. Cần ít nhất 6 nguồn tiếng Việt trên 30 để đạt 20%. Không thêm toàn văn hoặc danh mục chưa mở được trang chính thức.
+6. **Tỷ lệ tiếng Việt dưới ADR-008.** Danh mục có 3/30 nguồn tiếng Việt đã xác minh = 10%. Người dùng đã chấp nhận đóng Phase B với tỷ lệ này. Không thêm nguồn chưa xác minh.
 
 ## 3. Nguồn tiếng Việt chưa xác minh — không trích
 
@@ -43,15 +41,14 @@ Không trích:
 
 Cổng B: `library.bib` verified + evidence matrix + gap; trích dẫn Pandoc `[@key]` giải được; ADR-008 đối chiếu được.
 
-- Bib còn 30 entry đã xác minh.
-- Matrix và gap khớp 30 khóa còn giữ.
-- Tiếng Việt 3/30, dưới 20%.
-- Chương chưa viết; manuscript chưa có `[@key]`.
+- Bib còn 30 entry đã xác minh. Matrix khớp 30 khóa.
+- Gap đã ghi.
+- 30 khóa giải được bằng citeproc và `references/csl/vancouver.csl`. Manuscript chưa có `[@key]`; không có khóa treo.
+- Tiếng Việt 3/30. Người dùng chấp nhận đóng cổng dù dưới 20%. Waiver ghi tại ADR-008 mục B-T7.
 
-Vì vậy cổng B để mở. Không sang Phase C. Không viết chương.
+Cổng B đóng theo chấp nhận của người dùng. Không sang Phase C. Không viết chương.
 
 ## 5. Việc còn lại
 
-- Chỉ đóng cổng B khi tỷ lệ tiếng Việt đạt bằng nguồn đã xác minh, hoặc khi người dùng đổi ADR-008.
-- Viết chương thuộc Phase D.
+- Viết chương thuộc Phase D, sau khi Phase C được mở.
 - Chưa sang Phase C.

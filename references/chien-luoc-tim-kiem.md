@@ -39,7 +39,7 @@ Loại khi:
 
 ## 4. Tỷ lệ tiếng Việt
 
-Danh mục cuối dùng/trích dẫn: tiếng Việt ≥ 20% (ADR-008). B-T6 giữ tối đa 30 nguồn đã xác minh; đếm ghi ở `source-log.md`.
+Danh mục cuối dùng/trích dẫn: tiếng Việt ≥ 20% (ADR-008). B-T6 giữ tối đa 30 nguồn đã xác minh; đếm ghi ở `source-log.md`. B-T7: người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Waiver ghi tại ADR-008.
 
 ## 5. Cổng tìm
 

@@ -1,4 +1,4 @@
-# Source log — B-T6
+# Source log — B-T7
 
 Ngày chạy: `2026-12-31` (UTC+7).  
 Protocol: `references/chien-luoc-tim-kiem.md`.  
@@ -181,12 +181,13 @@ Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; 
 | 16574310 | include | porpiglia2006steroids | Trùng S1 |
 | 16317534 | include | autorino2005tamsulosin | Trùng S1 |
 
-## 3. Đếm danh mục bib sau B-T6
+## 3. Đếm danh mục bib sau B-T7
 
 - Tổng entry `library.bib`: 30
 - Tiếng Việt đã xác minh: 3 (`vuna2015soi`, `dang2023tamsulosin`, `trinhtuan2020tamsulosin`) → 3/30 = 10%
-- B-T5 còn 30 entry, tiếng Việt 2/30. B-T6 thêm 1 nguồn tiếng Việt đã xác minh và gỡ `desio2006tamsulosin`.
+- B-T5 còn 30 entry, tiếng Việt 2/30. B-T6 thêm 1 nguồn tiếng Việt đã xác minh và gỡ `desio2006tamsulosin`. B-T7 không thêm nguồn.
 - ADR-008 yêu cầu tiếng Việt ≥ 20% danh mục cuối. 3/30 chưa đạt. Không dùng bài chưa lấy toàn văn để đủ tỷ lệ.
+- Người dùng chấp nhận đóng Phase B dù 3/30. Waiver ghi tại ADR-008 mục B-T7.
 
 ## 3.1. Khóa giữ trong bib B-T6
 
@@ -215,3 +216,5 @@ Người dùng chọn bỏ qua bài tiếng Việt khi toàn văn không lấy �
 B-T5: người dùng yêu cầu rà thư mục, giữ nguồn quan trọng, tối đa 30, giữ càng nhiều nguồn tiếng Việt đã xác minh càng tốt. Đã giữ cả 2 nguồn tiếng Việt đã xác minh lúc đó. Cổng B không đóng vì ADR-008 chưa đạt.
 
 B-T6: người dùng nêu bài Đà Nẵng 2023 và yêu cầu tìm lại bài tiếng Việt trước khi chốt danh mục 30. Đã mở lại trang và PDF Cần Thơ. Đã xác minh thêm bài Trịnh 2020 trên PDF cả số chính thức. Không trích bản ghi chỉ có danh mục. Cổng B không đóng vì ADR-008 chưa đạt.
+
+B-T7: người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30, dưới mức 20%. Đã ghi waiver. Bib 30 entry, matrix, gap và 30 khóa citeproc giải được. Cổng B đóng. Không sang Phase C.

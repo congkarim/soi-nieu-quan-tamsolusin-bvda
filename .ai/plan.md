@@ -1,13 +1,29 @@
-# Plan — B-T6
+# Plan — B-T7
 
-Phase B đang `DOING`. Người dùng yêu cầu tìm lại bài tiếng Việt về tamsulosin hoặc tống sỏi niệu quản mà mở được toàn văn hoặc trang tạp chí chính thức, trước khi chốt danh mục tối đa 30. Chỉ giữ nguồn đã xác minh. Không trích bản ghi chỉ có danh mục. Giữ mọi nguồn tiếng Việt đã xác minh trước, rồi rút còn tối đa 30.
+## Mục tiêu
 
-Phạm vi: tìm lại nguồn Việt Nam; `library.bib`; matrix; gap; source-log; notes; file quản lý `.ai/`. Không đổi `active_phase`.
+Ghi waiver người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Đóng cổng B chỉ khi bib 30 entry, matrix, gap và citation giải được. Không sang Phase C.
 
-Ngoài phạm vi: viết chương; Phase C; đóng cổng B nếu ADR-008 chưa đạt; thêm toàn văn hoặc danh mục chưa mở được trang chính thức; bịa citation.
+## Phạm vi
 
-Dữ kiện khóa: PICO đề cương; ADR-008 tiếng Việt ≥ 20%; tối đa 30 nguồn; khóa dữ liệu `OPEN`.
+Ghi waiver; đối chiếu cổng; cập nhật state và file quản lý `.ai/` cùng gap/source-log. Không thêm nguồn. Không đổi `library.bib`.
 
-Phương án: mở lại trang chính thức; chỉ bib khi đã đọc toàn văn hoặc trang tạp chí; giữ 3 nguồn tiếng Việt đã xác minh; gỡ một khóa quốc tế kém then chốt hơn để còn 30; đếm lại tỷ lệ; để cổng mở nếu dưới 20%.
+## Ngoài phạm vi
 
-Agent: B1, B2, B3. Kiểm tra: `check_state.py`, provenance.
+Bịa nguồn; viết chương; sang Phase C; sửa ADR-008 thành quy tắc chung mới.
+
+## Dữ kiện khóa
+
+PICO; danh mục 30; tiếng Việt 3/30; khóa dữ liệu `OPEN`.
+
+## Phương án đã làm
+
+Ghi chấp nhận của người dùng. Bib 30 khóa khớp matrix. 30 khóa giải được bằng citeproc. Manuscript chưa có `[@key]`. Cổng B đóng. `active_phase` giữ `B`. C vẫn `TODO`.
+
+## Agent
+
+B1, B2, B3.
+
+## Kiểm tra
+
+`check_state.py` PASS. `stamp_provenance.py --check` PASS (35 files). Citeproc: 30/30 khóa.

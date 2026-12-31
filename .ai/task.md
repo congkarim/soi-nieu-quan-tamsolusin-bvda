@@ -2,7 +2,7 @@
 
 ## ID
 
-`B-T6`
+`B-T7`
 
 ## Phase
 
@@ -14,27 +14,26 @@ B — Tài liệu & trích dẫn
 
 ## Mục tiêu
 
-Tìm lại bài tiếng Việt về tamsulosin hoặc tống sỏi niệu quản mà mở được toàn văn hoặc trang tạp chí chính thức. Chỉ giữ nguồn đã xác minh. Không trích bản ghi chỉ có danh mục. Rút thư mục còn tối đa 30, giữ mọi nguồn tiếng Việt đã xác minh trước. Không bịa citation. Không viết chương. Không sang Phase C. Nếu ADR-008 chưa đạt thì để cổng B mở.
+Ghi việc người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Đóng cổng B chỉ khi các mục còn lại đủ. Không bịa nguồn. Không sang Phase C.
 
 ## Kết quả
 
-- `origin/main` lúc bắt đầu: `47beaded3f1a7ee0cfad02725f734f22c7c35c18`.
-- `active_phase` giữ `B`. `phases.B.status=DOING`. Cổng B chưa đạt.
-- Mở lại trang và PDF chính thức bài Đà Nẵng 2023.
-- Thêm `trinhtuan2020tamsulosin` sau khi mở PDF cả số chính thức Tạp chí Y học Việt Nam Tập 496 Số 2 (2020).
-- Bib còn 30 entry đã xác minh. Tiếng Việt 3/30 = 10%.
-- ADR-008 cần ≥ 20%. Cổng B để mở.
-- Không viết chương. Không sang Phase C. Khóa vẫn `OPEN`.
+- Fetch `origin/main`: `172b7278c0a7adb771a6cec47583ba62cab12dce`.
+- Waiver: người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30 = 10%, dưới 20%. Ghi tại ADR-008 mục B-T7. Không đổi quy tắc ADR-008.
+- `library.bib`: 30 entry, khóa duy nhất, đủ title/year và author hoặc editor. Không thêm nguồn.
+- Evidence matrix: 30 khóa khớp bib; 29 `verified`, `sun2019tamsulosin` `verified_metadata`.
+- Gap đã ghi.
+- Citation: 30 khóa giải được bằng citeproc-py và `references/csl/vancouver.csl`. Manuscript chưa có `[@key]`. Khóa giả `khongcothat2026` không giải thành nguồn.
+- Cổng B đóng. Phase B `DONE`, `gate_passed: "2026-12-31"`. `active_phase` vẫn `B`. Phase C vẫn `TODO`. Khóa `OPEN`.
+- `check_state.py`: PASS. `stamp_provenance.py --check`: PASS (35 files).
 
 ## Ngoài phạm vi
 
-- Viết chương luận văn.
-- Đóng cổng Phase B khi tiêu chí chưa đủ.
-- Thêm nguồn chỉ có danh mục hoặc toàn văn chưa mở.
-- Phase C/D/E/F.
-- Bịa DOI/PMID/tác giả/số liệu.
+- Bịa nguồn hoặc citation.
+- Viết chương.
+- Sang Phase C.
+- Đổi ADR-008 thành quy tắc chung mới.
 
 ## Việc tiếp theo
 
-- Cổng B chỉ xét khi tỷ lệ tiếng Việt đạt bằng nguồn đã xác minh, hoặc khi ADR-008 được đổi.
-- Không sang Phase C khi cổng B còn mở.
+- Phase C chỉ khi người dùng yêu cầu. Không tự mở.
