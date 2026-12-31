@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T5`
+`A-T6`
 
 ## Phase
 
@@ -14,24 +14,26 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Đánh dấu dàn ý đề cương đã chốt theo yêu cầu người dùng. Giữ các ô để trống có chủ đích, gồm số phê duyệt đạo đức. Không sang Phase B.
+Ghi nhận Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày; dùng dàn ý đã chốt làm khung. Chốt tên loại thiết kế. Không tạo file mẫu. Giữ số phê duyệt đạo đức để trống. Kiểm cổng Phase A. Không sang Phase B.
 
 ## Kết quả
 
-- `docs/protocol/de-cuong-chi-tiet.md` đã đánh dấu đã chốt / đã xác nhận.
+- Protocol và R6 đã ghi: đơn vị không có file mẫu trình bày; dùng `docs/protocol/de-cuong-chi-tiet.md` đã chốt làm khung; không có file mẫu trong repo; không tạo file mẫu.
+- Loại thiết kế đã chốt: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh.
 - Số phê duyệt đạo đức vẫn để trống có chủ đích; bản in để điền tay sau.
-- Các ô còn lại vẫn TODO hoặc `CHƯA XÁC MINH`: cách gọi loại thiết kế theo mẫu đơn vị; thành viên nhóm khác; mẫu trình bày đơn vị; nhãn tamsulosin tại Việt Nam; bộ biến số chi tiết; tổng quan và danh mục tham khảo.
-- Phase A chưa `DONE`. Cổng ra còn thiếu mẫu trình bày của đơn vị và cách gọi loại thiết kế theo mẫu đơn vị. Chưa sang Phase B.
+- Cổng Phase A theo `docs/requirements/ban-do-phase-a-f.md` đã đủ: dàn ý đã chốt, có PICO, thiết kế, chọn/loại và khung biến. `phases.A.status=DONE`; `gate_passed: 2026-12-31`.
+- Chưa sang Phase B. `active_phase` vẫn `A`. Phase B–F vẫn `TODO`. Khóa vẫn `OPEN`.
 
 ## Ngoài phạm vi
 
+- Tạo file mẫu trình bày.
+- Điền số phê duyệt đạo đức.
 - Viết chương luận văn.
 - Tìm / thêm tài liệu khoa học.
-- Bịa số phê duyệt đạo đức.
 - Sang Phase B/C.
-- Đánh `phases.A.status=DONE` khi cổng mẫu đơn vị chưa đủ.
+- Mở Phase F.
 
 ## Việc tiếp theo
 
-- Người dùng gửi mẫu trình bày của Bệnh viện Đa khoa Đông Anh và cách gọi loại thiết kế theo mẫu đơn vị nếu muốn đóng cổng Phase A.
-- Chưa sang B/C.
+- Chờ người dùng xác nhận mở Phase B nếu muốn tìm tài liệu.
+- Ô còn để trống có chủ đích hoặc thuộc bước sau: số phê duyệt đạo đức; thành viên nhóm khác; nhãn tamsulosin tại Việt Nam; bộ biến số chi tiết (Phase C); tổng quan và danh mục tham khảo (Phase B).

@@ -1,13 +1,13 @@
-# Plan — A-T5
+# Plan — A-T6
 
-Người dùng yêu cầu khóa dàn ý đề cương. Đánh dấu `docs/protocol/de-cuong-chi-tiet.md` đã chốt / đã xác nhận. Giữ các ô để trống có chủ đích, gồm số phê duyệt đạo đức. Không sang Phase B.
+Người dùng xác nhận Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày; dùng dàn ý đã chốt làm khung. Tên loại thiết kế: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh. Không tạo file mẫu. Giữ số phê duyệt đạo đức để trống. Không sang Phase B.
 
-Phạm vi: dàn ý, README protocol, p1/p2 chỗ trỏ dàn ý, `.ai/context.md`, `.ai/task.md`, `.ai/task-checklist.md`, `.ai/roadmap.md`, `.ai/plan.md`. Giữ `active_phase: A`. Không mở Phase B.
+Phạm vi: `docs/protocol/de-cuong-chi-tiet.md`, `docs/protocol/p2-thiet-ke-chon-mau.md`, chỗ PICO ghi loại thiết kế, README protocol, R6 tại `docs/requirements/thong-tin-can-cung-cap.md` và `.ai/context.md`, file quản lý `.ai/task.md`, `.ai/task-checklist.md`, `.ai/plan.md`, `.ai/roadmap.md`, `.ai/state.yaml`. Giữ `active_phase: A`.
 
-Cổng Phase A theo `docs/requirements/ban-do-phase-a-f.md`: `de-cuong-chi-tiet.md` đã chốt (PICO, thiết kế, chọn/loại, khung biến). A3 còn yêu cầu đủ mục theo mẫu đơn vị. File mẫu Bệnh viện Đa khoa Đông Anh vẫn chưa có; cách gọi loại thiết kế theo mẫu đơn vị vẫn TODO. Vì vậy đánh dấu dàn ý đã chốt theo xác nhận người dùng, nhưng chưa đánh `phases.A.status=DONE` và chưa ghi `gate_passed`.
+Cổng Phase A theo `docs/requirements/ban-do-phase-a-f.md`: `de-cuong-chi-tiet.md` đã chốt (PICO, thiết kế, chọn/loại, khung biến). A3 yêu cầu tồn tại dàn ý, đủ mục bắt buộc, rồi `phases.A.status=DONE` sau xác nhận. Sau khi ghi hai xác nhận, cổng đủ: dàn ý đã chốt; không còn thiếu mẫu đơn vị vì đơn vị không có file mẫu và dàn ý đã chốt là khung; loại thiết kế đã có tên. Số phê duyệt đạo đức để trống có chủ đích, không chặn cổng. Đánh `phases.A.status=DONE` và `gate_passed: 2026-12-31`. Không mở Phase B.
 
-Không thêm `library.bib`. Không viết chương. Không bịa số đạo đức.
+Không thêm `library.bib`. Không viết chương. Không bịa số đạo đức. Không tạo file mẫu.
 
 Khóa variables / sim / real vẫn `OPEN`. Provenance `locked=false` vì LOCK-SIM chưa khóa.
 
-Agent: A3 (`A3-dan-y-de-cuong`). Kiểm tra: `check_state.py`, provenance.
+Agent: A2 (`A2-thiet-ke-chon-mau`) và A3 (`A3-dan-y-de-cuong`). Kiểm tra: `check_state.py`, provenance.

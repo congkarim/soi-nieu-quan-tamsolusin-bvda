@@ -2,14 +2,14 @@
 # Thiết kế nghiên cứu và chọn mẫu
 
 Cập nhật lần cuối: `2026-12-31`  
-Task: `A-T4`  
+Task: `A-T6`  
 Nguồn: thông tin người dùng đã xác nhận trong `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/requirements/thong-tin-can-cung-cap.md` và `.ai/context.md`. Không suy diễn ô chưa chốt.
 
 ## 1. Loại thiết kế
 
-Nghiên cứu tiến cứu, một nhóm, không có nhóm so sánh. Người dùng đã xác nhận nguồn dữ liệu là tiến cứu. Người bệnh trong nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
+Loại thiết kế đã xác nhận: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh. Người dùng đã xác nhận nguồn dữ liệu là tiến cứu. Người bệnh trong nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
 
-Cách phân loại thiết kế theo tên gọi đơn vị đào tạo: `TODO: Cần người dùng cung cấp`. File này không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
+Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
 
 ## 2. Địa điểm và thời gian
 
@@ -77,7 +77,6 @@ Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi 
 
 ## 10. Những gì chưa chốt ở task này
 
-- Cách gọi loại thiết kế theo mẫu đơn vị.
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Bộ biến số chi tiết (Phase C).
 

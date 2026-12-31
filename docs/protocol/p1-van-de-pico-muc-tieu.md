@@ -7,7 +7,7 @@ Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/tho
 
 ## 1. Vấn đề nghiên cứu
 
-Đề tài cơ sở chuyên ngành Thận Tiết niệu, chủ nhiệm BS CKI Nguyễn Chúc Công, thực hiện tại Bệnh viện Đa khoa Đông Anh từ 01/2026 đến 08/2027. Thiết kế đã xác nhận là tiến cứu.
+Đề tài cơ sở chuyên ngành Thận Tiết niệu, chủ nhiệm BS CKI Nguyễn Chúc Công, thực hiện tại Bệnh viện Đa khoa Đông Anh từ 01/2026 đến 08/2027. Loại thiết kế đã xác nhận: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh.
 
 Tên đề tài chính thức: **Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.**
 
@@ -33,7 +33,7 @@ Tuổi đã xác nhận: trên 18 tuổi. Giới đã xác nhận: không cố �
 | --- | --- | --- |
 | P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; tiêu chuẩn chọn và loại ở mục 4 | — |
 | I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng; viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn. Thuốc dùng kèm: chỉ thuốc giảm đau theo thực hành hiện tại khi đau; không dùng thuốc hỗ trợ tống sỏi khác. Nếu sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi thời điểm sỏi ra | — |
-| C — So sánh | Không có nhóm so sánh. Thiết kế đã xác nhận: tiến cứu, một nhóm dùng tamsulosin | — |
+| C — So sánh | Không có nhóm so sánh. Loại thiết kế đã xác nhận: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh | — |
 | O — Kết cục | Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản. Nếu sỏi chưa ra, phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí sỏi. Cỡ sỏi lấy từ CT tiết niệu không cản quang. Kết cục phụ: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra | — |
 
 Thời gian nghiên cứu đã xác nhận: 01/2026 đến 08/2027. Địa điểm đã xác nhận: Bệnh viện Đa khoa Đông Anh.

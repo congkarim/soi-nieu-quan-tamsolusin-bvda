@@ -20,7 +20,7 @@ Cập nhật lần cuối: `2026-12-31`
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
 | R5 | Đơn vị đào tạo / cơ quan | Bệnh viện Đa khoa Đông Anh | |
-| R6 | Mẫu trình bày luận văn | Của Bệnh viện Đa khoa Đông Anh | Chưa có file mẫu; đường dẫn file: TODO: Cần người dùng cung cấp |
+| R6 | Mẫu trình bày luận văn | Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày. Dùng dàn ý đã chốt tại `docs/protocol/de-cuong-chi-tiet.md` làm khung | Không có file mẫu; không tạo file mẫu. Xác nhận người dùng |
 | R7 | Địa điểm–thời gian dự kiến | Địa điểm: Bệnh viện Đa khoa Đông Anh. Thời gian: 01/2026 đến 08/2027. Nơi tuyển: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh | |
 | R8 | Nguồn đối tượng / dữ liệu | Tiến cứu | |
 | R9 | Trạng thái đạo đức nghiên cứu | Chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu | Số quyết định phê duyệt để trống có chủ đích; bản in để trống để điền tay sau. Không bịa số |
