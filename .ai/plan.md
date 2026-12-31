@@ -1,29 +1,29 @@
-# Plan — B-T7
+# Plan — C-T1
 
 ## Mục tiêu
 
-Ghi waiver người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Đóng cổng B chỉ khi bib 30 entry, matrix, gap và citation giải được. Không sang Phase C.
+Mở Phase C. Lập từ điển biến nháp từ protocol đã xác nhận. Khởi động dữ liệu mô phỏng thực hành trình bày. Không khóa khi người dùng chưa xác nhận.
 
 ## Phạm vi
 
-Ghi waiver; đối chiếu cổng; cập nhật state và file quản lý `.ai/` cùng gap/source-log. Không thêm nguồn. Không đổi `library.bib`.
+Dictionary YAML, codebook, phiếu thu thập ẩn danh, script sinh SIM, README sim, cập nhật state và file quản lý `.ai/`.
 
 ## Ngoài phạm vi
 
-Bịa nguồn; viết chương; sang Phase C; sửa ADR-008 thành quy tắc chung mới.
+Khóa LOCK-VAR / LOCK-SIM; viết chương; phân tích kết quả; dữ liệu thật; p-value; bịa biến ngoài protocol.
 
 ## Dữ kiện khóa
 
-PICO; danh mục 30; tiếng Việt 3/30; khóa dữ liệu `OPEN`.
+PICO, thiết kế, tiêu chuẩn chọn/loại, can thiệp, kết cục, kế hoạch thống kê mô tả. Khóa dữ liệu `OPEN`.
 
 ## Phương án đã làm
 
-Ghi chấp nhận của người dùng. Bib 30 khóa khớp matrix. 30 khóa giải được bằng citeproc. Manuscript chưa có `[@key]`. Cổng B đóng. `active_phase` giữ `B`. C vẫn `TODO`.
+Chỉ đưa vào dictionary biến suy ra từ protocol. Các biến lâm sàng chưa xác nhận để ngoài danh sách. SIM dùng seed và `n_sim` thực hành tạm, gắn `nhan_du_lieu=SIM`. CSV gitignore. Không chạy `lock_data.py`.
 
 ## Agent
 
-B1, B2, B3.
+C1, C2. Chưa dùng C3 / C4.
 
 ## Kiểm tra
 
-`check_state.py` PASS. `stamp_provenance.py --check` PASS (35 files). Citeproc: 30/30 khóa.
+`check_state.py` PASS. `stamp_provenance.py --check` PASS (35 files). Cột CSV khớp dictionary. Khóa vẫn `OPEN`.

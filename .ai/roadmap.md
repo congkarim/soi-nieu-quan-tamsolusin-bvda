@@ -19,8 +19,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 ## Trạng thái hiện tại
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
-- `active_phase` trong `.ai/state.yaml`: **B**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C–F: `TODO`.
+- `active_phase` trong `.ai/state.yaml`: **C**.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T1; dictionary nháp; chưa khóa). Phase D–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -29,7 +29,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | --- | --- | --- |
 | A | Vấn đề & đề cương | `DONE` |
 | B | Tài liệu & trích dẫn | `DONE` |
-| C | Biến số & dữ liệu | `TODO` |
+| C | Biến số & dữ liệu | `DOING` |
 | D | Viết chương (.md) | `TODO` |
 | E | Đóng gói bản SIM | `TODO` |
 | F | Dữ liệu thật | `TODO` (chỉ khi có data thật) |
@@ -65,6 +65,12 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | B-T6 | Tìm lại nguồn tiếng Việt đã xác minh | `DONE` / `HANDOFF` |
 | B-T7 | Đóng phase B theo chấp nhận của người dùng | `DONE` / `HANDOFF` |
 
+## Task Phase C
+
+| ID | Task | Trạng thái |
+| --- | --- | --- |
+| C-T1 | Khởi động từ điển biến và dữ liệu mô phỏng | `DONE` / `HANDOFF` |
+
 ## Nhật ký
 
 - `2026-08-26`: Chuyển roadmap sang mô hình A–F (ADR-026); giữ pipeline MD→DOCX→PDF.
@@ -94,3 +100,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: B-T5 rút thư mục còn 30 nguồn đã xác minh; giữ 2 nguồn tiếng Việt; tiếng Việt 2/30; cổng B để mở vì ADR-008; chưa sang C.
 - `2026-12-31`: B-T6 tìm lại nguồn tiếng Việt; thêm `trinhtuan2020tamsulosin`; giữ 3 nguồn tiếng Việt; tiếng Việt 3/30; cổng B để mở vì ADR-008; chưa sang C.
 - `2026-12-31`: B-T7 ghi waiver người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30; cổng B đóng; Phase B `DONE`; chưa sang C.
+- `2026-12-31`: C-T1 mở Phase C; dictionary nháp từ protocol đã xác nhận; SIM thực hành gắn nhãn; chưa khóa LOCK-VAR / LOCK-SIM; chưa viết chương.

@@ -1,0 +1,373 @@
+# Từ điển biến số — bản nháp Phase C / C-T1
+# Nguồn: chỉ dữ kiện đã xác nhận trong đề cương đã chốt.
+# LOCK-VAR: chưa khóa. Người dùng phải xác nhận trước khi khóa.
+# Không chứa dòng người bệnh.
+
+meta:
+  de_tai: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
+  task: C-T1
+  trang_thai: DRAFT
+  lock_var: OPEN
+  version: var-draft-c-t1
+  nguon:
+    - docs/protocol/de-cuong-chi-tiet.md
+    - docs/protocol/p1-van-de-pico-muc-tieu.md
+    - docs/protocol/p2-thiet-ke-chon-mau.md
+  nguyen_tac:
+    - Chỉ biến suy ra được từ protocol đã xác nhận.
+    - Ô chưa chốt để TODO; không bịa biến lâm sàng ngoài protocol.
+    - Không ghi cỡ mẫu nghiên cứu; đề cương không tính cỡ mẫu.
+    - Dữ liệu mô phỏng chỉ để thực hành trình bày; không phải dữ liệu người bệnh.
+
+cot_csv_thu_tu:
+  - ma_nc
+  - nhan_du_lieu
+  - tuoi_nam
+  - gioi
+  - soi_nq_doan_xa
+  - co_soi_luc_chon_mm
+  - ct_khong_can_quang_luc_chon
+  - tc_chon_soi_doan_xa_duoi_10mm
+  - tc_chon_tuoi_tren_18
+  - tc_chon_con_chi_dinh_noi_khoa
+  - tc_chon_dung_tamsulosin
+  - tc_chon_dieu_tri_bvda
+  - tc_loai_chi_dinh_lay_soi
+  - tc_loai_nhiem_khuan_hoac_dau_hoac_than
+  - tc_loai_soi_khong_dat
+  - tc_loai_chong_chi_dinh_thuoc
+  - dung_tamsulosin_0_4mg
+  - harnal_ocas_sang_truoc_an
+  - dung_giam_dau_khi_dau
+  - dung_thuoc_ho_tro_tong_soi_khac
+  - ngay_bat_dau_tamsulosin
+  - soi_ra_truoc_het_1_thang
+  - ngay_soi_ra
+  - da_dung_tamsulosin_khi_soi_ra
+  - ngay_ct_sau_1_thang
+  - ct_sau_1_thang_khong_con_soi_nq
+  - soi_da_ra
+  - vi_tri_soi_con_lai
+  - co_soi_sau_theo_doi_mm
+  - thay_doi_doan
+  - thay_doi_co_mm
+  - so_ngay_den_khi_soi_ra
+
+bien:
+  - ten: ma_nc
+    nhan: Mã nghiên cứu ẩn danh
+    kieu: string
+    vai_tro: dinh_danh_nghien_cuu
+    nguon_protocol: Vận hành Phase C; không dùng số hồ sơ gốc
+    gia_tri: Mã dạng NC-xxx hoặc SIM-xxx; không họ tên, không số hồ sơ
+    bat_buoc: true
+    ghi_chu: Mapping mã nghiên cứu với hồ sơ gốc lưu ngoài Git.
+
+  - ten: nhan_du_lieu
+    nhan: Nhãn nguồn dòng
+    kieu: categorical
+    vai_tro: danh_dau_xuat_xu
+    nguon_protocol: R10 — hiện dùng dữ liệu mô phỏng để hiểu cách trình bày
+    gia_tri:
+      SIM: Dòng mô phỏng, không phải người bệnh thật
+      THAT: Dòng dữ liệu thật; chỉ Phase F
+    bat_buoc: true
+
+  - ten: tuoi_nam
+    nhan: Tuổi
+    kieu: integer
+    don_vi: năm
+    vai_tro: doi_tuong
+    nguon_protocol: Tuổi trên 18
+    mien_gia_tri: "> 18"
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: true
+    chua_chot:
+      - "Cách tính tuổi đến ngày nào: TODO: Cần người dùng cung cấp"
+      - "Tuổi tối đa: TODO: Cần người dùng cung cấp"
+
+  - ten: gioi
+    nhan: Giới
+    kieu: categorical
+    vai_tro: doi_tuong
+    nguon_protocol: Giới không cố định
+    gia_tri:
+      nam: Nam
+      nu: Nữ
+    thong_ke: Số lượng và tỷ lệ nếu mô tả
+    bat_buoc: true
+    chua_chot:
+      - "Mã giới ngoài nam/nữ nếu đơn vị dùng cách ghi khác: TODO: Cần người dùng cung cấp"
+
+  - ten: soi_nq_doan_xa
+    nhan: Sỏi niệu quản đoạn xa lúc chọn
+    kieu: binary
+    vai_tro: doi_tuong
+    nguon_protocol: Sỏi niệu quản đoạn xa
+    gia_tri:
+      1: Có
+      0: Không
+    bat_buoc: true
+
+  - ten: co_soi_luc_chon_mm
+    nhan: Cỡ sỏi lúc chọn
+    kieu: number
+    don_vi: mm
+    vai_tro: doi_tuong
+    nguon_protocol: Cỡ dưới 10 mm, lấy từ CT tiết niệu không cản quang
+    mien_gia_tri: "> 0 và < 10"
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: true
+    chua_chot:
+      - "Cách đo cỡ trên CT (đường kính lớn nhất hay cách khác): TODO: Cần người dùng cung cấp"
+
+  - ten: ct_khong_can_quang_luc_chon
+    nhan: CT tiết niệu không cản quang lúc chọn
+    kieu: binary
+    vai_tro: doi_tuong
+    nguon_protocol: Cỡ sỏi lấy từ CT tiết niệu không cản quang
+    gia_tri:
+      1: Có
+      0: Không
+    bat_buoc: true
+
+  - ten: tc_chon_soi_doan_xa_duoi_10mm
+    nhan: Tiêu chuẩn chọn — sỏi niệu quản đoạn xa, cỡ dưới 10 mm trên CT không cản quang
+    kieu: binary
+    vai_tro: tieu_chuan_chon
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Đạt, 0: Không đạt}
+    bat_buoc: true
+
+  - ten: tc_chon_tuoi_tren_18
+    nhan: Tiêu chuẩn chọn — tuổi trên 18
+    kieu: binary
+    vai_tro: tieu_chuan_chon
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Đạt, 0: Không đạt}
+    bat_buoc: true
+
+  - ten: tc_chon_con_chi_dinh_noi_khoa
+    nhan: Tiêu chuẩn chọn — còn chỉ định điều trị nội khoa, không có chỉ định lấy sỏi
+    kieu: binary
+    vai_tro: tieu_chuan_chon
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Đạt, 0: Không đạt}
+    bat_buoc: true
+
+  - ten: tc_chon_dung_tamsulosin
+    nhan: Tiêu chuẩn chọn — dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng
+    kieu: binary
+    vai_tro: tieu_chuan_chon
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Đạt, 0: Không đạt}
+    bat_buoc: true
+
+  - ten: tc_chon_dieu_tri_bvda
+    nhan: Tiêu chuẩn chọn — điều trị tại Bệnh viện Đa khoa Đông Anh trong 01/2026 đến 08/2027
+    kieu: binary
+    vai_tro: tieu_chuan_chon
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Đạt, 0: Không đạt}
+    bat_buoc: true
+
+  - ten: tc_loai_chi_dinh_lay_soi
+    nhan: Tiêu chuẩn loại — có chỉ định lấy sỏi
+    kieu: binary
+    vai_tro: tieu_chuan_loai
+    nguon_protocol: Khả năng sỏi tự ra thấp, đau kéo dài dù đã giảm đau đủ, tắc nghẽn kéo dài, hoặc suy thận
+    gia_tri: {1: Có tiêu chuẩn loại, 0: Không}
+    bat_buoc: true
+
+  - ten: tc_loai_nhiem_khuan_hoac_dau_hoac_than
+    nhan: Tiêu chuẩn loại — nhiễm khuẩn tiết niệu, đau không kiểm soát được, hoặc chức năng thận xấu đi
+    kieu: binary
+    vai_tro: tieu_chuan_loai
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Có tiêu chuẩn loại, 0: Không}
+    bat_buoc: true
+
+  - ten: tc_loai_soi_khong_dat
+    nhan: Tiêu chuẩn loại — sỏi từ 10 mm trở lên, hoặc không phải sỏi niệu quản đoạn xa
+    kieu: binary
+    vai_tro: tieu_chuan_loai
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Có tiêu chuẩn loại, 0: Không}
+    bat_buoc: true
+
+  - ten: tc_loai_chong_chi_dinh_thuoc
+    nhan: Tiêu chuẩn loại — quá mẫn với tamsulosin, tiền sử hạ huyết áp tư thế, hoặc suy gan nặng
+    kieu: binary
+    vai_tro: tieu_chuan_loai
+    nguon_protocol: docs/protocol/p1-van-de-pico-muc-tieu.md mục 4
+    gia_tri: {1: Có tiêu chuẩn loại, 0: Không}
+    bat_buoc: true
+
+  - ten: dung_tamsulosin_0_4mg
+    nhan: Dùng tamsulosin 0,4 mg mỗi ngày
+    kieu: binary
+    vai_tro: can_thiep
+    nguon_protocol: Tamsulosin 0,4 mg mỗi ngày trong 1 tháng
+    gia_tri: {1: Có, 0: Không}
+    bat_buoc: true
+
+  - ten: harnal_ocas_sang_truoc_an
+    nhan: Harnal Ocas, một viên mỗi sáng, trước bữa ăn
+    kieu: binary
+    vai_tro: can_thiep
+    nguon_protocol: Viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn
+    gia_tri: {1: Đúng cách dùng đã xác nhận, 0: Không}
+    bat_buoc: true
+
+  - ten: dung_giam_dau_khi_dau
+    nhan: Dùng thuốc giảm đau khi đau
+    kieu: binary
+    vai_tro: thuoc_dung_kem
+    nguon_protocol: Chỉ thuốc giảm đau theo thực hành hiện tại khi đau
+    gia_tri: {1: Có, 0: Không}
+    thong_ke: Số lượng và tỷ lệ nếu mô tả
+    bat_buoc: true
+    chua_chot:
+      - "Tên thuốc giảm đau cụ thể: TODO: Cần người dùng cung cấp nếu cần ghi chi tiết"
+
+  - ten: dung_thuoc_ho_tro_tong_soi_khac
+    nhan: Dùng thuốc hỗ trợ tống sỏi khác
+    kieu: binary
+    vai_tro: thuoc_dung_kem
+    nguon_protocol: Không dùng thuốc hỗ trợ tống sỏi khác
+    gia_tri: {1: Có, 0: Không}
+    bat_buoc: true
+    ghi_chu: Protocol đã xác nhận không dùng thuốc hỗ trợ tống sỏi khác. Biến này để ghi nhận lệch protocol nếu xảy ra.
+
+  - ten: ngay_bat_dau_tamsulosin
+    nhan: Ngày bắt đầu dùng tamsulosin
+    kieu: date
+    vai_tro: theo_doi
+    nguon_protocol: Kết cục phụ là số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+    dinh_dang: YYYY-MM-DD
+    bat_buoc: true
+
+  - ten: soi_ra_truoc_het_1_thang
+    nhan: Sỏi ra trước hết 1 tháng
+    kieu: binary
+    vai_tro: theo_doi
+    nguon_protocol: Nếu sỏi ra trước hết 1 tháng thì dừng tamsulosin và ghi thời điểm sỏi ra
+    gia_tri: {1: Có, 0: Không}
+    bat_buoc: true
+
+  - ten: ngay_soi_ra
+    nhan: Ngày ghi nhận sỏi ra
+    kieu: date
+    vai_tro: theo_doi
+    nguon_protocol: Ghi thời điểm sỏi ra
+    dinh_dang: YYYY-MM-DD
+    bat_buoc: false
+    ghi_chu: "Để trống nếu sỏi chưa ra. Cách xác định thời điểm sỏi ra khi người bệnh không quan sát được sỏi: TODO: Cần người dùng cung cấp"
+
+  - ten: da_dung_tamsulosin_khi_soi_ra
+    nhan: Đã dừng tamsulosin khi sỏi ra sớm
+    kieu: binary
+    vai_tro: theo_doi
+    nguon_protocol: Nếu sỏi ra trước hết 1 tháng thì dừng tamsulosin
+    gia_tri: {1: Đã dừng, 0: Không áp dụng hoặc chưa dừng}
+    bat_buoc: false
+
+  - ten: ngay_ct_sau_1_thang
+    nhan: Ngày CT tiết niệu sau 1 tháng dùng thuốc
+    kieu: date
+    vai_tro: ket_cuc
+    nguon_protocol: CT tiết niệu sau 1 tháng dùng thuốc
+    dinh_dang: YYYY-MM-DD
+    bat_buoc: false
+    chua_chot:
+      - "Có bắt buộc chụp CT sau 1 tháng nếu sỏi đã ra sớm hay không: TODO: Cần người dùng cung cấp"
+      - "CT sau 1 tháng là không cản quang hay chỉ CT tiết niệu nói chung: TODO: Cần người dùng cung cấp"
+
+  - ten: ct_sau_1_thang_khong_con_soi_nq
+    nhan: CT tiết niệu sau 1 tháng không còn sỏi niệu quản
+    kieu: binary
+    vai_tro: ket_cuc_chinh
+    nguon_protocol: Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản
+    gia_tri: {1: Không còn sỏi niệu quản, 0: Còn sỏi niệu quản}
+    bat_buoc: false
+
+  - ten: soi_da_ra
+    nhan: Sỏi đã ra
+    kieu: binary
+    vai_tro: ket_cuc_chinh
+    nguon_protocol: Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản
+    gia_tri: {1: Đã ra, 0: Chưa ra}
+    thong_ke: Số lượng và tỷ lệ
+    bat_buoc: true
+    ghi_chu: Bản nháp lấy theo kết quả CT sau 1 tháng. Quan hệ giữa sỏi ra sớm và CT sau 1 tháng chưa chốt.
+
+  - ten: vi_tri_soi_con_lai
+    nhan: Vị trí sỏi còn lại trên CT
+    kieu: categorical
+    vai_tro: ket_cuc_soi_chua_ra
+    nguon_protocol: Nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa
+    gia_tri:
+      doan_gan: Đoạn gần
+      doan_xa: Đoạn xa
+      "": Không áp dụng khi sỏi đã ra
+    bat_buoc: false
+
+  - ten: co_soi_sau_theo_doi_mm
+    nhan: Cỡ sỏi sau theo dõi nếu sỏi chưa ra
+    kieu: number
+    don_vi: mm
+    vai_tro: ket_cuc_soi_chua_ra
+    nguon_protocol: Với sỏi chưa ra, ghi nhận thay đổi cỡ trên CT tiết niệu không cản quang
+    bat_buoc: false
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+
+  - ten: thay_doi_doan
+    nhan: Thay đổi đoạn gần–đoạn xa nếu sỏi chưa ra
+    kieu: categorical
+    vai_tro: dan_xuat
+    nguon_protocol: Sỏi chưa ra — mô tả thay đổi giữa đoạn gần và đoạn xa
+    gia_tri:
+      giu_doan_xa: Vẫn đoạn xa
+      chuyen_doan_gan: Chuyển sang đoạn gần
+      "": Không áp dụng khi sỏi đã ra
+    thong_ke: Số lượng và tỷ lệ trong nhóm sỏi chưa ra
+    bat_buoc: false
+    ghi_chu: Lúc chọn, sỏi là đoạn xa. Không thêm phân loại vị trí ngoài đoạn gần và đoạn xa.
+
+  - ten: thay_doi_co_mm
+    nhan: Thay đổi cỡ sỏi nếu chưa ra
+    kieu: number
+    don_vi: mm
+    vai_tro: dan_xuat
+    nguon_protocol: Thay đổi cỡ trên CT tiết niệu không cản quang
+    cong_thuc: co_soi_sau_theo_doi_mm - co_soi_luc_chon_mm
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: false
+
+  - ten: so_ngay_den_khi_soi_ra
+    nhan: Số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+    kieu: integer
+    don_vi: ngày
+    vai_tro: ket_cuc_phu
+    nguon_protocol: Kết cục phụ đã xác nhận
+    cong_thuc: ngay_soi_ra - ngay_bat_dau_tamsulosin
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: false
+    ghi_chu: Để trống nếu sỏi chưa ra.
+
+khong_dua_vao_dictionary_cho_den_khi_xac_nhan:
+  - Bên sỏi trái/phải
+  - Số viên sỏi hoặc sỏi hai bên
+  - Mức độ ứ nước thận
+  - Điểm đau, IPSS, hoặc thang điểm triệu chứng
+  - Tỷ trọng sỏi HU
+  - Biến cố bất lợi ngoài tiêu chuẩn loại đã xác nhận
+  - Mất theo dõi / bỏ cuộc
+  - Khoa hoặc buồng tuyển cụ thể
+  - Nhãn tamsulosin đang lưu hành tại Việt Nam
+
+thong_ke_da_xac_nhan:
+  - Một nhóm; không kiểm định so sánh; không ghi mức ý nghĩa; không p-value.
+  - Sỏi đã ra sau 1 tháng: số lượng và tỷ lệ.
+  - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang.
+  - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ cho thấy lệch.

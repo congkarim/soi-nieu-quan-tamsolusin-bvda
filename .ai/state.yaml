@@ -1,5 +1,5 @@
 os_version: 2.0.0
-active_phase: B
+active_phase: C
 phases:
   A:
     status: DONE
@@ -8,7 +8,7 @@ phases:
     status: DONE
     gate_passed: "2026-12-31"
   C:
-    status: TODO
+    status: DOING
     gate_passed: null
   D:
     status: TODO

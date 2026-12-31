@@ -1,4 +1,4 @@
-<!-- provenance: phase=B profile=SIM data_version=none locked=false synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Pipeline tìm tài liệu (khung tái dùng)
 
 Ngày tạo khung: `2026-08-26`.  

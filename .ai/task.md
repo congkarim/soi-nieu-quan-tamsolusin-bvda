@@ -2,11 +2,11 @@
 
 ## ID
 
-`B-T7`
+`C-T1`
 
 ## Phase
 
-B — Tài liệu & trích dẫn
+C — Biến số & dữ liệu
 
 ## Trạng thái
 
@@ -14,26 +14,30 @@ B — Tài liệu & trích dẫn
 
 ## Mục tiêu
 
-Ghi việc người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Đóng cổng B chỉ khi các mục còn lại đủ. Không bịa nguồn. Không sang Phase C.
+Mở Phase C. Lập từ điển biến từ dữ kiện protocol đã xác nhận. Khởi động dữ liệu mô phỏng để thực hành trình bày, gắn nhãn SIM rõ. Không khóa LOCK-VAR / LOCK-SIM khi người dùng chưa xác nhận.
 
 ## Kết quả
 
-- Fetch `origin/main`: `172b7278c0a7adb771a6cec47583ba62cab12dce`.
-- Waiver: người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30 = 10%, dưới 20%. Ghi tại ADR-008 mục B-T7. Không đổi quy tắc ADR-008.
-- `library.bib`: 30 entry, khóa duy nhất, đủ title/year và author hoặc editor. Không thêm nguồn.
-- Evidence matrix: 30 khóa khớp bib; 29 `verified`, `sun2019tamsulosin` `verified_metadata`.
-- Gap đã ghi.
-- Citation: 30 khóa giải được bằng citeproc-py và `references/csl/vancouver.csl`. Manuscript chưa có `[@key]`. Khóa giả `khongcothat2026` không giải thành nguồn.
-- Cổng B đóng. Phase B `DONE`, `gate_passed: "2026-12-31"`. `active_phase` vẫn `B`. Phase C vẫn `TODO`. Khóa `OPEN`.
-- `check_state.py`: PASS. `stamp_provenance.py --check`: PASS (35 files).
+- Fetch `origin/main`: `0a17f8143b013c542360383ba19cef1cec9886d0`.
+- `active_phase`: `C`. Phase C `DOING`. Phase B giữ `DONE`.
+- Dictionary nháp: `data/dictionaries/bien-so-tamsulosin.yaml` và `data/dictionaries/codebook-tamsulosin.md`.
+- Phiếu nháp: `data/templates/phieu-thu-thap-tamsulosin.md`.
+- Script SIM: `analysis/scripts/generate_sim_tamsulosin.py`. CSV nằm `data/sim/` và không commit.
+- Khóa variables / sim / real vẫn `OPEN`.
+- Không viết chương. Không bịa tỷ lệ thật hay p-value.
+- `check_state.py`: PASS (`active_phase='C'`). `stamp_provenance.py --check`: PASS (35 files).
+- CSV SIM tái lập với seed `20261231`; cột khớp dictionary; file CSV không commit.
 
 ## Ngoài phạm vi
 
-- Bịa nguồn hoặc citation.
-- Viết chương.
-- Sang Phase C.
-- Đổi ADR-008 thành quy tắc chung mới.
+- Khóa LOCK-VAR / LOCK-SIM / LOCK-REAL.
+- Viết chương luận văn.
+- Phân tích kết quả nghiên cứu.
+- Dữ liệu người bệnh thật.
+- Phase D, E, F.
 
 ## Việc tiếp theo
 
-- Phase C chỉ khi người dùng yêu cầu. Không tự mở.
+- Người dùng xác nhận dictionary, các ô đo lường còn TODO, seed và `n_sim`.
+- Chỉ khóa LOCK-VAR sau xác nhận. Sau đó mới xét LOCK-SIM.
+- Không sang Phase D khi cổng C chưa đủ.

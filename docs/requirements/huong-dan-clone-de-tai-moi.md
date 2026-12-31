@@ -1,4 +1,4 @@
-<!-- provenance: phase=B profile=SIM data_version=none locked=false synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Hướng dẫn clone khung luận văn sang đề tài mới
 
 Tài liệu vận hành để khởi tạo đề tài mới từ **template sạch** AI Project OS **v2.0.0** (phase A–F).

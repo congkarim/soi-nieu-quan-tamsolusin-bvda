@@ -1,4 +1,4 @@
-<!-- provenance: phase=B profile=SIM data_version=none locked=false synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=none locked=false synced=2026-12-31 -->
 <!-- Trang bìa — điền cơ quan / đề tài / tác giả của đề tài mới. -->
 
 **Sở Y tế Hà Nội**

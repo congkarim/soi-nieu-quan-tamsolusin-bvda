@@ -1,4 +1,4 @@
-<!-- provenance: phase=B profile=SIM data_version=none locked=false synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=none locked=false synced=2026-12-31 -->
 # Pipeline làm việc
 
 Ngày chốt khung: `2026-08-04` (ADR-006). Cập nhật vận hành OS v2: `2026-12-31`.  
