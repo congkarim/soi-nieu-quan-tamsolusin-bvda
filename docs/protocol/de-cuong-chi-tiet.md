@@ -18,7 +18,7 @@ Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: `TODO: Cần người
 - Đơn vị: Bệnh viện Đa khoa Đông Anh.
 - Địa điểm nghiên cứu: Bệnh viện Đa khoa Đông Anh.
 - Thời gian nghiên cứu: 01/2026 đến 08/2027.
-- Khoa hoặc bộ phận tuyển người bệnh: `TODO: Cần người dùng cung cấp`.
+- Nơi tuyển người bệnh: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh.
 
 ## 2. Đặt vấn đề
 
@@ -92,7 +92,7 @@ Kết cục phụ: `TODO: Cần người dùng cung cấp`.
 
 ## 10. Chọn mẫu và cỡ mẫu
 
-Tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn. Lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
+Tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
 
 ## 11. Khung biến
 
@@ -120,7 +120,7 @@ Không dùng kiểm định so sánh vì nghiên cứu một nhóm. Không ghi m
 
 ## 13. Đạo đức nghiên cứu
 
-Đang chờ phê duyệt nghiên cứu; giai đoạn xét đề cương nghiên cứu. Số quyết định phê duyệt: chưa có. `TODO: Cần người dùng cung cấp` khi có văn bản.
+Đang chờ phê duyệt nghiên cứu; giai đoạn xét đề cương nghiên cứu. Số quyết định phê duyệt để trống có chủ đích. Bản in để trống ô này để điền tay sau. Không ghi số khi chưa có văn bản.
 
 ## 14. Dữ liệu hiện dùng để trình bày
 
@@ -131,8 +131,7 @@ Hiện dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả.
 - Thuốc dùng kèm.
 - Xử trí khi sỏi ra trước hết 1 tháng.
 - Kết cục phụ.
-- Số phê duyệt đạo đức.
-- Khoa hoặc bộ phận tuyển người bệnh.
+- Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Cách gọi loại thiết kế theo mẫu đơn vị.
 - Cách xác định phân bố lệch khi mô tả biến định lượng.
 - Thành viên nhóm khác.

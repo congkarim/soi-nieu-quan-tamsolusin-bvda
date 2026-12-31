@@ -11,11 +11,11 @@ Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/tho
 
 Tên đề tài chính thức: **Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.**
 
-Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; không có nhóm so sánh; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu.
+Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; không có nhóm so sánh; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu.
 
 Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận, ghi ở mục 4. Mục tiêu cụ thể đã được người dùng xác nhận. Kế hoạch thống kê mô tả đã được người dùng đồng ý, ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` mục 8. Không dùng kiểm định so sánh.
 
-Dữ liệu hiện dùng để hiểu cách trình bày kết quả là dữ liệu mô phỏng; dữ liệu thật sẽ báo sau. Đạo đức nghiên cứu đang chờ phê duyệt, giai đoạn xét đề cương; chưa có số phê duyệt.
+Dữ liệu hiện dùng để hiểu cách trình bày kết quả là dữ liệu mô phỏng; dữ liệu thật sẽ báo sau. Đạo đức nghiên cứu đang chờ phê duyệt, giai đoạn xét đề cương. Số quyết định phê duyệt để trống có chủ đích; bản in để trống để điền tay sau. Không bịa số.
 
 Ngoài hai nhãn đã xác minh dùng để đối chiếu tiêu chuẩn loại liên quan thuốc, file này chưa đưa tổng quan tài liệu. Việc rà tài liệu thuộc Phase B. Không thêm mục vào thư mục tham khảo ở task này.
 
@@ -64,7 +64,7 @@ Nhãn sản phẩm tamsulosin đang dùng tại Bệnh viện Đa khoa Đông An
 
 ## 5. Chọn mẫu
 
-Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn.
+Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh.
 
 Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
 
@@ -84,7 +84,7 @@ Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không t
 - Xử trí khi sỏi ra trước hết 1 tháng.
 - Kết cục phụ.
 - Cách xác định phân bố lệch khi mô tả biến định lượng.
-- Số phê duyệt đạo đức.
+- Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Thành viên nhóm khác (R4b).
 
 Thiết kế nghiên cứu đã ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` (A-T4). Dàn ý đề cương chi tiết đã soạn tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô chưa chốt giữ TODO.

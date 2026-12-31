@@ -15,7 +15,7 @@ Cách phân loại thiết kế theo tên gọi đơn vị đào tạo: `TODO: C
 
 - Địa điểm: Bệnh viện Đa khoa Đông Anh.
 - Thời gian nghiên cứu: 01/2026 đến 08/2027.
-- Khoa hoặc bộ phận tuyển người bệnh: `TODO: Cần người dùng cung cấp`.
+- Nơi tuyển người bệnh: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh.
 
 ## 3. Đối tượng nghiên cứu
 
@@ -52,7 +52,7 @@ Kết cục phụ khác: `TODO: Cần người dùng cung cấp`. Không thêm m
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
-Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn. Cách này thay cho chọn mẫu thuận tiện đã ghi trước đó.
+Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Cách này thay cho chọn mẫu thuận tiện đã ghi trước đó.
 
 Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
 
@@ -74,16 +74,15 @@ Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi 
 
 ## 9. Đạo đức nghiên cứu
 
-Đang chờ phê duyệt nghiên cứu; giai đoạn xét đề cương nghiên cứu. Số quyết định phê duyệt: chưa có. `TODO: Cần người dùng cung cấp` khi có văn bản.
+Đang chờ phê duyệt nghiên cứu; giai đoạn xét đề cương nghiên cứu. Số quyết định phê duyệt để trống có chủ đích. Bản in để trống ô này để điền tay sau. Không ghi số khi chưa có văn bản.
 
 ## 10. Những gì chưa chốt ở task này
 
 - Cách gọi loại thiết kế theo mẫu đơn vị.
-- Khoa hoặc bộ phận tuyển người bệnh.
 - Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng.
 - Kết cục phụ.
 - Cách xác định phân bố lệch khi mô tả biến định lượng.
-- Số phê duyệt đạo đức.
+- Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Bộ biến số chi tiết (Phase C).
 
 Dàn ý đề cương chi tiết đã soạn tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô chưa chốt giữ TODO tại file đó. Đề cương chưa đánh dấu đã chốt.

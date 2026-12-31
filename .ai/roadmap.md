@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T5 soạn dàn ý đề cương chi tiết; ô chưa chốt giữ TODO). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T5 ghi nơi tuyển và để trống số phê duyệt đạo đức). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -70,3 +70,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T4 ghi nhận tuyển liên tiếp thay chọn mẫu thuận tiện; tuổi trên 18; giới không cố định; Harnal Ocas một viên mỗi sáng trước bữa ăn; CT phân loại đoạn gần và đoạn xa, cỡ sỏi từ CT tiết niệu không cản quang; lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu; R12 giữ TODO; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T4 chốt kế hoạch thống kê mô tả: số lượng và tỷ lệ sỏi đã ra; sỏi chưa ra mô tả đổi đoạn và đổi cỡ; biến định lượng trung bình–ĐLC hoặc trung vị nếu lệch; không kiểm định so sánh; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T5 soạn dàn ý đề cương chi tiết từ dữ kiện đã xác nhận; ô chưa chốt giữ TODO; không bịa cỡ mẫu, kiểm định, citation hay số đạo đức; chưa đánh Phase A `DONE`; chưa sang B/C.
+- `2026-12-31`: A-T5 ghi nơi tuyển là người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh; số phê duyệt đạo đức để trống có chủ đích để điền tay sau; chưa chốt thuốc dùng kèm, sỏi ra sớm, kết cục phụ, cách xác định phân bố lệch; Phase A vẫn `DOING`.
