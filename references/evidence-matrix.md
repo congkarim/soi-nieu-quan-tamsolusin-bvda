@@ -1,13 +1,14 @@
-# Evidence matrix — B-T5
+# Evidence matrix — B-T6
 
 Ngày: `2026-12-31`. Mỗi dòng có status. Chỉ khẳng định nội dung đã đọc trên nguồn đã mở. Phase B chưa `DONE`.
 
-B-T5 rút thư mục còn 30 nguồn đã xác minh. Giữ mọi nguồn tiếng Việt đã xác minh, rồi EAU 2026, RCT và tổng quan then chốt về tamsulosin MET. Nguồn đã xác minh nhưng kém liên quan hơn được gỡ khỏi bib; không dùng làm trích dẫn danh mục cuối. Dòng skip tiếng Việt giữ nguyên: không trích toàn văn chưa lấy được.
+B-T6 tìm lại nguồn tiếng Việt trước khi chốt danh mục tối đa 30. Giữ mọi nguồn tiếng Việt đã xác minh, rồi EAU 2026, RCT và tổng quan then chốt về tamsulosin MET. Nguồn đã xác minh nhưng kém liên quan hơn được gỡ khỏi bib; không dùng làm trích dẫn danh mục cuối. Dòng skip tiếng Việt giữ nguyên khi chưa mở được trang tạp chí hoặc toàn văn chính thức.
 
 | Ref ID | Bib key | Thiết kế | Quần thể đã đọc | Can thiệp đã đọc | Kết cục đã đọc | Kết quả đã đọc trên nguồn | Status | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R02 | vuna2015soi | Hướng dẫn | Sỏi niệu quản | Tamsulosin / thuốc chẹn α | Tống sỏi | Tamsulosin dùng phổ biến nhất; khám lại sau 2 tuần; thời gian tối đa 30 ngày theo hầu hết nghiên cứu | verified | PDF mở lại B-T4; hướng dẫn 2015 |
-| R15 | dang2023tamsulosin | Tiến cứu một nhóm | 45 người; sỏi đoạn chậu 5–9 mm; BV Đà Nẵng | Tamsulosin 0,4 mg/ngày, 4 tuần | Thành công sau 4 tuần | 75,5% sau 4 tuần; 71,1% sau 2 tuần | verified | Trang tạp chí mở lại B-T4. Không nhóm chứng. Đánh giá lại bằng KUB và siêu âm; CT không cản quang lúc chẩn đoán. Tóm tắt không ghi tên biệt dược |
+| R15 | dang2023tamsulosin | Tiến cứu một nhóm | 45 người; sỏi đoạn chậu 5–9 mm; BV Đà Nẵng | Harnal Ocas 0,4 mg uống lúc 20 giờ, 4 tuần | Thành công sau 4 tuần | 75,5% sau 4 tuần; 71,1% sau 2 tuần | verified | Trang tạp chí và PDF chính thức mở lại B-T6. Không nhóm chứng. Đánh giá lại bằng KUB và siêu âm; CT không cản quang lúc chẩn đoán. |
+| R19 | trinhtuan2020tamsulosin | Tiến cứu một nhóm | 152 người trên 19 tuổi; sỏi niệu quản 1/3 dưới 5–10 mm trên siêu âm; BV Đại học Y Hà Nội | Tamsulosin 0,4 mg uống lúc 20 giờ, tối đa 2 tuần | Sỏi đã ra sau 2 tuần | 63,2% (96/152); 41,0% sau 1 tuần; thời gian tống sỏi trung bình 7,14 ± 2,23 ngày | verified | PDF cả số chính thức Tập 496 Số 2 (2020), trang 245–248. Không thấy DOI. Thành công: người bệnh tự báo tiểu ra sỏi và không thấy sỏi trên siêu âm và KUB. Cỡ sỏi đo trên siêu âm. Theo dõi có siêu âm, KUB và CT có cản quang. Bảng 1 ghi vị trí phải/trái 65/87; Bảng 3 ghi 71/81 — hai số không khớp trên bản đã đọc. Kết luận ghi cỡ > 5 mm và ≤ 10 mm; phần phương pháp ghi ≥ 5 và ≤ 10 mm. |
 | R01 | eau2026urolithiasis | Hướng dẫn | Sỏi niệu quản người lớn, MET | Thuốc chẹn alpha, off label | Chỉ định MET | Khuyến cáo mạnh MET thuốc chẹn alpha cho sỏi đoạn xa 5–10 mm; mục khác ghi (distal) > 5 mm | verified | Liều 0,4 mg và 1 tháng không thấy trên nguồn EAU đã mở |
 | R03 | pickard2015suspend | RCT đa trung tâm | Người lớn 18–65; một sỏi niệu quản trên CT | Tamsulosin 400 µg, tối đa 4 tuần | Không cần can thiệp thêm trong 4 tuần | Không khác giả dược | verified | Không chỉ đoạn xa |
 | R04 | furyk2016dust | RCT | Người lớn; sỏi đoạn xa ≤ 10 mm trên CT | Tamsulosin 0,4 mg, 28 ngày | Sỏi đã ra trên CT ngày 28 | Không lợi ích chung; phân nhóm 5–10 mm cao hơn giả dược | verified | |
@@ -24,7 +25,6 @@ B-T5 rút thư mục còn 30 nguồn đã xác minh. Giữ mọi nguồn tiếng
 | R60 | sayed2008tamsulosin | RCT | 90 người; sỏi đoạn xa | Diclofenac ± tamsulosin 0,4 mg; 4 tuần | Tỷ lệ sỏi ra | 51,1% so với 88,9% | verified | Theo dõi siêu âm và KUB |
 | R43 | astroza2019tamsulosin | RCT mù đôi | Người lớn; sỏi niệu quản đoạn xa không biến chứng; cấp cứu Chile | Tamsulosin 0,4 mg/ngày + NSAID vs giả dược + NSAID; 21 ngày | Tỷ lệ và thời gian sỏi ra | Không khác biệt có ý nghĩa (P=0,29 và P=0,91) | verified | DOI không thấy trên MEDLINE |
 | R44 | nuraj2017tamsulosin | RCT | 104 người; sỏi đoạn xa 4–10 mm | Tamsulosin 0,4 mg 28 ngày vs giảm đau + uống nhiều | Tỷ lệ sỏi ra | 90,4% so với 71,2% | verified | MeSH có Adolescent |
-| R61 | desio2006tamsulosin | RCT | 96 người; sỏi đoạn xa | Diclofenac + aescin ± tamsulosin 0,4 mg; tối đa 2 tuần | Tỷ lệ sỏi ra | 58,7% so với 90% | verified | |
 | R11 | campschroer2018alpha | Tổng quan Cochrane | 67 nghiên cứu, 10.509 người theo MEDLINE/PMC | Alpha-blockers vs điều trị chuẩn | Stone clearance | Lợi ích nhỏ hơn khi chỉ lấy thử nghiệm giả dược chất lượng cao hơn; hiệu quả kém hơn với sỏi ≤ 5 mm | verified | Trang PMC từng ghi 64 và 67 nghiên cứu; MEDLINE ghi 67 |
 | R10 | hollingsworth2016alpha | Tổng quan | 55 RCT thuốc chẹn alpha | Alpha blockers | Tỷ lệ sỏi ra | Lợi ích lớn hơn ở sỏi lớn hơn; 28 ngày là khoảng theo dõi hay gặp | verified | Không chỉ tamsulosin |
 | R09 | wang2017tamsulosin | Tổng quan | 8 RCT mù đôi, 1384 người | Tamsulosin | Sỏi ra | Lợi ích nhóm 5–10 mm; không thấy ở nhóm sỏi nhỏ | verified | Toàn văn liều từng thử nghiệm `CHƯA XÁC MINH` |
@@ -39,15 +39,14 @@ B-T5 rút thư mục còn 30 nguồn đã xác minh. Giữ mọi nguồn tiếng
 | R16 | — | — | — | — | — | Không trích. Toàn văn không lấy được | skip | Người dùng bỏ qua Bùi Văn Chiến 2014; đã gỡ bib |
 | R17 | — | — | — | — | — | Không trích. PDF khóa | skip | Người dùng bỏ qua Đàm Trung Kiên; đã gỡ bib |
 | R18 | — | — | — | — | — | Không trích. PDF khóa | skip | Người dùng bỏ qua luận văn Trịnh Anh Tuấn; đã gỡ bib |
-| R19 | — | — | — | — | — | Không trích. Trang nhà xuất bản chưa mở | skip | Bài tạp chí Trịnh 2020; không bib |
-| R20 | — | — | — | — | — | Không trích. Không có trang nhà xuất bản đã mở | skip | Lê Đình Khánh Huế 2016; không bib |
+| R20 | — | — | — | — | — | Không trích. Không có trang nhà xuất bản đã mở | skip | Lê Đình Khánh Huế 2016. CSDL Huế và mục lục thư viện chỉ là danh mục. Kho lưu Tạp chí Y học Việt Nam trên trang chính thức dừng ở Tập 450 (2017); không mở được số 445. Không bib |
 | R22 | — | — | — | — | — | Không trích. Chỉ danh mục | skip | Mai Hoàng Dương 2017; không bib |
 | R27 | — | — | — | — | — | Không trích. Trang 403 | skip | nckh.net; `CHƯA XÁC MINH`; không bib |
 
 Không có dòng nào về kết quả tại Bệnh viện Đa khoa Đông Anh.
 
-## Nguồn đã xác minh nhưng gỡ khỏi bib B-T5
+## Nguồn đã xác minh nhưng gỡ khỏi bib B-T5/B-T6
 
-Các khóa sau đã mở MEDLINE hoặc toàn văn ở B-T2/B-T3, nhưng không giữ trong danh mục tối đa 30 vì so sánh thuốc khác, phối hợp, sau can thiệp, hoặc kém then chốt hơn với đề tài tamsulosin đơn thuần:
+Các khóa sau đã mở MEDLINE hoặc toàn văn ở B-T2/B-T3, nhưng không giữ trong danh mục tối đa 30 vì so sánh thuốc khác, phối hợp, sau can thiệp, hoặc kém then chốt hơn với đề tài tamsulosin đơn thuần. B-T6 gỡ thêm `desio2006tamsulosin` để giữ nguồn tiếng Việt mới xác minh trong giới hạn 30:
 
-`khalid2026silodosin`, `hasan2026cetirizine`, `mohsenirad2026tolterodine`, `ebrahimpour2025met`, `kazemi2025dexamethasone`, `sun2024tadalafil`, `belkovsky2023tadalafil`, `abdelaal2023met`, `sharma2022alphablockers`, `kucukpolat2022tamsulosin`, `sharma2021metdrugs`, `gok2021gilaburu`, `gur2021met`, `falahatkar2021tamsulosin`, `singal2017alfuzosin`, `elgalaly2016silodosin`, `ahmad2015tamsulosin`, `alizadeh2014tamsulosin`, `ye2011nifedipine`, `arrabal2010tamsulosin`, `porpiglia2009secondcycle`, `dellabella2005tamsulosin`, `reda2024tadalafil`, `palmisano2019bromelain`, `gharib2018silodosin`, `celik2018tadalafil`, `rahman2018silodosin`, `senturk2018alphablockers`, `arda2017silodosin`, `kc2016tadalafil`, `wang2016nifedipine`, `kumar2015met`, `dellatti2015silodosin`, `balci2014nifedipine`, `imperatore2014silodosin`, `jayant2014tadalafil`, `gandhi2013nifedipine`, `kumar2013naftopidil`, `elgamal2012citrate`, `zhou2011naftopidil`, `aldemir2011rowatinex`, `griwan2010tamsulosin`, `ahmed2010alfuzosin`, `zhang2009eswl`, `erturhan2007tolterodine`, `porpiglia2006steroids`, `autorino2005tamsulosin`, `dellabella2005steroids`, `avdoshin2005tamsulosin`, `kupeli2004tamsulosin`.
+`khalid2026silodosin`, `hasan2026cetirizine`, `mohsenirad2026tolterodine`, `ebrahimpour2025met`, `kazemi2025dexamethasone`, `sun2024tadalafil`, `belkovsky2023tadalafil`, `abdelaal2023met`, `sharma2022alphablockers`, `kucukpolat2022tamsulosin`, `sharma2021metdrugs`, `gok2021gilaburu`, `gur2021met`, `falahatkar2021tamsulosin`, `singal2017alfuzosin`, `elgalaly2016silodosin`, `ahmad2015tamsulosin`, `alizadeh2014tamsulosin`, `ye2011nifedipine`, `arrabal2010tamsulosin`, `porpiglia2009secondcycle`, `dellabella2005tamsulosin`, `reda2024tadalafil`, `palmisano2019bromelain`, `gharib2018silodosin`, `celik2018tadalafil`, `rahman2018silodosin`, `senturk2018alphablockers`, `arda2017silodosin`, `kc2016tadalafil`, `wang2016nifedipine`, `kumar2015met`, `dellatti2015silodosin`, `balci2014nifedipine`, `imperatore2014silodosin`, `jayant2014tadalafil`, `gandhi2013nifedipine`, `kumar2013naftopidil`, `elgamal2012citrate`, `zhou2011naftopidil`, `aldemir2011rowatinex`, `griwan2010tamsulosin`, `ahmed2010alfuzosin`, `zhang2009eswl`, `erturhan2007tolterodine`, `porpiglia2006steroids`, `autorino2005tamsulosin`, `dellabella2005steroids`, `avdoshin2005tamsulosin`, `kupeli2004tamsulosin`, `desio2006tamsulosin`.

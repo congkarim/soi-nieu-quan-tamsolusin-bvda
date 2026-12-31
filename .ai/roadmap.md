@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **B**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DOING` (B-T5 rút gọn thư mục còn tối đa 30 nguồn; cổng B chưa đạt). Phase C–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DOING` (B-T6 tìm lại nguồn tiếng Việt; cổng B chưa đạt). Phase C–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -62,6 +62,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | B-T3 | Xác minh các bản ghi MEDLINE còn lại | `DONE` / `HANDOFF` |
 | B-T4 | Bỏ qua toàn văn tiếng Việt chưa lấy được | `DONE` / `HANDOFF` |
 | B-T5 | Rút gọn thư mục còn tối đa 30 nguồn | `DONE` / `HANDOFF` |
+| B-T6 | Tìm lại nguồn tiếng Việt đã xác minh | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -90,3 +91,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: B-T3 mở MEDLINE 30 PMID pending; thêm 29 entry BibTeX; loại 1 bản ghi sau tán; tiếng Việt tạm 5/83; chưa đóng cổng B; chưa sang C.
 - `2026-12-31`: B-T4 ghi quyết định bỏ qua toàn văn tiếng Việt chưa lấy được; gỡ 3 bib chưa xác minh toàn văn; tiếng Việt xác minh 2/80; cổng B để mở vì ADR-008; chưa sang C.
 - `2026-12-31`: B-T5 rút thư mục còn 30 nguồn đã xác minh; giữ 2 nguồn tiếng Việt; tiếng Việt 2/30; cổng B để mở vì ADR-008; chưa sang C.
+- `2026-12-31`: B-T6 tìm lại nguồn tiếng Việt; thêm `trinhtuan2020tamsulosin`; giữ 3 nguồn tiếng Việt; tiếng Việt 3/30; cổng B để mở vì ADR-008; chưa sang C.

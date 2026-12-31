@@ -1,10 +1,10 @@
-# Source log — B-T5
+# Source log — B-T6
 
 Ngày chạy: `2026-12-31` (UTC+7).  
 Protocol: `references/chien-luoc-tim-kiem.md`.  
 Chỉ ghi số kết quả và quyết định sau khi mở nguồn. Snippet không dùng làm bằng chứng.
 
-B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID còn `pending` sau B-T2. B-T4 ghi quyết định người dùng bỏ qua bài tiếng Việt khi toàn văn không lấy được. B-T5 rút danh mục còn tối đa 30 nguồn đã xác minh.
+B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID còn `pending` sau B-T2. B-T4 ghi quyết định người dùng bỏ qua bài tiếng Việt khi toàn văn không lấy được. B-T5 rút danh mục còn tối đa 30 nguồn đã xác minh. B-T6 tìm lại nguồn tiếng Việt trước khi chốt danh mục tối đa 30.
 
 ## 1. Lần tìm
 
@@ -20,6 +20,15 @@ B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID c
 | S8 | NCBI E-utilities PubMed MEDLINE | 30 PMID `pending` sau B-T2 | 30 bản ghi MEDLINE | B-T3; chỉ bib khi xác minh và liên quan sỏi ra / tamsulosin / MET |
 | S9 | Quyết định người dùng B-T4 | Bỏ qua bài tiếng Việt khi toàn văn không lấy được | — | Không mở lại toàn văn đã thất bại; không trích; gỡ bib nếu chỉ có danh mục/mục lục |
 | S10 | Rút gọn B-T5 | Giữ nguồn đã xác minh, tối đa 30 | 30 | Giữ 2 nguồn tiếng Việt đã xác minh; gỡ 50 khóa kém then chốt hơn |
+| S11 | NCBI E-utilities PubMed | `tamsulosin AND (Vietnam[Affiliation] OR Vietnamese[Language] OR Hanoi[Affiliation] OR "Da Nang"[Affiliation] OR "Can Tho"[Affiliation] OR Hue[Affiliation])` | 1 | PMID 41914321; BPH / nguy cơ đái tháo đường; exclude |
+| S12 | NCBI E-utilities PubMed | `(ureteral OR ureteric) AND (tamsulosin OR expulsive) AND Vietnamese[Language]` | 0 | Không có bản ghi |
+| S13 | NCBI E-utilities PubMed | `ureteral stones AND Vietnam[Affiliation]` | 7 | Đã mở esummary; loại vì phẫu thuật, thành phần sỏi, ca bệnh, hoặc không phải sỏi niệu quản |
+| S14 | Tạp chí Y Dược học Cần Thơ | `https://tapchi.ctump.edu.vn/index.php/ctump/search/search?query=tamsulosin` | 3 | Chỉ 1 bài sỏi niệu quản: `dang2023tamsulosin`. Hai bài còn lại là BPH |
+| S15 | Tạp chí Y học Việt Nam | Trang số Tập 496 Số 2 (2020): `https://tapchiyhocvietnam.vn/index.php/vmj/issue/view/73` và PDF cả số `.../article/download/2851/2645` | 1 bài tamsulosin trên PDF 342 trang | Xác minh Trịnh Anh Tuấn, Vũ Nguyễn Khải Ca, trang 245–248. Không thấy DOI |
+| S16 | Tạp chí Y học Việt Nam | Kho lưu trang 8–12; tìm Tập 445 (2016) | Không thấy số 445 | Kho lưu đã mở dừng ở Tập 450 Số 1 (2017). Không trích bài Huế 2016 |
+| S17 | Tạp chí Y học Việt Nam | PDF chính thức 7 số chuyên đề Hội Tiết niệu 2021–2024 | 7 PDF | Không thấy chữ tamsulosin. Các chỗ khớp alpha-blocker là LUTS/BPH hoặc thượng thận |
+| S18 | CTUMP / JMP Huế / VJOL / YH TP.HCM | Tìm tamsulosin và sỏi niệu quản | Không thêm bài MET đã mở | JMP: không thấy bài tamsulosin sỏi niệu quản. Đào Quang Oánh 2018 đã mở PDF; chủ đề nội soi, không bib MET |
+| S19 | Tái mở B-T6 | HMU, Duy Tân, CSDL Huế, yhth.vn, nckh.net, DLU | Không mở được toàn văn chính thức | Giữ skip. Không trích danh mục |
 
 ## 2. Sàng lọc
 
@@ -33,7 +42,7 @@ Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; 
 | R16 | Bùi Văn Chiến 2014 | skip | — | Toàn văn không lấy được. Gỡ `buichien2014tamsulosin`. Không trích |
 | R17 | Đàm Trung Kiên HMU | skip | — | PDF Restricted Access. Gỡ `damkien2020tamsulosin`. Không trích |
 | R18 | Trịnh Anh Tuấn luận văn HMU | skip | — | PDF Restricted Access. Gỡ `trinhtuan2020luanvan`. Không trích |
-| R19 | Trịnh Anh Tuấn bài tạp chí 2020 | skip | — | Trang nhà xuất bản chưa mở. Không bib. Không trích |
+| R19 | Trịnh Anh Tuấn bài tạp chí 2020 | include | trinhtuan2020tamsulosin | B-T6 mở trang số và PDF cả số chính thức Tập 496 Số 2 (2020), trang 245–248 |
 | R20 | Lê Đình Khánh Huế 2016 | skip | — | Không có trang nhà xuất bản đã mở. Không bib. Không trích |
 | R21 | Nguyễn Đức Cường 2010 | exclude | — | Sau tán sỏi ngoài cơ thể |
 | R22 | Mai Hoàng Dương BSNT 2017 | skip | — | Chỉ danh mục; toàn văn chưa mở. Không bib. Không trích |
@@ -172,16 +181,16 @@ Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; 
 | 16574310 | include | porpiglia2006steroids | Trùng S1 |
 | 16317534 | include | autorino2005tamsulosin | Trùng S1 |
 
-## 3. Đếm danh mục bib sau B-T5
+## 3. Đếm danh mục bib sau B-T6
 
 - Tổng entry `library.bib`: 30
-- Tiếng Việt đã xác minh: 2 (`vuna2015soi`, `dang2023tamsulosin`) → 2/30 ≈ 6,7%
-- B-T4 còn 80 entry, tiếng Việt 2/80. B-T5 giữ mọi nguồn tiếng Việt đã xác minh.
-- ADR-008 yêu cầu tiếng Việt ≥ 20% danh mục cuối. 2/30 chưa đạt. Không dùng bài chưa lấy toàn văn để đủ tỷ lệ.
+- Tiếng Việt đã xác minh: 3 (`vuna2015soi`, `dang2023tamsulosin`, `trinhtuan2020tamsulosin`) → 3/30 = 10%
+- B-T5 còn 30 entry, tiếng Việt 2/30. B-T6 thêm 1 nguồn tiếng Việt đã xác minh và gỡ `desio2006tamsulosin`.
+- ADR-008 yêu cầu tiếng Việt ≥ 20% danh mục cuối. 3/30 chưa đạt. Không dùng bài chưa lấy toàn văn để đủ tỷ lệ.
 
-## 3.1. Khóa giữ trong bib B-T5
+## 3.1. Khóa giữ trong bib B-T6
 
-`vuna2015soi`, `dang2023tamsulosin`, `eau2026urolithiasis`, `pickard2015suspend`, `furyk2016dust`, `ye2018tamsulosin`, `meltzer2018tamsulosin`, `vincendeau2010tamsulosin`, `abdelmeguid2010tamsulosin`, `hermanns2009tamsulosin`, `ferre2009tamsulosin`, `alansari2010tamsulosin`, `ochoa2011tamsulosin`, `erdogan2024duration`, `lojanapiwat2008tamsulosin`, `sayed2008tamsulosin`, `astroza2019tamsulosin`, `nuraj2017tamsulosin`, `desio2006tamsulosin`, `campschroer2018alpha`, `hollingsworth2016alpha`, `wang2017tamsulosin`, `cui2019tamsulosin`, `tao2019tamsulosin`, `malo2014tamsulosin`, `yang2026tamsulosin`, `kroczak2017met`, `lu2012tamsulosin`, `sun2019tamsulosin`, `benitez2015tamsulosin`.
+`vuna2015soi`, `dang2023tamsulosin`, `trinhtuan2020tamsulosin`, `eau2026urolithiasis`, `pickard2015suspend`, `furyk2016dust`, `ye2018tamsulosin`, `meltzer2018tamsulosin`, `vincendeau2010tamsulosin`, `abdelmeguid2010tamsulosin`, `hermanns2009tamsulosin`, `ferre2009tamsulosin`, `alansari2010tamsulosin`, `ochoa2011tamsulosin`, `erdogan2024duration`, `lojanapiwat2008tamsulosin`, `sayed2008tamsulosin`, `astroza2019tamsulosin`, `nuraj2017tamsulosin`, `campschroer2018alpha`, `hollingsworth2016alpha`, `wang2017tamsulosin`, `cui2019tamsulosin`, `tao2019tamsulosin`, `malo2014tamsulosin`, `yang2026tamsulosin`, `kroczak2017met`, `lu2012tamsulosin`, `sun2019tamsulosin`, `benitez2015tamsulosin`.
 
 Các khóa đã xác minh nhưng gỡ khỏi bib ghi tại `evidence-matrix.md`. Bảng sàng PubMed phía trên giữ lịch sử include trước khi rút gọn.
 
@@ -193,7 +202,7 @@ Các khóa đã xác minh nhưng gỡ khỏi bib ghi tại `evidence-matrix.md`.
 | HMU hmu/3439 PDF | Restricted Access | skip; gỡ bib |
 | Duy Tân Bùi 2014 | Danh mục mở; toàn văn không có trên trang | skip; gỡ bib |
 | HMTU Y học thực hành 2014 | Trang bộ sưu tập chỉ liệt kê số 1 và số 4 | skip |
-| thuvienso Trịnh 2020 | Bản trích thứ cấp; không dùng làm bằng chứng | skip; không bib |
+| thuvienso Trịnh 2020 | Bản trích thứ cấp; không dùng làm bằng chứng | Không dùng trang này. B-T6 xác minh bằng PDF cả số chính thức |
 | CSDL Huế 22409 | Vẫn `Tạp chí Trong nước`; không toàn văn | skip; không bib |
 | humed danh mục BSNT 2017 | Có tên đề tài Mai Hoàng Dương; không toàn văn | skip; không bib |
 | nckh.net | 403 | skip; không bib |
@@ -203,4 +212,6 @@ Các khóa đã xác minh nhưng gỡ khỏi bib ghi tại `evidence-matrix.md`.
 
 Người dùng chọn bỏ qua bài tiếng Việt khi toàn văn không lấy được. Phase B chỉ dùng nguồn đã xác minh. Không trích toàn văn chưa mở.
 
-B-T5: người dùng yêu cầu rà thư mục, giữ nguồn quan trọng, tối đa 30, giữ càng nhiều nguồn tiếng Việt đã xác minh càng tốt. Đã giữ cả 2 nguồn tiếng Việt đã xác minh. Cổng B không đóng vì ADR-008 chưa đạt.
+B-T5: người dùng yêu cầu rà thư mục, giữ nguồn quan trọng, tối đa 30, giữ càng nhiều nguồn tiếng Việt đã xác minh càng tốt. Đã giữ cả 2 nguồn tiếng Việt đã xác minh lúc đó. Cổng B không đóng vì ADR-008 chưa đạt.
+
+B-T6: người dùng nêu bài Đà Nẵng 2023 và yêu cầu tìm lại bài tiếng Việt trước khi chốt danh mục 30. Đã mở lại trang và PDF Cần Thơ. Đã xác minh thêm bài Trịnh 2020 trên PDF cả số chính thức. Không trích bản ghi chỉ có danh mục. Cổng B không đóng vì ADR-008 chưa đạt.

@@ -2,7 +2,7 @@
 
 ## ID
 
-`B-T5`
+`B-T6`
 
 ## Phase
 
@@ -14,13 +14,15 @@ B — Tài liệu & trích dẫn
 
 ## Mục tiêu
 
-Rà thư mục, giữ nguồn quan trọng, tối đa 30, giữ mọi nguồn tiếng Việt đã xác minh. Cập nhật matrix và gap. Không thêm toàn văn tiếng Việt chưa xác minh. Không bịa citation. Không viết chương. Không sang Phase C. Nếu ADR-008 chưa đạt thì để cổng B mở.
+Tìm lại bài tiếng Việt về tamsulosin hoặc tống sỏi niệu quản mà mở được toàn văn hoặc trang tạp chí chính thức. Chỉ giữ nguồn đã xác minh. Không trích bản ghi chỉ có danh mục. Rút thư mục còn tối đa 30, giữ mọi nguồn tiếng Việt đã xác minh trước. Không bịa citation. Không viết chương. Không sang Phase C. Nếu ADR-008 chưa đạt thì để cổng B mở.
 
 ## Kết quả
 
-- `origin/main` lúc bắt đầu: `748a7793660e4ca43af3098dd703d8c63d37d6c8`.
+- `origin/main` lúc bắt đầu: `47beaded3f1a7ee0cfad02725f734f22c7c35c18`.
 - `active_phase` giữ `B`. `phases.B.status=DOING`. Cổng B chưa đạt.
-- Bib còn 30 entry đã xác minh. Tiếng Việt 2/30 ≈ 6,7%.
+- Mở lại trang và PDF chính thức bài Đà Nẵng 2023.
+- Thêm `trinhtuan2020tamsulosin` sau khi mở PDF cả số chính thức Tạp chí Y học Việt Nam Tập 496 Số 2 (2020).
+- Bib còn 30 entry đã xác minh. Tiếng Việt 3/30 = 10%.
 - ADR-008 cần ≥ 20%. Cổng B để mở.
 - Không viết chương. Không sang Phase C. Khóa vẫn `OPEN`.
 
@@ -28,7 +30,7 @@ Rà thư mục, giữ nguồn quan trọng, tối đa 30, giữ mọi nguồn ti
 
 - Viết chương luận văn.
 - Đóng cổng Phase B khi tiêu chí chưa đủ.
-- Thêm toàn văn tiếng Việt chưa lấy được.
+- Thêm nguồn chỉ có danh mục hoặc toàn văn chưa mở.
 - Phase C/D/E/F.
 - Bịa DOI/PMID/tác giả/số liệu.
 
