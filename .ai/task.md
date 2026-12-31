@@ -14,25 +14,25 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận. Ghi nhận các ô người dùng vừa chốt. Ô chưa chốt giữ TODO hoặc đề xuất chờ đồng ý. Giữ Phase A.
+Ghi nhận thay đổi đề tài đã xác nhận: tên chính thức mới, quần thể sỏi niệu quản đoạn xa, bỏ nhóm so sánh. Mục tiêu cụ thể giữ đề xuất. Giữ Phase A.
 
 ## Kết quả
 
-- Cập nhật `docs/protocol/p1-van-de-pico-muc-tieu.md`.
-- P đã xác nhận: người bệnh sỏi niệu quản tại Bệnh viện Đa khoa Đông Anh; cả ba vị trí niệu quản; cỡ dưới 10 mm. Tuổi, giới giữ TODO. Tiêu chuẩn chọn và loại giữ đề xuất / TODO, chờ người dùng đồng ý.
-- I đã xác nhận: nhóm thuốc nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng. Dạng bào chế, thời điểm uống, thuốc dùng kèm giữ TODO.
-- C đã xác nhận: một nhóm dùng phác đồ thuốc hiện tại của khoa Ngoại tổng hợp; một nhóm dùng thuốc nghiên cứu. Chi tiết phác đồ hiện tại giữ TODO.
-- O đã xác nhận: sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu chưa ra thì dùng CT để đo và ghi nhận thay đổi vị trí sỏi. Cách đo trên CT giữ TODO.
-- Chọn mẫu đã xác nhận: thuận tiện. Không ghi số cỡ mẫu.
-- Mục tiêu chung trùng tên đề tài. Mục tiêu cụ thể giữ đề xuất / TODO, chờ người dùng đồng ý.
-- Cập nhật `.ai/context.md` phần vấn đề / mục tiêu.
-- Không thêm tài liệu vào thư mục tham khảo. Không bịa cỡ mẫu, kiểm định, p-value, số phê duyệt đạo đức.
+- Tên chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Chính tả hoạt chất: tamsulosin.
+- Cập nhật form R4, `.ai/context.md`, `start.md`, stub bìa, và `docs/protocol/p1-van-de-pico-muc-tieu.md`.
+- P: người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; cỡ dưới 10 mm. Không còn cả ba vị trí. Tuổi, giới giữ TODO. Tiêu chuẩn chọn và loại giữ đề xuất / TODO.
+- I: tamsulosin 0,4 mg mỗi ngày trong 1 tháng. Dạng bào chế, thời điểm uống, thuốc dùng kèm giữ TODO.
+- C: không có nhóm so sánh. Thiết kế tiến cứu, một nhóm dùng tamsulosin.
+- O giữ định nghĩa đã xác nhận: CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu chưa ra thì dùng CT để đo và ghi nhận thay đổi vị trí sỏi.
+- Chọn mẫu thuận tiện. Không ghi số cỡ mẫu.
+- Mục tiêu chung trùng tên đề tài mới. Mục tiêu cụ thể giữ đề xuất / TODO.
+- Khóa vẫn `OPEN`; không đánh STALE vì chưa có khóa `LOCKED` và Phase A chưa `DONE`. Không mở Phase C.
 
 ## Ngoài phạm vi
 
 - Viết chương luận văn.
 - Tìm / thêm tài liệu khoa học.
-- Chốt tiêu chuẩn chọn, tiêu chuẩn loại, mục tiêu cụ thể khi người dùng chưa đồng ý.
+- Chốt mục tiêu cụ thể khi người dùng chưa đồng ý.
 - Bịa cỡ mẫu, tỷ lệ, p-value, citation, thành viên nhóm chưa nêu tên.
 - Sang Phase B/C.
 

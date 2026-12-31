@@ -7,7 +7,7 @@
 
 **ĐỀ TÀI**
 
-### Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
+### Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
 
 **Chủ nhiệm đề tài:** BS CKI Nguyễn Chúc Công
 

@@ -1,14 +1,16 @@
 # Plan — A-T3
 
-Ghi nhận thông tin người dùng vừa xác nhận vào file PICO và ghi chú Phase A.
+Ghi nhận thay đổi đề tài người dùng đã xác nhận: tên chính thức mới, quần thể sỏi niệu quản đoạn xa, bỏ nhóm so sánh.
 
-Phạm vi: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `.ai/context.md`, `.ai/task.md` / checklist / roadmap / plan. Giữ Phase A.
+Phạm vi: form R*, `.ai/context.md`, `start.md`, stub bìa, `docs/protocol/p1-van-de-pico-muc-tieu.md`, `.ai/task.md` / checklist / roadmap / plan. Giữ Phase A.
 
-Thông tin được ghi vì đã xác nhận: vị trí sỏi cả ba vị trí niệu quản; cỡ sỏi dưới 10 mm; so sánh một nhóm dùng phác đồ thuốc hiện tại của khoa Ngoại tổng hợp và một nhóm dùng thuốc nghiên cứu; định nghĩa sỏi đã ra bằng CT tiết niệu sau 1 tháng dùng thuốc; nếu sỏi chưa ra thì dùng CT để đo và ghi nhận thay đổi vị trí sỏi; chọn mẫu thuận tiện.
+Tên chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Chính tả hoạt chất: tamsulosin.
 
-Không ghi tiêu chuẩn chọn, tiêu chuẩn loại, hoặc mục tiêu cụ thể như đã chốt. Các mục đó giữ đề xuất / TODO, chờ người dùng đồng ý. Không tự thêm tiêu chuẩn chọn hoặc loại. Không bịa số cỡ mẫu.
+P: sỏi niệu quản đoạn xa, cỡ dưới 10 mm. Không còn cả ba vị trí. Không có nhóm so sánh. Không nêu thuốc hay khoa làm nhóm đối chứng.
 
-Khóa: variables / sim / real vẫn `OPEN`. Không đụng bản thảo chương, bib, dữ liệu.
+Mục tiêu cụ thể giữ đề xuất / TODO. Không bịa số cỡ mẫu.
+
+Khóa: variables / sim / real đang `OPEN`; Phase A chưa `DONE`. Quy tắc STALE chỉ áp dụng khi khóa đang `LOCKED` hoặc Phase A đã `DONE`. Không đánh STALE. Không mở Phase C.
 
 Agent: A1 (`A1-van-de-pico`). Kiểm tra: `check_state.py`, provenance.
 
