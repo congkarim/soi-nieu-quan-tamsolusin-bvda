@@ -1,0 +1,145 @@
+{
+  "data_version": "sim-v1.0",
+  "profile": "SIM",
+  "nhan": "SIM / mô phỏng",
+  "canh_bao": "Toàn bộ số liệu là mô phỏng. Không phải kết quả nghiên cứu thật. Không có p-value.",
+  "source": "data/sim/tamsulosin-sim-v1.0.csv",
+  "seed": 20261231,
+  "n_sim": 20,
+  "n_sim_khong_phai_co_mau_nghien_cuu": true,
+  "analyzed_on": "2026-12-31",
+  "khong_kiem_dinh_so_sanh": true,
+  "values": {
+    "n_sim": 20,
+    "nen.tuoi": {
+      "n": 20,
+      "min": 24.0,
+      "max": 79.0,
+      "mean": 47.35,
+      "sd": 18.952225254709884,
+      "median": 45.5,
+      "q1": 32.0,
+      "q3": 65.25,
+      "bieu_do_lech": true,
+      "phuong_phap": "trung_vi",
+      "tom_tat": "SIM trung vị 45.5 (khoảng tứ phân vị 32.0–65.2)"
+    },
+    "nen.gioi_nam": {
+      "n": 8,
+      "mau_so": 20,
+      "ty_le_pct": 40.0,
+      "nhan": "SIM / mô phỏng"
+    },
+    "nen.gioi_nu": {
+      "n": 12,
+      "mau_so": 20,
+      "ty_le_pct": 60.0,
+      "nhan": "SIM / mô phỏng"
+    },
+    "nen.co_soi_luc_chon_mm": {
+      "n": 20,
+      "min": 3.0,
+      "max": 8.1,
+      "mean": 5.76,
+      "sd": 1.6109493768386522,
+      "median": 6.0,
+      "q1": 4.574999999999999,
+      "q3": 7.1,
+      "bieu_do_lech": false,
+      "phuong_phap": "trung_binh_do_lech_chuan",
+      "tom_tat": "SIM trung bình 5.8 ± 1.6"
+    },
+    "nen.giam_dau": {
+      "n": 9,
+      "mau_so": 20,
+      "ty_le_pct": 45.0,
+      "nhan": "SIM / mô phỏng"
+    },
+    "ket_cuc.soi_da_ra": {
+      "n": 8,
+      "mau_so": 20,
+      "ty_le_pct": 40.0,
+      "nhan": "SIM / mô phỏng"
+    },
+    "ket_cuc.soi_chua_ra": {
+      "n": 12,
+      "mau_so": 20,
+      "ty_le_pct": 60.0,
+      "nhan": "SIM / mô phỏng"
+    },
+    "ket_cuc.so_ngay_den_khi_soi_ra": {
+      "n": 8,
+      "min": 4.0,
+      "max": 24.0,
+      "mean": 16.625,
+      "sd": 7.74481393302272,
+      "median": 19.0,
+      "q1": 13.5,
+      "q3": 21.75,
+      "bieu_do_lech": true,
+      "phuong_phap": "trung_vi",
+      "tom_tat": "SIM trung vị 19.0 (khoảng tứ phân vị 13.5–21.8)"
+    },
+    "chua_ra.giu_doan_xa": {
+      "n": 8,
+      "mau_so": 12,
+      "ty_le_pct": 66.7,
+      "nhan": "SIM / mô phỏng"
+    },
+    "chua_ra.chuyen_doan_gan": {
+      "n": 4,
+      "mau_so": 12,
+      "ty_le_pct": 33.3,
+      "nhan": "SIM / mô phỏng"
+    },
+    "chua_ra.co_soi_sau_mm": {
+      "n": 12,
+      "min": 3.1,
+      "max": 9.4,
+      "mean": 5.55,
+      "sd": 2.0304500172935245,
+      "median": 5.1,
+      "q1": 3.775,
+      "q3": 7.525,
+      "bieu_do_lech": true,
+      "phuong_phap": "trung_vi",
+      "tom_tat": "SIM trung vị 5.1 (khoảng tứ phân vị 3.8–7.5)"
+    },
+    "chua_ra.thay_doi_co_mm": {
+      "n": 12,
+      "min": -3.5,
+      "max": 2.7,
+      "mean": -0.6333333333333334,
+      "sd": 2.02229992080724,
+      "median": -0.9500000000000001,
+      "q1": -1.875,
+      "q3": 0.9500000000000001,
+      "bieu_do_lech": true,
+      "phuong_phap": "trung_vi",
+      "tom_tat": "SIM trung vị -1.0 (khoảng tứ phân vị -1.9–1.0)"
+    }
+  },
+  "tables": {
+    "3.1": "bang-3-1-nen.md",
+    "3.2": "bang-3-2-soi-da-ra.md",
+    "3.3": "bang-3-3-so-ngay.md",
+    "3.4": "bang-3-4-soi-chua-ra.md"
+  },
+  "figures": {
+    "3.1": "hinh-3-1-tuoi.png",
+    "3.2": "hinh-3-2-gioi.png",
+    "3.3": "hinh-3-3-co-soi-luc-chon.png",
+    "3.4": "hinh-3-4-soi-da-ra.png",
+    "3.5": "hinh-3-5-so-ngay-soi-ra.png",
+    "3.6": "hinh-3-6-doi-doan.png",
+    "3.7": "hinh-3-7-co-soi-sau.png",
+    "3.8": "hinh-3-8-doi-co.png"
+  },
+  "phan_bo_theo_bieu_do": {
+    "tuoi_nam": true,
+    "co_soi_luc_chon_mm": false,
+    "so_ngay_den_khi_soi_ra": true,
+    "co_soi_sau_theo_doi_mm": true,
+    "thay_doi_co_mm": true
+  }
+}

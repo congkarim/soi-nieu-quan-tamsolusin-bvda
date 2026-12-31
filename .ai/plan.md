@@ -1,29 +1,25 @@
-# Plan — C-T3
+# Plan — C-T4
 
 ## Mục tiêu
 
-Sinh CSV SIM từ dictionary đã khóa. Khóa `LOCK-SIM` vì cổng C2/C4 đủ.
+Phân tích mô tả bản SIM đã khóa. Xuất bảng và hình có nhãn SIM.
 
 ## Phạm vi
 
-Script generate, CSV SIM, README sim, `lock_data.py sim`, state, provenance vì `data_version` đổi khi khóa SIM.
+Script analyze, bundle `analysis/outputs/sim-v1.0/`, báo cáo `analysis/reports/`, file quản lý `.ai/`.
 
 ## Ngoài phạm vi
 
-Sửa dictionary đã khóa; dữ liệu thật; viết chương; phân tích tỷ lệ như kết quả thật.
+Viết chương; p-value; dữ liệu thật; sửa CSV/dictionary đã khóa.
 
 ## Dữ kiện khóa
 
-`LOCK-VAR` `var-v1.0`. Seed `20261231`, `n_sim=20` theo plan C. Người dùng yêu cầu tiếp tục.
-
-## Phương án đã làm
-
-Sinh CSV từ dictionary khóa. Kiểm schema, nhãn SIM, tái lập. Chạy `lock_data.py sim`. Không phân tích.
+LOCK-VAR `var-v1.0`. LOCK-SIM `sim-v1.0`, n=20, seed 20261231. Kế hoạch thống kê mô tả đã xác nhận.
 
 ## Agent
 
-C2, C4.
+C3.
 
 ## Kiểm tra
 
-`LOCK-SIM` `LOCKED` `sim-v1.0`. `check_state.py` PASS. `stamp_provenance.py --check` PASS (35 files).
+Checksum CSV khớp LOCK-SIM. `results.json` có values/tables. Hình có tiêu đề SIM. `check_state.py` PASS. Provenance PASS.

@@ -10,4 +10,6 @@ analysis/outputs/<data_version>/
 
 `data_version` phải khớp `manuscript_binding.data_version` trong `.ai/state.yaml`.
 
+Bundle hiện tại: `analysis/outputs/sim-v1.0/` — toàn bộ số, bảng và hình là **SIM / mô phỏng**.
+
 Thư mục này gitignore nội dung chạy (giữ README). Khi đề tài cần commit bundle đã QC, stage có chủ đích từng file.

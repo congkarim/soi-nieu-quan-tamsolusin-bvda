@@ -128,6 +128,7 @@ analysis/outputs/*
 !analysis/outputs/*/
 !analysis/outputs/*/results.json
 !analysis/outputs/*/bang-*.md
+!analysis/outputs/*/hinh-*.png
 *.pdf
 *.docx
 # Cho phép mẫu/quy định chính thức trong templates và tài liệu yêu cầu/đạo đức

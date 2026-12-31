@@ -16,5 +16,6 @@ Mỗi script nên ghi phiên bản package và đường dẫn input/output dẫ
 | Script | Mục đích |
 | --- | --- |
 | `generate_sim_tamsulosin.py` | Sinh CSV SIM thực hành theo dictionary đã xác nhận; không phân tích; không p-value |
+| `analyze_sim_tamsulosin.py` | Phân tích mô tả CSV đã LOCK-SIM → `analysis/outputs/sim-v1.0/` |
 
-`LOCK-SIM` `sim-v1.0` đã khóa. Chưa chạy phân tích và chưa tạo bundle `analysis/outputs/<data_version>/`.
+`LOCK-SIM` `sim-v1.0` đã khóa. Bundle mô tả SIM nằm tại `analysis/outputs/sim-v1.0/`. Mọi số là mô phỏng.
