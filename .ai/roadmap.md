@@ -57,3 +57,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T1 xong bootstrap; Phase A vẫn `DOING`; B–F `TODO`; khóa `OPEN`.
 - `2026-12-31`: A-T2 điền ô đã xác nhận; tên chính thức chưa chốt; Phase A vẫn `DOING`; B–F `TODO`.
 - `2026-12-31`: A-T2 ghi R10 dữ liệu mô phỏng (profile SIM, dữ liệu thật báo sau) và R12 chưa biết; Phase A vẫn `DOING`; không mở Phase F.
+- `2026-12-31`: A-T2 chốt tên đề tài chính thức trùng tên tạm; Phase A vẫn `DOING`.

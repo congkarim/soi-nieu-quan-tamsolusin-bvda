@@ -27,7 +27,7 @@ Trên đề tài vừa clone, phase thao tác mặc định để bootstrap là 
 - Ý tưởng nghiên cứu: đánh giá hiệu quả đào thải sỏi niệu quản khi dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng
 - Loại công trình: đề tài cơ sở
 - Lĩnh vực: Thận Tiết niệu
-- Tên đề tài chính thức: `TODO: Cần người dùng cung cấp` (tên tạm: Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh)
+- Tên đề tài chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
 - Đơn vị / cơ quan: Bệnh viện Đa khoa Đông Anh
 - Dữ liệu hiện có: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau
 

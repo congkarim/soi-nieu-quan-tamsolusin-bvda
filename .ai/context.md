@@ -28,7 +28,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Pipeline xuất bản: Markdown → Pandoc → DOCX; PDF qua LibreOffice khi cần.
 - Profile SIM / REAL (alias PRE_DATA / FINAL_REAL_DATA).
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
-- A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO. Tên đề tài chính thức chưa chốt.
+- A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO. Tên đề tài chính thức đã chốt, trùng tên tạm.
 
 ## Ngoài phạm vi
 
@@ -63,7 +63,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Thời gian nghiên cứu: 01/2026 đến 08/2027.
 - Nguồn dữ liệu (R8): tiến cứu.
 - Đạo đức (R9): chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Số phê duyệt: chưa có.
-- Tên đề tài chính thức: chưa chốt; đang dùng tên tạm.
+- Tên đề tài chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
 - R10 dữ liệu hiện có: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F.
 - R12 kế hoạch thống kê / biến số: chưa biết. `TODO: Cần người dùng cung cấp`. Không bịa kiểm định hay cỡ mẫu.
 - R13–R17, cỡ mẫu: `TODO: Cần người dùng cung cấp`.
