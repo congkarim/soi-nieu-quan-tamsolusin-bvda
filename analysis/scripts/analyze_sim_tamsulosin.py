@@ -455,17 +455,28 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     n_ct0 = int((df["ct_khong_can_quang_luc_chon"] == 1).sum())
     tables["3.2"] = md_table(
         titles["3.2"],
-        ["Chỉ số", "n", "n/N", "%", "Tóm tắt cỡ, mm"],
+        ["Chỉ số", "n", "n/N", "%", "Tóm tắt cỡ, mm", "KTC 95%"],
         [
-            ["Cỡ sỏi lúc chọn, toàn mẫu", str(n), n_mau(n, n), pct(n, n), co0["hien_thi"]],
-            ["Nhỏ nhất–lớn nhất", str(n), n_mau(n, n), "—", co0["min_max"]],
-            ["Đo trên CT tiết niệu không cản quang", str(n_ct0), n_mau(n_ct0, n), pct(n_ct0, n), "—"],
-            ["Tầng dưới 5 mm", str(n_lt5), n_mau(n_lt5, n), pct(n_lt5, n), co_lt5["hien_thi"]],
-            ["Tầng từ 5 mm đến dưới 10 mm", str(n_ge5), n_mau(n_ge5, n), pct(n_ge5, n), co_ge5["hien_thi"]],
+            ["Cỡ sỏi lúc chọn, toàn mẫu", str(n), n_mau(n, n), pct(n, n), co0["hien_thi"], ktc_median_cell(co0, True)],
+            ["Nhỏ nhất–lớn nhất", str(n), n_mau(n, n), "—", co0["min_max"], "—"],
+            [
+                "Cỡ dưới 5 mm, toàn mẫu",
+                str(n_lt5),
+                n_mau(n_lt5, n),
+                pct(n_lt5, n),
+                "—",
+                wilson_ci_pct(n_lt5, n),
+            ],
+            ["Đo trên CT tiết niệu không cản quang", str(n_ct0), n_mau(n_ct0, n), pct(n_ct0, n), "—", "—"],
+            ["Tầng dưới 5 mm", str(n_lt5), n_mau(n_lt5, n), pct(n_lt5, n), co_lt5["hien_thi"], "—"],
+            ["Tầng từ 5 mm đến dưới 10 mm", str(n_ge5), n_mau(n_ge5, n), pct(n_ge5, n), co_ge5["hien_thi"], "—"],
         ],
         extra=(
             f"Mẫu số N = {n}. Ngưỡng cỡ dưới 5 mm chỉ là cách trình bày, không phải biến khóa mới. "
-            f"Cỡ toàn mẫu: {co0['ly_do_lech']}. Hình: `{co0['hinh_phan_bo']}`."
+            f"Cỡ toàn mẫu dùng trung vị vì hình `{co0['hinh_phan_bo']}` có hai đỉnh "
+            f"({co0['ly_do_lech']}). Đây là đổi cách tóm tắt so với bảng C-T6 dùng TB ± ĐLC; "
+            "giữ trung vị chỉ khi hình hai đỉnh đã lưu, chờ chủ nhiệm xác nhận. "
+            "KTC 95% trung vị và KTC 95% Wilson của tỷ lệ cỡ dưới 5 mm chỉ gắn hàng toàn mẫu, không so sánh tầng."
         ),
         n=n,
     )
@@ -877,6 +888,73 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         values["nen.tuoi_ktc95"] = tuoi["ktc_trung_vi"]["hien_thi"]
     if khoang.get("ktc_trung_vi"):
         values["theo_doi.khoang_ktc95"] = khoang["ktc_trung_vi"]["hien_thi"]
+    if co0.get("ktc_trung_vi"):
+        values["nen.co_soi_ktc95"] = co0["ktc_trung_vi"]["hien_thi"]
+    values["nen.co_soi_min_max"] = co0["min_max"]
+    values["nen.co_duoi_5mm.ktc95_wilson"] = wilson_ci_pct(n_lt5, n)
+    values["nen.co_tu_5mm_hien_thi"] = f"{n_mau(n_ge5, n)} ({pct(n_ge5, n)}%)"
+    values["nen.tuoi_min_max"] = tuoi["min_max"]
+    values["nen.co_soi_ly_do_lech"] = str(co0.get("ly_do_lech") or "")
+    values["nen.co_soi_hinh"] = str(co0.get("hinh_phan_bo") or "")
+
+    def ty_le(k: int, denom: int) -> str:
+        return f"{n_mau(k, denom)} ({pct(k, denom)}%)"
+
+    n_age = {}
+    for key, token in [("19–40", "19_40"), ("41–60", "41_60"), ("≥ 61", "ge61")]:
+        sub = df[df["nhom_tuoi"] == key]
+        ns = int(len(sub))
+        n_age[token] = ns
+        values[f"nen.tuoi_{token}.n"] = str(ns)
+        values[f"nen.tuoi_{token}_hien_thi"] = ty_le(ns, n)
+        k_pass_age = int((sub["soi_da_ra"] == 1).sum())
+        values[f"ket_cuc.da_ra_tuoi_{token}_hien_thi"] = ty_le(k_pass_age, ns)
+        values[f"mo_ta.tuoi_{token}_hien_thi"] = summaries[f"tuoi_{token}"]["hien_thi"]
+        values[f"mo_ta.co_{token}_hien_thi"] = summaries[f"co_{token}"]["hien_thi"]
+
+    values["mo_ta.tuoi_nam_hien_thi"] = summaries["tuoi_nam"]["hien_thi"]
+    values["mo_ta.tuoi_nu_hien_thi"] = summaries["tuoi_nu"]["hien_thi"]
+    values["mo_ta.co_nam_hien_thi"] = summaries["co_nam"]["hien_thi"]
+    values["mo_ta.co_nu_hien_thi"] = summaries["co_nu"]["hien_thi"]
+    values["mo_ta.co_pass_hien_thi"] = summaries["co_pass"]["hien_thi"]
+    values["mo_ta.co_fail_hien_thi"] = summaries["co_fail"]["hien_thi"]
+    values["mo_ta.days_lt5_hien_thi"] = days_lt5["hien_thi"]
+    values["mo_ta.days_ge5_hien_thi"] = days_ge5["hien_thi"]
+
+    n_pass_nam = int(((df["gioi"] == "nam") & (df["soi_da_ra"] == 1)).sum())
+    n_pass_nu = int(((df["gioi"] == "nu") & (df["soi_da_ra"] == 1)).sum())
+    values["ket_cuc.da_ra_nam_hien_thi"] = ty_le(n_pass_nam, n_nam)
+    values["ket_cuc.da_ra_nu_hien_thi"] = ty_le(n_pass_nu, n_nu)
+    n_pass_lt5 = int(((df["tang_co"] == "< 5 mm") & (df["soi_da_ra"] == 1)).sum())
+    n_pass_ge5 = int(((df["tang_co"] == "5 đến < 10 mm") & (df["soi_da_ra"] == 1)).sum())
+    values["ket_cuc.da_ra_co_lt5_hien_thi"] = ty_le(n_pass_lt5, n_lt5)
+    values["ket_cuc.da_ra_co_ge5_hien_thi"] = ty_le(n_pass_ge5, n_ge5)
+    n_pass_pain = int(((df["dung_giam_dau_khi_dau"] == 1) & (df["soi_da_ra"] == 1)).sum())
+    n_pass_nopain = int(((df["dung_giam_dau_khi_dau"] == 0) & (df["soi_da_ra"] == 1)).sum())
+    values["ket_cuc.da_ra_giam_dau_hien_thi"] = ty_le(n_pass_pain, n_pain)
+    values["ket_cuc.da_ra_khong_giam_dau_hien_thi"] = ty_le(n_pass_nopain, n - n_pain)
+    values["nen.khong_giam_dau_hien_thi"] = ty_le(n - n_pain, n)
+
+    n_chon_dat = int((df["tc_chon_soi_doan_xa_duoi_10mm"] == 1).sum())
+    n_loai = int((df["tc_loai_chi_dinh_lay_soi"] == 1).sum())
+    n_hotro = int((df["dung_thuoc_ho_tro_tong_soi_khac"] == 1).sum())
+    values["tuan_thu.chon_doan_xa_hien_thi"] = ty_le(n_chon_dat, n)
+    values["tuan_thu.loai_lay_soi_hien_thi"] = ty_le(n_loai, n)
+    values["tuan_thu.thuoc_ho_tro_hien_thi"] = ty_le(n_hotro, n)
+    values["tuan_thu.tamsulosin_hien_thi"] = ty_le(int((df["dung_tamsulosin_0_4mg"] == 1).sum()), n)
+
+    for moc in (7, 14, 21, 30):
+        k = int((days_s <= moc).sum())
+        values[f"ket_cuc.tich_luy_ngay_{moc}_hien_thi"] = ty_le(k, n)
+        values[f"ket_cuc.tich_luy_ngay_{moc}_trong_da_ra"] = ty_le(k, n_pass)
+
+    values["ket_cuc.da_ra_toan_bo_hien_thi"] = ty_le(n_pass, n)
+    values["ket_cuc.con_doan_xa_toan_bo_hien_thi"] = ty_le(n_xa, n)
+    values["ket_cuc.chuyen_doan_gan_toan_bo_hien_thi"] = ty_le(n_gan, n)
+    values["theo_doi.du_30_hien_thi"] = ty_le(n_du_30, n)
+    values["theo_doi.truoc_30_hien_thi"] = ty_le(n_truoc_30, n)
+    values["n_pass_hien_thi"] = str(n_pass)
+    values["n_fail_hien_thi"] = str(n_fail)
 
     results = {
         "data_version": DATA_VERSION,

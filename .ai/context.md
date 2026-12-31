@@ -47,6 +47,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T5: người dùng thấy kết quả mô phỏng quá nông. Dựng lại 17 bảng kết quả hẹp từ CSV đã LOCK-SIM. Tiêu đề ghi kết cục, quần thể, nhãn SIM và thời điểm. Không kiểm định so sánh, không p-value. Không viết chương. Không trình bày tỷ lệ SIM như kết quả thật.
 - C-T6: C-T5 chưa đạt. Làm lại 18 bảng đủ dày từ CSV đã LOCK-SIM. Tiêu đề không gắn SIM; nhãn SIM ở chú thích. Dấu phẩy thập phân. Không kiểm định, không p-value. Không viết chương. Không trình bày tỷ lệ SIM như kết quả thật.
 - C-T7: Nâng skill và quy trình bảng kết quả. Chủ nhiệm xác nhận thêm KTC 95% một tỷ lệ (Wilson) và một trung vị (khoảng nhị thức), không so sánh tầng. Làm tròn nửa lên. Hình phân phối trong bundle hiện có. Không viết chương. Không mở Phase D/E. Số SIM không phải kết quả thật.
+- C-T8: Bổ sung nhận xét token đủ 18 bảng; DOCX nghiệm thu đủ 18 bảng; Bảng 3.2 hiện KTC 95% trung vị cỡ sỏi. Giữ trung vị cỡ sỏi vì hình hai đỉnh đã lưu, chờ chủ nhiệm xác nhận. Không viết chương. Không mở Phase D/E.
 
 ## Ngoài phạm vi
 

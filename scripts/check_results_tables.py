@@ -53,7 +53,7 @@ STRATUM_TABLES = {
     "3.12",
     "3.17",
 }
-CI_ALLOWED_TABLES = {"3.1", "3.7", "3.13", "3.18"}
+CI_ALLOWED_TABLES = {"3.1", "3.2", "3.7", "3.13", "3.18"}
 
 
 def sha256_file(path: Path) -> str:
@@ -217,8 +217,18 @@ def main() -> int:
         if profile in {"SIM", "PRE_DATA"}:
             if "SIM" not in text or "không phải cỡ mẫu nghiên cứu" not in text:
                 fail(errs, f"{fname}: thiếu nhãn SIM / không phải cỡ mẫu nghiên cứu")
-        if "Wilson" not in text and key in {"3.1", "3.7"}:
+        if "Wilson" not in text and key in {"3.1", "3.2", "3.7"}:
             fail(errs, f"{fname}: thiếu tên phương pháp Wilson ở chú thích")
+        if key == "3.2":
+            if "KTC 95%" not in text:
+                fail(errs, f"{fname}: thiếu KTC 95% trung vị cỡ sỏi")
+            ktc = str((results.get("values") or {}).get("nen.co_soi_ktc95") or "")
+            if ktc and ktc not in text:
+                fail(errs, f"{fname}: KTC trung vị {ktc} chưa hiện trên bảng")
+            if "hai đỉnh" not in text or "hinh-phan-bo-co0.png" not in text:
+                fail(errs, f"{fname}: thiếu chú thích hình hai đỉnh đã lưu")
+            if "chờ chủ nhiệm xác nhận" not in text:
+                fail(errs, f"{fname}: thiếu câu chờ chủ nhiệm xác nhận đổi trung vị")
         if key in STRATUM_TABLES:
             parsed = parse_md_tables(text)
             if parsed:
@@ -244,9 +254,22 @@ def main() -> int:
                     fail(errs, f"{fname}: p-value trong hàng")
 
     # Token dry-run: mọi TABLE trong map giải được; VALUE nhận xét mẫu nếu có file
-    sample = ROOT / "analysis" / "reports" / "C-T7-nhan-xet-mau.md"
+    sample = ROOT / "analysis" / "reports" / "C-T8-nhan-xet-18-bang.md"
     inject = ROOT / "scripts" / "inject_results.py"
-    if sample.is_file():
+    if not sample.is_file():
+        fail(errs, "thiếu analysis/reports/C-T8-nhan-xet-18-bang.md")
+    else:
+        comment = sample.read_text(encoding="utf-8")
+        if "SIM" not in comment:
+            fail(errs, "nhận xét 18 bảng thiếu nhãn SIM")
+        if has_banned_p_value(comment):
+            fail(errs, "nhận xét 18 bảng có p-value")
+        for i in range(1, 19):
+            token = "{{TABLE:3." + str(i) + "}}"
+            if token not in comment:
+                fail(errs, f"nhận xét thiếu {token}")
+            if f"## Bảng 3.{i}" not in comment:
+                fail(errs, f"nhận xét thiếu mục Bảng 3.{i}")
         import subprocess
 
         proc = subprocess.run(
@@ -256,7 +279,17 @@ def main() -> int:
             text=True,
         )
         if proc.returncode != 0:
-            fail(errs, "inject dry-run nhận xét mẫu FAIL: " + (proc.stderr or proc.stdout).strip())
+            fail(errs, "inject dry-run nhận xét 18 bảng FAIL: " + (proc.stderr or proc.stdout).strip())
+        docx_src = ROOT / "analysis" / "reports" / "C-T8-docx-nghiem-thu.md"
+        if docx_src.is_file():
+            proc2 = subprocess.run(
+                [sys.executable, str(inject), str(docx_src), "--dry-run"],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+            )
+            if proc2.returncode != 0:
+                fail(errs, "inject dry-run DOCX nghiệm thu FAIL: " + (proc2.stderr or proc2.stdout).strip())
 
     if errs:
         print("FAIL check_results_tables.py")

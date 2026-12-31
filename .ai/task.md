@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T7`
+`C-T8`
 
 ## Phase
 
@@ -14,7 +14,7 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Nâng skill và quy trình bảng kết quả. Thêm KTC 95% một tỷ lệ (Wilson) và một trung vị (khoảng nhị thức) theo xác nhận chủ nhiệm. Không kiểm định so sánh. Không p-value. Không viết chương. Không mở Phase D/E.
+Hoàn thiện nghiệm thu bảng kết quả: nhận xét token đủ 18 bảng; DOCX nghiệm thu đủ 18 bảng; Bảng 3.2 hiện KTC 95% trung vị; ghi rõ trung vị cỡ sỏi theo hình hai đỉnh để chủ nhiệm xác nhận.
 
 ## Ngoài phạm vi
 
