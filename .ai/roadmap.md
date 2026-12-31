@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T3 đổi tên đề tài sang sỏi đoạn xa và bỏ nhóm so sánh). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T3 chốt mục tiêu cụ thể). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -48,7 +48,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | --- | --- | --- |
 | A-T1 | Bootstrap đề tài: clone, điền thông tin đã xác nhận, smoke SIM stub | `DONE` / `HANDOFF` |
 | A-T2 | Điền các ô thông tin người dùng đã xác nhận; ô chưa trả lời giữ TODO | `DONE` / `HANDOFF` |
-| A-T3 | Soạn vấn đề nghiên cứu và PICO; đổi tên đề tài sang sỏi đoạn xa và bỏ nhóm so sánh; ô chưa xác nhận giữ TODO | `DONE` / `HANDOFF` |
+| A-T3 | Soạn vấn đề nghiên cứu và PICO; chốt mục tiêu cụ thể; tiêu chuẩn chọn/loại giữ TODO | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -62,3 +62,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T3 soạn vấn đề nghiên cứu và PICO; ô chưa xác nhận giữ TODO; Phase A vẫn `DOING`; chưa sang B/C.
 - `2026-12-31`: A-T3 ghi nhận vị trí sỏi cả ba vị trí, cỡ dưới 10 mm, so sánh hai nhóm, định nghĩa kết cục trên CT tiết niệu, chọn mẫu thuận tiện; tiêu chuẩn chọn/loại và mục tiêu cụ thể giữ đề xuất / TODO; không ghi số cỡ mẫu; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T3 đổi tên đề tài sang sỏi niệu quản đoạn xa, bỏ nhóm so sánh; cỡ sỏi giữ dưới 10 mm; mục tiêu cụ thể giữ đề xuất; khóa vẫn `OPEN`, không đánh STALE; Phase A vẫn `DOING`.
+- `2026-12-31`: A-T3 chốt mục tiêu cụ thể; không đưa CT hay cỡ sỏi vào câu mục tiêu; PICO giữ CT và cỡ dưới 10 mm; Phase A vẫn `DOING`.

@@ -13,7 +13,7 @@ Tên đề tài chính thức: **Đánh giá hiệu quả đào thải sỏi ni�
 
 Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm; không có nhóm so sánh; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi; chọn mẫu thuận tiện.
 
-Tiêu chuẩn chọn, tiêu chuẩn loại và mục tiêu cụ thể chưa được người dùng đồng ý. Các mục đó giữ đề xuất / `TODO: Cần người dùng cung cấp`. Không tự thêm tiêu chuẩn chọn hoặc loại. Cỡ mẫu chưa có số. Kế hoạch thống kê chưa biết.
+Tiêu chuẩn chọn và tiêu chuẩn loại chưa được người dùng đồng ý. Các mục đó giữ đề xuất / `TODO: Cần người dùng cung cấp`. Không tự thêm tiêu chuẩn chọn hoặc loại. Mục tiêu cụ thể đã được người dùng xác nhận. Cỡ mẫu chưa có số. Kế hoạch thống kê chưa biết.
 
 Dữ liệu hiện dùng để hiểu cách trình bày kết quả là dữ liệu mô phỏng; dữ liệu thật sẽ báo sau. Đạo đức nghiên cứu đang chờ phê duyệt, giai đoạn xét đề cương; chưa có số phê duyệt.
 
@@ -52,12 +52,11 @@ Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số cỡ mẫu 
 
 ### Mục tiêu cụ thể
 
-Đề xuất / `TODO: Cần người dùng cung cấp`. Chưa ghi mục tiêu cụ thể như đã chốt. Chờ người dùng đồng ý.
+Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
 
 ## 6. Những gì chưa chốt ở task này
 
 - Tiêu chuẩn chọn và loại: đề xuất / TODO, chờ người dùng đồng ý.
-- Mục tiêu cụ thể: đề xuất / TODO, chờ người dùng đồng ý.
 - Tuổi, giới.
 - Dạng bào chế, thời điểm uống, thuốc dùng kèm.
 - Cách đo thay đổi vị trí sỏi trên CT.

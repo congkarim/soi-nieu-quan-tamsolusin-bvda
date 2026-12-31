@@ -12,7 +12,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 
 ## Vấn đề cần giải quyết
 
-Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Đã xác nhận: sỏi niệu quản đoạn xa, cỡ dưới 10 mm, không có nhóm so sánh, định nghĩa sỏi đã ra trên CT tiết niệu sau 1 tháng, chọn mẫu thuận tiện. Mục tiêu cụ thể, tiêu chuẩn chọn và loại giữ đề xuất / TODO, chờ người dùng đồng ý. Cỡ mẫu chưa có số. Không suy diễn.
+Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Đã xác nhận: sỏi niệu quản đoạn xa, cỡ dưới 10 mm, không có nhóm so sánh, định nghĩa sỏi đã ra trên CT tiết niệu sau 1 tháng, chọn mẫu thuận tiện. Mục tiêu cụ thể đã xác nhận. Tiêu chuẩn chọn và loại giữ đề xuất / TODO, chờ người dùng đồng ý. Cỡ mẫu chưa có số. Không suy diễn.
 
 ## Người sử dụng
 
@@ -29,7 +29,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Profile SIM / REAL (alias PRE_DATA / FINAL_REAL_DATA).
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
 - A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO.
-- A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi, định nghĩa kết cục và chọn mẫu thuận tiện. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Tiêu chuẩn chọn, tiêu chuẩn loại và mục tiêu cụ thể giữ đề xuất / TODO. Chưa sang Phase B/C.
+- A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi, định nghĩa kết cục và chọn mẫu thuận tiện. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Mục tiêu cụ thể đã chốt. Tiêu chuẩn chọn và tiêu chuẩn loại giữ đề xuất / TODO. Chưa sang Phase B/C.
 
 ## Ngoài phạm vi
 
@@ -65,7 +65,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Nguồn dữ liệu (R8): tiến cứu.
 - Đạo đức (R9): chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Số phê duyệt: chưa có.
 - Tên đề tài chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
-- Mục tiêu chung: trùng tên đề tài chính thức. Mục tiêu cụ thể: đề xuất / `TODO: Cần người dùng cung cấp`, chờ người dùng đồng ý.
+- Mục tiêu chung: trùng tên đề tài chính thức. Mục tiêu cụ thể: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
 - PICO đã xác nhận: P người bệnh sỏi niệu quản đoạn xa tại BV Đa khoa Đông Anh, cỡ dưới 10 mm; I tamsulosin 0,4 mg mỗi ngày trong 1 tháng; C không có nhóm so sánh; O sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản, nếu chưa ra thì dùng CT để đo và ghi nhận thay đổi vị trí sỏi. Chọn mẫu thuận tiện. Cỡ mẫu chưa có số. Tiêu chuẩn chọn và loại: đề xuất / TODO. Xem `docs/protocol/p1-van-de-pico-muc-tieu.md`.
 - R10 dữ liệu hiện có: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F.
 - R12 kế hoạch thống kê / biến số: chưa biết. `TODO: Cần người dùng cung cấp`. Không bịa kiểm định hay cỡ mẫu.
