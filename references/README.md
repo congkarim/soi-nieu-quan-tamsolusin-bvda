@@ -4,7 +4,7 @@
 
 | Đường dẫn | Mục đích |
 | --- | --- |
-| `chien-luoc-tim-kiem.md` | Protocol tìm kiếm + tiêu chí chọn/loại (**P2-T1 đã chốt**) |
+| `chien-luoc-tim-kiem.md` | Protocol tìm kiếm + tiêu chí chọn/loại (B-T1 đã khởi động) |
 | `HUONG-DAN-NOP-TAI-LIEU.md` | Lộ trình người dùng nộp tài liệu riêng để agent soát |
 | `inbox/` | Chỗ thả file + `MANIFEST.md` trước khi soát |
 | `library.bib` | Nguồn BibTeX chính (một nguồn tham chiếu có cấu trúc) |

@@ -33,13 +33,14 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã ghi tuyển liên tiếp, tuổi trên 18, giới không cố định, Harnal Ocas, cách đo CT, lấy hết người đủ tiêu chuẩn và không tính cỡ mẫu. Kế hoạch thống kê mô tả đã đồng ý; không kiểm định so sánh. Ô chưa chốt giữ TODO. Chưa sang Phase B/C.
 - A-T5: soạn dàn ý đề cương chi tiết tại `docs/protocol/de-cuong-chi-tiet.md` từ dữ kiện đã xác nhận. Đã ghi nơi tuyển là người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Số phê duyệt đạo đức để trống có chủ đích để điền tay sau. Đã chốt thuốc dùng kèm, xử trí sỏi ra sớm, kết cục phụ là số ngày đến khi sỏi ra, và cách mô tả khi phân bố lệch theo biểu đồ. Người dùng yêu cầu khóa dàn ý; file đã đánh dấu đã chốt. Chưa sang Phase B/C.
 - A-T6: người dùng xác nhận Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày; dùng dàn ý đã chốt làm khung; không tạo file mẫu. Loại thiết kế đã chốt: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh. Số phê duyệt đạo đức vẫn để trống. Cổng Phase A đã đủ; Phase A `DONE`; chưa sang Phase B/C.
+- B-T1: mở Phase B; đóng băng chiến lược tìm theo PICO đã khóa; thêm BibTeX đã xác minh; matrix và gap khởi động. Chưa đóng cổng B. Chưa viết chương. Chưa sang Phase C.
 
 ## Ngoài phạm vi
 
 - Tự tạo số liệu / tài liệu tham khảo / kết luận giả.
 - Tư vấn điều trị thay người có thẩm quyền.
 - Tự nộp công trình hộ người dùng.
-- Viết chương, tìm tài liệu, bịa cỡ mẫu / tỷ lệ / p-value / citation / thành viên nhóm chưa được nêu tên.
+- Viết chương, bịa cỡ mẫu / tỷ lệ / p-value / citation / thành viên nhóm chưa được nêu tên. Phase B được tìm và thêm tài liệu đã xác minh.
 
 ## Nguyên tắc thiết kế
 

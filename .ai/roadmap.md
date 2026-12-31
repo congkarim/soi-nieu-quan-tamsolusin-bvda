@@ -19,8 +19,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 ## Trạng thái hiện tại
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
-- `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DONE` (A-T6 ghi nhận không có mẫu đơn vị và chốt tên thiết kế; cổng đã đủ). Phase B–F: `TODO`. `active_phase` vẫn `A`; chưa mở Phase B.
+- `active_phase` trong `.ai/state.yaml`: **B**.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DOING` (B-T1 khởi động tài liệu và trích dẫn đã xác minh; cổng B chưa đạt). Phase C–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -28,7 +28,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | Phase | Tên | Trạng thái |
 | --- | --- | --- |
 | A | Vấn đề & đề cương | `DONE` |
-| B | Tài liệu & trích dẫn | `TODO` |
+| B | Tài liệu & trích dẫn | `DOING` |
 | C | Biến số & dữ liệu | `TODO` |
 | D | Viết chương (.md) | `TODO` |
 | E | Đóng gói bản SIM | `TODO` |
@@ -53,6 +53,12 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T5 | Soạn dàn ý đề cương chi tiết; chốt dàn ý; ô để trống có chủ đích giữ nguyên | `DONE` / `HANDOFF` |
 | A-T6 | Ghi nhận không có mẫu đơn vị và chốt tên thiết kế | `DONE` / `HANDOFF` |
 
+## Task Phase B
+
+| ID | Task | Trạng thái |
+| --- | --- | --- |
+| B-T1 | Khởi động tài liệu và trích dẫn đã xác minh | `DONE` / `HANDOFF` |
+
 ## Nhật ký
 
 - `2026-08-26`: Chuyển roadmap sang mô hình A–F (ADR-026); giữ pipeline MD→DOCX→PDF.
@@ -75,3 +81,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T5 chốt thuốc dùng kèm chỉ giảm đau khi đau, không thuốc hỗ trợ tống sỏi khác; sỏi ra trước 1 tháng thì dừng tamsulosin và ghi thời điểm ra; kết cục phụ là số ngày đến khi sỏi ra; phân bố lệch dùng trung vị khi biểu đồ lệch, nếu không thì trung bình và độ lệch chuẩn; số phê duyệt vẫn để trống; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T5 chốt dàn ý đề cương theo yêu cầu người dùng; giữ số phê duyệt đạo đức để trống; chưa đánh Phase A `DONE` vì mẫu đơn vị và cách gọi loại thiết kế còn TODO; chưa sang B.
 - `2026-12-31`: A-T6 ghi nhận đơn vị không có file mẫu trình bày, dùng dàn ý đã chốt làm khung, chốt tên thiết kế nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh; cổng Phase A đủ; Phase A `DONE`; chưa sang B.
+- `2026-12-31`: B-T1 mở Phase B; đóng băng chiến lược tìm; thêm 18 entry BibTeX đã xác minh; matrix và gap khởi động; chưa đóng cổng B; chưa sang C.

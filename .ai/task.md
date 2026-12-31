@@ -2,11 +2,11 @@
 
 ## ID
 
-`A-T6`
+`B-T1`
 
 ## Phase
 
-A — Vấn đề & đề cương
+B — Tài liệu & trích dẫn
 
 ## Trạng thái
 
@@ -14,26 +14,25 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi nhận Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày; dùng dàn ý đã chốt làm khung. Chốt tên loại thiết kế. Không tạo file mẫu. Giữ số phê duyệt đạo đức để trống. Kiểm cổng Phase A. Không sang Phase B.
+Khởi động Phase B sau khi cổng Phase A đã đủ. Đóng băng chiến lược tìm theo PICO đã khóa. Tìm và mở lại nguồn về sỏi niệu quản đoạn xa và medical expulsive therapy bằng tamsulosin, gồm EAU 2026. Chỉ thêm BibTeX đã xác minh. Không viết chương. Không sang Phase C.
 
 ## Kết quả
 
-- Protocol và R6 đã ghi: đơn vị không có file mẫu trình bày; dùng `docs/protocol/de-cuong-chi-tiet.md` đã chốt làm khung; không có file mẫu trong repo; không tạo file mẫu.
-- Loại thiết kế đã chốt: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh.
-- Số phê duyệt đạo đức vẫn để trống có chủ đích; bản in để điền tay sau.
-- Cổng Phase A theo `docs/requirements/ban-do-phase-a-f.md` đã đủ: dàn ý đã chốt, có PICO, thiết kế, chọn/loại và khung biến. `phases.A.status=DONE`; `gate_passed: 2026-12-31`.
-- Chưa sang Phase B. `active_phase` vẫn `A`. Phase B–F vẫn `TODO`. Khóa vẫn `OPEN`.
+- Cổng Phase A giữ `DONE`, `gate_passed: 2026-12-31`. `active_phase` chuyển `B`. `phases.B.status=DOING`. Cổng B chưa đạt.
+- Đã điền `references/chien-luoc-tim-kiem.md`, `source-log.md`, `evidence-matrix.md`, `khoang-trong-nghien-cuu.md`, `notes/B-T1-trich-xuat.md`.
+- `references/library.bib` có 18 entry đã mở nguồn. Tiếng Việt tạm 5/18.
+- Mục chưa mở đủ giữ `pending` / `CHƯA XÁC MINH`.
+- Không viết chương. Không sang Phase C. Khóa vẫn `OPEN`.
 
 ## Ngoài phạm vi
 
-- Tạo file mẫu trình bày.
-- Điền số phê duyệt đạo đức.
 - Viết chương luận văn.
-- Tìm / thêm tài liệu khoa học.
-- Sang Phase B/C.
-- Mở Phase F.
+- Chốt cổng Phase B.
+- Sàng hết toàn bộ 90 kết quả PubMed.
+- Phase C/D/E/F.
+- Bịa DOI/PMID/tác giả/số liệu.
 
 ## Việc tiếp theo
 
-- Chờ người dùng xác nhận mở Phase B nếu muốn tìm tài liệu.
-- Ô còn để trống có chủ đích hoặc thuộc bước sau: số phê duyệt đạo đức; thành viên nhóm khác; nhãn tamsulosin tại Việt Nam; bộ biến số chi tiết (Phase C); tổng quan và danh mục tham khảo (Phase B).
+- B-T2: sàng tiếp ứng viên PubMed, mở toàn văn các dòng `pending` nếu được, rồi cập nhật matrix.
+- Cổng B chỉ xét khi bib verified + matrix + gap đủ và `[@key]` giải được; B-T1 chưa đóng cổng đó.
