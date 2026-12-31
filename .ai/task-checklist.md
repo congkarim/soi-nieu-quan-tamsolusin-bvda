@@ -1,17 +1,15 @@
 # Checklist — A-T4
 
-- [x] Soạn thiết kế nghiên cứu từ thông tin đã xác nhận; không suy diễn
-- [x] Ghi thiết kế vào `docs/protocol/p2-thiet-ke-chon-mau.md`; ô chưa xác nhận đánh dấu TODO
-- [x] Ghi nhận tiến cứu, một nhóm, tamsulosin 0,4 mg mỗi ngày trong 1 tháng, không nhóm so sánh
-- [x] Ghi nhận sỏi niệu quản đoạn xa dưới 10 mm; tiêu chuẩn chọn và loại dẫn chiếu file PICO đã khóa
-- [x] Ghi nhận CT sau 1 tháng; nếu sỏi chưa ra thì ghi nhận thay đổi vị trí trên CT
-- [x] Ghi nhận chọn mẫu thuận tiện; không bịa số cỡ mẫu
-- [x] Ghi nhận dữ liệu mô phỏng đến khi có dữ liệu thật; không mở Phase F
-- [x] Thống kê chưa biết giữ TODO; không bịa kiểm định
-- [x] Đạo đức chờ phê duyệt; không bịa số phê duyệt
-- [x] Không bịa biến số chưa xác nhận; không gắn nhãn RCT
-- [x] Cập nhật `.ai/context.md` phần vấn đề / thiết kế
+- [x] Ghi tuyển liên tiếp người đủ tiêu chuẩn chọn; thay chọn mẫu thuận tiện
+- [x] Ghi tuổi trên 18; giới không cố định
+- [x] Ghi viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn
+- [x] Ghi phân loại đoạn gần và đoạn xa khi sỏi chưa ra; cỡ sỏi lấy từ CT tiết niệu không cản quang
+- [x] Ghi lấy hết người đủ tiêu chuẩn; không tính cỡ mẫu; không bịa số
+- [x] Không ghi kế hoạch thống kê như đã chốt; R12 giữ TODO
+- [x] Cập nhật file thiết kế và đồng bộ PICO; ô chưa xác nhận đánh dấu TODO
+- [x] Cập nhật `.ai/context.md`
 - [x] Không thêm tài liệu vào thư mục tham khảo; không viết chương; không tạo `de-cuong-chi-tiet.md`
+- [x] Không bịa kiểm định, p-value, số phê duyệt đạo đức
 - [x] Giữ Phase A: `active_phase: A`, phase A `DOING`, B–F `TODO`, khóa `OPEN`
 - [x] `check_state.py` + `stamp_provenance.py --check` (stamp lại nếu cần)
 - [x] Commit `[A-T4]` trên repo đề tài; không sửa / push template

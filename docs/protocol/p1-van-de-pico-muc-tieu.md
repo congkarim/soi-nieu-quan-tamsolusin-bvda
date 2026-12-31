@@ -2,7 +2,7 @@
 # Vấn đề nghiên cứu, PICO và mục tiêu
 
 Cập nhật lần cuối: `2026-12-31`  
-Task: `A-T3`  
+Task: `A-T4`  
 Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/thong-tin-can-cung-cap.md`, `.ai/context.md` và `start.md`. Không suy diễn ô chưa chốt.
 
 ## 1. Vấn đề nghiên cứu
@@ -11,9 +11,9 @@ Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/tho
 
 Tên đề tài chính thức: **Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.**
 
-Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm; không có nhóm so sánh; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi; chọn mẫu thuận tiện.
+Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; không có nhóm so sánh; sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản; nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu.
 
-Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận, ghi ở mục 4. Mục tiêu cụ thể đã được người dùng xác nhận. Cỡ mẫu chưa có số. Kế hoạch thống kê chưa biết.
+Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận, ghi ở mục 4. Mục tiêu cụ thể đã được người dùng xác nhận. Kế hoạch thống kê chưa biết.
 
 Dữ liệu hiện dùng để hiểu cách trình bày kết quả là dữ liệu mô phỏng; dữ liệu thật sẽ báo sau. Đạo đức nghiên cứu đang chờ phê duyệt, giai đoạn xét đề cương; chưa có số phê duyệt.
 
@@ -25,16 +25,16 @@ Câu hỏi bám tên đề tài đã chốt và các yếu tố PICO đã xác n
 
 Tại Bệnh viện Đa khoa Đông Anh, hiệu quả đào thải sỏi niệu quản đoạn xa, cỡ dưới 10 mm, khi người bệnh dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng như thế nào?
 
-Tuổi và giới vẫn chờ xác nhận: `TODO: Cần người dùng cung cấp`.
+Tuổi đã xác nhận: trên 18 tuổi. Giới đã xác nhận: không cố định.
 
 ## 3. PICO
 
 | Thành phần | Nội dung đã xác nhận | Chưa xác nhận |
 | --- | --- | --- |
-| P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; cỡ sỏi dưới 10 mm; tiêu chuẩn chọn và loại ở mục 4 | Tuổi, giới: `TODO: Cần người dùng cung cấp` |
-| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng | Dạng bào chế, thời điểm uống, thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng: `TODO: Cần người dùng cung cấp` |
+| P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; tiêu chuẩn chọn và loại ở mục 4 | — |
+| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng; viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn | Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng: `TODO: Cần người dùng cung cấp` |
 | C — So sánh | Không có nhóm so sánh. Thiết kế đã xác nhận: tiến cứu, một nhóm dùng tamsulosin | — |
-| O — Kết cục | Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản. Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi | Cách đo trên CT và kết cục phụ khác: `TODO: Cần người dùng cung cấp` |
+| O — Kết cục | Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản. Nếu sỏi chưa ra, phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí sỏi. Cỡ sỏi lấy từ CT tiết niệu không cản quang | Kết cục phụ khác: `TODO: Cần người dùng cung cấp` |
 
 Thời gian nghiên cứu đã xác nhận: 01/2026 đến 08/2027. Địa điểm đã xác nhận: Bệnh viện Đa khoa Đông Anh.
 
@@ -42,7 +42,8 @@ Thời gian nghiên cứu đã xác nhận: 01/2026 đến 08/2027. Địa đi�
 
 ### Tiêu chuẩn chọn
 
-- Sỏi niệu quản đoạn xa, cỡ dưới 10 mm.
+- Sỏi niệu quản đoạn xa, cỡ dưới 10 mm trên CT tiết niệu không cản quang.
+- Tuổi trên 18.
 - Còn chỉ định điều trị nội khoa, không có chỉ định lấy sỏi.
 - Dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
 - Điều trị tại Bệnh viện Đa khoa Đông Anh trong thời gian nghiên cứu 01/2026 đến 08/2027.
@@ -63,9 +64,9 @@ Nhãn sản phẩm tamsulosin đang dùng tại Bệnh viện Đa khoa Đông An
 
 ## 5. Chọn mẫu
 
-Chọn mẫu đã xác nhận: chọn mẫu thuận tiện.
+Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn.
 
-Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số cỡ mẫu khi chưa được cung cấp.
+Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
 
 ## 6. Mục tiêu
 
@@ -79,10 +80,9 @@ Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số cỡ mẫu 
 
 ## 7. Những gì chưa chốt ở task này
 
-- Tuổi, giới.
-- Dạng bào chế, thời điểm uống, thuốc dùng kèm.
-- Cách đo thay đổi vị trí sỏi trên CT.
-- Cỡ mẫu.
+- Thuốc dùng kèm.
+- Xử trí khi sỏi ra trước hết 1 tháng.
+- Kết cục phụ.
 - Kế hoạch thống kê và kiểm định (R12).
 - Số phê duyệt đạo đức.
 - Thành viên nhóm khác (R4b).

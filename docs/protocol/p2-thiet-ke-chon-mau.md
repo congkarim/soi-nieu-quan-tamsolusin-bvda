@@ -9,7 +9,7 @@ Nguồn: thông tin người dùng đã xác nhận trong `docs/protocol/p1-van-
 
 Nghiên cứu tiến cứu, một nhóm, không có nhóm so sánh. Người dùng đã xác nhận nguồn dữ liệu là tiến cứu. Người bệnh trong nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
 
-Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng, không mô tả phân nhóm, che giấu phân bổ, hay đối chứng giả dược, vì các điểm này chưa được xác nhận. Cách phân loại thiết kế theo tên gọi đơn vị đào tạo: `TODO: Cần người dùng cung cấp`.
+Cách phân loại thiết kế theo tên gọi đơn vị đào tạo: `TODO: Cần người dùng cung cấp`. File này không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
 
 ## 2. Địa điểm và thời gian
 
@@ -21,9 +21,11 @@ Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng, không mô t
 
 Đối tượng đã xác nhận: người bệnh sỏi niệu quản đoạn xa, cỡ dưới 10 mm, tại Bệnh viện Đa khoa Đông Anh.
 
-Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận. Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4. File này không thêm tiêu chuẩn mới.
+Tuổi đã xác nhận: trên 18 tuổi.
 
-Tuổi và giới: `TODO: Cần người dùng cung cấp`.
+Giới đã xác nhận: không cố định.
+
+Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận. Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4, gồm tuổi trên 18. File này không thêm tiêu chuẩn mới ngoài các điểm đã xác nhận.
 
 ## 4. Nhóm nghiên cứu và can thiệp
 
@@ -31,10 +33,10 @@ Chỉ có một nhóm. Không có nhóm so sánh.
 
 Can thiệp đã xác nhận: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 
+Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
+
 Chưa xác nhận, giữ TODO:
 
-- Dạng bào chế.
-- Thời điểm uống.
 - Thuốc dùng kèm.
 - Xử trí khi sỏi ra trước hết 1 tháng.
 
@@ -42,15 +44,17 @@ Chưa xác nhận, giữ TODO:
 
 Sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản.
 
-Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi.
+Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
 
-Cách đo thay đổi vị trí trên CT và các kết cục phụ khác: `TODO: Cần người dùng cung cấp`. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
+Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang.
+
+Kết cục phụ khác: `TODO: Cần người dùng cung cấp`. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
-Chọn mẫu đã xác nhận: chọn mẫu thuận tiện.
+Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn. Cách này thay cho chọn mẫu thuận tiện đã ghi trước đó.
 
-Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số cỡ mẫu, công thức tính cỡ, tỷ lệ kỳ vọng, hay sai số khi chưa được cung cấp.
+Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
 
 ## 7. Dữ liệu
 
@@ -60,7 +64,7 @@ Bộ biến số chi tiết thuộc Phase C. Task này không lập dictionary v
 
 ## 8. Kế hoạch thống kê
 
-Kế hoạch thống kê và kiểm định: chưa biết. `TODO: Cần người dùng cung cấp`. Không bịa kiểm định, mức ý nghĩa, hay phần mềm phân tích ngoài mặc định đã ghi trong hồ sơ đề tài.
+Kế hoạch thống kê và kiểm định: chưa biết. `TODO: Cần người dùng cung cấp`. Không ghi kế hoạch thống kê như đã chốt. Không bịa kiểm định, mức ý nghĩa, hay phần mềm phân tích ngoài mặc định đã ghi trong hồ sơ đề tài.
 
 ## 9. Đạo đức nghiên cứu
 
@@ -70,10 +74,8 @@ Kế hoạch thống kê và kiểm định: chưa biết. `TODO: Cần người
 
 - Cách gọi loại thiết kế theo mẫu đơn vị.
 - Khoa hoặc bộ phận tuyển người bệnh.
-- Tuổi, giới.
-- Dạng bào chế, thời điểm uống, thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng.
-- Cách đo thay đổi vị trí sỏi trên CT và kết cục phụ.
-- Cỡ mẫu.
+- Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng.
+- Kết cục phụ.
 - Kế hoạch thống kê và kiểm định (R12).
 - Số phê duyệt đạo đức.
 - Bộ biến số chi tiết (Phase C).

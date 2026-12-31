@@ -1,14 +1,14 @@
 # Plan — A-T4
 
-Soạn thiết kế nghiên cứu từ thông tin đã xác nhận. Ô chưa chốt giữ TODO.
+Ghi các chi tiết thiết kế người dùng vừa xác nhận. Không ghi kế hoạch thống kê như đã chốt.
 
-Phạm vi: `docs/protocol/p2-thiet-ke-chon-mau.md` (A2; A1 đã dùng `p1-van-de-pico-muc-tieu.md`; không tạo `de-cuong-chi-tiet.md` vì đó là cổng ra A3), `.ai/context.md`, `.ai/task.md` / checklist / roadmap / plan, `docs/protocol/README.md`. Giữ Phase A.
+Phạm vi: `docs/protocol/p2-thiet-ke-chon-mau.md`, đồng bộ các ô đã xác nhận trong `docs/protocol/p1-van-de-pico-muc-tieu.md`, `.ai/context.md`, `.ai/task.md` / checklist / roadmap / plan. Giữ Phase A.
 
-Chỉ ghi: tiến cứu; sỏi niệu quản đoạn xa dưới 10 mm; một nhóm; tamsulosin 0,4 mg mỗi ngày trong 1 tháng; không nhóm so sánh; chọn mẫu thuận tiện, không số cỡ mẫu; CT sau 1 tháng, nếu sỏi chưa ra thì ghi nhận thay đổi vị trí trên CT; tiêu chuẩn chọn và loại đã khóa tại file PICO; dữ liệu mô phỏng đến khi có dữ liệu thật; thống kê chưa biết; đạo đức chờ phê duyệt.
+Chỉ ghi: tuyển liên tiếp người đủ tiêu chuẩn chọn, thay chọn mẫu thuận tiện; tuổi trên 18, giới không cố định; viên nén bao phim Harnal Ocas, một viên mỗi sáng trước bữa ăn; thay đổi vị trí sỏi trên CT phân loại đoạn gần và đoạn xa; cỡ sỏi lấy từ CT tiết niệu không cản quang; lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu, không ghi số.
 
-Không bịa số cỡ mẫu, kiểm định thống kê, số phê duyệt đạo đức, hay biến số chưa xác nhận. Không gắn nhãn RCT.
+Giữ TODO: kế hoạch thống kê và kiểm định (R12); thuốc dùng kèm; xử trí khi sỏi ra trước hết 1 tháng; kết cục phụ; số phê duyệt đạo đức; khoa tuyển; tên gọi thiết kế theo mẫu đơn vị.
 
-Không thêm `library.bib`. Không viết chương. Phase B/C chưa mở.
+Không thêm `library.bib`. Không viết chương. Không tạo `de-cuong-chi-tiet.md`. Phase B/C chưa mở.
 
 Khóa vẫn `OPEN`. Không mở Phase C.
 

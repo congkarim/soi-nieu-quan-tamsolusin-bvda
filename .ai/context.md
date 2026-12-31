@@ -12,7 +12,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 
 ## Vấn đề cần giải quyết
 
-Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Thiết kế ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã xác nhận: tiến cứu; sỏi niệu quản đoạn xa, cỡ dưới 10 mm; một nhóm dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng; không có nhóm so sánh; định nghĩa sỏi đã ra trên CT tiết niệu sau 1 tháng, nếu chưa ra thì ghi nhận thay đổi vị trí trên CT; chọn mẫu thuận tiện. Mục tiêu cụ thể đã xác nhận. Tiêu chuẩn chọn và loại đã xác nhận, ghi tại file PICO. Cỡ mẫu chưa có số. Thống kê chưa biết. Đạo đức chờ phê duyệt. Dữ liệu hiện dùng mô phỏng. Không suy diễn.
+Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Thiết kế ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã xác nhận: tiến cứu; sỏi niệu quản đoạn xa, cỡ dưới 10 mm lấy từ CT tiết niệu không cản quang; tuổi trên 18; giới không cố định; một nhóm dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng, viên nén bao phim Harnal Ocas, một viên mỗi sáng trước bữa ăn; không có nhóm so sánh; sỏi đã ra trên CT tiết niệu sau 1 tháng, nếu chưa ra thì phân loại đoạn gần và đoạn xa để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu. Mục tiêu cụ thể đã xác nhận. Tiêu chuẩn chọn và loại đã xác nhận, ghi tại file PICO. Thống kê chưa biết. Đạo đức chờ phê duyệt. Dữ liệu hiện dùng mô phỏng. Không suy diễn.
 
 ## Người sử dụng
 
@@ -29,8 +29,8 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Profile SIM / REAL (alias PRE_DATA / FINAL_REAL_DATA).
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
 - A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO.
-- A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi, định nghĩa kết cục và chọn mẫu thuận tiện. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Mục tiêu cụ thể đã chốt. Tiêu chuẩn chọn và tiêu chuẩn loại đã chốt. Chưa sang Phase B/C.
-- A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Ô chưa chốt giữ TODO. Không bịa cỡ mẫu, kiểm định, số đạo đức hay biến chưa xác nhận. Chưa sang Phase B/C. Chưa tạo `de-cuong-chi-tiet.md`.
+- A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Đã ghi cỡ sỏi và định nghĩa kết cục. Tên chính thức đã đổi sang sỏi niệu quản đoạn xa. Không có nhóm so sánh. Mục tiêu cụ thể đã chốt. Tiêu chuẩn chọn và tiêu chuẩn loại đã chốt. Chưa sang Phase B/C.
+- A-T4: soạn thiết kế nghiên cứu từ thông tin đã xác nhận tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Đã ghi tuyển liên tiếp, tuổi trên 18, giới không cố định, Harnal Ocas, cách đo CT, lấy hết người đủ tiêu chuẩn và không tính cỡ mẫu. Ô chưa chốt giữ TODO. Không ghi kế hoạch thống kê như đã chốt. Chưa sang Phase B/C. Chưa tạo `de-cuong-chi-tiet.md`.
 
 ## Ngoài phạm vi
 
@@ -67,10 +67,10 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Đạo đức (R9): chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Số phê duyệt: chưa có.
 - Tên đề tài chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
 - Mục tiêu chung: trùng tên đề tài chính thức. Mục tiêu cụ thể: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
-- PICO đã xác nhận: P người bệnh sỏi niệu quản đoạn xa tại BV Đa khoa Đông Anh, cỡ dưới 10 mm; I tamsulosin 0,4 mg mỗi ngày trong 1 tháng; C không có nhóm so sánh; O sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản, nếu chưa ra thì dùng CT để đo và ghi nhận thay đổi vị trí sỏi. Chọn mẫu thuận tiện. Cỡ mẫu chưa có số. Tiêu chuẩn chọn và loại đã xác nhận. Xem `docs/protocol/p1-van-de-pico-muc-tieu.md`.
+- PICO đã xác nhận: P người bệnh sỏi niệu quản đoạn xa tại BV Đa khoa Đông Anh, cỡ dưới 10 mm lấy từ CT tiết niệu không cản quang, tuổi trên 18, giới không cố định; I tamsulosin 0,4 mg mỗi ngày trong 1 tháng, viên nén bao phim Harnal Ocas, một viên mỗi sáng trước bữa ăn; C không có nhóm so sánh; O sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản, nếu chưa ra thì phân loại đoạn gần và đoạn xa trên CT. Tuyển liên tiếp người đủ tiêu chuẩn chọn. Lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Tiêu chuẩn chọn và loại đã xác nhận. Xem `docs/protocol/p1-van-de-pico-muc-tieu.md`.
 - R10 dữ liệu hiện có: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F.
 - R12 kế hoạch thống kê / biến số: chưa biết. `TODO: Cần người dùng cung cấp`. Không bịa kiểm định hay cỡ mẫu.
-- Chọn mẫu: thuận tiện. Cỡ mẫu: `TODO: Cần người dùng cung cấp`. Không ghi số khi chưa được cung cấp.
+- Chọn mẫu: tuyển liên tiếp người đủ tiêu chuẩn chọn. Khung mẫu: lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
 - R13–R17: `TODO: Cần người dùng cung cấp`.
 - Xem `docs/requirements/thong-tin-can-cung-cap.md`. Ô chưa được người dùng cung cấp giữ `TODO`.
 
