@@ -35,10 +35,9 @@ Can thiệp đã xác nhận: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 
 Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
 
-Chưa xác nhận, giữ TODO:
+Thuốc dùng kèm đã xác nhận: chỉ dùng thuốc giảm đau theo thực hành hiện tại khi người bệnh đau; không dùng thuốc hỗ trợ tống sỏi khác.
 
-- Thuốc dùng kèm.
-- Xử trí khi sỏi ra trước hết 1 tháng.
+Xử trí khi sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi thời điểm sỏi ra.
 
 ## 5. Theo dõi và kết cục trên CT
 
@@ -48,7 +47,7 @@ Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi 
 
 Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang.
 
-Kết cục phụ khác: `TODO: Cần người dùng cung cấp`. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
+Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
@@ -70,7 +69,7 @@ Kế hoạch thống kê đã được người dùng đồng ý. Phân tích l�
 - Sỏi chưa ra: mô tả thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ sỏi trên CT tiết niệu không cản quang.
 - Biến định lượng: mô tả bằng trung bình và độ lệch chuẩn, hoặc bằng trung vị nếu phân bố lệch.
 
-Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi mức ý nghĩa. Cách xác định phân bố lệch: `TODO: Cần người dùng cung cấp`.
+Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi mức ý nghĩa. Phân bố lệch đã xác nhận: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn.
 
 ## 9. Đạo đức nghiên cứu
 
@@ -79,9 +78,6 @@ Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi 
 ## 10. Những gì chưa chốt ở task này
 
 - Cách gọi loại thiết kế theo mẫu đơn vị.
-- Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng.
-- Kết cục phụ.
-- Cách xác định phân bố lệch khi mô tả biến định lượng.
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Bộ biến số chi tiết (Phase C).
 

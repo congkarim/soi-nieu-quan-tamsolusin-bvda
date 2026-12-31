@@ -1,9 +1,10 @@
 # Checklist — A-T5
 
-- [x] Ghi nơi tuyển: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh
-- [x] Để trống số phê duyệt đạo đức có chủ đích; bản in để điền tay sau; không bịa số
-- [x] Không chốt thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng, kết cục phụ, cách xác định phân bố lệch
-- [x] Cập nhật dàn ý và file Phase A liên quan
+- [x] Ghi thuốc dùng kèm: chỉ giảm đau theo thực hành hiện tại khi đau; không thuốc hỗ trợ tống sỏi khác
+- [x] Ghi xử trí khi sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi thời điểm sỏi ra
+- [x] Ghi kết cục phụ: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+- [x] Ghi cách mô tả phân bố lệch: trung vị khi biểu đồ lệch; nếu không thì trung bình và độ lệch chuẩn
+- [x] Giữ số phê duyệt đạo đức để trống; không bịa số
 - [x] Giữ Phase A: `active_phase: A`, phase A `DOING`, B–F `TODO`, khóa `OPEN`
 - [x] `check_state.py` + `stamp_provenance.py --check`
-- [x] Commit `[A-T5] Ghi nhận nơi tuyển và để trống số phê duyệt`; push `main` không force
+- [x] Commit `[A-T5] Chốt thuốc kèm, sỏi ra sớm, kết cục phụ và cách mô tả`; push `main` không force

@@ -14,23 +14,24 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi nơi tuyển người bệnh và để trống số phê duyệt đạo đức theo xác nhận người dùng. Giữ Phase A.
+Ghi thuốc dùng kèm, xử trí khi sỏi ra sớm, kết cục phụ và cách mô tả phân bố lệch theo xác nhận người dùng. Giữ số phê duyệt đạo đức để trống. Giữ Phase A.
 
 ## Kết quả
 
-- Nơi tuyển: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh.
-- Số quyết định phê duyệt đạo đức: để trống có chủ đích; bản in để trống để điền tay sau. Không bịa số.
-- Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng, kết cục phụ và cách xác định phân bố lệch vẫn TODO.
+- Thuốc dùng kèm: chỉ thuốc giảm đau theo thực hành hiện tại khi đau; không thuốc hỗ trợ tống sỏi khác.
+- Nếu sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi thời điểm sỏi ra.
+- Kết cục phụ: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra.
+- Phân bố lệch: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn.
+- Số phê duyệt đạo đức vẫn để trống có chủ đích.
 
 ## Ngoài phạm vi
 
 - Viết chương luận văn.
 - Tìm / thêm tài liệu khoa học.
-- Bịa số phê duyệt đạo đức.
-- Chốt thuốc dùng kèm, xử trí sỏi ra sớm, kết cục phụ, cách xác định phân bố lệch.
+- Bịa số phê duyệt đạo đức, kiểm định, citation, cỡ mẫu.
 - Sang Phase B/C.
 
 ## Việc tiếp theo
 
-- Ghi các điểm người dùng xác nhận tiếp theo nếu có.
+- Người dùng rà dàn ý; cung cấp các ô TODO còn lại.
 - Chưa sang B/C.

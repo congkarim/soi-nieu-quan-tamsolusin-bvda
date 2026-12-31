@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T5 ghi nơi tuyển và để trống số phê duyệt đạo đức). Phase B–F: `TODO`.
+- Phase A: `DOING` (A-T5 chốt thuốc kèm, sỏi ra sớm, kết cục phụ và cách mô tả). Phase B–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -71,3 +71,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T4 chốt kế hoạch thống kê mô tả: số lượng và tỷ lệ sỏi đã ra; sỏi chưa ra mô tả đổi đoạn và đổi cỡ; biến định lượng trung bình–ĐLC hoặc trung vị nếu lệch; không kiểm định so sánh; Phase A vẫn `DOING`.
 - `2026-12-31`: A-T5 soạn dàn ý đề cương chi tiết từ dữ kiện đã xác nhận; ô chưa chốt giữ TODO; không bịa cỡ mẫu, kiểm định, citation hay số đạo đức; chưa đánh Phase A `DONE`; chưa sang B/C.
 - `2026-12-31`: A-T5 ghi nơi tuyển là người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh; số phê duyệt đạo đức để trống có chủ đích để điền tay sau; chưa chốt thuốc dùng kèm, sỏi ra sớm, kết cục phụ, cách xác định phân bố lệch; Phase A vẫn `DOING`.
+- `2026-12-31`: A-T5 chốt thuốc dùng kèm chỉ giảm đau khi đau, không thuốc hỗ trợ tống sỏi khác; sỏi ra trước 1 tháng thì dừng tamsulosin và ghi thời điểm ra; kết cục phụ là số ngày đến khi sỏi ra; phân bố lệch dùng trung vị khi biểu đồ lệch, nếu không thì trung bình và độ lệch chuẩn; số phê duyệt vẫn để trống; Phase A vẫn `DOING`.

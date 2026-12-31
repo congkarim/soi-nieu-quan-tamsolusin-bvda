@@ -79,8 +79,8 @@ Cách gọi loại thiết kế theo mẫu đơn vị: `TODO: Cần người dù
 
 - Hoạt chất và liều: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 - Dạng bào chế và cách dùng: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
-- Thuốc dùng kèm: `TODO: Cần người dùng cung cấp`.
-- Xử trí khi sỏi ra trước hết 1 tháng: `TODO: Cần người dùng cung cấp`.
+- Thuốc dùng kèm: chỉ dùng thuốc giảm đau theo thực hành hiện tại khi người bệnh đau; không dùng thuốc hỗ trợ tống sỏi khác.
+- Xử trí khi sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi thời điểm sỏi ra.
 
 ## 9. Theo dõi và kết cục
 
@@ -88,7 +88,7 @@ Sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc k
 
 Nếu sỏi chưa ra, dùng kết quả CT để ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa. Cỡ sỏi lấy từ CT tiết niệu không cản quang; với sỏi chưa ra, ghi nhận thay đổi cỡ trên CT không cản quang.
 
-Kết cục phụ: `TODO: Cần người dùng cung cấp`.
+Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra.
 
 ## 10. Chọn mẫu và cỡ mẫu
 
@@ -105,8 +105,9 @@ Chỉ ghi các mục đã xác nhận. Bộ biến số chi tiết, bảng mã b
 | Can thiệp | Tamsulosin 0,4 mg mỗi ngày trong 1 tháng; Harnal Ocas, một viên mỗi sáng, trước bữa ăn |
 | Kết cục sau 1 tháng | Sỏi đã ra khi CT tiết niệu không còn sỏi niệu quản |
 | Sỏi chưa ra | Phân loại đoạn gần và đoạn xa; thay đổi cỡ trên CT tiết niệu không cản quang |
-
-Thuốc dùng kèm, xử trí khi sỏi ra trước hết 1 tháng và kết cục phụ: `TODO: Cần người dùng cung cấp`.
+| Thuốc dùng kèm | Chỉ thuốc giảm đau theo thực hành hiện tại khi đau; không thuốc hỗ trợ tống sỏi khác |
+| Sỏi ra trước hết 1 tháng | Dừng tamsulosin; ghi thời điểm sỏi ra |
+| Kết cục phụ | Số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra |
 
 ## 12. Kế hoạch thống kê
 
@@ -116,7 +117,7 @@ Phân tích mô tả, trên một nhóm.
 - Sỏi chưa ra: thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ trên CT tiết niệu không cản quang.
 - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch.
 
-Không dùng kiểm định so sánh vì nghiên cứu một nhóm. Không ghi mức ý nghĩa. Cách xác định phân bố lệch: `TODO: Cần người dùng cung cấp`.
+Không dùng kiểm định so sánh vì nghiên cứu một nhóm. Không ghi mức ý nghĩa. Phân bố lệch đã xác nhận: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn.
 
 ## 13. Đạo đức nghiên cứu
 
@@ -128,12 +129,8 @@ Hiện dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả.
 
 ## 15. Những gì chưa chốt
 
-- Thuốc dùng kèm.
-- Xử trí khi sỏi ra trước hết 1 tháng.
-- Kết cục phụ.
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Cách gọi loại thiết kế theo mẫu đơn vị.
-- Cách xác định phân bố lệch khi mô tả biến định lượng.
 - Thành viên nhóm khác.
 - Mẫu trình bày của đơn vị.
 - Nhãn tamsulosin tại Việt Nam: `CHƯA XÁC MINH`.
