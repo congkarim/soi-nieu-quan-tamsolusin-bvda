@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **B**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DOING` (B-T2 sàng tiếp tài liệu đã xác minh; cổng B chưa đạt). Phase C–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DOING` (B-T3 xác minh MEDLINE còn lại; cổng B chưa đạt). Phase C–F: `TODO`.
 - Khóa variables / sim / real: `OPEN`.
 
 ## Bảng các phase
@@ -59,6 +59,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | --- | --- | --- |
 | B-T1 | Khởi động tài liệu và trích dẫn đã xác minh | `DONE` / `HANDOFF` |
 | B-T2 | Sàng tiếp tài liệu đã xác minh | `DONE` / `HANDOFF` |
+| B-T3 | Xác minh các bản ghi MEDLINE còn lại | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -84,3 +85,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: A-T6 ghi nhận đơn vị không có file mẫu trình bày, dùng dàn ý đã chốt làm khung, chốt tên thiết kế nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh; cổng Phase A đủ; Phase A `DONE`; chưa sang B.
 - `2026-12-31`: B-T1 mở Phase B; đóng băng chiến lược tìm; thêm 18 entry BibTeX đã xác minh; matrix và gap khởi động; chưa đóng cổng B; chưa sang C.
 - `2026-12-31`: B-T2 sàng đủ PubMed S1/S2; thêm 36 entry BibTeX đã mở MEDLINE/toàn văn; toàn văn Việt Nam pending chưa mở; chưa đóng cổng B; chưa sang C.
+- `2026-12-31`: B-T3 mở MEDLINE 30 PMID pending; thêm 29 entry BibTeX; loại 1 bản ghi sau tán; tiếng Việt tạm 5/83; chưa đóng cổng B; chưa sang C.

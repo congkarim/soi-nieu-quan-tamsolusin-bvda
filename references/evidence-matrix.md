@@ -1,8 +1,8 @@
-# Evidence matrix — B-T2
+# Evidence matrix — B-T3
 
 Ngày: `2026-12-31`. Mỗi dòng có status. Chỉ khẳng định nội dung đã đọc trên nguồn đã mở. Phase B chưa `DONE`.
 
-Các dòng R01–R18 giữ từ B-T1. Dòng mới chỉ thêm khi B-T2 đã mở MEDLINE hoặc toàn văn.
+Các dòng R01–R18 giữ từ B-T1. Dòng R23–R62 thêm ở B-T2. Dòng R63–R91 thêm ở B-T3 sau khi mở MEDLINE.
 
 | Ref ID | Bib key | Thiết kế | Quần thể đã đọc | Can thiệp đã đọc | Kết cục đã đọc | Kết quả đã đọc trên nguồn | Status | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -60,5 +60,34 @@ Các dòng R01–R18 giữ từ B-T1. Dòng mới chỉ thêm khi B-T2 đã mở
 | R60 | sayed2008tamsulosin | RCT | 90 người; sỏi đoạn xa | Diclofenac ± tamsulosin 0,4 mg; 4 tuần | Tỷ lệ sỏi ra | 51,1% so với 88,9% | verified | Theo dõi siêu âm và KUB |
 | R61 | desio2006tamsulosin | RCT | 96 người; sỏi đoạn xa | Diclofenac + aescin ± tamsulosin 0,4 mg; tối đa 2 tuần | Tỷ lệ sỏi ra | 58,7% so với 90% | verified | |
 | R62 | dellabella2005tamsulosin | RCT | 210 người; sỏi đoạn xa > 4 mm | Phloroglucinol; tamsulosin; nifedipine; mỗi nhóm có corticosteroid | Tỷ lệ sỏi ra | 64,3%; 97,1%; 77,1% | verified | Không tách tamsulosin đơn thuần |
+| R63 | reda2024tadalafil | RCT | 150 người; sỏi L1/3 ≤ 10 mm | Tadalafil; tamsulosin + tadalafil; giả dược; 14 ngày | Tỷ lệ sỏi ra | Tóm tắt ghi 68%, 64%, 42% nhưng gọi nhóm không khớp phương pháp | verified_metadata | Không có nhánh tamsulosin đơn thuần; không chốt tỷ lệ |
+| R64 | palmisano2019bromelain | So sánh khớp cặp | 114 người nhóm phối hợp; sỏi đoạn xa 4–10 mm | Bromelain + tamsulosin vs tamsulosin; 30 ngày | Tỷ lệ sỏi tự ra | 87,7% so với 75,4% | verified | Không ngẫu nhiên |
+| R65 | gharib2018silodosin | So sánh | 150 người ≥ 18 tuổi; một sỏi 1/3 dưới ≤ 10 mm | Silodosin 8 mg vs tamsulosin 0,4 mg; 4 tuần | Tỷ lệ sỏi ra | 82,4% so với 61,5% | verified | |
+| R66 | celik2018tadalafil | Hồi cứu | Nam; sỏi < 10 mm trên CT không cản quang; 273 người | Alfuzosin; doxazosin; tamsulosin 0,4 mg; silodosin; tadalafil; 6 tuần | Tỷ lệ sỏi ra | Sỏi đoạn xa: 78,1%; 75,7%; 76,5%; 88,6%; 90%; khác biệt không có ý nghĩa | verified | |
+| R67 | rahman2018silodosin | RCT | 120 người; sỏi đoạn xa | Tamsulosin; silodosin; silodosin + tadalafil; tối đa 4 tuần | Tỷ lệ sỏi ra | 57,5%; 77,5%; 90% | verified | |
+| R68 | senturk2018alphablockers | Hồi cứu | 143 người; sỏi đoạn xa | Tamsulosin; alfuzosin; silodosin | Tỷ lệ sỏi ra | 70,8%; 70,2%; 75% | verified | |
+| R69 | arda2017silodosin | Hồi cứu | 465 người; sỏi đoạn xa | Theo dõi chờ; tamsulosin 0,4 mg; silodosin 8 mg | Tỷ lệ sỏi ra | Tóm tắt: khác biệt tuần 1 không có ý nghĩa; tuần 2–3 tamsulosin và silodosin khác theo dõi chờ | verified_metadata | Tỷ lệ từng nhóm `CHƯA XÁC MINH` trên tóm tắt |
+| R70 | kroczak2017met | Tổng quan | Sỏi niệu quản | MET, gồm thuốc chẹn alpha | Can thiệp thêm; thời gian sỏi ra | Tóm tắt: SUSPEND không thấy lợi ích; lợi ích lớn hơn với sỏi ≥ 5 mm đoạn xa | verified | |
+| R71 | kc2016tadalafil | RCT | 85 người; sỏi đoạn xa 5–10 mm | Tamsulosin 0,4 mg vs tadalafil 10 mg; 2 tuần | Tỷ lệ sỏi ra | 61,0% so với 84,1% | verified | |
+| R72 | wang2016nifedipine | Tổng quan | 12 RCT, 4961 người; sỏi đoạn xa | Tamsulosin vs nifedipine | Tỷ lệ sỏi ra | RR 1,29 | verified | |
+| R73 | kumar2015met | RCT | 285 người; sỏi đoạn xa 5–10 mm | Tamsulosin; silodosin; tadalafil; tối đa 4 tuần | Tỷ lệ sỏi ra | 64,4%; 83,3%; 66,7% | verified | |
+| R74 | dellatti2015silodosin | RCT | 136 người ≥ 18 tuổi; một sỏi 4–10 mm | Tamsulosin 0,4 mg vs silodosin 8 mg; 3 tuần | Tỷ lệ sỏi ra | 41/67 (61,2%) so với 53/66 (80,3%) | verified_metadata | Phương pháp MEDLINE ghi proximal; tiêu đề ghi distal |
+| R75 | balci2014nifedipine | RCT | 75 người; sỏi đoạn xa 5–10 mm trên CT không cản quang | Tamsulosin 0,4 mg; nifedipine; diclofenac khi cần; 4 tuần | Tỷ lệ sỏi ra | 19/25 (76%); 16/25 (64%); 9/25 (36%) | verified | Tuổi ghi 16–68 |
+| R76 | imperatore2014silodosin | Hồi cứu | 100 người ≥ 18 tuổi; sỏi đoạn xa ≤ 10 mm | Silodosin vs tamsulosin | Tỷ lệ sỏi ra | 88% so với 82%; khác biệt không có ý nghĩa | verified | |
+| R77 | jayant2014tadalafil | RCT | 244 người; sỏi đoạn xa 5–10 mm | Tamsulosin vs tamsulosin + tadalafil; tối đa 4 tuần | Tỷ lệ sỏi ra | 65,5% so với 83,6% | verified | |
+| R78 | gandhi2013nifedipine | RCT | 128 người; sỏi đoạn xa | Nifedipine vs tamsulosin 0,4 mg; mỗi nhóm prednisolone 10 ngày; 4 tuần | Tỷ lệ sỏi ra | 55% so với 80% | verified | Không tách tamsulosin đơn thuần |
+| R79 | kumar2013naftopidil | RCT | 120 người lớn; sỏi đoạn xa 5–10 mm | Tamsulosin + prednisolone; naftopidil + prednisolone; theo dõi chờ | Tỷ lệ sỏi ra | 70%; 87,5%; 32,5% | verified | |
+| R80 | elgamal2012citrate | RCT mù đôi | 191 người lớn; sỏi đoạn xa thấu quang 5–11 mm | Giả dược; tamsulosin; Uralyt-U; phối hợp; tối đa 4 tuần | Tỷ lệ sỏi ra | 26,1%; 68,8%; 58,7%; 84,8% | verified | Chỉ sỏi acid uric |
+| R81 | zhou2011naftopidil | RCT | 131 người; sỏi đoạn xa | Naftopidil; tamsulosin 0,4 mg; theo dõi chờ; 2 tuần | Tỷ lệ sỏi ra | 31/43 (72,1%); 37/45 (82,2%); 13/43 (30,2%) | verified | |
+| R82 | aldemir2011rowatinex | RCT | 90 người; sỏi đoạn xa < 10 mm | Tamsulosin 0,4 mg; Rowatinex; diclofenac; 10 ngày | Thời gian sỏi ra | 3,5 ngày; 6 ngày; 7 ngày | verified_metadata | Tỷ lệ sỏi ra từng nhóm `CHƯA XÁC MINH` trên tóm tắt |
+| R83 | griwan2010tamsulosin | So sánh | 60 người; theo dõi 28 ngày | Theo dõi chờ vs tamsulosin | Tỷ lệ sỏi ra | Tóm tắt: nhóm tamsulosin cao hơn có ý nghĩa | verified_metadata | Tỷ lệ từng nhóm `CHƯA XÁC MINH` trên tóm tắt |
+| R84 | ahmed2010alfuzosin | RCT | 87 người; sỏi đoạn xa ≤ 10 mm | Tamsulosin 0,4 mg; alfuzosin; không thuốc chẹn alpha; 30 ngày | Tỷ lệ sỏi ra | 86,2%; 76,6%; 50% | verified | |
+| R85 | zhang2009eswl | RCT | 314 người; sỏi đoạn xa 4,0–9,9 mm | Nifedipine; tamsulosin; tán sỏi ngoài cơ thể; 4 tuần | Tỷ lệ sạch sỏi | Tóm tắt: với sỏi 4–8 mm, nifedipine và tamsulosin tương đương tán; sỏi 8,0–9,9 mm tán cao hơn | verified | DOI không thấy trên MEDLINE |
+| R86 | erturhan2007tolterodine | RCT | 120 người; sỏi đoạn xa < 10 mm | Tamsulosin 0,4 mg; tamsulosin + tolterodine; tolterodine; chứng | Tỷ lệ sỏi ra | Tóm tắt: nhóm 1 và 2 cao hơn nhóm 3 và 4 | verified_metadata | Tỷ lệ từng nhóm `CHƯA XÁC MINH` trên tóm tắt |
+| R87 | porpiglia2006steroids | Tiến cứu theo bác sĩ | 114 người; sỏi đoạn xa ≥ 5 mm | Tamsulosin 0,4 mg; deflazacort; phối hợp; giảm đau; 10 ngày | Tỷ lệ sỏi ra | 60%; 37,5%; 84,8%; 33,3% | verified | Không ngẫu nhiên |
+| R88 | autorino2005tamsulosin | RCT | 64 người; sỏi niệu quản có triệu chứng | Diclofenac + aescin ± tamsulosin 0,4 mg; tối đa 2 tuần | Tỷ lệ sỏi ra | 19/32 (60%) so với 28/32 (88%) | verified | Không chỉ đoạn xa trên tóm tắt |
+| R89 | dellabella2005steroids | RCT | 60 người; sỏi đoạn xa | Tamsulosin 0,4 mg vs deflazacort + tamsulosin; đến 28 ngày | Tỷ lệ sỏi ra | 90% so với 96,7% | verified | |
+| R90 | avdoshin2005tamsulosin | Thử nghiệm lâm sàng | Sỏi 1/3 dưới niệu quản | Tamsulosin 0,4 mg vs điều trị thường | Tỷ lệ sỏi tự ra | 73,8% so với 22,4% | verified | DOI không thấy; bài gốc tiếng Nga |
+| R91 | kupeli2004tamsulosin | RCT | 78 người; sỏi 5 cm cuối niệu quản | Nhóm < 5 mm: theo dõi ± tamsulosin; nhóm 6–15 mm: tán ± tamsulosin | Tỷ lệ sạch sỏi lúc 15 ngày | 20%; 53,3%; 33,3%; 70,8% | verified | Liên quan hạn chế vì có nhóm sau tán |
 
 Không có dòng nào về kết quả tại Bệnh viện Đa khoa Đông Anh.

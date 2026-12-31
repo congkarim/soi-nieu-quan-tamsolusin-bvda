@@ -43,11 +43,11 @@ Danh mục cuối dùng/trích dẫn: tiếng Việt ≥ 20% (ADR-008). B-T1 ch�
 
 ## 5. Cổng tìm
 
-| Cổng | Việc | Trạng thái B-T2 |
+| Cổng | Việc | Trạng thái B-T3 |
 | --- | --- | --- |
-| PubMed / NCBI E-utilities | Thử nghiệm, tổng quan quốc tế | Đã chạy lại; sàng đủ 90 + 28 PMID; bib chỉ khi đã mở MEDLINE/toàn văn |
+| PubMed / NCBI E-utilities | Thử nghiệm, tổng quan quốc tế | Đã sàng đủ 90 + 28 PMID; B-T3 mở MEDLINE 30 PMID pending |
 | Uroweb / PDF EAU 2026 | Hướng dẫn | Đã mở ở B-T1 |
-| Tạp chí / kho Việt Nam | Bài và luận văn trong nước | Đã thử lại; nhiều toàn văn vẫn khóa hoặc chưa mở |
+| Tạp chí / kho Việt Nam | Bài và luận văn trong nước | Toàn văn pending vẫn chưa mở; không trích khi chưa xác minh |
 | Google Scholar / web | Phát hiện ứng viên | Đã dùng để tìm URL; không dùng snippet làm bằng chứng |
 
 Query đã chạy ghi tại `source-log.md`.
