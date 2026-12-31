@@ -1,10 +1,10 @@
-# Source log — B-T4
+# Source log — B-T5
 
 Ngày chạy: `2026-12-31` (UTC+7).  
 Protocol: `references/chien-luoc-tim-kiem.md`.  
 Chỉ ghi số kết quả và quyết định sau khi mở nguồn. Snippet không dùng làm bằng chứng.
 
-B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID còn `pending` sau B-T2. B-T4 ghi quyết định người dùng bỏ qua bài tiếng Việt khi toàn văn không lấy được.
+B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID còn `pending` sau B-T2. B-T4 ghi quyết định người dùng bỏ qua bài tiếng Việt khi toàn văn không lấy được. B-T5 rút danh mục còn tối đa 30 nguồn đã xác minh.
 
 ## 1. Lần tìm
 
@@ -19,6 +19,7 @@ B-T2 sàng lại toàn bộ S1 (90) và S2 (28). B-T3 mở MEDLINE cho 30 PMID c
 | S7 | Tái mở | MEDLINE/PMC/Springer các PMID đưa vào bib B-T2 | — | Chỉ bib sau khi mở |
 | S8 | NCBI E-utilities PubMed MEDLINE | 30 PMID `pending` sau B-T2 | 30 bản ghi MEDLINE | B-T3; chỉ bib khi xác minh và liên quan sỏi ra / tamsulosin / MET |
 | S9 | Quyết định người dùng B-T4 | Bỏ qua bài tiếng Việt khi toàn văn không lấy được | — | Không mở lại toàn văn đã thất bại; không trích; gỡ bib nếu chỉ có danh mục/mục lục |
+| S10 | Rút gọn B-T5 | Giữ nguồn đã xác minh, tối đa 30 | 30 | Giữ 2 nguồn tiếng Việt đã xác minh; gỡ 50 khóa kém then chốt hơn |
 
 ## 2. Sàng lọc
 
@@ -171,13 +172,18 @@ Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; 
 | 16574310 | include | porpiglia2006steroids | Trùng S1 |
 | 16317534 | include | autorino2005tamsulosin | Trùng S1 |
 
-## 3. Đếm danh mục bib sau B-T4
+## 3. Đếm danh mục bib sau B-T5
 
-- Tổng entry `library.bib`: 80
-- Tiếng Việt đã xác minh: 2 (`vuna2015soi`, `dang2023tamsulosin`) → 2/80 = 2,5%
-- Sau B-T2, tiếng Việt tạm là 5/54, gồm 3 entry chỉ có danh mục hoặc mục lục. B-T3 giữ 5/83.
-- B-T4 gỡ 3 entry đó theo quyết định bỏ qua toàn văn chưa lấy được.
-- ADR-008 yêu cầu tiếng Việt ≥ 20% danh mục cuối. 2/80 chưa đạt. Không dùng bài chưa lấy toàn văn để đủ tỷ lệ.
+- Tổng entry `library.bib`: 30
+- Tiếng Việt đã xác minh: 2 (`vuna2015soi`, `dang2023tamsulosin`) → 2/30 ≈ 6,7%
+- B-T4 còn 80 entry, tiếng Việt 2/80. B-T5 giữ mọi nguồn tiếng Việt đã xác minh.
+- ADR-008 yêu cầu tiếng Việt ≥ 20% danh mục cuối. 2/30 chưa đạt. Không dùng bài chưa lấy toàn văn để đủ tỷ lệ.
+
+## 3.1. Khóa giữ trong bib B-T5
+
+`vuna2015soi`, `dang2023tamsulosin`, `eau2026urolithiasis`, `pickard2015suspend`, `furyk2016dust`, `ye2018tamsulosin`, `meltzer2018tamsulosin`, `vincendeau2010tamsulosin`, `abdelmeguid2010tamsulosin`, `hermanns2009tamsulosin`, `ferre2009tamsulosin`, `alansari2010tamsulosin`, `ochoa2011tamsulosin`, `erdogan2024duration`, `lojanapiwat2008tamsulosin`, `sayed2008tamsulosin`, `astroza2019tamsulosin`, `nuraj2017tamsulosin`, `desio2006tamsulosin`, `campschroer2018alpha`, `hollingsworth2016alpha`, `wang2017tamsulosin`, `cui2019tamsulosin`, `tao2019tamsulosin`, `malo2014tamsulosin`, `yang2026tamsulosin`, `kroczak2017met`, `lu2012tamsulosin`, `sun2019tamsulosin`, `benitez2015tamsulosin`.
+
+Các khóa đã xác minh nhưng gỡ khỏi bib ghi tại `evidence-matrix.md`. Bảng sàng PubMed phía trên giữ lịch sử include trước khi rút gọn.
 
 ## 4. Toàn văn tiếng Việt không lấy được — đã bỏ qua
 
@@ -195,4 +201,6 @@ Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; 
 
 ## 5. Quyết định người dùng
 
-Người dùng chọn bỏ qua bài tiếng Việt khi toàn văn không lấy được. Phase B chỉ dùng nguồn đã xác minh. Không trích toàn văn chưa mở. Cổng B không đóng vì ADR-008 chưa đạt và không được bù bằng bài chưa xác minh.
+Người dùng chọn bỏ qua bài tiếng Việt khi toàn văn không lấy được. Phase B chỉ dùng nguồn đã xác minh. Không trích toàn văn chưa mở.
+
+B-T5: người dùng yêu cầu rà thư mục, giữ nguồn quan trọng, tối đa 30, giữ càng nhiều nguồn tiếng Việt đã xác minh càng tốt. Đã giữ cả 2 nguồn tiếng Việt đã xác minh. Cổng B không đóng vì ADR-008 chưa đạt.

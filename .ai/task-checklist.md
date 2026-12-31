@@ -1,11 +1,11 @@
-# Checklist — B-T4
+# Checklist — B-T5
 
-- [x] Fetch `origin/main`; xác nhận HEAD `4910a1bc190e12e3284cb1bb88fa97ab2464a45a`
+- [x] Fetch `origin/main`; xác nhận HEAD `748a7793660e4ca43af3098dd703d8c63d37d6c8`
 - [x] Giữ `active_phase: B`, `phases.B.status=DOING`
-- [x] Ghi quyết định bỏ qua toàn văn tiếng Việt chưa lấy được vào source-log và gap
-- [x] Không trích toàn văn chưa xác minh; gỡ bib các entry chỉ có danh mục/mục lục
-- [x] Chỉ dùng nguồn đã xác minh; cập nhật matrix và gap
+- [x] Giữ mọi nguồn tiếng Việt đã xác minh; không thêm toàn văn chưa lấy được
+- [x] Rút `library.bib` còn tối đa 30 nguồn đã xác minh
+- [x] Cập nhật matrix và gap cho khớp danh mục giữ
 - [x] Kiểm tra cổng B; để mở vì ADR-008 chưa đạt
 - [x] Không viết chương; không sang Phase C; khóa vẫn `OPEN`
 - [x] `check_state.py` + `stamp_provenance.py --check`
-- [ ] Commit `[B-T4] Bỏ qua toàn văn tiếng Việt chưa lấy được`; push `main` không force
+- [ ] Commit `[B-T5] Rút gọn thư mục còn tối đa 30 nguồn`; push `main` không force

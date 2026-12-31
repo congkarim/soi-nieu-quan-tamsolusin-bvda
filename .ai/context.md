@@ -37,6 +37,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - B-T2: sàng đủ PubMed đã lưu; thêm BibTeX chỉ khi đã mở MEDLINE/toàn văn; toàn văn Việt Nam pending còn khóa. Chưa đóng cổng B. Chưa viết chương. Chưa sang Phase C.
 - B-T3: mở MEDLINE 30 PMID còn pending; thêm BibTeX đã xác minh; không trích toàn văn Việt Nam chưa mở. Tiếng Việt tạm 5/83. Chưa đóng cổng B. Chưa viết chương. Chưa sang Phase C.
 - B-T4: người dùng bỏ qua bài tiếng Việt khi toàn văn không lấy được. Chỉ dùng nguồn đã xác minh. Tiếng Việt 2/80. Cổng B để mở vì ADR-008. Chưa viết chương. Chưa sang Phase C.
+- B-T5: rút thư mục còn 30 nguồn đã xác minh; giữ 2 nguồn tiếng Việt. Tiếng Việt 2/30. Cổng B để mở vì ADR-008. Chưa viết chương. Chưa sang Phase C.
 
 ## Ngoài phạm vi
 

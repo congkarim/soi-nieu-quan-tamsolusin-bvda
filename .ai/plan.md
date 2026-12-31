@@ -1,11 +1,11 @@
-# Plan — B-T4
+# Plan — B-T5
 
-Phase B đang `DOING`. Người dùng chọn bỏ qua bài tiếng Việt khi toàn văn không lấy được.
+Phase B đang `DOING`. Người dùng yêu cầu rút thư mục còn tối đa 30 nguồn đã xác minh, giữ mọi nguồn tiếng Việt đã xác minh trước, rồi EAU 2026 và RCT/tổng quan then chốt về tamsulosin MET.
 
-Phạm vi: source-log, gap, matrix, gỡ bib chưa có toàn văn, file quản lý `.ai/`. Không đổi `active_phase`.
+Phạm vi: `library.bib`, matrix, gap, source-log, notes, file quản lý `.ai/`. Không đổi `active_phase`.
 
-Ngoài phạm vi: viết chương; Phase C; đóng cổng B nếu ADR-008 chưa đạt; trích toàn văn chưa lấy được; bịa citation.
+Ngoài phạm vi: viết chương; Phase C; đóng cổng B nếu ADR-008 chưa đạt; thêm toàn văn tiếng Việt chưa xác minh; bịa citation.
 
-Phương án: ghi skip; chỉ giữ nguồn đã xác minh; đếm lại tỷ lệ tiếng Việt; để cổng mở nếu không đạt 20% mà không dùng bài chưa xác minh.
+Phương án: giữ 2 nguồn tiếng Việt; giữ EAU 2026; giữ RCT/tổng quan tamsulosin then chốt; gỡ thuốc ít liên quan; đếm lại tỷ lệ; để cổng mở nếu dưới 20%.
 
 Agent: B1, B2, B3. Kiểm tra: `check_state.py`, provenance.
