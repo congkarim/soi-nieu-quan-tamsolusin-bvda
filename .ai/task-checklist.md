@@ -1,10 +1,9 @@
-# Checklist — C-T2
+# Checklist — C-T3
 
-- [x] Fetch `origin/main`; xác nhận HEAD `fcf829520adfbd4ad0e53daac9f2a2a6e8a43097`
-- [x] Ghi xác nhận người dùng vào dictionary và codebook
-- [x] Không thêm biến ngoài protocol
-- [x] Khóa LOCK-VAR chỉ khi cổng C1 đủ sau xác nhận
-- [x] Không khóa LOCK-SIM
-- [x] Không bịa dữ liệu thật; không viết chương
+- [x] Fetch `origin/main`; xác nhận HEAD `64a6b3e3b142b0b2ef6bdc3b0162130551d81ded`
+- [x] Xác nhận `LOCK-VAR` vẫn `LOCKED` và checksum khớp
+- [x] Sinh CSV SIM từ dictionary đã khóa; mọi dòng nhãn `SIM`
+- [x] Khóa `LOCK-SIM` vì schema khớp và CSV tái lập được
+- [x] Không bịa dữ liệu thật; không viết chương; không ghi tỷ lệ SIM như kết quả thật
 - [x] `check_state.py` + `stamp_provenance.py --check`
-- [x] Commit `[C-T2] Xác nhận từ điển biến`; push `main` không force
+- [x] Commit `[C-T3] Khóa dữ liệu mô phỏng`; push `main` không force

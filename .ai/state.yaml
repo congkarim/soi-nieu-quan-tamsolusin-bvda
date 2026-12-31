@@ -26,13 +26,13 @@ locks:
     source: data/dictionaries/bien-so-tamsulosin.yaml
     sha256: a4197cabeb95e60636034d1c45cd31cdf5f08a6b8fa4558d1bd828da87bce230
   sim:
-    status: OPEN
-    version: null
-    seed: null
-    n_analytic: null
-    source: null
-    sha256: null
-    depends_on: null
+    status: LOCKED
+    version: sim-v1.0
+    seed: 20261231
+    n_analytic: 20
+    source: data/sim/tamsulosin-sim-v1.0.csv
+    sha256: f5ce3759bb3fb58c96e770cdf529d5c2e286007cf7991651de0de8ea52318259
+    depends_on: var-v1.0
   real:
     status: OPEN
     version: null
@@ -41,4 +41,4 @@ locks:
     depends_on: null
 manuscript_binding:
   profile: SIM
-  data_version: null
+  data_version: sim-v1.0

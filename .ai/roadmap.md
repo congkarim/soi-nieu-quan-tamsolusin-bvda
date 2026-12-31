@@ -20,8 +20,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T2; dictionary đã xác nhận). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.0`). Khóa sim / real: `OPEN`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T3; LOCK-VAR và LOCK-SIM đã khóa; chưa phân tích). Phase D–F: `TODO`.
+- Khóa variables: `LOCKED` (`var-v1.0`). Khóa sim: `LOCKED` (`sim-v1.0`). Khóa real: `OPEN`.
 
 ## Bảng các phase
 
@@ -71,6 +71,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | --- | --- | --- |
 | C-T1 | Khởi động từ điển biến và dữ liệu mô phỏng | `DONE` / `HANDOFF` |
 | C-T2 | Xác nhận từ điển biến | `DONE` / `HANDOFF` |
+| C-T3 | Khóa dữ liệu mô phỏng | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -103,3 +104,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: B-T7 ghi waiver người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30; cổng B đóng; Phase B `DONE`; chưa sang C.
 - `2026-12-31`: C-T1 mở Phase C; dictionary nháp từ protocol đã xác nhận; SIM thực hành gắn nhãn; chưa khóa LOCK-VAR / LOCK-SIM; chưa viết chương.
 - `2026-12-31`: C-T2 ghi xác nhận mã hóa dictionary; không thêm biến ngoài protocol; chưa khóa LOCK-SIM; chưa viết chương.
+- `2026-12-31`: C-T3 sinh CSV SIM từ LOCK-VAR; khóa LOCK-SIM `sim-v1.0` seed `20261231` n=`20`; chưa phân tích; chưa viết chương.

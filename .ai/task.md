@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T2`
+`C-T3`
 
 ## Phase
 
@@ -14,27 +14,28 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Ghi xác nhận người dùng vào dictionary và codebook. Khóa LOCK-VAR chỉ khi skill Phase C cho phép sau xác nhận này. Không khóa SIM.
+Sinh dữ liệu mô phỏng từ dictionary đã `LOCK-VAR`. Gắn nhãn SIM. Khóa `LOCK-SIM` nếu skill Phase C cho phép. Không bịa dữ liệu thật. Không viết chương.
 
 ## Kết quả
 
-- Fetch `origin/main`: `fcf829520adfbd4ad0e53daac9f2a2a6e8a43097`.
-- Xác nhận: giới `nam`/`nu`; tuổi năm tròn; cỡ sỏi mm trên CT không cản quang; không bắt buộc CT sau 1 tháng nếu sỏi đã ra; CT kết cục là CT tiết niệu không cản quang; thời điểm sỏi ra theo ngày người bệnh báo hoặc ngày khám; không thêm biến ngoài protocol.
-- Đã cập nhật dictionary, codebook và phiếu thu thập.
-- `LOCK-VAR`: `LOCKED`, version `var-v1.0`, source `data/dictionaries/bien-so-tamsulosin.yaml`, sha256 `a4197cabeb95e60636034d1c45cd31cdf5f08a6b8fa4558d1bd828da87bce230`.
-- `LOCK-SIM` và `LOCK-REAL` vẫn `OPEN`.
+- Fetch `origin/main`: `64a6b3e3b142b0b2ef6bdc3b0162130551d81ded`.
+- `LOCK-VAR` giữ `LOCKED` `var-v1.0`.
+- CSV: `data/sim/tamsulosin-sim-v1.0.csv`; mọi dòng `nhan_du_lieu=SIM`.
+- Seed `20261231`; `n_sim=20` không phải cỡ mẫu nghiên cứu.
+- Schema khớp dictionary; CSV tái lập được.
+- `LOCK-SIM`: `LOCKED`, version `sim-v1.0`, depends_on `var-v1.0`, sha256 `f5ce3759bb3fb58c96e770cdf529d5c2e286007cf7991651de0de8ea52318259`.
+- `LOCK-REAL` vẫn `OPEN`.
+- Không phân tích tỷ lệ. Không viết chương.
 - `check_state.py`: PASS. `stamp_provenance.py --check`: PASS (35 files).
-- Không bịa dữ liệu thật. Không viết chương.
 
 ## Ngoài phạm vi
 
-- Khóa LOCK-SIM / LOCK-REAL.
-- Phân tích kết quả.
 - Dữ liệu người bệnh thật.
+- Trình bày tỷ lệ SIM như kết quả thật.
 - Viết chương.
+- `LOCK-REAL`.
 - Phase D, E, F.
 
 ## Việc tiếp theo
 
-- Xác nhận seed và `n_sim` rồi mới xét LOCK-SIM.
-- Không sang Phase D khi cổng C chưa đủ.
+- Phân tích mô tả trên bản SIM nếu người dùng yêu cầu. Không sang Phase D khi chưa có bundle kết quả nếu cổng C yêu cầu.

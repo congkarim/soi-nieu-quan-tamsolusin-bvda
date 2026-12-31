@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=none locked=false synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.0 locked=true synced=2026-12-31 -->
 # Tóm tắt thể lệ bài báo (từ file mẫu)
 
 Nguồn file: `templates/tap-chi-nghien-cuu-y-hoc.pdf`  

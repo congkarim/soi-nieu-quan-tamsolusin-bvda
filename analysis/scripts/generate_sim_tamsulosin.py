@@ -8,7 +8,7 @@ Không chạy phân tích, không tính p-value.
 
 Ví dụ:
   python3 analysis/scripts/generate_sim_tamsulosin.py --seed 20261231 --n 20 \\
-    --out data/sim/tamsulosin-sim-draft.csv
+    --out data/sim/tamsulosin-sim-v1.0.csv
 """
 
 from __future__ import annotations
@@ -24,7 +24,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-draft.csv"
+DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv"
 SIM_LABEL = "SIM"
 
 
@@ -159,7 +159,7 @@ def main() -> int:
     print(f"Wrote {args.out} (n_sim={len(rows)}, seed={args.seed}, nhan={SIM_LABEL})")
     print("n_sim không phải cỡ mẫu nghiên cứu; đề cương không tính cỡ mẫu.")
     print(f"sha256={digest}")
-    print("LOCK-SIM chưa được chạy. Chờ người dùng xác nhận.")
+    print("CSV này là SIM. Không dùng làm kết luận nghiên cứu.")
     return 0
 
 

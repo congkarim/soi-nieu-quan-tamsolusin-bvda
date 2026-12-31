@@ -37,6 +37,8 @@ data/sim/**
 *.xls
 *.csv
 *.tsv
+# C-T3: CSV SIM đã khóa LOCK-SIM; cần giữ file nguồn để checksum không STALE.
+!data/sim/tamsulosin-sim-v1.0.csv
 .~lock.*
 *.sav
 *.zsav

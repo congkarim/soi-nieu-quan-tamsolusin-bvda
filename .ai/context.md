@@ -42,6 +42,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - B-T7: người dùng chấp nhận đóng Phase B dù tiếng Việt 3/30. Đã ghi waiver. Cổng B đóng. Phase B `DONE`. Chưa viết chương. Chưa sang Phase C.
 - C-T1: mở Phase C theo yêu cầu người dùng. Lập từ điển biến nháp từ protocol đã xác nhận. Sinh dữ liệu mô phỏng thực hành trình bày, gắn nhãn SIM. Chưa khóa LOCK-VAR / LOCK-SIM. Chưa viết chương. Chưa mở Phase D/F.
 - C-T2: người dùng xác nhận mã giới nam/nu, tuổi năm tròn, cỡ sỏi mm trên CT không cản quang, không bắt buộc CT sau 1 tháng nếu sỏi đã ra, CT kết cục là CT tiết niệu không cản quang, thời điểm sỏi ra theo ngày người bệnh báo hoặc ngày khám, không thêm biến ngoài protocol. Cập nhật dictionary và codebook. Đã khóa LOCK-VAR `var-v1.0`. Chưa khóa LOCK-SIM. Chưa viết chương.
+- C-T3: người dùng yêu cầu tiếp tục. Sinh CSV SIM từ dictionary đã khóa, seed `20261231`, `n_sim=20` không phải cỡ mẫu nghiên cứu. Đã khóa LOCK-SIM `sim-v1.0`. Không bịa dữ liệu thật. Không viết chương. Chưa phân tích.
 
 ## Ngoài phạm vi
 
