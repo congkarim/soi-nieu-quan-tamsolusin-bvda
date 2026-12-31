@@ -1,11 +1,11 @@
-# Plan — B-T1
+# Plan — B-T2
 
-Cổng Phase A đã đủ. Người dùng yêu cầu khởi động Phase B: tìm tài liệu, thêm BibTeX đã xác minh, không viết chương, không sang Phase C.
+Phase B đang `DOING`. Người dùng yêu cầu sàng tiếp PubMed, thử lại toàn văn pending nếu mở được, chỉ thêm BibTeX đã xác minh.
 
-Phạm vi: `.ai/state.yaml`, file quản lý `.ai/`, `references/chien-luoc-tim-kiem.md`, `source-log.md`, `evidence-matrix.md`, `khoang-trong-nghien-cuu.md`, `library.bib`, `notes/B-T1-trich-xuat.md`. Đóng dấu provenance vì `active_phase` đổi sang B.
+Phạm vi: `references/library.bib`, `source-log.md`, `evidence-matrix.md`, `khoang-trong-nghien-cuu.md`, `notes/B-T2-trich-xuat.md`, file quản lý `.ai/`. Không đổi `active_phase`.
 
-Ngoài phạm vi: sửa đề cương đã khóa; viết `manuscript/chapters/`; Phase C; bịa metadata.
+Ngoài phạm vi: viết chương; Phase C; đóng cổng B; bịa metadata.
 
-Phương án: tái mở nguồn đã ghi trên hồ sơ dự án và tìm thêm trên PubMed/Uroweb/cổng Việt Nam. Chỉ bib khi metadata đã mở. Matrix/gap khởi động, chưa đóng cổng B.
+Phương án: chạy lại query đã lưu; sàng tiêu đề; mở MEDLINE/toàn văn trước khi bib; pending nếu chưa mở.
 
 Agent: B1, B2, B3. Kiểm tra: `check_state.py`, provenance.

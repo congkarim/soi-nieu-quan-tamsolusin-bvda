@@ -1,56 +1,190 @@
-# Source log — B-T1
+# Source log — B-T2
 
 Ngày chạy: `2026-12-31` (UTC+7).  
 Protocol: `references/chien-luoc-tim-kiem.md`.  
 Chỉ ghi số kết quả và quyết định sau khi mở nguồn. Snippet không dùng làm bằng chứng.
 
+B-T2 sàng lại toàn bộ S1 (90) và S2 (28) sau khi chạy lại query. B-T1 chỉ sàng 20 PMID đầu của S1 theo thứ tự lúc đó; thứ tự PubMed hiện tại đã đổi.
+
 ## 1. Lần tìm
 
 | ID | Backend | Query / URL | Số kết quả ghi nhận | Ghi chú |
 | --- | --- | --- | --- | --- |
-| S1 | NCBI E-utilities PubMed | `tamsulosin[Title] AND distal ureteral stone` | 90 | Lấy 20 PMID đầu để sàng tiêu đề |
-| S2 | NCBI E-utilities PubMed | `(tamsulosin) AND (medical expulsive) AND (distal ureter)` | 28 | Sàng tiêu đề |
-| S3 | NCBI E-utilities PubMed | `tamsulosin[Title] AND (Vietnam OR Vietnamese OR Da Nang OR Hanoi)` | 0 | Không có bản ghi PubMed khớp |
-| S4 | Uroweb | https://uroweb.org/guidelines/urolithiasis và chương Guidelines, Citation, Summary 2026; PDF EAU 2026 | 1 hướng dẫn | Đã mở |
-| S5 | Web | EAU 2026; tamsulosin distal ureteral stones MET | Ứng viên gồm EAU, BMC Urology 2026 silodosin vs tamsulosin | BMC: metadata PubMed PMID 43035721; toàn văn chưa trích cho bib B-T1 |
-| S6 | Web | Nghiên cứu Việt Nam tamsulosin sỏi niệu quản | Cần Thơ 2023; HMU; Duy Tân; Huế; thuvienso | Xem bảng 2 |
-| S7 | Tái mở nguồn đã ghi ở hồ sơ dự án | EAU 2026; MEDLINE các PMID then chốt; PMC Cochrane/Sun/Hollingsworth; PDF VUNA 2015; tạp chí Cần Thơ; PDF Abdel-Meguid | — | Mở lại trước khi đưa vào bib |
+| S1 | NCBI E-utilities PubMed | `tamsulosin[Title] AND distal ureteral stone` | 90 | B-T2 lấy đủ 90 PMID; esummary + MEDLINE khi đưa vào bib |
+| S2 | NCBI E-utilities PubMed | `(tamsulosin) AND (medical expulsive) AND (distal ureter)` | 28 | Sàng đủ 28; trùng S1 ghi một lần |
+| S3 | NCBI E-utilities PubMed | `tamsulosin[Title] AND (Vietnam OR Vietnamese OR Da Nang OR Hanoi)` | 0 | Không chạy lại trong B-T2; giữ kết quả B-T1 |
+| S4 | Uroweb | EAU 2026 | 1 | Đã mở ở B-T1 |
+| S5 | Web / MEDLINE | Ứng viên web B-T1 còn pending | — | Mở lại nếu trang còn mở được |
+| S6 | Web | Nghiên cứu Việt Nam tamsulosin sỏi niệu quản | — | Thử lại toàn văn pending |
+| S7 | Tái mở | MEDLINE/PMC/Springer các PMID đưa vào bib B-T2 | — | Chỉ bib sau khi mở |
 
 ## 2. Sàng lọc
 
-| Ref ID | Nguồn | Năm | NN | Loại ADR-008 | Quyết định | Bib key | Xác minh |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| R01 | EAU Guidelines on Urolithiasis | 2026 | en | ky_thuat | include | eau2026urolithiasis | Đã mở Uroweb + PDF |
-| R02 | VUNA hướng dẫn sỏi tiết niệu | 2015 | vi | kinh_dien | include | vuna2015soi | Đã mở PDF |
-| R03 | Pickard, SUSPEND, Lancet | 2015 | en | kinh_dien | include | pickard2015suspend | MEDLINE PMID 25998582 |
-| R04 | Furyk, Ann Emerg Med | 2016 | en | kinh_dien | include | furyk2016dust | MEDLINE PMID 26194935 |
-| R05 | Ye, Eur Urol | 2018 | en | kinh_dien | include | ye2018tamsulosin | MEDLINE PMID 29137830 |
-| R06 | Meltzer, JAMA Intern Med | 2018 | en | kinh_dien | include | meltzer2018tamsulosin | MEDLINE PMID 29913020 |
-| R07 | Vincendeau, Arch Intern Med | 2010 | en | kinh_dien | include | vincendeau2010tamsulosin | MEDLINE PMID 21149761 |
-| R08 | Abdel-Meguid, Can J Urol | 2010 | en | kinh_dien | include | abdelmeguid2010tamsulosin | PDF + MEDLINE PMID 20566010; DOI không thấy |
-| R09 | Wang, Ann Emerg Med | 2017 | en | kinh_dien | include | wang2017tamsulosin | MEDLINE PMID 27616037 |
-| R10 | Hollingsworth, BMJ | 2016 | en | kinh_dien | include | hollingsworth2016alpha | MEDLINE PMID 27908918 + PMC |
-| R11 | Campschroer, Cochrane | 2018 | en | kinh_dien | include | campschroer2018alpha | MEDLINE PMID 29620795 + PMC |
-| R12 | Cui, J Urol | 2019 | en | kinh_dien | include | cui2019tamsulosin | MEDLINE PMID 30694932 |
-| R13 | Sun, Medicine | 2019 | en | kinh_dien | include | sun2019tamsulosin | MEDLINE PMID 30855496 + PMC; số người bệnh mâu thuẫn |
-| R14 | Yang, Int J Clin Exp Pathol | 2026 | en | ky_thuat | include | yang2026tamsulosin | DOI + MEDLINE PMID 42466212 |
-| R15 | Đặng Văn Thắng, Tạp chí Y Dược học Cần Thơ | 2023 | vi | ky_thuat | include | dang2023tamsulosin | Trang bài + toàn văn PDF |
-| R16 | Bùi Văn Chiến, Y học thực hành | 2014 | vi | kinh_dien | pending | buichien2014tamsulosin | Danh mục Duy Tân; toàn văn chưa mở |
-| R17 | Đàm Trung Kiên, luận văn HMU | 2020 | vi | ky_thuat | pending | damkien2020tamsulosin | Mục lục; PDF khóa |
-| R18 | Trịnh Anh Tuấn, luận văn HMU | 2020 | vi | ky_thuat | pending | trinhtuan2020luanvan | Mục lục; kết cục tán sỏi sau thất bại |
-| R19 | Trịnh Anh Tuấn, bài tạp chí | 2020 | vi | ky_thuat | pending | — | Chỉ mở bản trích thuvienso.net; trang nhà xuất bản `CHƯA XÁC MINH` |
-| R20 | Lê Đình Khánh, CSDL Huế | 2016 | vi | kinh_dien | pending | — | Tên tạp chí trên trang: Tạp chí Trong nước; toàn văn chưa mở |
-| R21 | Nguyễn Đức Cường, CSDL Huế | 2010 | vi | kinh_dien | exclude | — | Hỗ trợ sau tán sỏi ngoài cơ thể |
-| R22 | Mai Hoàng Dương, luận văn BSNT Huế | 2017 | vi | kinh_dien | pending | — | Chỉ danh mục; toàn văn chưa mở |
-| R23 | Khalid, BMC Urol silodosin vs tamsulosin | 2026 | en | ky_thuat | pending | — | PubMed PMID 43035721; chưa trích toàn văn vào bib |
-| R24 | Hasan, Urol Int cetirizine + tamsulosin | 2026 | en | ky_thuat | pending | — | PMID 43109749 / 42900654 cùng DOI; chưa đọc toàn văn |
-| R25 | Ilic, Healthcare Basel, trẻ em | 2026 | en | ky_thuat | exclude | — | Quần thể trẻ em |
-| R26 | Park, Vet Sci, chó | 2026 | en | ky_thuat | exclude | — | Thú y |
-| R27 | nckh.net tamsulosin + NSAID Huế | — | vi | — | pending | — | Mở trang hết thời gian chờ; `CHƯA XÁC MINH` |
-| R28 | Nghiên cứu tamsulosin tại BV Đa khoa Đông Anh | — | vi | — | exclude | — | Không tìm thấy nguồn công khai |
+Quyết định: `include` = đã mở MEDLINE hoặc toàn văn và đưa bib; `pending` = tiêu đề khớp hoặc danh mục đã thấy nhưng chưa mở đủ để bib/trích kết quả; `exclude` = loại theo protocol; `trung` = đã có ở B-T1 hoặc trùng DOI.
+
+### 2.1. Nguồn B-T1 giữ nguyên
+
+| Ref ID | Nguồn | Quyết định | Bib key | Xác minh B-T2 |
+| --- | --- | --- | --- | --- |
+| R01–R15 | EAU, VUNA, RCT/tổng quan then chốt, Đà Nẵng 2023 | include | xem B-T1 | Không mở lại toàn bộ; giữ bib B-T1 |
+| R16 | Bùi Văn Chiến 2014 | pending | buichien2014tamsulosin | Mở lại Detail/4920. HMTU 2014 chỉ thấy số 1 và số 4; số 12 (943) chưa mở |
+| R17 | Đàm Trung Kiên HMU | pending | damkien2020tamsulosin | Mục lục mở lại; PDF Restricted Access |
+| R18 | Trịnh Anh Tuấn luận văn HMU | pending | trinhtuan2020luanvan | Mục lục mở lại; PDF Restricted Access |
+| R19 | Trịnh Anh Tuấn bài tạp chí 2020 | pending | — | Mở lại thuvienso.net; trang nhà xuất bản chưa mở. Không bib |
+| R20 | Lê Đình Khánh Huế 2016 | pending | — | CSDL Huế vẫn ghi tên tạp chí `Tạp chí Trong nước`. Thông báo thư viện Thái Bình nêu Tạp chí Y học Việt Nam tập 445, trang 94, nhưng không phải trang nhà xuất bản. Không bib |
+| R21 | Nguyễn Đức Cường 2010 | exclude | — | Sau tán sỏi ngoài cơ thể |
+| R22 | Mai Hoàng Dương BSNT 2017 | pending | — | Mở danh mục humed; toàn văn chưa mở |
+| R23 | Khalid BMC Urol 2026 | include | khalid2026silodosin | MEDLINE PMID 43035721 + trang Springer + PMC |
+| R24 | Hasan Urol Int 2026 | include | hasan2026cetirizine | MEDLINE PMID 42900654. PMID 43109749 cùng DOI, không tạo bib thứ hai |
+| R25 | Ilic Healthcare 2026 | exclude | — | Trẻ em; MEDLINE PMID 43028653 |
+| R26 | Park Vet Sci 2026 | exclude | — | Chó; MEDLINE PMID 41600725 |
+| R27 | nckh.net | pending | — | WebFetch 403; curl 403. `CHƯA XÁC MINH` |
+| R28 | BV Đa khoa Đông Anh | exclude | — | Không tìm thấy nguồn công khai |
+
+### 2.2. PubMed S1 — 90 PMID
+
+| PMID | Quyết định | Bib key | Lý do ngắn |
+| --- | --- | --- | --- |
+| 43109749 | trung | hasan2026cetirizine | Cùng DOI với 42900654 |
+| 43035721 | include | khalid2026silodosin | MEDLINE + toàn văn Springer |
+| 43028653 | exclude | — | Trẻ em |
+| 42900654 | include | hasan2026cetirizine | MEDLINE; có nhánh tamsulosin 0,4 mg |
+| 42667316 | include | mohsenirad2026tolterodine | MEDLINE; có nhánh tamsulosin đơn thuần |
+| 41600725 | exclude | — | Thú y |
+| 40458580 | include | ebrahimpour2025met | MEDLINE tổng quan |
+| 40200974 | include | kazemi2025dexamethasone | MEDLINE; có nhánh tamsulosin |
+| 38873423 | include | sun2024tadalafil | MEDLINE tổng quan |
+| 37903004 | include | belkovsky2023tadalafil | MEDLINE tổng quan |
+| 36924384 | include | abdelaal2023met | MEDLINE; có nhánh tamsulosin |
+| 36288181 | exclude | — | Mèo |
+| 35108791 | exclude | — | Tamsulosin trước nội soi |
+| 34610178 | include | gok2021gilaburu | MEDLINE; có nhánh tamsulosin |
+| 34430398 | exclude | — | Sinh lý co bóp niệu quản |
+| 34320713 | include | gur2021met | MEDLINE; có nhánh tamsulosin |
+| 34260175 | include | falahatkar2021tamsulosin | MEDLINE; có nhánh tamsulosin và giả dược |
+| 33524970 | exclude | — | Trẻ em |
+| 33294076 | exclude | — | Sau tán sỏi ngoài cơ thể |
+| 33235880 | exclude | — | Trẻ em, trước nội soi |
+| 33102720 | exclude | — | Báo cáo priapism |
+| 31777212 | include | astroza2019tamsulosin | MEDLINE; DOI không thấy |
+| 31537025 | include | kucukpolat2022tamsulosin | MEDLINE; có nhánh tamsulosin |
+| 31009296 | exclude | — | Comment |
+| 31004338 | include | tao2019tamsulosin | MEDLINE + Europe PMC |
+| 30227429 | pending | — | Bromelain + tamsulosin; chưa mở MEDLINE |
+| 30025399 | pending | — | Silodosin vs tamsulosin; chưa mở MEDLINE |
+| 29974727 | pending | — | Tadalafil vs thuốc chẹn alpha; chưa mở MEDLINE |
+| 29753393 | exclude | — | Thư trả lời Ye 2018 |
+| 29724501 | exclude | — | Thư |
+| 29685645 | exclude | — | Thư |
+| 29571574 | exclude | — | Thư |
+| 29472142 | exclude | — | Thư |
+| 29348991 | pending | — | Tamsulosin vs silodosin; chưa mở MEDLINE |
+| 29342412 | exclude | — | Thư |
+| 29331215 | exclude | — | Thư |
+| 29309472 | exclude | — | PURL/comment |
+| 29186989 | exclude | — | EPVL kết hợp tamsulosin |
+| 29137830 | trung | ye2018tamsulosin | Đã bib B-T1 |
+| 28791244 | include | singal2017alfuzosin | MEDLINE; S2 |
+| 28790547 | include | nuraj2017tamsulosin | MEDLINE |
+| 27617317 | pending | — | Tamsulosin vs tadalafil; chưa mở MEDLINE |
+| 27099471 | pending | — | Tamsulosin vs nifedipine MA; chưa mở MEDLINE |
+| 26194935 | trung | furyk2016dust | Đã bib B-T1 |
+| 26182736 | include | ahmad2015tamsulosin | MEDLINE; DOI không thấy |
+| 25982524 | include | benitez2015tamsulosin | MEDLINE |
+| 25608452 | exclude | — | Comment |
+| 25530364 | pending | — | Tamsulosin/tadalafil/silodosin; chưa mở MEDLINE |
+| 25363178 | include | alizadeh2014tamsulosin | MEDLINE; số liệu tóm tắt mâu thuẫn |
+| 25238492 | pending | — | Tamsulosin vs nifedipine; chưa mở MEDLINE |
+| 25198942 | pending | — | Silodosin vs tamsulosin; chưa mở MEDLINE |
+| 25017589 | pending | — | Tamsulosin vs silodosin; chưa mở MEDLINE |
+| 24894533 | pending | — | Tamsulosin vs tamsulosin+tadalafil; chưa mở MEDLINE |
+| 24852587 | include | malo2014tamsulosin | MEDLINE |
+| 24372674 | exclude | — | Sỏi đoạn gần |
+| 26558112 | pending | — | Tamsulosin vs nifedipine; chưa mở MEDLINE |
+| 23700496 | pending | — | Naftopidil vs tamsulosin + prednisolone; chưa mở MEDLINE |
+| 22739357 | include | lu2012tamsulosin | MEDLINE |
+| 22099477 | exclude | — | Trẻ em |
+| 21858663 | pending | — | Kali citrat + tamsulosin sỏi acid uric; chưa mở MEDLINE |
+| 21845472 | pending | — | Naftopidil vs tamsulosin; chưa mở MEDLINE |
+| 21516496 | include | ochoa2011tamsulosin | MEDLINE |
+| 21149761 | trung | vincendeau2010tamsulosin | Đã bib B-T1 |
+| 21083640 | include | ye2011nifedipine | MEDLINE |
+| 20882156 | pending | — | Tamsulosin sỏi niệu quản dưới; chưa mở MEDLINE |
+| 20566010 | trung | abdelmeguid2010tamsulosin | Đã bib B-T1 |
+| 20535638 | pending | — | Tamsulosin vs Rowatinex; chưa mở MEDLINE |
+| 20414396 | pending | — | Tamsulosin vs alfuzosin; chưa mở MEDLINE |
+| 20389151 | include | arrabal2010tamsulosin | MEDLINE |
+| 20182703 | exclude | — | Sỏi đoạn gần |
+| 20109697 | include | alansari2010tamsulosin | MEDLINE |
+| 19827185 | pending | — | Bài tiếng Nga; chưa mở MEDLINE |
+| 19819530 | exclude | — | Hỗ trợ sau nội soi tán sỏi |
+| 19545274 | exclude | — | Thư |
+| 19493392 | pending | — | So với tán sỏi ngoài cơ thể; chưa mở MEDLINE |
+| 19375849 | include | hermanns2009tamsulosin | MEDLINE |
+| 19200622 | include | ferre2009tamsulosin | MEDLINE |
+| 19159408 | include | porpiglia2009secondcycle | MEDLINE; chu kỳ hai, liên quan hạn chế |
+| 18534135 | include | lojanapiwat2008tamsulosin | MEDLINE |
+| 17853008 | include | sayed2008tamsulosin | MEDLINE |
+| 17445639 | pending | — | Tamsulosin và/hoặc tolterodine; chưa mở MEDLINE |
+| 17396251 | exclude | — | Sau tán sỏi ngoài cơ thể |
+| 16903816 | exclude | — | Sinh lý co bóp |
+| 16574310 | pending | — | Corticosteroid + tamsulosin; chưa mở MEDLINE |
+| 16426124 | include | desio2006tamsulosin | MEDLINE |
+| 16317534 | pending | — | Tổng quan; chưa mở MEDLINE |
+| 16230122 | pending | — | Corticosteroid + tamsulosin; chưa mở MEDLINE |
+| 16158745 | pending | — | Bài tiếng Nga; chưa mở MEDLINE |
+| 15947613 | include | dellabella2005tamsulosin | MEDLINE; mỗi nhóm có corticosteroid |
+| 15596181 | pending | — | Có hoặc không kèm tán sỏi ngoài cơ thể; chưa mở MEDLINE |
+
+### 2.3. PubMed S2 — PMID chưa nằm ở bảng 2.2
+
+| PMID | Quyết định | Bib key | Lý do ngắn |
+| --- | --- | --- | --- |
+| 43028653 | exclude | — | Trùng S1; trẻ em |
+| 42667316 | include | mohsenirad2026tolterodine | Trùng S1 |
+| 40256299 | pending | — | Phối hợp tadalafil, sỏi L1/3; chưa mở MEDLINE |
+| 38520492 | include | erdogan2024duration | MEDLINE + PMC toàn văn |
+| 38249979 | exclude | — | Tổng quan mirabegron |
+| 36824112 | exclude | — | Tổng quan silodosin, không lấy làm nguồn tamsulosin chính |
+| 35498769 | exclude | — | Trẻ em |
+| 35100594 | exclude | — | Mirabegron |
+| 34909308 | exclude | — | Hoạt động tình dục so với thuốc chẹn alpha |
+| 34003612 | include | sharma2022alphablockers | MEDLINE |
+| 33825273 | include | sharma2021metdrugs | MEDLINE |
+| 33524970 | exclude | — | Trùng S1; trẻ em |
+| 32306948 | exclude | — | Procalcitonin dự báo sỏi ra |
+| 31025078 | exclude | — | CRP và yếu tố liên quan sỏi ra |
+| 30227429 | pending | — | Trùng S1 |
+| 29892490 | pending | — | Tamsulosin/silodosin/tadalafil; chưa mở MEDLINE |
+| 29633795 | pending | — | Quan sát hồi cứu ba thuốc chẹn alpha; chưa mở MEDLINE |
+| 29348991 | pending | — | Trùng S1 |
+| 28791244 | include | singal2017alfuzosin | Trùng S1 |
+| 28261676 | exclude | — | Tổng quan PDE5 |
+| 28247325 | pending | — | Tổng quan MET; chưa mở MEDLINE |
+| 26966587 | include | elgalaly2016silodosin | MEDLINE |
+| 26244843 | exclude | — | Tổng quan alfuzosin |
+| 26182736 | include | ahmad2015tamsulosin | Trùng S1 |
+| 26558112 | pending | — | Trùng S1 |
+| 17396251 | exclude | — | Trùng S1 |
+| 16574310 | pending | — | Trùng S1 |
+| 16317534 | pending | — | Trùng S1 |
 
 ## 3. Đếm tạm danh mục bib
 
-- Tổng entry `library.bib`: 18
-- Tiếng Việt: 5 (`vuna2015soi`, `dang2023tamsulosin`, `buichien2014tamsulosin`, `damkien2020tamsulosin`, `trinhtuan2020luanvan`) → 5/18 = 27,8%
-- Phase B chưa đóng; tỷ lệ sẽ đếm lại khi chốt danh mục cuối.
+- Tổng entry `library.bib`: 54
+- Tiếng Việt: 5 (`vuna2015soi`, `dang2023tamsulosin`, `buichien2014tamsulosin`, `damkien2020tamsulosin`, `trinhtuan2020luanvan`) → 5/54 ≈ 9,3%
+- Chưa đạt ≥ 20% tiếng Việt. Phase B chưa đóng; không thêm nguồn tiếng Việt khi toàn văn chưa mở.
+
+## 4. Toàn văn pending đã thử lại
+
+| Nguồn | Kết quả mở |
+| --- | --- |
+| HMU hmu/993 PDF | Restricted Access |
+| HMU hmu/3439 PDF | Restricted Access |
+| Duy Tân Bùi 2014 | Danh mục mở; toàn văn không có trên trang |
+| HMTU Y học thực hành 2014 | Trang bộ sưu tập chỉ liệt kê số 1 và số 4 |
+| thuvienso Trịnh 2020 | Bản trích thứ cấp; không dùng số liệu làm bằng chứng bib |
+| CSDL Huế 22409 | Vẫn `Tạp chí Trong nước`; không toàn văn |
+| humed danh mục BSNT 2017 | Có tên đề tài Mai Hoàng Dương; không toàn văn |
+| nckh.net | 403 |
+| scholar.dlu.edu.vn handle 223733 | Timeout 504 |
