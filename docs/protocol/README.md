@@ -7,4 +7,5 @@ Thư mục đề cương / phương pháp. Điền từ Phase A (vấn đề & �
 | --- | --- |
 | `pipeline-tim-tai-lieu.md` | Khung tìm tài liệu (Phase B) — topic-agnostic |
 | `de-cuong-chi-tiet.md` | Cổng ra Phase A (tạo khi chốt đề cương) |
+| `p1-van-de-pico-muc-tieu.md` | Vấn đề nghiên cứu, PICO và mục tiêu (A1) |
 | Các file `p*-*.md` khác | Protocol theo đề tài (PICO, thiết kế, biến số, …) |

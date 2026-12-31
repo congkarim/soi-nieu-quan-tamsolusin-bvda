@@ -12,7 +12,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 
 ## Vấn đề cần giải quyết
 
-Đánh giá hiệu quả đào thải sỏi niệu quản khi dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. PICO, mục tiêu, thiết kế và chọn mẫu chưa chốt — không suy diễn.
+Đánh giá hiệu quả đào thải sỏi niệu quản khi dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh. Vấn đề, PICO và mục tiêu chung ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Mục tiêu cụ thể, nhóm so sánh, vị trí/kích thước sỏi, tiêu chuẩn chọn, định nghĩa vận hành đào thải, thiết kế chi tiết và chọn mẫu chưa chốt — không suy diễn.
 
 ## Người sử dụng
 
@@ -29,6 +29,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Profile SIM / REAL (alias PRE_DATA / FINAL_REAL_DATA).
 - Bootstrap A-T1: điền thông tin đã xác nhận; ô chưa biết giữ TODO.
 - A-T2: điền các ô người dùng đã xác nhận; ô chưa trả lời giữ TODO. Tên đề tài chính thức đã chốt, trùng tên tạm.
+- A-T3: soạn vấn đề nghiên cứu và PICO từ thông tin đã xác nhận; ô PICO chưa chốt giữ TODO. Chưa sang Phase B/C.
 
 ## Ngoài phạm vi
 
@@ -64,6 +65,8 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - Nguồn dữ liệu (R8): tiến cứu.
 - Đạo đức (R9): chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu. Số phê duyệt: chưa có.
 - Tên đề tài chính thức: Đánh giá hiệu quả đào thải sỏi niệu quản khi sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
+- Mục tiêu chung: trùng tên đề tài chính thức. Mục tiêu cụ thể: `TODO: Cần người dùng cung cấp`.
+- PICO đã xác nhận: P người bệnh sỏi niệu quản tại BV Đa khoa Đông Anh; I tamsulosin 0,4 mg mỗi ngày trong 1 tháng; O hiệu quả đào thải sỏi niệu quản. C (nhóm so sánh) và các chi tiết P/I/O chưa xác nhận: `TODO: Cần người dùng cung cấp`. Xem `docs/protocol/p1-van-de-pico-muc-tieu.md`.
 - R10 dữ liệu hiện có: dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F.
 - R12 kế hoạch thống kê / biến số: chưa biết. `TODO: Cần người dùng cung cấp`. Không bịa kiểm định hay cỡ mẫu.
 - R13–R17, cỡ mẫu: `TODO: Cần người dùng cung cấp`.
