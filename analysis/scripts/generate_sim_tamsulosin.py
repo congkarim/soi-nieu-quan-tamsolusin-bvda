@@ -7,8 +7,10 @@ không dùng để kết luận. CSV ghi vào data/sim/ và không commit.
 Không chạy phân tích, không tính p-value.
 
 Ví dụ:
-  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 20261231 --n 20 \\
-    --out data/sim/tamsulosin-sim-v1.0.csv
+  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2026123110 --n 20 \\
+    --out data/sim/tamsulosin-sim-v1.2.csv
+
+Không ghi đè sim-v1.0 hoặc sim-v1.1.
 """
 
 from __future__ import annotations
@@ -24,8 +26,12 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv"
+DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.2.csv"
 SIM_LABEL = "SIM"
+PROTECTED_OUT = {
+    (ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv").resolve(),
+    (ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv").resolve(),
+}
 
 
 def _sha256_file(path: Path) -> str:
@@ -48,6 +54,32 @@ def _iso(d: date) -> str:
     return d.isoformat()
 
 
+def _fmt_mm(value: float) -> str:
+    return f"{value:.1f}"
+
+
+def sinh_kich_thuoc_axb(rng: np.random.Generator, max_lo: float, max_hi: float) -> dict[str, object]:
+    """Sinh CT dạng A × B cho SIM. Không lấy trung bình.
+
+    Đường kính lớn nhất nằm trong [max_lo, max_hi]. Chiều rộng nhỏ hơn chiều dài.
+    Thứ tự trên mô tả nguyên bản được xáo để giữ đúng văn bản A × B.
+    """
+    dai = round(float(rng.uniform(max_lo, max_hi)), 1)
+    # Chiều rộng nhỏ hơn chiều dài ít nhất 0,3 mm, không dưới 1,5 mm.
+    rong_hi = max(1.5, round(dai - 0.3, 1))
+    rong_lo = min(rong_hi, max(1.5, round(dai * 0.45, 1)))
+    rong = round(float(rng.uniform(rong_lo, rong_hi)), 1)
+    if rong >= dai:
+        rong = round(max(1.5, dai - 0.3), 1)
+    a, b = (dai, rong) if bool(rng.integers(0, 2)) else (rong, dai)
+    return {
+        "nguyen_ban": f"{_fmt_mm(a)} × {_fmt_mm(b)}",
+        "dai": dai,
+        "rong": rong,
+        "max": max(dai, rong),
+    }
+
+
 def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
     """Sinh dòng SIM với xác suất giả định chỉ để thực hành cột.
 
@@ -60,7 +92,8 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
     for i in range(1, n + 1):
         age = int(rng.integers(19, 81))
         sex = str(rng.choice(["nam", "nu"]))
-        size0 = round(float(rng.uniform(3.0, 9.5)), 1)
+        size0_ct = sinh_kich_thuoc_axb(rng, 3.0, 9.5)
+        size0 = float(size0_ct["max"])
         start = start0 + timedelta(days=int(rng.integers(0, 200)))
         # Xác suất giả định 0,5 — chỉ để có cả hai nhánh kết cục trên bản SIM.
         passed = bool(rng.random() < 0.5)
@@ -70,6 +103,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
         days: int | None = None
         remain_loc = ""
         size1: float | None = None
+        size1_ct: dict[str, object] | None = None
         change_seg = ""
         change_size: float | None = None
         stop_early = 0
@@ -83,7 +117,8 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
             # Sỏi đã ra: không bắt buộc CT sau 1 tháng.
         else:
             remain_loc = str(rng.choice(["doan_xa", "doan_gan"]))
-            size1 = round(float(rng.uniform(2.0, 9.5)), 1)
+            size1_ct = sinh_kich_thuoc_axb(rng, 2.0, 9.5)
+            size1 = float(size1_ct["max"])
             change_seg = "giu_doan_xa" if remain_loc == "doan_xa" else "chuyen_doan_gan"
             change_size = round(size1 - size0, 1)
             ct_day = _iso(start + timedelta(days=30))
@@ -95,11 +130,11 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "tuoi_nam": age,
                 "gioi": sex,
                 "soi_nq_doan_xa": 1,
-                "kich_thuoc_ct_luc_chon_nguyen_ban": str(size0),
-                "chieu_dai_soi_luc_chon_mm": "",
-                "chieu_rong_soi_luc_chon_mm": "",
-                "duong_kinh_lon_nhat_luc_chon_mm": size0,
-                "co_soi_luc_chon_mm": size0,
+                "kich_thuoc_ct_luc_chon_nguyen_ban": size0_ct["nguyen_ban"],
+                "chieu_dai_soi_luc_chon_mm": size0_ct["dai"],
+                "chieu_rong_soi_luc_chon_mm": size0_ct["rong"],
+                "duong_kinh_lon_nhat_luc_chon_mm": size0_ct["max"],
+                "co_soi_luc_chon_mm": size0_ct["max"],
                 "ct_khong_can_quang_luc_chon": 1,
                 "tc_chon_soi_doan_xa_duoi_10mm": 1,
                 "tc_chon_tuoi_tren_18": 1,
@@ -122,11 +157,11 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "ct_sau_1_thang_khong_con_soi_nq": ct_clear,
                 "soi_da_ra": int(passed),
                 "vi_tri_soi_con_lai": remain_loc,
-                "kich_thuoc_ct_sau_theo_doi_nguyen_ban": "" if size1 is None else str(size1),
-                "chieu_dai_soi_sau_theo_doi_mm": "",
-                "chieu_rong_soi_sau_theo_doi_mm": "",
-                "duong_kinh_lon_nhat_sau_theo_doi_mm": "" if size1 is None else size1,
-                "co_soi_sau_theo_doi_mm": "" if size1 is None else size1,
+                "kich_thuoc_ct_sau_theo_doi_nguyen_ban": "" if size1_ct is None else size1_ct["nguyen_ban"],
+                "chieu_dai_soi_sau_theo_doi_mm": "" if size1_ct is None else size1_ct["dai"],
+                "chieu_rong_soi_sau_theo_doi_mm": "" if size1_ct is None else size1_ct["rong"],
+                "duong_kinh_lon_nhat_sau_theo_doi_mm": "" if size1_ct is None else size1_ct["max"],
+                "co_soi_sau_theo_doi_mm": "" if size1_ct is None else size1_ct["max"],
                 "thay_doi_doan": change_seg,
                 "thay_doi_co_mm": "" if change_size is None else change_size,
                 "so_ngay_den_khi_soi_ra": "" if days is None else days,
@@ -137,7 +172,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sinh CSV SIM thực hành trình bày")
-    ap.add_argument("--seed", type=int, default=20261231)
+    ap.add_argument("--seed", type=int, default=2026123110)
     ap.add_argument(
         "--n",
         type=int,
@@ -147,6 +182,10 @@ def main() -> int:
     ap.add_argument("--dict", dest="dict_path", type=Path, default=DEFAULT_DICT)
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
     args = ap.parse_args()
+
+    out_resolved = args.out if args.out.is_absolute() else (ROOT / args.out)
+    if out_resolved.resolve() in PROTECTED_OUT:
+        raise SystemExit(f"Không ghi đè bản SIM lịch sử: {args.out}")
 
     cols = load_columns(args.dict_path)
     rows = generate_rows(args.seed, args.n)

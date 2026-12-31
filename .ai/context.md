@@ -49,6 +49,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T7: Nâng skill và quy trình bảng kết quả. Chủ nhiệm xác nhận thêm KTC 95% một tỷ lệ (Wilson) và một trung vị (khoảng nhị thức), không so sánh tầng. Làm tròn nửa lên. Hình phân phối trong bundle hiện có. Không viết chương. Không mở Phase D/E. Số SIM không phải kết quả thật.
 - C-T8: Bổ sung nhận xét token đủ 18 bảng; DOCX nghiệm thu đủ 18 bảng; Bảng 3.2 hiện KTC 95% trung vị cỡ sỏi. Giữ trung vị cỡ sỏi vì hình hai đỉnh đã lưu, chờ chủ nhiệm xác nhận. Không viết chương. Không mở Phase D/E.
 - C-T9: Chủ nhiệm xác nhận quy tắc đo sỏi. Ghi vào protocol, dictionary, codebook, ADR-034. Mở khóa VAR/SIM, dẫn xuất `sim-v1.1` từ `sim-v1.0` không bịa A × B, khóa lại. Phân tích lại trên đường kính lớn nhất. Không viết chương. Không mở Phase D/E.
+- C-T10: Sinh lại SIM `sim-v1.2` seed `2026123110`, n_sim=20 không phải cỡ mẫu. Giữ `sim-v1.0` và `sim-v1.1`. CT dạng A × B theo quy tắc đo. Phân tích trên đường kính lớn nhất. Lập kế hoạch bảng/biểu đồ chưa duyệt. Không đóng phase C. Không mở Phase D/E.
 
 ## Ngoài phạm vi
 

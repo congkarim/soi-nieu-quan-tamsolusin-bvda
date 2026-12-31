@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phân tích mô tả bản SIM sim-v1.1 cho đề tài tamsulosin.
+"""Phân tích mô tả bản SIM đang LOCK-SIM cho đề tài tamsulosin.
 
 Chỉ đọc CSV đã LOCK-SIM và dictionary đã LOCK-VAR.
 Không kiểm định so sánh. Không tính p-value. Không hồi quy. Không Kaplan–Meier.
@@ -45,10 +45,22 @@ from stats_mo_ta import (  # noqa: E402
     wilson_ci_pct,
 )
 
-DEFAULT_CSV = ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv"
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
 DEFAULT_STATE = ROOT / ".ai" / "state.yaml"
-DATA_VERSION = "sim-v1.1"
+
+
+def load_sim_lock() -> dict:
+    with DEFAULT_STATE.open(encoding="utf-8") as f:
+        state = yaml.safe_load(f)
+    sim = (state.get("locks") or {}).get("sim") or {}
+    if not sim.get("version") or not sim.get("source"):
+        raise SystemExit("LOCK-SIM thiếu version hoặc source")
+    return sim
+
+
+SIM_LOCK = load_sim_lock()
+DATA_VERSION = str(SIM_LOCK["version"])
+DEFAULT_CSV = ROOT / str(SIM_LOCK["source"])
 
 TABLES = [
     ("3.1", "bang-3-1-tuoi-gioi.md", "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào"),
@@ -510,10 +522,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ],
         extra=(
             f"Mẫu số N = {n}. Ngưỡng cỡ dưới 5 mm chỉ là cách trình bày, không phải biến khóa mới. "
-            f"Đường kính lớn nhất toàn mẫu dùng trung vị vì hình `{co0['hinh_phan_bo']}` có hai đỉnh "
-            f"({co0['ly_do_lech']}). Đây là đổi cách tóm tắt so với bảng C-T6 dùng TB ± ĐLC; "
-            "giữ trung vị chỉ khi hình hai đỉnh đã lưu, chờ chủ nhiệm xác nhận. "
-            "KTC 95% trung vị và KTC 95% Wilson của tỷ lệ cỡ dưới 5 mm chỉ gắn hàng toàn mẫu, không so sánh tầng."
+            f"Phân tích dùng đường kính lớn nhất. Cách tóm tắt toàn mẫu: {co0['hien_thi']}. "
+            f"Lý do theo hình `{co0['hinh_phan_bo']}`: {co0['ly_do_lech']}. "
+            "Giữ trung vị khi biểu đồ lệch hoặc có từ hai đỉnh. "
+            "KTC 95% chỉ gắn hàng toàn mẫu khi dùng trung vị hoặc tỷ lệ một ước lượng, không so sánh tầng."
         ),
         n=n,
     )
@@ -891,6 +903,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "n_sim_hien_thi": str(n),
         "nen.tuoi": {k: tuoi[k] for k in tuoi if k != "hinh_phan_bo"} | {"hinh_phan_bo": tuoi["hinh_phan_bo"]},
         "nen.tuoi_hien_thi": tuoi["hien_thi"],
+        "nen.tuoi_ktc95": ((tuoi.get("ktc_trung_vi") or {}).get("hien_thi") or "—"),
         "nen.co_soi_luc_chon_mm": co0,
         "nen.co_soi_hien_thi": co0["hien_thi"],
         "ket_cuc.soi_da_ra.n": n_pass,
@@ -998,9 +1011,9 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "profile": "SIM",
         "nhan": "SIM / mô phỏng",
         "canh_bao": footnote(n),
-        "source": "data/sim/tamsulosin-sim-v1.1.csv",
+        "source": str(SIM_LOCK["source"]),
         "dictionary": "data/dictionaries/bien-so-tamsulosin.yaml",
-        "seed": 20261231,
+        "seed": SIM_LOCK.get("seed"),
         "n_sim": n,
         "n_sim_khong_phai_co_mau_nghien_cuu": True,
         "analyzed_on": date.today().isoformat(),
@@ -1035,10 +1048,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
 
 def write_report(results: dict, out_dir: Path) -> Path:
-    report = ROOT / "analysis" / "reports" / "C-T9-bang-ket-qua-sim.md"
+    report = ROOT / "analysis" / "reports" / "C-T10-bang-ket-qua-sim.md"
     n = results["n_sim"]
     lines = [
-        "# C-T9 — Bảng kết quả mô phỏng theo đường kính lớn nhất",
+        "# C-T10 — Bảng kết quả mô phỏng sim-v1.2 theo đường kính lớn nhất",
         "",
         footnote(n),
         "",
@@ -1055,7 +1068,7 @@ def write_report(results: dict, out_dir: Path) -> Path:
         "",
     ]
     for _key, fname, title in TABLES:
-        lines.append(f"- {title} — `analysis/outputs/sim-v1.1/{fname}`")
+        lines.append(f"- {title} — `analysis/outputs/{DATA_VERSION}/{fname}`")
     lines += ["", "## Nội dung bảng", ""]
     for _key, fname, title in TABLES:
         body = (out_dir / fname).read_text(encoding="utf-8")

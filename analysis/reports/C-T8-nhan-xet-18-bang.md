@@ -1,13 +1,13 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.1 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.2 locked=true synced=2026-12-31 -->
 # C-T8 — Nhận xét 18 bảng mô phỏng (không phải chương luận văn)
 
-Số liệu SIM / mô phỏng từ bộ `sim-v1.1`. Cỡ sỏi phân tích theo đường kính lớn nhất. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. Không dùng để kết luận. Không kiểm định so sánh, không p-value. Không so sánh tầng.
+Số liệu SIM / mô phỏng từ bộ `sim-v1.2`. Cỡ sỏi phân tích theo đường kính lớn nhất. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. Không dùng để kết luận. Không kiểm định so sánh, không p-value. Không so sánh tầng.
 
 ## Bảng 3.1
 
 {{TABLE:3.1}}
 
-Trên {{VALUE:n_sim_hien_thi}} dòng mô phỏng, tuổi lúc chọn là {{VALUE:nen.tuoi_hien_thi}}, nhỏ nhất–lớn nhất {{VALUE:nen.tuoi_min_max}}; KTC 95% trung vị {{VALUE:nen.tuoi_ktc95}}. Nhóm tuổi trình bày gồm {{VALUE:nen.tuoi_19_40_hien_thi}} ở 19–40 năm, {{VALUE:nen.tuoi_41_60_hien_thi}} ở 41–60 năm và {{VALUE:nen.tuoi_ge61_hien_thi}} từ 61 năm trở lên. Giới nam {{VALUE:nen.nam_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nam.ktc95_wilson}}); giới nữ {{VALUE:nen.nu_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nu.ktc95_wilson}}). Đây là mô tả một nhóm lúc chọn vào.
+Trên {{VALUE:n_sim_hien_thi}} dòng mô phỏng, tuổi lúc chọn là {{VALUE:nen.tuoi_hien_thi}}, nhỏ nhất–lớn nhất {{VALUE:nen.tuoi_min_max}}. Tuổi toàn mẫu dùng TB ± ĐLC vì biểu đồ không lệch theo quy tắc đã ghi, nên không gắn KTC trung vị. Nhóm tuổi trình bày gồm {{VALUE:nen.tuoi_19_40_hien_thi}} ở 19–40 năm, {{VALUE:nen.tuoi_41_60_hien_thi}} ở 41–60 năm và {{VALUE:nen.tuoi_ge61_hien_thi}} từ 61 năm trở lên. Giới nam {{VALUE:nen.nam_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nam.ktc95_wilson}}); giới nữ {{VALUE:nen.nu_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nu.ktc95_wilson}}). Đây là mô tả một nhóm lúc chọn vào.
 
 ## Bảng 3.2
 

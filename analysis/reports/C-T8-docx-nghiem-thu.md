@@ -1,10 +1,10 @@
 # Nghiệm thu bảng mô phỏng C-T8 — không phải bản nộp
 
-Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.1`. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. Không đưa file DOCX nghiệm thu vào bản nộp luận văn. Không mở Phase D/E. Không kiểm định so sánh, không p-value.
+Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.2`. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. Không đưa file DOCX nghiệm thu vào bản nộp luận văn. Không mở Phase D/E. Không kiểm định so sánh, không p-value.
 
 {{TABLE:3.1}}
 
-Trên {{VALUE:n_sim_hien_thi}} dòng mô phỏng, tuổi lúc chọn là {{VALUE:nen.tuoi_hien_thi}}; KTC 95% trung vị {{VALUE:nen.tuoi_ktc95}}. Giới nam {{VALUE:nen.nam_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nam.ktc95_wilson}}); giới nữ {{VALUE:nen.nu_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nu.ktc95_wilson}}).
+Trên {{VALUE:n_sim_hien_thi}} dòng mô phỏng, tuổi lúc chọn là {{VALUE:nen.tuoi_hien_thi}}. Tuổi dùng TB ± ĐLC vì biểu đồ không lệch, nên không gắn KTC trung vị. Giới nam {{VALUE:nen.nam_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nam.ktc95_wilson}}); giới nữ {{VALUE:nen.nu_hien_thi}} (KTC 95% Wilson {{VALUE:nen.nu.ktc95_wilson}}).
 
 {{TABLE:3.2}}
 

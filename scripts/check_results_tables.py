@@ -195,13 +195,21 @@ def main() -> int:
             old0 = pd.to_numeric(df_size["co_soi_luc_chon_mm"], errors="coerce")
             if max0.isna().any() or not (max0 == old0).all():
                 fail(errs, "ánh xạ co_soi_luc_chon_mm không bằng đường kính lớn nhất")
-            n_blank_dai = int(df_size["chieu_dai_soi_luc_chon_mm"].isna().sum())
-            n_blank_rong = int(df_size["chieu_rong_soi_luc_chon_mm"].isna().sum())
-            if n_blank_dai != len(df_size) or n_blank_rong != len(df_size):
-                fail(
-                    errs,
-                    f"SIM hiện tại phải để trống dài/rộng lúc chọn: dài trống {n_blank_dai}, rộng trống {n_blank_rong}, n={len(df_size)}",
-                )
+            dai = pd.to_numeric(df_size["chieu_dai_soi_luc_chon_mm"], errors="coerce")
+            rong = pd.to_numeric(df_size["chieu_rong_soi_luc_chon_mm"], errors="coerce")
+            orig = df_size["kich_thuoc_ct_luc_chon_nguyen_ban"].astype(str)
+            for i, text in orig.items():
+                raw = str(text).strip()
+                if "×" in raw or "x" in raw.lower():
+                    if pd.isna(dai.loc[i]) or pd.isna(rong.loc[i]):
+                        fail(errs, f"dòng {i}: CT A × B nhưng thiếu dài hoặc rộng")
+                    elif not (float(dai.loc[i]) >= float(rong.loc[i])):
+                        fail(errs, f"dòng {i}: chiều dài phải ≥ chiều rộng")
+                    elif float(max0.loc[i]) != float(dai.loc[i]):
+                        fail(errs, f"dòng {i}: đường kính lớn nhất phải bằng chiều dài khi A × B")
+                else:
+                    if not pd.isna(dai.loc[i]) or not pd.isna(rong.loc[i]):
+                        fail(errs, f"dòng {i}: CT một kích thước thì dài/rộng phải trống")
     if counts and results.get("n_sim") != counts["n"]:
         fail(errs, f"n_sim {results.get('n_sim')} ≠ CSV {counts['n']}")
     values = results.get("values") or {}
@@ -244,15 +252,17 @@ def main() -> int:
         if "Wilson" not in text and key in {"3.1", "3.2", "3.7"}:
             fail(errs, f"{fname}: thiếu tên phương pháp Wilson ở chú thích")
         if key == "3.2":
-            if "KTC 95%" not in text:
-                fail(errs, f"{fname}: thiếu KTC 95% trung vị cỡ sỏi")
+            if "hinh-phan-bo-co0.png" not in text:
+                fail(errs, f"{fname}: thiếu tên hình phân phối đường kính lớn nhất")
             ktc = str((results.get("values") or {}).get("nen.co_soi_ktc95") or "")
-            if ktc and ktc not in text:
-                fail(errs, f"{fname}: KTC trung vị {ktc} chưa hiện trên bảng")
-            if "hai đỉnh" not in text or "hinh-phan-bo-co0.png" not in text:
-                fail(errs, f"{fname}: thiếu chú thích hình hai đỉnh đã lưu")
-            if "chờ chủ nhiệm xác nhận" not in text:
-                fail(errs, f"{fname}: thiếu câu chờ chủ nhiệm xác nhận đổi trung vị")
+            size_txt = str((results.get("values") or {}).get("nen.co_soi_hien_thi") or "")
+            if "Trung vị" in size_txt:
+                if "KTC 95%" not in text:
+                    fail(errs, f"{fname}: thiếu KTC 95% trung vị đường kính lớn nhất")
+                if ktc and ktc not in text:
+                    fail(errs, f"{fname}: KTC trung vị {ktc} chưa hiện trên bảng")
+            elif "TB ± ĐLC" not in size_txt and "TB" not in size_txt:
+                fail(errs, f"{fname}: tóm tắt đường kính lớn nhất không đọc được")
         if key in STRATUM_TABLES:
             parsed = parse_md_tables(text)
             if parsed:

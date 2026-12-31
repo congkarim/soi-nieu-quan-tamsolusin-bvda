@@ -27,11 +27,11 @@ locks:
     sha256: 8cccccbc96192881000515695e92e2e24c72dc3f2d750e35400256d007c69720
   sim:
     status: LOCKED
-    version: sim-v1.1
-    seed: 20261231
+    version: sim-v1.2
+    seed: 2026123110
     n_analytic: 20
-    source: data/sim/tamsulosin-sim-v1.1.csv
-    sha256: addf07ea7ff11a761c68d1c6a848b010c76e3a3d1d0bf871b90d287f2d91d14b
+    source: data/sim/tamsulosin-sim-v1.2.csv
+    sha256: 804eee30c07d29696ecf9e47ae70179bab4b48bdabe8d1c2154f671536f093c6
     depends_on: var-v1.1
   real:
     status: OPEN
@@ -41,4 +41,4 @@ locks:
     depends_on: null
 manuscript_binding:
   profile: SIM
-  data_version: sim-v1.1
+  data_version: sim-v1.2

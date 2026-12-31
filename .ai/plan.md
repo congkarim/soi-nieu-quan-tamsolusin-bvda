@@ -1,46 +1,46 @@
-# Plan — C-T9
+# Plan — C-T10
 
 ## Mục tiêu
 
-Áp dụng quy tắc đo sỏi đã được chủ nhiệm xác nhận. Mở khóa biến và SIM, cập nhật dictionary và CSV dẫn xuất từ SIM hiện có, khóa lại, chạy lại bảng trên đường kính lớn nhất.
+Sinh lại dữ liệu mô phỏng `sim-v1.2` theo quy tắc đo sỏi, khóa lại SIM, phân tích trên đường kính lớn nhất. Lập kế hoạch trình bày bảng và biểu đồ, chưa coi là bản đã duyệt. Không đóng phase C.
 
 ## Phạm vi
 
-- Ghi quy tắc đo vào protocol, dictionary, codebook, ADR
-- Biến mới: kích thước CT nguyên bản, chiều dài, chiều rộng, đường kính lớn nhất; giữ `co_soi_luc_chon_mm` ánh xạ từ đường kính lớn nhất
-- CSV dẫn xuất `sim-v1.1` từ `sim-v1.0`; không bịa cặp kích thước
-- Khóa lại LOCK-VAR `var-v1.1` và LOCK-SIM `sim-v1.1`
-- Phân tích lại bảng trên đường kính lớn nhất; giữ trung vị nếu hình lệch hoặc hai đỉnh; KTC một tỷ lệ hoặc một trung vị; không p-value
+- PLAN-FIRST rồi mở khóa SIM theo `lock_data.py`
+- Giữ nguyên `sim-v1.0` và `sim-v1.1`
+- Sinh `sim-v1.2` seed mới; n mô phỏng không phải cỡ mẫu nghiên cứu; nhãn SIM
+- CT dạng A × B: dài = số lớn, rộng = số nhỏ, đường kính lớn nhất = số lớn; không lấy trung bình
+- Phân tích dùng đường kính lớn nhất; KTC 95% một tỷ lệ hoặc một trung vị; không p-value
+- Khóa lại LOCK-SIM `sim-v1.2`; không đổi dictionary nếu không bắt buộc
+- Kế hoạch bảng/biểu đồ dựa trên bundle mới, phục vụ mục tiêu đã khóa
 
 ## Ngoài phạm vi
 
-Dữ liệu người bệnh thật; Phase D/E/F; bịa A × B; lấy trung bình hai kích thước; p-value; so sánh tầng.
+Đóng phase C; mở D/E; viết chương; dữ liệu thật; p-value; so sánh tầng; sửa `sim-v1.0` / `sim-v1.1`.
 
 ## Dữ kiện khóa trước sửa
 
-- LOCK-VAR `var-v1.0` sha256 `a4197cabeb95e60636034d1c45cd31cdf5f08a6b8fa4558d1bd828da87bce230`
-- LOCK-SIM `sim-v1.0` sha256 `f5ce3759bb3fb58c96e770cdf529d5c2e286007cf7991651de0de8ea52318259`
-- CSV hiện chỉ có một số cỡ, không có mô tả A × B
-
-## Quy tắc đo đã xác nhận
-
-- Ghi kích thước CT nguyên bản, chiều dài mm, chiều rộng mm, đường kính lớn nhất mm
-- A × B: dài = số lớn hơn, rộng = số nhỏ hơn, đường kính lớn nhất = số lớn hơn
-- Một kích thước: đường kính lớn nhất = số đó; chiều còn lại trống; không suy diễn
-- Không lấy trung bình hai kích thước; không bịa khi CT thiếu; không rõ thì cần xác minh
-- Đường kính lớn nhất là biến phân tích chính; giữ CT gốc để đối chiếu
-- SIM hiện tại: nguyên bản và đường kính lớn nhất = giá trị hiện có; dài và rộng trống
+- `active_phase` C; Phase C `DOING`
+- LOCK-VAR `var-v1.1` sha256 `8cccccbc96192881000515695e92e2e24c72dc3f2d750e35400256d007c69720`
+- LOCK-SIM `sim-v1.1` sha256 `addf07ea7ff11a761c68d1c6a848b010c76e3a3d1d0bf871b90d287f2d91d14b`
+- LOCK-REAL `OPEN`
 
 ## PLAN-FIRST
 
-Phase chính: C. Agent: C1, C2, C4, C3. Không mở D/E. Không sửa dữ liệu gốc người bệnh.
+Phase chính: C. Agent: C2 sinh SIM, C3 phân tích, C4 khóa. Dictionary `var-v1.1` đã có cột đo CT nên không mở LOCK-VAR. Không đóng phase C.
+
+## Tham số SIM mới
+
+- Phiên bản: `sim-v1.2`
+- Seed: `2026123110` (seed mới, khác `20261231`)
+- `n_sim`: 20 — không phải cỡ mẫu nghiên cứu
+- Sinh A × B lúc chọn cho mọi dòng SIM để thực hành đủ bốn trường đo; đây là giả định mô phỏng, không phải dữ liệu CT thật
 
 ## Kiểm tra
 
-`check_state.py` PASS. Provenance PASS 35 file. `check_results_tables.py` PASS `sim-v1.1`, 18 bảng.
+- `check_state.py` PASS; provenance PASS 35 file; `check_results_tables.py` PASS `sim-v1.2`, 18 bảng
+- LOCK-SIM `sim-v1.2` sha256 `804eee30c07d29696ecf9e47ae70179bab4b48bdabe8d1c2154f671536f093c6`
+- `sim-v1.0` và `sim-v1.1` giữ checksum cũ; dictionary `var-v1.1` không đổi
+- Lúc chọn đủ hai chiều: 20/20; sau theo dõi khi chưa ra: 12/12
+- Phase C vẫn `DOING`; kế hoạch bảng/biểu đồ chưa duyệt
 
-- LOCK-VAR `var-v1.1` sha256 `8cccccbc96192881000515695e92e2e24c72dc3f2d750e35400256d007c69720`
-- LOCK-SIM `sim-v1.1` sha256 `addf07ea7ff11a761c68d1c6a848b010c76e3a3d1d0bf871b90d287f2d91d14b`
-- Lúc chọn: chiều dài trống 20/20; chiều rộng trống 20/20
-- Sau theo dõi khi có cỡ: dài/rộng trống 12/12
-- Bảng 3.2: trung vị 6,0 (4,6–7,1); KTC 95% trung vị 4,6–7,1; hình hai đỉnh

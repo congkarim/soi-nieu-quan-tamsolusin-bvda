@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T9`
+`C-T10`
 
 ## Phase
 
@@ -14,16 +14,16 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Áp dụng quy tắc đo sỏi: mở khóa VAR/SIM, thêm biến đo CT, dẫn xuất CSV từ SIM hiện có, khóa lại, phân tích lại trên đường kính lớn nhất.
+Sinh lại SIM `sim-v1.2` theo quy tắc đo sỏi, khóa lại, phân tích trên đường kính lớn nhất, lập kế hoạch trình bày bảng và biểu đồ chưa duyệt. Phase C vẫn `DOING`.
 
 ## Ngoài phạm vi
 
+- Đóng phase C
+- Mở Phase D/E
 - Viết chương luận văn
 - Dữ liệu thật
-- Bịa kích thước A × B
 - p-value / so sánh tầng
-- Mở Phase D/E
 
 ## Việc tiếp theo
 
-- Phase D chỉ khi người dùng yêu cầu. Không tự mở.
+- Chờ chủ nhiệm xác nhận kế hoạch trình bày. Không tự đóng phase C. Không tự mở D.
