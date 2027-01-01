@@ -1049,26 +1049,20 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-1"],
         ["Đặc điểm lúc chọn", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            ["Nhóm tuổi", "—", "—", "—", "—"],
             ["Tuổi, năm tròn", n_mau(tuoi["n"], n), "—", tuoi["hien_thi"], ktc_median_cell(tuoi, True)],
             ["Tuổi nhỏ nhất–lớn nhất", n_mau(tuoi["n"], n), "—", tuoi["min_max"], "—"],
-            ["Nhóm giới", "—", "—", "—", "—"],
             ["Giới nam", n_mau(n_nam, n), pct(n_nam, n), "—", "—"],
             ["Giới nữ", n_mau(n_nu, n), pct(n_nu, n), "—", "—"],
-            ["Nhóm kích thước sỏi", "—", "—", "—", "—"],
             ["Đường kính lớn nhất lúc chọn, toàn mẫu, mm", n_mau(n, n), "—", co0["hien_thi"], ktc_median_cell(co0, True)],
             ["Đường kính lớn nhất, nhỏ nhất–lớn nhất, mm", n_mau(n, n), "—", co0["min_max"], "—"],
-            ["Đường kính lớn nhất dưới 5 mm", n_mau(n_lt5, n), pct(n_lt5, n), "—", "—"],
-            ["Nhóm bên sỏi", "—", "—", "—", "—"],
             ["Bên sỏi trái", n_mau(n_trai, n), pct(n_trai, n), "—", "—"],
             ["Bên sỏi phải", n_mau(n_phai, n), pct(n_phai, n), "—", "—"],
-            ["Nhóm creatinin", "—", "—", "—", "—"],
             ["Creatinin lúc chọn, µmol/L", n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
             ["Creatinin lúc chọn, nhỏ nhất–lớn nhất, µmol/L", n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
         ],
         extra=(
             f"Mẫu số N = {n} người bệnh. Đơn vị phân tích là người bệnh. "
-            "Đường kính lớn nhất là biến phân tích chính, đơn vị mm. Ngưỡng dưới 5 mm chỉ là cách trình bày. "
+            "Đường kính lớn nhất là biến phân tích chính, đơn vị mm. "
             "Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên. "
             "Creatinin lúc chọn đơn vị µmol/L. Không đặt ngưỡng suy thận. "
             "KTC 95% trung vị gắn hàng dùng trung vị toàn mẫu: tuổi, đường kính lớn nhất, và creatinin lúc chọn nếu dùng trung vị. Không so sánh tầng. "
@@ -1080,17 +1074,13 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-2"],
         ["Chỉ số đo CT", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
         [
-            ["Nhóm lúc chọn, toàn mẫu", "—", "—", "—", "—"],
-            ["CT nguyên bản dạng A × B lúc chọn", n_mau(n_axb0, n), pct(n_axb0, n), "—", "—"],
-            ["Đủ chiều dài và chiều rộng lúc chọn", n_mau(n_hai_chieu0, n), pct(n_hai_chieu0, n), "—", "—"],
             ["Chiều rộng lúc chọn, toàn mẫu", n_mau(rong0["n"], n), "—", rong0["hien_thi"], ktc_median_cell(rong0, True)],
             ["Chiều rộng lúc chọn, nhỏ nhất–lớn nhất", n_mau(rong0["n"], n), "—", rong0["min_max"], "—"],
-            ["Nhóm sau theo dõi, chưa ra", "—", "—", "—", "—"],
             ["Chiều rộng sau theo dõi, nhóm chưa ra", n_mau(rong1["n"], n_fail), "—", rong1["hien_thi"], "—"],
         ],
         extra=(
             f"Mẫu số lúc chọn N = {n}. Mẫu số sau theo dõi là nhóm chưa ra n = {n_fail}. "
-            "Bảng đếm cách ghi kích thước A × B và số đủ hai chiều; không liệt kê chuỗi CT nguyên bản. "
+            f"Dữ liệu kỹ thuật kiểm toán nội bộ: CT dạng A × B lúc chọn {n_mau(n_axb0, n)}; đủ chiều dài và chiều rộng lúc chọn {n_mau(n_hai_chieu0, n)}. "
             "Khi CT dạng A × B, chiều dài bằng đường kính lớn nhất. "
             "Không dùng chiều dài làm biến phân tích thứ hai. "
             "Không lấy trung bình hai kích thước. Phân tích kết quả dùng đường kính lớn nhất."
@@ -1101,26 +1091,20 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-3"],
         ["Nội dung", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            ["Nhóm tamsulosin", "—", "—", "—", "—"],
             ["Dùng tamsulosin 0,4 mg mỗi ngày", n_mau(int((df["dung_tamsulosin_0_4mg"] == 1).sum()), n), pct(int((df["dung_tamsulosin_0_4mg"] == 1).sum()), n), "—", "—"],
-            ["Harnal Ocas, một viên mỗi sáng trước ăn", n_mau(int((df["harnal_ocas_sang_truoc_an"] == 1).sum()), n), pct(int((df["harnal_ocas_sang_truoc_an"] == 1).sum()), n), "—", "—"],
-            ["Dùng thuốc hỗ trợ đào thải sỏi khác", n_mau(int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum()), n), pct(int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum()), n), "—", "—"],
-            ["Nhóm giảm đau", "—", "—", "—", "—"],
             ["Có dùng giảm đau khi đau", n_mau(n_pain, n), pct(n_pain, n), "—", "—"],
-            ["Không dùng giảm đau", n_mau(n - n_pain, n), pct(n - n_pain, n), "—", "—"],
-            ["Nhóm Voltaren", "—", "—", "—", "—"],
             ["Số lần đặt Voltaren 100 mg hậu môn", n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
-            ["Số lần đặt Voltaren, nhỏ nhất–lớn nhất", n_mau(voltaren["n"], n), "—", voltaren["min_max"], "—"],
             ["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", n_mau(n_switch, n), pct(n_switch, n), "—", "—"],
         ],
         extra=(
             f"Bảng dùng thuốc toàn mẫu. Mẫu số N = {n}. Không phải kết cục. "
             "Hàng tiêu chuẩn chọn và tiêu chuẩn loại giữ trong bảng kiểm toán nội bộ, không đưa vào bộ gọn LV. "
+            f"Dùng thuốc hỗ trợ đào thải sỏi khác: {n_mau(int((df['dung_thuoc_ho_tro_dao_thai_soi_khac'] == 1).sum()), n)}. "
             "Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. "
             "Đếm số lần đặt khi không quá 2 lần mỗi ngày, gồm cả ngày bắt đầu tamsulosin và ngày CT kết cục, "
             "hoặc ngày dừng thuốc nếu chuyển ngoại khoa. "
             "Cần lần thứ 3 trong ngày thì chuyển ngoại khoa. "
-            f"Số lần đặt: {voltaren['ly_do_lech']}."
+            f"Số lần đặt: {voltaren['ly_do_lech']}. Khoảng nhỏ nhất–lớn nhất số lần đặt: {voltaren['min_max']}."
         ),
         n=n,
     )
@@ -1128,61 +1112,49 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-4"],
         ["Kết cục", "n/N", "%", "KTC 95% tỷ lệ"],
         [
-            ["Nhóm kết cục đào thải", "—", "—", "—"],
             ["Sỏi đã ra khi CT không còn sỏi niệu quản", n_mau(n_pass, n), pct(n_pass, n), wilson_ci_pct(n_pass, n)],
             ["Sỏi chưa ra", n_mau(n_fail, n), pct(n_fail, n), "—"],
-            ["Nhóm báo ra nhưng không tính đã đào thải", "—", "—", "—"],
-            ["Người bệnh báo sỏi ra trước hết 1 tháng", n_mau(n_early, n), pct(n_early, n), "—"],
-            ["Báo ra nhưng CT còn sỏi, không ghi đã ra", n_mau(n_report_ct_remain, n), pct(n_report_ct_remain, n), "—"],
-            ["Báo ra nhưng không có CT, không ghi đã ra", n_mau(n_report_no_ct, n), pct(n_report_no_ct, n), "—"],
         ],
         extra=(
             f"Mẫu số N = {n}. Một KTC 95% Wilson gắn tỷ lệ sỏi đã ra. "
             "Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. "
-            "Ngày báo không thay CT. Báo ra nhưng không có CT: không ghi đã ra."
+            f"Ngày báo không thay CT. Có {n_mau(n_early, n)} người bệnh báo ra trước 1 tháng; trong đó {n_mau(n_report_ct_remain, n)} CT còn sỏi và không ghi đã ra."
         ),
         n=n,
     )
     lv5_rows = [
         [
             "Số ngày đến ngày CT xác nhận, nhóm đã ra",
-            str(days["n"]),
-            "—",
+            n_mau(days["n"], n),
+            pct(days["n"], n),
             days["hien_thi"],
             ktc_median_cell(days, True),
             days["min_max"],
-            "—",
-            "—",
         ],
     ]
     for moc in (7, 14, 21, 30):
         k = int((days_s <= moc).sum())
         lv5_rows.append([
             f"Tích lũy đến ngày {moc}",
-            "—",
-            str(k),
-            "—",
-            "—",
-            "—",
             n_mau(k, n),
             pct(k, n),
+            "—",
+            "—",
+            "—",
         ])
     tables["LV-5"] = md_table(
         lv_titles["LV-5"],
         [
             "Chỉ số",
-            "Mẫu số dùng cho chỉ số",
-            "Số người bệnh đã ra tích lũy",
+            "n/N toàn bộ",
+            "% tích lũy",
             "Tóm tắt, ngày",
             "KTC 95% trung vị",
             "Nhỏ nhất–lớn nhất, ngày",
-            "n/N toàn bộ",
-            "% tích lũy",
         ],
         lv5_rows,
         extra=(
-            f"Cột n người bệnh đã ra chỉ dùng cho hàng số ngày; mẫu số là {n_pass} người bệnh đã ra. "
-            f"Cột số người bệnh đã ra tích lũy dùng cho các mốc ngày; mẫu số toàn bộ N = {n}. "
+            f"Hàng số ngày đọc theo nhóm đã ra (n = {n_pass}), biểu diễn đồng thời n/N toàn mẫu để theo dõi tỷ lệ tích lũy. "
             "Số ngày và mốc lấy ngày CT xác nhận, không lấy ngày báo. "
             "Đây là đếm tích lũy, không phải Kaplan–Meier. "
             f"{days['ly_do_lech']}."
@@ -1198,11 +1170,8 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-6"],
         ["Sỏi chưa ra", "n/N chưa ra", "%", "Tóm tắt, mm"],
         [
-            ["Nhóm vị trí sỏi còn lại", "—", "—", "—"],
             ["Còn đoạn xa", n_mau(n_xa, n_fail), pct(n_xa, n_fail), "—"],
             ["Chuyển sang đoạn gần", n_mau(n_gan, n_fail), pct(n_gan, n_fail), "—"],
-            ["Nhóm kích thước sỏi", "—", "—", "—"],
-            ["Đường kính lớn nhất lúc chọn", n_mau(n_fail, n_fail), "—", dau_tru_trinh_bay(co_fail["hien_thi"])],
             ["Đường kính lớn nhất sau theo dõi", n_mau(co_sau["n"], n_fail), "—", dau_tru_trinh_bay(co_sau["hien_thi"])],
             ["Thay đổi đường kính lớn nhất", n_mau(dco["n"], n_fail), "—", dau_tru_trinh_bay(dco["hien_thi"])],
             ["Đường kính giảm", n_mau(giam, n_fail), pct(giam, n_fail), "—"],
@@ -1212,7 +1181,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         extra=(
             f"Mẫu số nhóm chưa ra n = {n_fail} người bệnh. Vị trí và đường kính lấy trên CT kết cục khi còn sỏi. "
             f"Đường kính giảm {giam} người bệnh, không đổi {giu}, tăng {tang}. "
-            "Hai trung bình lúc chọn và sau theo dõi mô tả nhóm chưa ra; không có nghĩa mọi sỏi đều giảm. "
+            "Đường kính lúc chọn của toàn mẫu xem tại LV-1. "
             "Không so sánh vị trí. Không có hàng cắt tầng."
         ),
         n=n,
@@ -1221,21 +1190,16 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-7"],
         ["Khoảng theo dõi", "Tóm tắt", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất", "n/N", "%"],
         [
-            ["Nhóm theo dõi thời gian", "—", "—", "—", "—", "—"],
             ["Toàn bộ: đến ngày CT kết cục, ngày", khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
-            ["Nhóm chưa ra: đến ngày CT kết cục, ngày", fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), "—"],
-            ["Nhóm mốc thời điểm CT", "—", "—", "—", "—", "—"],
             ["CT kết cục ở ngày 30", "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
             ["CT kết cục trước ngày 30 vì báo ra sớm", "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
-            ["Nhóm creatinin ngày CT kết cục", "—", "—", "—", "—", "—"],
             ["Creatinin ngày CT kết cục, µmol/L", cr1["hien_thi"], ktc_median_cell(cr1, True), cr1["min_max"], n_mau(cr1["n"], n), "—"],
         ],
         extra=(
             "Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. "
             "Mốc là ngày CT kết cục, không phải ngày báo. "
             "Creatinin ngày CT kết cục đơn vị µmol/L, trình bày cùng kết quả theo dõi. Không đặt ngưỡng suy thận. "
-            f"Nhóm chưa ra: đọc trung vị cùng nhỏ nhất–lớn nhất {fail_minmax} ngày, "
-            "vì có CT trước ngày 30 khi người bệnh báo ra mà CT còn sỏi. "
+            f"Nhóm chưa ra theo dõi riêng: {fail_tom_tat}; nhỏ nhất–lớn nhất {fail_minmax} ngày. "
             f"{khoang['ly_do_lech']}. Creatinin ngày CT kết cục: {cr1['ly_do_lech']}."
         ),
         n=n,

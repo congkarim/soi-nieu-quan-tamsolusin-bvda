@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T17`
+`C-T18`
 
 ## Phase
 
@@ -14,7 +14,7 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Sửa cách trình bày bộ bảng `sim-v1.5` theo góp ý chủ nhiệm, không đổi số liệu: thêm `(n = …)` ở cuối tiêu đề LV, bỏ cột `n`, nhóm các hàng cùng nội dung. Giữ chữ "đào thải sỏi", giữ bảy tiêu đề đã duyệt và chỉ thêm mẫu số. Không sinh lại CSV.
+Rút gọn nội dung bảng LV trên `sim-v1.5`, chỉ giữ chỉ số có ý nghĩa theo yêu cầu chủ nhiệm; giữ `(n = …)` ở tiêu đề, bỏ cột `n`, giữ chữ "đào thải sỏi". Không đổi CSV.
 
 ## Ngoài phạm vi
 

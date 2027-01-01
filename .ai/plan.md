@@ -1,8 +1,8 @@
-# Plan — C-T17
+# Plan — C-T18
 
 ## Mục tiêu
 
-Sửa cách trình bày bộ bảng LV từ bundle `sim-v1.5` theo góp ý chủ nhiệm, không đổi dữ liệu: thêm `(n = …)` ở tiêu đề, bỏ cột `n`, nhóm các hàng cùng nội dung. Giữ khóa hiện tại `var-v1.4` và `sim-v1.5`. Phase C vẫn `DOING`.
+Rút gọn nội dung bộ bảng LV từ bundle `sim-v1.5` theo góp ý chủ nhiệm, chỉ giữ chỉ số có ý nghĩa; vẫn giữ `(n = …)` ở tiêu đề và bỏ cột `n`. Giữ khóa hiện tại `var-v1.4` và `sim-v1.5`. Phase C vẫn `DOING`.
 
 ## Phạm vi
 
@@ -25,10 +25,10 @@ Phase chính: C. Agent: C3 phân tích trình bày bảng.
 
 Định nghĩa đã chốt:
 
-- Tiêu đề bảy bảng LV giữ nguyên phần đã duyệt, chỉ thêm hậu tố `(n = …)`.
-- LV-2 và LV-6 dùng mẫu số đúng nhóm chưa ra cho các hàng liên quan, giải thích mẫu số phụ ở chú thích.
+- Tiêu đề bảy bảng LV giữ nguyên phần đã duyệt, thêm hậu tố `(n = …)`.
 - Bỏ cột `n` trong bảng LV.
-- Nhóm các hàng theo cụm nội dung để dễ đọc.
+- Lọc bỏ hàng lặp/hàng kỹ thuật trong bộ gọn, dồn phần kỹ thuật vào chú thích.
+- Giữ các chỉ số chính: LV-1 đặc điểm nền; LV-2 chiều rộng; LV-3 tamsulosin/giảm đau/Voltaren; LV-4 đào thải chính; LV-5 số ngày và mốc tích lũy; LV-6 vị trí và biến thiên kích thước chưa ra; LV-7 theo dõi chung và creatinin CT kết cục.
 
 Không thay đổi dữ liệu SIM và không sinh lại CSV nếu chỉ đổi trình bày.
 
@@ -36,4 +36,4 @@ Không thay đổi dữ liệu SIM và không sinh lại CSV nếu chỉ đổi 
 
 - Checksum khóa giữ nguyên
 - `check_state.py`, provenance, `check_results_tables.py`
-- Bộ xem thử LV dùng `sim-v1.5`, nhãn SIM, bảy tiêu đề đã duyệt + hậu tố mẫu số
+- Bộ xem thử LV dùng `sim-v1.5`, nhãn SIM, bảy tiêu đề đã duyệt + hậu tố mẫu số, bảng gọn theo chỉ số có ý nghĩa

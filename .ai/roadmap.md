@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T17; SIM `sim-v1.5`; chỉnh trình bày bộ bảng LV). Phase D–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T18; SIM `sim-v1.5`; rút gọn nội dung bộ bảng LV). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.4`). Khóa sim: `LOCKED` (`sim-v1.5`). Khóa real: `OPEN`.
 
 ## Bảng các phase
@@ -86,6 +86,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T15 | Sinh lại SIM sim-v1.4; thêm bên sỏi, creatinin và số lần đặt Voltaren | `DONE` / `HANDOFF` |
 | C-T16 | Làm lại bộ biến và bảng gọn; đổi thuật ngữ đào thải sỏi; khóa var-v1.4 và sim-v1.5 | `DONE` / `HANDOFF` |
 | C-T17 | Chỉnh trình bày bảng LV: thêm n ở tiêu đề, bỏ cột n, nhóm hàng | `DONE` / `HANDOFF` |
+| C-T18 | Rút gọn nội dung bảng LV, bỏ hàng lặp và hàng kỹ thuật | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -133,3 +134,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: C-T15 sinh lại SIM `sim-v1.4`; khóa `var-v1.3` / `sim-v1.4`; thêm bên sỏi, creatinin và số lần đặt Voltaren vào bảng LV; giữ `sim-v1.3`; phase C vẫn `DOING`.
 - `2027-01-01`: C-T16 triển khai kế hoạch đã duyệt: đổi "tống sỏi" sang "đào thải sỏi", đổi tên biến kỹ thuật, bỏ hàng tiêu chuẩn chọn/loại khỏi LV-3 bộ gọn, giữ bảng kiểm toán nội bộ, sinh và khóa `sim-v1.5` phụ thuộc `var-v1.4`; phase C vẫn `DOING`.
 - `2027-01-01`: C-T17 chỉnh trình bày bộ bảng `sim-v1.5` theo góp ý chủ nhiệm: tiêu đề LV thêm `(n = …)`, bỏ cột `n`, nhóm hàng cùng nội dung; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
+- `2027-01-01`: C-T18 rút gọn nội dung bảng `sim-v1.5`: bỏ hàng lặp và hàng kỹ thuật khỏi bảng chính, giữ các chỉ số có ý nghĩa; phần kỹ thuật chuyển vào chú thích; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
