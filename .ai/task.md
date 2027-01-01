@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T40`
+`A-T41`
 
 ## Phase
 
@@ -14,20 +14,24 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi hai mục chủ nhiệm vừa chọn thành quy tắc đã chốt: kiểm định Chi-square và Fisher exact; người tiến cứu đã có CT mà mất theo dõi vẫn vào mẫu phân tích kết cục, giống người hồi cứu. Không đóng bước biến.
+Ghi việc chủ nhiệm duyệt bộ biến và mười tiêu đề bảng. Không đổi nội dung đã duyệt. Không lập dàn ý. Không đóng Phase A.
 
 ## Ngoài phạm vi
 
-- Bịa quy tắc, p, hoặc ngưỡng tần số
-- Tự đặt con số cho “đủ tần số” hay “tần số ô nhỏ”
-- Đóng bước biến
-- Sửa dictionary, SIM, bảng, `library.bib`, protocol
+- Đổi nội dung biến hoặc tiêu đề bảng đã duyệt
+- Bịa quy tắc
 - Lập dàn ý
+- Đóng Phase A
+- Mở phase khác
+- Sửa dictionary, SIM, bảng kết quả, `library.bib`, protocol
 - Đánh STALE khi file protocol chưa đổi
-- Mở Phase D, E, F
 - Merge PR #2 hoặc PR #3
 - Sửa repo template
 
-## Còn chờ chủ nhiệm
+## Còn lại trước khi lập dàn ý
 
-- Duyệt bộ biến và bộ bảng dự kiến. Chỉ còn mục này.
+- Chưa lập dàn ý
+- Chưa đóng Phase A
+- Chưa sửa protocol vòng mới
+- Phase B chưa mở lại; `library.bib` chưa sửa
+- Chưa ghi dictionary

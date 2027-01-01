@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt, rồi sau khi chủ nhiệm trả lời chín mục, rồi sau khi chủ nhiệm chọn ba đề xuất về mã nghiên cứu, một lý do chính và đau không kiểm soát, rồi sau khi chủ nhiệm làm rõ “Can thiệp khác” và giới trên hồ sơ, rồi sau khi sửa các câu cũ còn nói chủ nhiệm chưa nói trong khi lời sau đã chốt, rồi sau khi chủ nhiệm trả lời bốn câu về mất theo dõi, xác nhận hết sỏi, kiểm định và tiêu chuẩn chọn loại, rồi sau khi chủ nhiệm trả lời “Đúng” về người hồi cứu đã có CT mà được đánh dấu mất theo dõi, rồi sau khi chủ nhiệm chọn đề xuất kiểm định và chọn mất theo dõi tiến cứu giống người hồi cứu. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt, rồi sau khi chủ nhiệm trả lời chín mục, rồi sau khi chủ nhiệm chọn ba đề xuất về mã nghiên cứu, một lý do chính và đau không kiểm soát, rồi sau khi chủ nhiệm làm rõ “Can thiệp khác” và giới trên hồ sơ, rồi sau khi sửa các câu cũ còn nói chủ nhiệm chưa nói trong khi lời sau đã chốt, rồi sau khi chủ nhiệm trả lời bốn câu về mất theo dõi, xác nhận hết sỏi, kiểm định và tiêu chuẩn chọn loại, rồi sau khi chủ nhiệm trả lời “Đúng” về người hồi cứu đã có CT mà được đánh dấu mất theo dõi, rồi sau khi chủ nhiệm chọn đề xuất kiểm định và chọn mất theo dõi tiến cứu giống người hồi cứu, rồi sau khi chủ nhiệm duyệt bộ biến và mười tiêu đề bảng. Không đổi nội dung đã duyệt. Bước biến vòng làm lại đã duyệt. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Chưa đóng Phase A. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -427,10 +427,20 @@ Ghi đúng lựa chọn đã hiện. Áp thành quy tắc đã chốt.
 2. Mất theo dõi tiến cứu: câu đã hỏi người tiến cứu đã có phim CT nhưng được đánh dấu mất theo dõi có vào mẫu phân tích kết cục không? Chủ nhiệm chọn “Có, giống người hồi cứu”.
 Áp: người tiến cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục, giống người hồi cứu. Không có CT thì vẫn loại khỏi nghiên cứu. Hết sỏi vẫn chỉ xác nhận bằng CT.
 
+## Chủ nhiệm duyệt bộ biến và mười tiêu đề bảng ngày 2027-01-01
+
+Câu trên form: “Duyệt bộ biến và mười tiêu đề bảng”.
+
+Ghi: chủ nhiệm duyệt phần định nghĩa và cách đo của từng biến, và duyệt mười tiêu đề trình bày đã hiện. Không đổi nội dung đã duyệt.
+
+Đã đối chiếu hồ sơ trước khi ghi bước biến là đã duyệt: phần mô tả biến không còn mục đo lường chờ làm rõ. Có đủ mười tiêu đề trình bày đã hiện. Bước biến của vòng làm lại ghi là đã duyệt.
+
+Chưa lập dàn ý. Chưa đóng Phase A. Chưa mở phase khác.
+
 ## Còn TODO, không tự điền
 
-- Duyệt bộ biến và bộ bảng dự kiến: chủ nhiệm chưa duyệt.
-- Chỉ còn chờ chủ nhiệm duyệt bộ biến và bộ bảng. Không còn mục đo lường hay kiểm định nào chờ làm rõ.
+- Không còn mục đo lường chờ làm rõ trong hồ sơ biến vòng mới.
+- Việc còn lại trước khi lập dàn ý: chưa lập dàn ý; chưa đóng Phase A; chưa sửa protocol vòng mới; Phase B chưa mở lại và `library.bib` chưa sửa; chưa ghi dictionary.
 
 Các nguồn đề xuất không đưa vào `library.bib`. Nguồn KDIGO cũng chưa đưa vào `library.bib`.
 
@@ -727,7 +737,7 @@ Phân tích mô tả, và có so sánh giữa các nhóm. Chủ nhiệm trả l�
 - Không dùng số của các nguồn đã chấp nhận làm kết quả của bệnh viện.
 - Không bịa số.
 
-Kiểm định đã được chủ nhiệm chọn. Không bịa giá trị p. Khoảng tin cậy không nằm trong đề xuất đã chọn; không tự thêm. Bước biến vẫn chưa đóng vì chủ nhiệm chưa duyệt bộ biến và bộ bảng.
+Kiểm định đã được chủ nhiệm chọn. Không bịa giá trị p. Khoảng tin cậy không nằm trong đề xuất đã chọn; không tự thêm. Chủ nhiệm đã duyệt bộ biến và mười tiêu đề bảng. Bước biến vòng làm lại đã duyệt. Chưa lập dàn ý. Chưa đóng Phase A.
 
 ## Cách trình bày bảng
 
@@ -857,11 +867,13 @@ Mẫu số: người bệnh thuộc mẫu đánh giá kết quả.
 
 Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này không đánh giá kết cục hết sỏi. Hết sỏi vẫn chỉ xác nhận bằng CT.
 
-## Việc chủ nhiệm cần trả lời
+## Việc chủ nhiệm đã duyệt
 
-1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
-2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
+Câu trên form: “Duyệt bộ biến và mười tiêu đề bảng”.
 
-Chỉ còn chờ chủ nhiệm duyệt bộ biến và bộ bảng. Bước biến chưa đóng.
+1. Chủ nhiệm đã duyệt phần định nghĩa và cách đo của từng biến.
+2. Chủ nhiệm đã duyệt mười tiêu đề trình bày đã hiện.
 
-Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.
+Không đổi nội dung đã duyệt. Bước biến vòng làm lại đã duyệt.
+
+Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`, protocol; lập dàn ý; điền số. Chưa đóng Phase A.

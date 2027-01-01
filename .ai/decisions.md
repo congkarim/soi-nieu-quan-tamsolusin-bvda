@@ -2144,6 +2144,43 @@ Ghi đúng lựa chọn chủ nhiệm. Không bịa p hay ngưỡng tần số.
 
 Khi chủ nhiệm duyệt hoặc sửa bộ biến và bộ bảng, hoặc yêu cầu sửa dictionary.
 
+## ADR-075 — Chủ nhiệm duyệt bộ biến và mười tiêu đề bảng
+
+- ID: `ADR-075`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm duyệt bộ biến và mười tiêu đề bảng. Câu trên form: “Duyệt bộ biến và mười tiêu đề bảng”. Hồ sơ biến vòng mới không còn mục đo lường chờ làm rõ.
+
+### Phương án được chọn
+
+- Ghi: chủ nhiệm duyệt phần định nghĩa và cách đo của từng biến, và duyệt mười tiêu đề trình bày đã hiện.
+- Không đổi nội dung đã duyệt.
+- Ghi bước biến của vòng làm lại là đã duyệt, vì file không còn mục đo lường chờ làm rõ.
+- Không lập dàn ý.
+- Không đóng Phase A.
+- Không mở phase khác.
+- Không sửa dictionary, SIM, bảng kết quả, `library.bib`, protocol.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Ghi đúng việc duyệt. Không đổi nội dung đã duyệt. Không nhảy sang dàn ý hay phase khác.
+
+### Hệ quả
+
+- Task hiện tại là A-T41.
+- Bước biến vòng làm lại đã duyệt.
+- Phase A vẫn `DOING`.
+- Việc còn lại trước khi lập dàn ý: lập dàn ý chưa làm; Phase A chưa đóng; protocol vòng mới chưa sửa; Phase B chưa mở lại và `library.bib` chưa sửa; dictionary chưa ghi.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm yêu cầu lập dàn ý, sửa nội dung đã duyệt, sửa protocol, mở phase khác, hoặc yêu cầu sửa dictionary.
+
+
 
 
 
