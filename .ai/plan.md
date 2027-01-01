@@ -1,30 +1,30 @@
-# Plan — A-T8
+# Plan — A-T9
 
 ## Mục tiêu
 
-Ghi chủ đề chủ nhiệm đã chọn. Lập phương án kết cục chính và phụ. Chưa chốt tên, chưa chốt outcome.
+Ghi phần kết cục và thiết kế chủ nhiệm đã chốt. Không khóa protocol khi còn điểm mở.
 
 ## Phạm vi
 
 - Trạng thái quản lý Phase A
-- Báo cáo phương án kết cục để chủ nhiệm chọn
+- Báo cáo phương án kết cục
 
 ## Ngoài phạm vi
 
-Chốt tên; lập dàn ý; sửa protocol, dictionary, SIM, bảng; mở Phase D/E/F; merge PR #2.
+Chốt tên; sửa protocol, dictionary, SIM, bảng; lập dàn ý; mở Phase D/E/F; merge PR #2.
 
-## Dữ kiện lúc bắt đầu
+## Đã chốt
 
-- `active_phase` A; Phase A `DOING`
-- Chủ đề đã chọn: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải
-- LOCK-VAR `var-v1.5`; LOCK-SIM `sim-v1.6`; chưa STALE
-- Chưa có quyết định tiến cứu hay hồi cứu
+- Thiết kế: tiến cứu kết hợp hồi cứu
+- Hồi cứu: chỉ người dùng thuốc đúng phác đồ và có CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc
+- Kết cục chính: KC-1, hết sỏi trên phim tại một mốc cố định
 
-## PLAN-FIRST
+## Còn mở
 
-Phase chính: A. Agent: A1. Chưa viết PICO mới.
-
-Kết cục cũ chỉ đưa vào để so sánh. Không sửa file protocol trong lượt này, nên chưa đánh STALE.
+- Loại phim phần tiến cứu
+- Mẫu số người không có phim hoặc mất theo dõi
+- Kết cục phụ
+- Tên đề tài
 
 ## Kiểm tra
 

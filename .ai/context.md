@@ -2,7 +2,7 @@
 
 ## Quyết định mở lại Phase A
 
-Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và bắt đầu bằng việc so sánh các chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Cùng ngày, chủ nhiệm chọn phương án 1: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Chưa chốt tên đề tài. Chưa xác định outcome chính thức. Chưa chọn tiến cứu hay hồi cứu. Chưa lập dàn ý. Kết cục và tên đang ghi trong các mục dưới đây là mốc cũ, không phải mặc định. File protocol, dictionary, SIM và bảng chưa đổi. Vì file protocol chưa bị sửa, khóa biến và khóa SIM vẫn `LOCKED` `var-v1.5` / `sim-v1.6`. Khi file protocol Phase A bị sửa theo chủ đề hoặc kết cục mới, quy tắc hiện hành yêu cầu đánh `STALE` khóa C trước khi sửa hạ nguồn.
+Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Cùng ngày, chủ nhiệm chốt một phần bước kết cục: thiết kế tiến cứu kết hợp hồi cứu; hồi cứu chỉ lấy người bệnh dùng thuốc đúng phác đồ và có CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc; kết cục chính là KC-1, hết sỏi trên phim tại một mốc cố định. Chưa chốt tên đề tài. Chưa chốt loại phim phần tiến cứu, mẫu số người không có phim hoặc mất theo dõi, và kết cục phụ. Chưa lập dàn ý. File protocol chưa sửa thành bản khóa. Kết cục và tên ở các mục dưới đây là mốc cũ. Khóa biến và khóa SIM vẫn `LOCKED` `var-v1.5` / `sim-v1.6`. Khi file protocol Phase A bị sửa, quy tắc hiện hành yêu cầu đánh `STALE` khóa C trước khi sửa hạ nguồn.
 
 ## Tên dự án
 

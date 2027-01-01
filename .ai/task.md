@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T8`
+`A-T9`
 
 ## Phase
 
@@ -14,23 +14,25 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi nhận chủ nhiệm chọn phương án 1: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Lập phương án kết cục chính và phụ. Không chốt tên. Không lấy kết cục cũ làm mặc định.
+Ghi phần chủ nhiệm đã chốt: thiết kế tiến cứu kết hợp hồi cứu; điều kiện hồi cứu; kết cục chính KC-1. Giữ mở các điểm chưa chốt. Không sửa protocol thành bản khóa.
 
 ## Ngoài phạm vi
 
 - Chốt tên đề tài
-- Chốt outcome thay chủ nhiệm
-- Chọn tiến cứu hay hồi cứu thay chủ nhiệm
-- Lập dàn ý
+- Chốt loại phim phần tiến cứu thay chủ nhiệm
+- Chốt mẫu số thay chủ nhiệm
+- Chốt kết cục phụ thay chủ nhiệm
 - Sửa protocol, dictionary, SIM, bảng
+- Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
 - Mở Phase B, D, E, F
 - Merge PR #2
 
-## Mốc giữ lại
+## Còn mở
 
-- A-T6: Phase A từng đóng ngày 2026-12-31
-- A-T7: đã mở lại Phase A và so sánh chủ đề
-- B-T7: Phase B từng đóng
-- C-T20: Phase C vẫn `DOING`, tạm dừng
-- LOCK-VAR `var-v1.5`, LOCK-SIM `sim-v1.6`
+- Loại phim phần tiến cứu
+- Mốc cố định phần tiến cứu, nếu khác mốc 1 tháng của phần hồi cứu
+- Mẫu số người không có phim hoặc mất theo dõi
+- Kết cục phụ
+- Tên đề tài
+- Phác đồ thuốc của vòng mới chưa được khóa lại

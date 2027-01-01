@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T8; chủ nhiệm chọn phương án 1, sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải). Chưa chốt outcome và tên. Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T9; đã ghi thiết kế tiến cứu kết hợp hồi cứu và kết cục chính KC-1). Còn mở: loại phim tiến cứu, mẫu số, kết cục phụ, tên đề tài. Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -53,7 +53,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T5 | Soạn dàn ý đề cương chi tiết; chốt dàn ý; ô để trống có chủ đích giữ nguyên | `DONE` / `HANDOFF` |
 | A-T6 | Ghi nhận không có mẫu đơn vị và chốt tên thiết kế | `DONE` / `HANDOFF` |
 | A-T7 | Mở lại Phase A; so sánh chủ đề khả thi; chưa chốt chủ đề | `DONE` / `HANDOFF` |
-| A-T8 | Ghi chủ đề đã chọn; lập phương án kết cục; chưa chốt tên | `DOING` |
+| A-T8 | Ghi chủ đề đã chọn; lập phương án kết cục; chưa chốt tên | `DONE` / `HANDOFF` |
+| A-T9 | Ghi thiết kế kết hợp và kết cục chính KC-1; còn điểm mở | `DOING` |
 
 ## Task Phase B
 
@@ -143,3 +144,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: C-T20 áp vòng rà soát trình bày trên `sim-v1.6`: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng; không đổi CSV `sim-v1.6`; phase C vẫn `DOING`.
 - `2027-01-01`: A-T7 chủ nhiệm đồng ý mở lại Phase A và bắt đầu bằng so sánh chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Giữ mốc A-T6, B-T7, C-T20, khóa `var-v1.5` / `sim-v1.6`. Chưa chọn chủ đề, chưa chốt outcome, chưa chốt tên, chưa lập dàn ý. Chưa sửa biến, SIM, bảng. Chưa mở D/E/F. Chưa đánh STALE vì nội dung Phase A chưa đổi.
 - `2027-01-01`: A-T8 chủ nhiệm chọn phương án 1, sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Chưa chốt tên. Chưa chốt outcome. Chưa chọn tiến cứu hay hồi cứu. Lập phương án kết cục để chủ nhiệm chọn. Chưa sửa protocol, dictionary, SIM, bảng. Chưa đánh STALE.
+- `2027-01-01`: A-T9 ghi thiết kế tiến cứu kết hợp hồi cứu; hồi cứu chỉ lấy người dùng thuốc đúng phác đồ và có CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc; kết cục chính KC-1. Chưa chốt tên, loại phim tiến cứu, mẫu số, kết cục phụ. Chưa sửa protocol thành bản khóa. Chưa sửa dictionary, SIM, bảng. Chưa đánh STALE.

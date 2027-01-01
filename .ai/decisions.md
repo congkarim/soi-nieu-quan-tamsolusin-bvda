@@ -1002,3 +1002,35 @@ Bước chọn chủ đề đã có quyết định của chủ nhiệm. Bước
 
 Khi chủ nhiệm chốt kết cục, hoặc yêu cầu sửa file protocol.
 
+## ADR-043 — Chốt một phần thiết kế và kết cục chính KC-1
+
+- ID: `ADR-043`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chốt một phần bước kết cục. Tên đề tài chưa chốt. Protocol chưa được sửa thành bản khóa.
+
+### Phương án được chọn
+
+- Thiết kế: tiến cứu kết hợp hồi cứu.
+- Hồi cứu chỉ lấy người bệnh dùng thuốc đúng phác đồ và có CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc.
+- Kết cục chính: KC-1, hết sỏi trên phim tại một mốc cố định.
+- Chưa chốt loại phim phần tiến cứu, mẫu số người không có phim hoặc mất theo dõi, và kết cục phụ.
+- Không sửa file protocol, dictionary, SIM, bảng.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chỉ ghi phần đã có quyết định. Các điểm còn mở thì chưa khóa protocol.
+
+### Hệ quả
+
+- Task hiện tại là A-T9.
+- Bước kết cục chưa đóng.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chốt các điểm còn mở, hoặc yêu cầu sửa file protocol.
+
