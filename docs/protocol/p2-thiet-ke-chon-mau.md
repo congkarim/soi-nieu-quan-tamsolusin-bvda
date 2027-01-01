@@ -1,8 +1,8 @@
 <!-- provenance: phase=C profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
 # Thiết kế nghiên cứu và chọn mẫu
 
-Cập nhật lần cuối: `2027-01-01`  
-Task: `A-T42`  
+Cập nhật lần cuối: `2027-01-02`  
+Task: `A-T43`  
 Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/bien-phan-tich-trinh-bay-vong-moi.md`, và các quyết định vòng mới đã chốt. Không lấy thiết kế cũ làm mặc định khi vòng mới đã thay. Không suy diễn ô chưa chốt.
 
 ## 1. Loại thiết kế
@@ -45,15 +45,19 @@ Dạng bào chế Harnal Ocas và cách uống trước bữa ăn thuộc mốc 
 
 Giảm đau đã nói: voltarel 100mg đặt hậu môn. Ghi đúng chữ “voltarel”. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Lời cũ có số 5 giữ nguyên văn trên hồ sơ biến. Số 5 không phải quy tắc. Không áp số 5.
 
-Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CT để xác nhận. Nếu sạch sỏi thì lưu. Còn sỏi thì dùng thuốc đủ 4 tuần rồi dừng. Ngày đái ra sỏi không xác nhận hết sỏi. Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Chữ “1 tháng” được hiểu là cách gọi của mốc 30 viên. Không đổi thành 30 ngày hay một tháng lịch.
+Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CT để xác nhận. Nếu sạch sỏi thì lưu. Còn sỏi thì dùng thuốc đủ 4 tuần rồi dừng. Ngày đái ra sỏi không xác nhận hết sỏi. Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Cách tính lời này với mốc 30 viên chưa được chủ nhiệm chốt. Không tự đổi thành một mốc ngày.
 
 ## 5. Theo dõi và kết cục trên CT
 
 Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.
 
-Mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
+Mốc xác nhận hết sỏi là CT sau khi hết 30 viên, khi người bệnh dùng đủ 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
 
-Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Nếu có nhiều phim, lấy phim có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau.
+Khi dừng thuốc trước viên thứ 30, mốc chọn phim CT hậu điều trị là ngày dừng thuốc.
+
+Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Nếu có nhiều phim, lấy phim có ngày chụp gần nhất với mốc chọn phim. Mốc đó là ngày hết 30 viên khi dùng đủ 30 viên, và là ngày dừng thuốc khi dừng trước viên thứ 30. “30 ngày” chỉ là tên của mốc hết 30 viên. Nếu hai phim cách mốc bằng nhau, lấy phim chụp sau.
+
+Nếu đã lấy sỏi trước phim CT hậu điều trị, không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa. Ghi riêng can thiệp và kết quả CT. Đặt JJ đơn thuần vẫn là can thiệp nhưng chưa phải lấy sỏi.
 
 Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Khi kết luận phim không rõ: loại khỏi nghiên cứu.
 
@@ -63,8 +67,8 @@ Khi đã có phim CT mà không liên lạc lại được: đánh dấu mất t
 
 Kết cục phụ đã chọn:
 
-- Thời gian đến ngày CT: số ngày từ ngày dùng thuốc đến ngày chụp CT; tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Ngày đái ra sỏi không dùng để tính. Nếu có nhiều phim, ngày chụp lấy theo phim đã chọn: gần nhất với ngày hết 30 viên; nếu hai phim cách bằng nhau thì lấy phim chụp sau.
-- Cần can thiệp lấy sỏi: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định chưa làm thủ thuật thì không tính. Đặt stent JJ mà chưa lấy sỏi vẫn tính. Danh mục: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Thủ thuật đã làm không khớp ba mục ghi là “Can thiệp khác”. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
+- Thời gian đến ngày CT: số ngày từ ngày dùng thuốc đến ngày chụp CT; tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Ngày đái ra sỏi không dùng để tính. Nếu có nhiều phim, ngày chụp lấy theo phim đã chọn: gần nhất với mốc chọn phim; nếu hai phim cách mốc bằng nhau thì lấy phim chụp sau.
+- Cần can thiệp: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định chưa làm thủ thuật thì không tính. Đặt stent JJ mà chưa lấy sỏi vẫn tính là can thiệp, nhưng chưa phải lấy sỏi. Danh mục: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Thủ thuật đã làm không khớp ba mục ghi là “Can thiệp khác”. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp. Nếu đã lấy sỏi trước phim CT hậu điều trị, ghi riêng can thiệp và kết quả CT; không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa.
 - Đau và dùng giảm đau: đau nếu phải hỗ trợ bằng thuốc giảm đau. Đếm số lần đặt voltarel 100mg đặt hậu môn. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Hồ sơ thiếu thì báo thiếu, không điền là không đau.
 - Biến cố phải dừng điều trị nội khoa: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Khi nhiều lý do, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng.
 
@@ -94,7 +98,7 @@ Phân tích mô tả, và có so sánh giữa các nhóm. Trình bày riêng ph�
 
 - Biến định tính: số người và tỷ lệ, luôn kèm mẫu số.
 - Biến định lượng: cách trình bày chọn sau khi xem phân bố trên dữ liệu vòng mới. Chưa có dữ liệu thì chưa chốt trung bình hay trung vị cho từng biến.
-- Kết cục chính: số người được CT xác nhận hết sỏi trên số người có CT và vào nghiên cứu.
+- Kết cục chính: số người được CT xác nhận hết sỏi trên số người có CT và vào nghiên cứu. Nếu đã lấy sỏi trước phim CT hậu điều trị, không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa.
 - So sánh đúng các ví dụ đã nêu: tỉ lệ sạch sỏi giữa nam và nữ; giữa nhóm dưới 5mm và 5-10 mm; giữa đoạn chậu và sát bàng quang.
 - Kiểm định đã chốt: Chi-square khi bảng 2×2 đủ tần số; Fisher exact khi tần số ô nhỏ. Kết cục so sánh là hết sỏi xác nhận bằng CT. Không đặt ngưỡng p. Không bịa p. Không tự đặt một con số cho “đủ tần số” hay “tần số ô nhỏ”. Đây là lựa chọn của chủ nhiệm trên đề xuất phương pháp. 15 nguồn đã chấp nhận không nêu tên kiểm định.
 - Không dùng số của các nguồn đã chấp nhận làm kết quả của bệnh viện.
@@ -114,7 +118,11 @@ Quy tắc cũ ghi chiều dài, chiều rộng theo dạng A × B thuộc dictio
 ## 10. Những gì chưa chốt ở task này
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
-- Cách chọn mẫu của vòng mới: chưa nói lại.
+- CT đầu vào của nhóm tiến cứu: chưa chốt.
+- Cách tính lời “tự dùng thuốc > 1 tháng”: chưa chốt.
+- Cách chọn mẫu và cỡ mẫu của vòng mới: chưa nói lại.
+- Ngày kết thúc phần tiến cứu: chưa nói lại.
+- Xếp đau vào hiệu quả hay an toàn: chưa chốt.
 - Dàn ý vòng mới: chưa lập.
 - Dictionary vòng mới: chưa ghi.
 

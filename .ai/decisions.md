@@ -2214,6 +2214,42 @@ Protocol phải ghi nội dung đã duyệt. ADR-029 và bản đồ phase yêu 
 
 Khi chủ nhiệm yêu cầu lập dàn ý, mở khóa để làm lại dictionary hoặc SIM, hoặc sửa protocol.
 
+## ADR-077 — Hai mục tiêu, đặt vấn đề, mốc chọn phim khi dừng sớm và quy tắc lấy sỏi trước CT
+
+- ID: `ADR-077`
+- Ngày: `2027-01-02`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm rà đề cương và duyệt hai mục tiêu nguyên văn, hướng viết lại đặt vấn đề, cùng hai quy tắc đo. Một số điểm khác chưa được duyệt.
+
+### Phương án được chọn
+
+- Bỏ mục tiêu chung trùng tên đề tài. Chỉ còn hai mục tiêu, ghi nguyên văn lời chủ nhiệm.
+- Viết lại đặt vấn đề: an toàn và hiệu quả khi theo dõi điều trị nội khoa; hết sỏi phụ thuộc cách xác nhận; tại Đông Anh cần CT để trả lời tỷ lệ hết sỏi và tỷ lệ phải dừng vì biến cố. Chỉ dùng nguồn đã xác minh.
+- Khi dừng thuốc trước viên thứ 30, mốc chọn phim CT hậu điều trị là ngày dừng thuốc.
+- Nếu đã lấy sỏi trước phim CT hậu điều trị, không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa. Ghi riêng can thiệp và kết quả CT. Đặt JJ đơn thuần vẫn là can thiệp nhưng chưa phải lấy sỏi.
+- Không chốt CT đầu vào nhóm tiến cứu, cách tính tự dùng thuốc trên một tháng, chọn mẫu, cỡ mẫu, ngày kết thúc tiến cứu, đổi tiêu đề bảng, xếp đau vào hiệu quả hay an toàn.
+- Giữ tên, thiết kế, kết cục đã khóa, ba so sánh, Chi-square và Fisher exact. Không đổi tiêu đề bảng.
+- Không lập dàn ý. Không đóng Phase A. Khóa cũ giữ `STALE`. Không mở khóa.
+
+### Lý do
+
+Ghi đúng quyết định đã duyệt. Không điền điểm chủ nhiệm chưa duyệt.
+
+### Hệ quả
+
+- Task hiện tại là A-T43.
+- Protocol ghi hai mục tiêu, đặt vấn đề và hai quy tắc mới.
+- Khóa biến và SIM cũ vẫn `STALE`.
+- Dàn ý vòng mới chưa lập. Phase A vẫn `DOING`.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chốt các điểm còn mở, yêu cầu lập dàn ý, hoặc mở khóa để làm lại dictionary hoặc SIM.
+
+
 
 
 

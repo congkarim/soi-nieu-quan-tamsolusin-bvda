@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T42`
+`A-T43`
 
 ## Phase
 
@@ -14,23 +14,23 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Cập nhật protocol đề cương hiện có cho khớp vòng mới đã được chủ nhiệm duyệt. Chưa lập dàn ý. Không đóng Phase A.
+Ghi hai mục tiêu nguyên văn, viết lại đặt vấn đề, và ghi hai quy tắc chủ nhiệm vừa duyệt. Chưa lập dàn ý. Không đóng Phase A.
 
 ## Ngoài phạm vi
 
-- Viết dàn ý mới
-- Bịa số liệu, tài liệu, tiêu chuẩn hay quy tắc
-- Lấy lại thiết kế cũ làm mặc định nếu vòng mới đã thay
+- Lập dàn ý
+- Chốt điểm chủ nhiệm chưa duyệt
+- Đổi tiêu đề bảng đã duyệt
 - Sửa dictionary, SIM, bảng kết quả, `library.bib`
-- Tự mở khóa; tạo SIM mới; điền số liệu thật
+- Mở khóa; tạo SIM mới
 - Đóng Phase A; mở phase khác
-- Merge PR #2 hoặc PR #3
+- Merge PR #3
 - Sửa repo template
-- Chạy `stamp_provenance.py --write`
 
 ## Còn lại
 
 - Chưa lập dàn ý
 - Chưa đóng Phase A
+- CT đầu vào nhóm tiến cứu, cách tính tự dùng thuốc trên một tháng, chọn mẫu, cỡ mẫu, ngày kết thúc tiến cứu, xếp đau: chưa chốt
 - Phase B chưa mở lại; `library.bib` chưa sửa
-- Dictionary và SIM cũ không còn khớp; khóa đánh STALE, chưa mở khóa
+- Khóa cũ vẫn STALE, chưa mở khóa

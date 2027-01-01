@@ -1,13 +1,12 @@
-# Checklist — A-T42
+# Checklist — A-T43
 
-- [x] Cập nhật p1 theo vòng mới đã duyệt
-- [x] Cập nhật p2 theo vòng mới đã duyệt
-- [x] Cập nhật đề cương hiện có phần dữ kiện, không lập dàn ý mới
-- [x] Giữ tên đã khóa
-- [x] Không lấy thiết kế cũ làm mặc định nếu vòng mới đã thay
-- [x] Đánh STALE khóa cũ vì không còn khớp; không mở khóa
-- [x] Không sửa dictionary, SIM, bảng kết quả, `library.bib`
-- [x] Không lập dàn ý; không đóng Phase A; không mở phase khác
-- [x] Cập nhật file quản lý và bản sao store
+- [x] Bỏ mục tiêu chung trùng tên; ghi hai mục tiêu nguyên văn
+- [x] Viết lại đặt vấn đề theo hướng đã duyệt, chỉ dùng nguồn đã xác minh
+- [x] Ghi mốc chọn phim là ngày dừng thuốc khi dừng trước viên thứ 30
+- [x] Ghi không tính hết sỏi trên phim sau khi đã lấy sỏi là đào thải do điều trị nội khoa
+- [x] Không chốt các điểm chủ nhiệm chưa duyệt
+- [x] Không đổi tiêu đề bảng; không lập dàn ý; không đóng Phase A
+- [x] Giữ khóa STALE; không mở khóa; không sửa dictionary, SIM, `library.bib`
+- [x] Cập nhật file quản lý và bản sao store protocol
 - [x] Không merge PR #3; không sửa repo template
 - [x] Chạy hai lệnh kiểm tra
