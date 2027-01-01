@@ -330,11 +330,13 @@ def main() -> int:
             fail(errs, "xem thử thiếu chú thích n không phải cỡ mẫu nghiên cứu")
         if has_banned_p_value(comment):
             fail(errs, "xem thử có p-value")
-        for i in range(1, 8):
-            token = "{{TABLE:LV-" + str(i) + "}}"
+        required_tokens = ("{{TABLE:LV-1}}", "{{TABLE:LV-1B}}", "{{TABLE:LV-1C}}", "{{TABLE:LV-3}}", "{{TABLE:LV-4}}", "{{TABLE:LV-4B}}", "{{TABLE:LV-5}}", "{{TABLE:LV-6}}", "{{TABLE:LV-7}}")
+        for token in required_tokens:
             if token not in comment:
                 fail(errs, f"xem thử thiếu {token}")
-        for key in ("LV-1", "LV-2", "LV-3", "LV-4", "LV-5", "LV-6", "LV-7"):
+        if "{{TABLE:LV-2}}" in comment:
+            fail(errs, "xem thử gọn không được chứa LV-2")
+        for key in ("LV-1", "LV-1B", "LV-1C", "LV-3", "LV-4", "LV-4B", "LV-5", "LV-6", "LV-7"):
             if key not in tables:
                 fail(errs, f"results.json thiếu bảng {key}")
         for banned in ("{{TABLE:3.3}}", "{{TABLE:3.4}}", "{{TABLE:3.8}}", "{{TABLE:3.9}}", "{{TABLE:3.10}}", "{{TABLE:3.11}}", "{{TABLE:3.12}}", "{{TABLE:3.17}}"):

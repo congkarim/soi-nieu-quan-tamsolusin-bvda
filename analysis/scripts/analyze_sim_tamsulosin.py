@@ -89,6 +89,7 @@ TABLES = [
 LV_TABLES = [
     ("LV-1", "bang-lv-1-dac-diem-nguoi-benh.md", "Bảng LV-1. Đặc điểm người bệnh lúc chọn vào nghiên cứu"),
     ("LV-1B", "bang-lv-1b-dac-diem-soi.md", "Bảng LV-1b. Đặc điểm sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu"),
+    ("LV-1C", "bang-lv-1c-creatinin-luc-chon-va-ct-ket-cuc.md", "Bảng LV-1c. Creatinin lúc chọn và ngày CT kết cục"),
     ("LV-2", "bang-lv-2-mo-ta-do-ct.md", "Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính"),
     ("LV-3", "bang-lv-3-tuan-thu-giam-dau.md", "Bảng LV-3. Dùng giảm đau trong thời gian điều trị"),
     ("LV-4", "bang-lv-4-soi-da-ra.md", "Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa"),
@@ -1070,6 +1071,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     lv_titles = {k: t for k, _, t in LV_TABLES}
     lv_titles["LV-1"] = f"{lv_titles['LV-1']} (n = {n})"
     lv_titles["LV-1B"] = f"{lv_titles['LV-1B']} (n = {n})"
+    lv_titles["LV-1C"] = f"{lv_titles['LV-1C']} (n = {n})"
     lv_titles["LV-2"] = f"{lv_titles['LV-2']} (n = {n})"
     lv_titles["LV-3"] = f"{lv_titles['LV-3']} (n = {n})"
     lv_titles["LV-4"] = f"{lv_titles['LV-4']} (n = {n})"
@@ -1089,13 +1091,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             ["Tuổi nhỏ nhất–lớn nhất", n_mau(tuoi["n"], n), "—", tuoi["min_max"], "—"],
             ["Giới nam", n_mau(n_nam, n), pct(n_nam, n), "—", "—"],
             ["Giới nữ", n_mau(n_nu, n), pct(n_nu, n), "—", "—"],
-            ["Creatinin lúc chọn, µmol/L", n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
-            ["Creatinin lúc chọn, nhỏ nhất–lớn nhất, µmol/L", n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
         ],
         extra=(
             f"Mẫu số N = {n} người bệnh. Đơn vị phân tích là người bệnh. "
-            "Creatinin lúc chọn đơn vị µmol/L. Không đặt ngưỡng suy thận. "
-            f"Tuổi: {tuoi['ly_do_lech']}. Creatinin lúc chọn: {cr0['ly_do_lech']}."
+            f"Tuổi: {tuoi['ly_do_lech']}."
         ),
         n=n,
     )
@@ -1115,6 +1114,22 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             "Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. "
             "Đoạn xa gồm đoạn chậu và đoạn sát bàng quang. "
             f"Đường kính lớn nhất là biến phân tích chính, đơn vị mm. Quy tắc lệch đường kính: {co0['ly_do_lech']}."
+        ),
+        n=n,
+    )
+
+    tables["LV-1C"] = md_table(
+        lv_titles["LV-1C"],
+        ["Chỉ số creatinin, µmol/L", "n/N", "%", "Tóm tắt", "KTC 95%"],
+        [
+            ["Creatinin lúc chọn", n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
+            ["Creatinin lúc chọn, nhỏ nhất–lớn nhất", n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
+            ["Creatinin ngày CT kết cục", n_mau(cr1["n"], n), "—", cr1["hien_thi"], ktc_median_cell(cr1, True)],
+            ["Creatinin ngày CT kết cục, nhỏ nhất–lớn nhất", n_mau(cr1["n"], n), "—", cr1["min_max"], "—"],
+        ],
+        extra=(
+            f"Mẫu số N = {n} người bệnh. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận. "
+            f"Creatinin lúc chọn: {cr0['ly_do_lech']}. Creatinin ngày CT kết cục: {cr1['ly_do_lech']}."
         ),
         n=n,
     )
@@ -1192,8 +1207,9 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     lv5_rows = [
         [
             "Số ngày đến ngày CT xác nhận, nhóm đã đào thải",
-            n_mau(days["n"], n),
-            pct(days["n"], n),
+            f"n đã đào thải = {n_pass}",
+            "—",
+            "—",
             days["hien_thi"],
             ktc_median_cell(days, True),
             days["min_max"],
@@ -1201,13 +1217,13 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     ]
     for moc in (7, 14, 21, 30):
         k = int((days_s <= moc).sum())
-        lv5_rows.append([f"Tích lũy đến ngày {moc}", n_mau(k, n), pct(k, n), "—", "—", "—"])
+        lv5_rows.append([f"Tích lũy đến ngày {moc}", f"N toàn bộ = {n}", n_mau(k, n), pct(k, n), "—", "—", "—"])
     tables["LV-5"] = md_table(
         lv_titles["LV-5"],
-        ["Chỉ số", "n/N toàn bộ", "% tích lũy", "Tóm tắt, ngày", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày"],
+        ["Chỉ số", "Mẫu số cho hàng", "n/N toàn bộ", "% tích lũy", "Tóm tắt, ngày", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày"],
         lv5_rows,
         extra=(
-            f"Hàng số ngày đọc theo nhóm đã đào thải (n = {n_pass}), biểu diễn đồng thời n/N toàn mẫu để theo dõi tỷ lệ tích lũy. "
+            f"Hàng số ngày đọc theo nhóm đã đào thải (n = {n_pass}), không dùng n/N toàn bộ như tỷ lệ đào thải. "
             "Số ngày và mốc lấy ngày CT xác nhận, không lấy ngày báo. Đây là đếm tích lũy, không phải Kaplan–Meier."
         ),
         n=n,
@@ -1215,9 +1231,6 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
     dco = summaries["dco"]
     co_sau = summaries["co_sau"]
-    giam = int((unpassed["thay_doi_co_mm"] < 0).sum())
-    tang = int((unpassed["thay_doi_co_mm"] > 0).sum())
-    giu = int((unpassed["thay_doi_co_mm"] == 0).sum())
     tables["LV-6"] = md_table(
         lv_titles["LV-6"],
         ["Sỏi chưa ra", "n/N chưa ra", "%", "Tóm tắt, mm"],
@@ -1226,13 +1239,9 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             ["Chuyển sang đoạn gần", n_mau(n_gan, n_fail), pct(n_gan, n_fail), "—"],
             ["Đường kính lớn nhất sau theo dõi", n_mau(co_sau["n"], n_fail), "—", dau_tru_trinh_bay(co_sau["hien_thi"])],
             ["Thay đổi đường kính lớn nhất", n_mau(dco["n"], n_fail), "—", dau_tru_trinh_bay(dco["hien_thi"])],
-            ["Đường kính giảm", n_mau(giam, n_fail), pct(giam, n_fail), "—"],
-            ["Đường kính không đổi", n_mau(giu, n_fail), pct(giu, n_fail), "—"],
-            ["Đường kính tăng", n_mau(tang, n_fail), pct(tang, n_fail), "—"],
         ],
         extra=(
             f"Mẫu số nhóm chưa ra n = {n_fail} người bệnh. Vị trí và đường kính lấy trên CT kết cục khi còn sỏi. "
-            f"Đường kính giảm {giam} người bệnh, không đổi {giu}, tăng {tang}. "
             "Đường kính lúc chọn của toàn mẫu xem tại bảng đặc điểm sỏi."
         ),
         n=n,
@@ -1245,13 +1254,12 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             ["Toàn bộ: đến ngày CT kết cục, ngày", khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
             ["CT kết cục ở ngày 30", "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
             ["CT kết cục trước ngày 30 vì báo ra sớm", "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
-            ["Creatinin ngày CT kết cục, µmol/L", cr1["hien_thi"], ktc_median_cell(cr1, True), cr1["min_max"], n_mau(cr1["n"], n), "—"],
         ],
         extra=(
             "Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. "
             "Mốc là ngày CT kết cục, không phải ngày báo. "
             f"Nhóm chưa ra theo dõi riêng: {fail_tom_tat}; nhỏ nhất–lớn nhất {fail_minmax} ngày. "
-            f"{khoang['ly_do_lech']}. Creatinin ngày CT kết cục: {cr1['ly_do_lech']}."
+            f"{khoang['ly_do_lech']}."
         ),
         n=n,
     )

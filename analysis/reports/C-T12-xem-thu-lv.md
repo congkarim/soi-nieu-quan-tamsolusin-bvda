@@ -12,17 +12,13 @@ Caption đã duyệt: Bảng LV-1b. Đặc điểm sỏi niệu quản đoạn x
 
 {{TABLE:LV-1B}}
 
+Caption đã duyệt: Bảng LV-1c. Creatinin lúc chọn và ngày CT kết cục.
+
+{{TABLE:LV-1C}}
+
 Tuổi lúc chọn: {{VALUE:nen.tuoi_hien_thi}}. Giới nam {{VALUE:nen.nam_hien_thi}}; giới nữ {{VALUE:nen.nu_hien_thi}}. Đường kính lớn nhất lúc chọn: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% {{VALUE:nen.co_soi_ktc95}}. Bên sỏi trái {{VALUE:nen.ben_trai_hien_thi}}; bên sỏi phải {{VALUE:nen.ben_phai_hien_thi}}. Creatinin lúc chọn: {{VALUE:nen.creatinin_luc_chon_hien_thi}}; KTC 95% {{VALUE:nen.creatinin_luc_chon_ktc95}}.
 
-Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận.
-
-## LV-2. Kích thước trên cắt lớp vi tính
-
-Caption đã duyệt: Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính.
-
-{{TABLE:LV-2}}
-
-Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
+Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên. Đoạn xa gồm đoạn chậu và đoạn sát bàng quang. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận.
 
 ## LV-3. Dùng giảm đau
 
@@ -68,7 +64,7 @@ Caption đã duyệt: Bảng LV-7. Thời gian theo dõi đến ngày cắt lớ
 
 {{TABLE:LV-7}}
 
-Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung vị {{VALUE:theo_doi.khoang_ktc95}}. Creatinin ngày CT kết cục: {{VALUE:theo_doi.creatinin_ngay_ct_hien_thi}}; KTC 95% {{VALUE:theo_doi.creatinin_ngay_ct_ktc95}}. Tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận.
+Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung vị {{VALUE:theo_doi.khoang_ktc95}}. Tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo.
 
 ## Bảng kiểm toán nội bộ, không đưa vào bộ gọn
 

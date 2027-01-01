@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T19`
+`C-T20`
 
 ## Phase
 
@@ -14,7 +14,7 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Chốt bộ bảng theo yêu cầu mới: đổi tiêu đề LV-3, tách LV-1 thành hai bảng, thêm biến đoạn sỏi lúc chọn, sinh SIM mới có nhãn và thêm bảng so sánh tỷ lệ đào thải theo nhóm có giá trị p tham khảo trên dữ liệu SIM.
+Áp dụng rà soát trình bày: bỏ LV-2 khỏi bộ gọn; chỉnh LV-5 theo mẫu số nhóm đã đào thải; rút gọn LV-6; tách creatinin khỏi LV-7 sang bảng riêng cạnh creatinin lúc chọn; giữ các bảng chủ nhiệm yêu cầu.
 
 ## Ngoài phạm vi
 

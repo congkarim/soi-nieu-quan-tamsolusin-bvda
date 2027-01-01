@@ -58,6 +58,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T17: Chủ nhiệm yêu cầu chỉnh cách trình bày bộ bảng `sim-v1.5`: thêm `(n = …)` ở cuối tiêu đề LV, bỏ cột `n`, nhóm các hàng cùng nội dung. Không đổi số liệu SIM, không sinh lại CSV, giữ khóa `var-v1.4` và `sim-v1.5`. Không đóng phase C. Không mở Phase D/E.
 - C-T18: Chủ nhiệm yêu cầu rút gọn nội dung bảng `sim-v1.5`, chỉ giữ chỉ số có ý nghĩa; bỏ hàng lặp và hàng kỹ thuật khỏi bảng chính, chuyển phần kỹ thuật vào chú thích. Giữ `(n = …)` ở tiêu đề, bỏ cột `n`, giữ thuật ngữ "đào thải sỏi". Không đổi CSV và không đổi khóa. Không đóng phase C. Không mở Phase D/E.
 - C-T19: Chủ nhiệm chốt tách LV-1 thành hai bảng, đổi tiêu đề LV-3, thêm biến đoạn sỏi lúc chọn, sinh SIM mới có nhãn và thêm bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM. Giữ Phase C mở, không mở D/E.
+- C-T20: Chủ nhiệm chọn áp dụng rà soát trình bày trên `sim-v1.6`: bỏ LV-2 khỏi bộ gọn; chỉnh LV-5 dùng mẫu số nhóm đã đào thải ở hàng số ngày; rút LV-6; tách creatinin khỏi LV-7 sang bảng riêng cạnh creatinin lúc chọn; giữ các bảng còn lại theo danh sách đã chốt.
 
 ## Ngoài phạm vi
 

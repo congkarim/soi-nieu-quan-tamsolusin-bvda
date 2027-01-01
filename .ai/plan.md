@@ -1,8 +1,8 @@
-# Plan — C-T19
+# Plan — C-T20
 
 ## Mục tiêu
 
-Cập nhật bộ biến và bảng theo yêu cầu mới: thêm đoạn sỏi lúc chọn, sinh SIM mới `sim-v1.6`, tách LV-1, đổi tiêu đề LV-3, và bổ sung bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM. Phase C vẫn `DOING`.
+Tinh chỉnh trình bày bộ gọn trên `sim-v1.6` theo vòng rà soát mới: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng cạnh lúc chọn. Phase C vẫn `DOING`.
 
 ## Phạm vi
 

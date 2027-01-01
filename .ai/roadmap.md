@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T19; SIM `sim-v1.6`; tách LV-1 và thêm bảng so sánh theo nhóm). Phase D–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T20; SIM `sim-v1.6`; áp vòng rà soát trình bày bộ gọn). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`.
 
 ## Bảng các phase
@@ -88,6 +88,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T17 | Chỉnh trình bày bảng LV: thêm n ở tiêu đề, bỏ cột n, nhóm hàng | `DONE` / `HANDOFF` |
 | C-T18 | Rút gọn nội dung bảng LV, bỏ hàng lặp và hàng kỹ thuật | `DONE` / `HANDOFF` |
 | C-T19 | Tách LV-1, thêm đoạn sỏi lúc chọn và bảng so sánh theo nhóm | `DONE` / `HANDOFF` |
+| C-T20 | Bỏ LV-2 khỏi bộ gọn, chỉnh LV-5/LV-6/LV-7 theo rà soát | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -137,3 +138,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: C-T17 chỉnh trình bày bộ bảng `sim-v1.5` theo góp ý chủ nhiệm: tiêu đề LV thêm `(n = …)`, bỏ cột `n`, nhóm hàng cùng nội dung; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
 - `2027-01-01`: C-T18 rút gọn nội dung bảng `sim-v1.5`: bỏ hàng lặp và hàng kỹ thuật khỏi bảng chính, giữ các chỉ số có ý nghĩa; phần kỹ thuật chuyển vào chú thích; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
 - `2027-01-01`: C-T19 mở khóa C, thêm biến đoạn sỏi lúc chọn, sinh `sim-v1.6`, khóa `var-v1.5` / `sim-v1.6`; tách LV-1 thành hai bảng, đổi tiêu đề LV-3 và thêm bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM; phase C vẫn `DOING`.
+- `2027-01-01`: C-T20 áp vòng rà soát trình bày trên `sim-v1.6`: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng; không đổi CSV `sim-v1.6`; phase C vẫn `DOING`.

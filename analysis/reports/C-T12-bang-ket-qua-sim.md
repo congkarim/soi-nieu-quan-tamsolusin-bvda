@@ -37,6 +37,7 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 
 - Bảng LV-1. Đặc điểm người bệnh lúc chọn vào nghiên cứu — `analysis/outputs/sim-v1.6/bang-lv-1-dac-diem-nguoi-benh.md`
 - Bảng LV-1b. Đặc điểm sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu — `analysis/outputs/sim-v1.6/bang-lv-1b-dac-diem-soi.md`
+- Bảng LV-1c. Creatinin lúc chọn và ngày CT kết cục — `analysis/outputs/sim-v1.6/bang-lv-1c-creatinin-luc-chon-va-ct-ket-cuc.md`
 - Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính — `analysis/outputs/sim-v1.6/bang-lv-2-mo-ta-do-ct.md`
 - Bảng LV-3. Dùng giảm đau trong thời gian điều trị — `analysis/outputs/sim-v1.6/bang-lv-3-tuan-thu-giam-dau.md`
 - Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa — `analysis/outputs/sim-v1.6/bang-lv-4-soi-da-ra.md`
@@ -347,10 +348,8 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 | Tuổi nhỏ nhất–lớn nhất | 20/20 | — | 22–72 | — |
 | Giới nam | 13/20 | 65,0 | — | — |
 | Giới nữ | 7/20 | 35,0 | — | — |
-| Creatinin lúc chọn, µmol/L | 20/20 | — | Trung vị (khoảng tứ phân vị): 78,5 (73,0–86,0) | 74,0–86,0 |
-| Creatinin lúc chọn, nhỏ nhất–lớn nhất, µmol/L | 20/20 | — | 64–106 | — |
 
-Mẫu số N = 20 người bệnh. Đơn vị phân tích là người bệnh. Creatinin lúc chọn đơn vị µmol/L. Không đặt ngưỡng suy thận. Tuổi: |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh. Creatinin lúc chọn: |hệ số lệch| = 0,57 ≥ 0,50.
+Mẫu số N = 20 người bệnh. Đơn vị phân tích là người bệnh. Tuổi: |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh.
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
@@ -367,6 +366,20 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 | Đoạn sát bàng quang | 12/20 | 60,0 | — | — |
 
 Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Đoạn xa gồm đoạn chậu và đoạn sát bàng quang. Đường kính lớn nhất là biến phân tích chính, đơn vị mm. Quy tắc lệch đường kính: biểu đồ có 2 đỉnh.
+
+Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
+
+## Bảng LV-1c. Creatinin lúc chọn và ngày CT kết cục
+
+
+| Chỉ số creatinin, µmol/L | n/N | % | Tóm tắt | KTC 95% |
+| --- | --- | --- | --- | --- |
+| Creatinin lúc chọn | 20/20 | — | Trung vị (khoảng tứ phân vị): 78,5 (73,0–86,0) | 74,0–86,0 |
+| Creatinin lúc chọn, nhỏ nhất–lớn nhất | 20/20 | — | 64–106 | — |
+| Creatinin ngày CT kết cục | 20/20 | — | Trung vị (khoảng tứ phân vị): 75,0 (72,5–87,0) | 73,0–86,0 |
+| Creatinin ngày CT kết cục, nhỏ nhất–lớn nhất | 20/20 | — | 63–108 | — |
+
+Mẫu số N = 20 người bệnh. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận. Creatinin lúc chọn: |hệ số lệch| = 0,57 ≥ 0,50. Creatinin ngày CT kết cục: |hệ số lệch| = 0,68 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25.
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
@@ -427,15 +440,15 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 ## Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa
 
 
-| Chỉ số | n/N toàn bộ | % tích lũy | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày |
-| --- | --- | --- | --- | --- | --- |
-| Số ngày đến ngày CT xác nhận, nhóm đã đào thải | 7/20 | 35,0 | Trung vị (khoảng tứ phân vị): 22,0 (18,5–30,0) | 12,0–30,0 | 12,0–30,0 |
-| Tích lũy đến ngày 7 | 0/20 | 0,0 | — | — | — |
-| Tích lũy đến ngày 14 | 1/20 | 5,0 | — | — | — |
-| Tích lũy đến ngày 21 | 2/20 | 10,0 | — | — | — |
-| Tích lũy đến ngày 30 | 7/20 | 35,0 | — | — | — |
+| Chỉ số | Mẫu số cho hàng | n/N toàn bộ | % tích lũy | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày |
+| --- | --- | --- | --- | --- | --- | --- |
+| Số ngày đến ngày CT xác nhận, nhóm đã đào thải | n đã đào thải = 7 | — | — | Trung vị (khoảng tứ phân vị): 22,0 (18,5–30,0) | 12,0–30,0 | 12,0–30,0 |
+| Tích lũy đến ngày 7 | N toàn bộ = 20 | 0/20 | 0,0 | — | — | — |
+| Tích lũy đến ngày 14 | N toàn bộ = 20 | 1/20 | 5,0 | — | — | — |
+| Tích lũy đến ngày 21 | N toàn bộ = 20 | 2/20 | 10,0 | — | — | — |
+| Tích lũy đến ngày 30 | N toàn bộ = 20 | 7/20 | 35,0 | — | — | — |
 
-Hàng số ngày đọc theo nhóm đã đào thải (n = 7), biểu diễn đồng thời n/N toàn mẫu để theo dõi tỷ lệ tích lũy. Số ngày và mốc lấy ngày CT xác nhận, không lấy ngày báo. Đây là đếm tích lũy, không phải Kaplan–Meier.
+Hàng số ngày đọc theo nhóm đã đào thải (n = 7), không dùng n/N toàn bộ như tỷ lệ đào thải. Số ngày và mốc lấy ngày CT xác nhận, không lấy ngày báo. Đây là đếm tích lũy, không phải Kaplan–Meier.
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
@@ -448,11 +461,8 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 | Chuyển sang đoạn gần | 7/13 | 53,8 | — |
 | Đường kính lớn nhất sau theo dõi | 13/13 | — | Trung vị (khoảng tứ phân vị): 6,5 (5,6–6,8) |
 | Thay đổi đường kính lớn nhất | 13/13 | — | Trung vị (khoảng tứ phân vị): 0,0 (−2,2–3,0) |
-| Đường kính giảm | 6/13 | 46,2 | — |
-| Đường kính không đổi | 1/13 | 7,7 | — |
-| Đường kính tăng | 6/13 | 46,2 | — |
 
-Mẫu số nhóm chưa ra n = 13 người bệnh. Vị trí và đường kính lấy trên CT kết cục khi còn sỏi. Đường kính giảm 6 người bệnh, không đổi 1, tăng 6. Đường kính lúc chọn của toàn mẫu xem tại bảng đặc điểm sỏi.
+Mẫu số nhóm chưa ra n = 13 người bệnh. Vị trí và đường kính lấy trên CT kết cục khi còn sỏi. Đường kính lúc chọn của toàn mẫu xem tại bảng đặc điểm sỏi.
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
@@ -464,8 +474,7 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 | Toàn bộ: đến ngày CT kết cục, ngày | Trung vị (khoảng tứ phân vị): 30,0 (14,8–30,0) | 15,0–30,0 | 5,0–30,0 | 20/20 | — |
 | CT kết cục ở ngày 30 | — | — | — | 12/20 | 60,0 |
 | CT kết cục trước ngày 30 vì báo ra sớm | — | — | — | 8/20 | 40,0 |
-| Creatinin ngày CT kết cục, µmol/L | Trung vị (khoảng tứ phân vị): 75,0 (72,5–87,0) | 73,0–86,0 | 63–108 | 20/20 | — |
 
-Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo. Nhóm chưa ra theo dõi riêng: Trung vị (khoảng tứ phân vị): 30,0 (14,0–30,0); nhỏ nhất–lớn nhất 5,0–30,0 ngày. |hệ số lệch| = 0,92 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh. Creatinin ngày CT kết cục: |hệ số lệch| = 0,68 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25.
+Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo. Nhóm chưa ra theo dõi riêng: Trung vị (khoảng tứ phân vị): 30,0 (14,0–30,0); nhỏ nhất–lớn nhất 5,0–30,0 ngày. |hệ số lệch| = 0,92 ≥ 0,50; |TB − trung vị| / ĐLC ≥ 0,25; biểu đồ có 2 đỉnh.
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
