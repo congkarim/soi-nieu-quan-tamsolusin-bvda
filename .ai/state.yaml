@@ -22,17 +22,17 @@ phases:
 locks:
   variables:
     status: LOCKED
-    version: var-v1.2
+    version: var-v1.3
     source: data/dictionaries/bien-so-tamsulosin.yaml
-    sha256: 146f9f8981d81da8e901de8fa6fa915f6a1d40b74186c46a5804a7cd862b746c
+    sha256: 66f966a90595e678ce1dc6c3a61942557e1c73a98ddae3f803e7da1605008a4c
   sim:
     status: LOCKED
-    version: sim-v1.3
-    seed: 2026123113
+    version: sim-v1.4
+    seed: 2027010101
     n_analytic: 20
-    source: data/sim/tamsulosin-sim-v1.3.csv
-    sha256: f9f813394bb4454c50707daf6f134795bdbc68857e8edcec08ea08ecdcce1db7
-    depends_on: var-v1.2
+    source: data/sim/tamsulosin-sim-v1.4.csv
+    sha256: 27fafdfe10583256c8964d4fe5eb573f88e21aa8746ff97f43e2d8f37d6de45e
+    depends_on: var-v1.3
   real:
     status: OPEN
     version: null
@@ -41,4 +41,4 @@ locks:
     depends_on: null
 manuscript_binding:
   profile: SIM
-  data_version: sim-v1.3
+  data_version: sim-v1.4

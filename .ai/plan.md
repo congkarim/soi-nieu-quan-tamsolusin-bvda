@@ -1,48 +1,42 @@
-# Plan — C-T14
+# Plan — C-T15
 
 ## Mục tiêu
 
-Áp bảy tiêu đề rút gọn chủ nhiệm đã duyệt lên bộ bảng xem thử LV-1 đến LV-7. Giữ nguyên số đã có. Không điền số cho bên sỏi, creatinin và số lần đặt Voltaren vì `sim-v1.3` chưa có cột. Phase C vẫn `DOING`.
+Sinh lại dữ liệu mô phỏng và thêm ba nhóm biến đã chốt vào bảng LV. Giữ `sim-v1.3`. Tạo `sim-v1.4`, khóa lại LOCK-VAR `var-v1.3` và LOCK-SIM `sim-v1.4`. Giữ bảy tiêu đề đã duyệt. Phase C vẫn `DOING`.
 
 ## Phạm vi
 
-- Caption LV trong script phân tích, bundle `sim-v1.3`, `results.json`, báo cáo và bộ xem thử
-- Ghi chú xem thử: ba nhóm biến đã chốt nhưng chưa có cột, không điền số
-- Không đổi CSV, dictionary, khóa
+- Đề cương: sỏi hai bên là tiêu chuẩn loại; Voltaren 100 mg đặt hậu môn; lần thứ 3 trong ngày thì chuyển ngoại khoa; creatinin µmol/L lúc chọn và ngày CT kết cục, không đặt ngưỡng suy thận
+- Dictionary, codebook, phiếu thu thập
+- Script sinh SIM và script phân tích
+- Bundle mới `analysis/outputs/sim-v1.4/` và bộ xem thử LV-1 đến LV-7
+- Giữ CSV `sim-v1.0` đến `sim-v1.3`
 
 ## Ngoài phạm vi
 
-Đóng phase C; mở D/E; viết chương; mở khóa; thêm định nghĩa vào đề cương; sinh SIM mới; đổi số; p-value; merge PR.
+Đóng phase C; mở D/E; viết chương; dữ liệu thật; p-value; ngưỡng suy thận; merge PR.
 
-## Dữ kiện khóa
+## Dữ kiện khóa lúc bắt đầu
 
 - `active_phase` C; Phase C `DOING`
-- LOCK-VAR `var-v1.2` LOCKED
-- LOCK-SIM `sim-v1.3` LOCKED, seed `2026123113`, n=20
-- LOCK-REAL OPEN
+- LOCK-VAR `var-v1.2`; LOCK-SIM `sim-v1.3`; LOCK-REAL OPEN
 - Binding SIM / `sim-v1.3`
 
 ## PLAN-FIRST
 
-Yêu cầu sửa tiêu đề bảng kết quả. Phase chính: C. Agent: C3 phân tích. Không mở khóa.
+Phase chính: C. Agent: C1 dictionary, C2 sinh SIM, C4 khóa, C3 phân tích.
 
-Chủ nhiệm đã duyệt bảy tiêu đề rút gọn:
+Định nghĩa đã chốt:
 
-- LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu
-- LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính
-- LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị
-- LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa
-- LV-5. Thời gian đào thải sỏi niệu quản đoạn xa
-- LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được
-- LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả
+- Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên. LV-1.
+- Creatinin µmol/L lúc chọn vào LV-1. Creatinin ngày CT kết cục trình bày cùng LV-7. Không bịa ngưỡng suy thận.
+- Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. Lần thứ 3 trong ngày thì chuyển ngoại khoa. Đếm số lần đặt từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc ngày dừng thuốc nếu chuyển ngoại khoa. LV-3.
+- Giữ `dung_giam_dau_khi_dau`.
 
-Biến đã chốt nhưng chưa có trên `sim-v1.3`: bên sỏi trái hoặc phải; creatinin µmol/L lúc chọn và ngày CT kết cục; số lần đặt Voltaren 100 mg hậu môn. Không điền số. Việc còn lại: mở khóa, thêm định nghĩa, sinh SIM mới có nhãn, khóa lại.
+SIM: seed mới `2027010101`, n=20 không phải cỡ mẫu, mọi dòng nhãn SIM. Bản SIM thực hành không đưa người sỏi hai bên và không đưa lần đặt thứ 3; các hàng đó bằng 0. Xác suất sinh chỉ để thực hành cột.
 
 ## Kiểm tra
 
-- `python3 analysis/scripts/analyze_sim_tamsulosin.py`
-- inject bộ xem thử
+- Checksum `sim-v1.3` giữ nguyên
 - `check_state.py`, provenance, `check_results_tables.py`
-- Checksum CSV và dictionary giữ nguyên
-- Thân bảng LV khớp bản trước, chỉ đổi caption
-- Phase C vẫn `DOING`
+- Bộ xem thử LV dùng `sim-v1.4`, nhãn SIM, bảy tiêu đề đã duyệt

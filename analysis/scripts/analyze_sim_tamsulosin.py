@@ -407,6 +407,9 @@ def collect_series(df: pd.DataFrame) -> dict[str, pd.Series]:
         "rong0": df["chieu_rong_soi_luc_chon_mm"],
         "dai1": unpassed["chieu_dai_soi_sau_theo_doi_mm"],
         "rong1": unpassed["chieu_rong_soi_sau_theo_doi_mm"],
+        "cr0": df["creatinin_luc_chon_umol_l"],
+        "cr1": df["creatinin_ngay_ct_ket_cuc_umol_l"],
+        "voltaren": df["so_lan_dat_voltaren"],
     }
     for key, label in [("19–40", "19_40"), ("41–60", "41_60"), ("≥ 61", "ge61")]:
         sub = df[df["nhom_tuoi"] == key]
@@ -431,6 +434,13 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "ngay_bao_soi_ra",
         "ngay_ct_sau_1_thang",
         "ct_sau_1_thang_khong_con_soi_nq",
+        "ben_soi",
+        "creatinin_luc_chon_umol_l",
+        "creatinin_ngay_ct_ket_cuc_umol_l",
+        "so_lan_dat_voltaren",
+        "chuyen_ngoai_khoa_dat_voltaren_lan_3",
+        "ngay_dung_dem_giam_dau",
+        "tc_loai_soi_hai_ben",
     ):
         if col not in df.columns:
             raise SystemExit(f"CSV thiếu cột {col}")
@@ -456,6 +466,33 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     report_no_ct = df["ngay_bao"].notna() & df["ngay_ct"].isna()
     if (report_no_ct & passed_mask).any():
         raise SystemExit("Báo ra nhưng không có CT thì không được ghi đã ra")
+    if not df["ben_soi"].isin(["trai", "phai"]).all():
+        raise SystemExit("Bên sỏi chỉ nhận trái hoặc phải")
+    if (pd.to_numeric(df["tc_loai_soi_hai_ben"], errors="coerce") != 0).any():
+        raise SystemExit("Mẫu phân tích không nhận sỏi hai bên")
+    creat0 = pd.to_numeric(df["creatinin_luc_chon_umol_l"], errors="coerce")
+    creat1 = pd.to_numeric(df["creatinin_ngay_ct_ket_cuc_umol_l"], errors="coerce")
+    if creat0.isna().any() or creat1.isna().any() or (creat0 <= 0).any() or (creat1 <= 0).any():
+        raise SystemExit("Creatinin thiếu hoặc không dương — không bịa số và không đặt ngưỡng")
+    volt = pd.to_numeric(df["so_lan_dat_voltaren"], errors="coerce")
+    switch = pd.to_numeric(df["chuyen_ngoai_khoa_dat_voltaren_lan_3"], errors="coerce")
+    pain = pd.to_numeric(df["dung_giam_dau_khi_dau"], errors="coerce")
+    if volt.isna().any() or (volt < 0).any() or ((volt % 1) != 0).any():
+        raise SystemExit("Số lần đặt Voltaren phải là số nguyên không âm")
+    if not switch.isin([0, 1]).all():
+        raise SystemExit("Cờ chuyển ngoại khoa vì Voltaren lần 3 không hợp lệ")
+    if ((pain == 1) != (volt > 0)).any():
+        raise SystemExit("Dùng giảm đau khi đau phải khớp số lần đặt Voltaren")
+    end_count = pd.to_datetime(df["ngay_dung_dem_giam_dau"], errors="coerce")
+    if end_count.isna().any():
+        raise SystemExit("Thiếu ngày kết thúc khoảng đếm Voltaren")
+    if (switch == 0).any() and (end_count[switch == 0] != df.loc[switch == 0, "ngay_ct"]).any():
+        raise SystemExit("Không chuyển ngoại khoa thì ngày hết đếm phải là ngày CT kết cục")
+    inclusive_days = (end_count - df["ngay_bd"]).dt.days + 1
+    if (inclusive_days < 1).any():
+        raise SystemExit("Khoảng đếm Voltaren không hợp lệ")
+    if (volt > 2 * inclusive_days).any():
+        raise SystemExit("Số lần đặt Voltaren vượt tối đa 2 lần mỗi ngày")
     n = int(len(df))
     passed = df[df["soi_da_ra"] == 1]
     unpassed = df[df["soi_da_ra"] == 0]
@@ -481,6 +518,9 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "rong0": "Chiều rộng (mm)",
         "dai1": "Chiều dài (mm)",
         "rong1": "Chiều rộng (mm)",
+        "cr0": "Creatinin (µmol/L)",
+        "cr1": "Creatinin (µmol/L)",
+        "voltaren": "Số lần đặt",
     }
     for key, series in series_map.items():
         fig_name = f"hinh-phan-bo-{key.replace('_', '-')}.png"
@@ -492,7 +532,12 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         )
         decisions[key] = decide_skew(series)
         decisions[key]["hinh"] = fig_name
-        summaries[key] = summarize(series, key, decisions[key], min_max_digits=0 if key.startswith("tuoi") else 1)
+        summaries[key] = summarize(
+            series,
+            key,
+            decisions[key],
+            min_max_digits=0 if key.startswith("tuoi") or key in {"cr0", "cr1", "voltaren"} else 1,
+        )
         phan_bo_files[key] = fig_name
 
     tuoi = summaries["tuoi"]
@@ -508,6 +553,12 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     n_lt5 = int((df["tang_co"] == "< 5 mm").sum())
     n_ge5 = int((df["tang_co"] == "5 đến < 10 mm").sum())
     n_pain = int((df["dung_giam_dau_khi_dau"] == 1).sum())
+    n_trai = int((df["ben_soi"] == "trai").sum())
+    n_phai = int((df["ben_soi"] == "phai").sum())
+    n_switch = int((df["chuyen_ngoai_khoa_dat_voltaren_lan_3"] == 1).sum())
+    cr0 = summaries["cr0"]
+    cr1 = summaries["cr1"]
+    voltaren = summaries["voltaren"]
     n_xa = int(len(xa))
     n_gan = int(len(gan))
     n_ct_fail = int(unpassed["ngay_ct"].notna().sum())
@@ -998,12 +1049,18 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             ["Đường kính lớn nhất lúc chọn, toàn mẫu, mm", str(n), n_mau(n, n), "—", co0["hien_thi"], ktc_median_cell(co0, True)],
             ["Đường kính lớn nhất, nhỏ nhất–lớn nhất, mm", str(n), n_mau(n, n), "—", co0["min_max"], "—"],
             ["Đường kính lớn nhất dưới 5 mm", str(n_lt5), n_mau(n_lt5, n), pct(n_lt5, n), "—", "—"],
+            ["Bên sỏi trái", str(n_trai), n_mau(n_trai, n), pct(n_trai, n), "—", "—"],
+            ["Bên sỏi phải", str(n_phai), n_mau(n_phai, n), pct(n_phai, n), "—", "—"],
+            ["Creatinin lúc chọn, µmol/L", str(cr0["n"]), n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
+            ["Creatinin lúc chọn, nhỏ nhất–lớn nhất, µmol/L", str(cr0["n"]), n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
         ],
         extra=(
             f"Mẫu số N = {n} người bệnh. Đơn vị phân tích là người bệnh. "
             "Đường kính lớn nhất là biến phân tích chính, đơn vị mm. Ngưỡng dưới 5 mm chỉ là cách trình bày. "
-            "KTC 95% trung vị gắn hai hàng dùng trung vị toàn mẫu: tuổi và đường kính lớn nhất. Không so sánh tầng. "
-            f"Tuổi: {tuoi['ly_do_lech']}. Đường kính: {co0['ly_do_lech']}."
+            "Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên. "
+            "Creatinin lúc chọn đơn vị µmol/L. Không đặt ngưỡng suy thận. "
+            "KTC 95% trung vị gắn hàng dùng trung vị toàn mẫu: tuổi, đường kính lớn nhất, và creatinin lúc chọn nếu dùng trung vị. Không so sánh tầng. "
+            f"Tuổi: {tuoi['ly_do_lech']}. Đường kính: {co0['ly_do_lech']}. Creatinin lúc chọn: {cr0['ly_do_lech']}."
         ),
         n=n,
     )
@@ -1026,26 +1083,40 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ),
         n=n,
     )
+    def lv3_row(cells: list[str]) -> list[str]:
+        return cells + ["—", "—"]
+
     tables["LV-3"] = md_table(
         lv_titles["LV-3"],
-        ["Nội dung", "n", "n/N", "%"],
+        ["Nội dung", "n", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            flag_row("Đạt tiêu chuẩn chọn: sỏi đoạn xa dưới 10 mm trên CT không cản quang", df["tc_chon_soi_doan_xa_duoi_10mm"], 1),
-            flag_row("Đạt tiêu chuẩn chọn: tuổi trên 18", df["tc_chon_tuoi_tren_18"], 1),
-            flag_row("Đạt tiêu chuẩn chọn: còn chỉ định điều trị nội khoa", df["tc_chon_con_chi_dinh_noi_khoa"], 1),
-            flag_row("Đạt tiêu chuẩn chọn: dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng", df["tc_chon_dung_tamsulosin"], 1),
-            flag_row("Đạt tiêu chuẩn chọn: điều trị tại Bệnh viện Đa khoa Đông Anh 01/2026–08/2027", df["tc_chon_dieu_tri_bvda"], 1),
-            flag_row("Có tiêu chuẩn loại: chỉ định lấy sỏi", df["tc_loai_chi_dinh_lay_soi"], 1),
-            flag_row("Có tiêu chuẩn loại: nhiễm khuẩn, đau không kiểm soát, hoặc thận xấu đi", df["tc_loai_nhiem_khuan_hoac_dau_hoac_than"], 1),
-            flag_row("Có tiêu chuẩn loại: sỏi từ 10 mm trở lên hoặc không phải đoạn xa", df["tc_loai_soi_khong_dat"], 1),
-            flag_row("Có tiêu chuẩn loại: chống chỉ định thuốc", df["tc_loai_chong_chi_dinh_thuoc"], 1),
-            flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1),
-            flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1),
-            flag_row("Dùng thuốc hỗ trợ tống sỏi khác", df["dung_thuoc_ho_tro_tong_soi_khac"], 1),
-            ["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n)],
-            ["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n)],
+            lv3_row(flag_row("Đạt tiêu chuẩn chọn: sỏi đoạn xa dưới 10 mm trên CT không cản quang", df["tc_chon_soi_doan_xa_duoi_10mm"], 1)),
+            lv3_row(flag_row("Đạt tiêu chuẩn chọn: tuổi trên 18", df["tc_chon_tuoi_tren_18"], 1)),
+            lv3_row(flag_row("Đạt tiêu chuẩn chọn: còn chỉ định điều trị nội khoa", df["tc_chon_con_chi_dinh_noi_khoa"], 1)),
+            lv3_row(flag_row("Đạt tiêu chuẩn chọn: dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng", df["tc_chon_dung_tamsulosin"], 1)),
+            lv3_row(flag_row("Đạt tiêu chuẩn chọn: điều trị tại Bệnh viện Đa khoa Đông Anh 01/2026–08/2027", df["tc_chon_dieu_tri_bvda"], 1)),
+            lv3_row(flag_row("Có tiêu chuẩn loại: chỉ định lấy sỏi", df["tc_loai_chi_dinh_lay_soi"], 1)),
+            lv3_row(flag_row("Có tiêu chuẩn loại: nhiễm khuẩn, đau không kiểm soát, hoặc thận xấu đi", df["tc_loai_nhiem_khuan_hoac_dau_hoac_than"], 1)),
+            lv3_row(flag_row("Có tiêu chuẩn loại: sỏi từ 10 mm trở lên hoặc không phải đoạn xa", df["tc_loai_soi_khong_dat"], 1)),
+            lv3_row(flag_row("Có tiêu chuẩn loại: chống chỉ định thuốc", df["tc_loai_chong_chi_dinh_thuoc"], 1)),
+            lv3_row(flag_row("Có tiêu chuẩn loại: sỏi hai bên", df["tc_loai_soi_hai_ben"], 1)),
+            lv3_row(flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1)),
+            lv3_row(flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1)),
+            lv3_row(flag_row("Dùng thuốc hỗ trợ tống sỏi khác", df["dung_thuoc_ho_tro_tong_soi_khac"], 1)),
+            lv3_row(["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n)]),
+            lv3_row(["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n)]),
+            ["Số lần đặt Voltaren 100 mg hậu môn", str(voltaren["n"]), n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
+            ["Số lần đặt Voltaren, nhỏ nhất–lớn nhất", str(voltaren["n"]), n_mau(voltaren["n"], n), "—", voltaren["min_max"], "—"],
+            lv3_row(["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", str(n_switch), n_mau(n_switch, n), pct(n_switch, n)]),
         ],
-        extra=f"Bảng tuân thủ và thuốc dùng kèm toàn mẫu. Mẫu số N = {n}. Không phải kết cục. Không có hàng cắt tầng.",
+        extra=(
+            f"Bảng tuân thủ và thuốc dùng kèm toàn mẫu. Mẫu số N = {n}. Không phải kết cục. Không có hàng cắt tầng. "
+            "Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. "
+            "Đếm số lần đặt khi không quá 2 lần mỗi ngày, gồm cả ngày bắt đầu tamsulosin và ngày CT kết cục, "
+            "hoặc ngày dừng thuốc nếu chuyển ngoại khoa. "
+            "Cần lần thứ 3 trong ngày thì chuyển ngoại khoa. "
+            f"Số lần đặt: {voltaren['ly_do_lech']}."
+        ),
         n=n,
     )
     tables["LV-4"] = md_table(
@@ -1139,19 +1210,21 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     )
     tables["LV-7"] = md_table(
         lv_titles["LV-7"],
-        ["Khoảng theo dõi", "n", "Tóm tắt, ngày", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày", "n/N", "%"],
+        ["Khoảng theo dõi", "n", "Tóm tắt", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất", "n/N", "%"],
         [
-            ["Toàn bộ: đến ngày CT kết cục", str(n), khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
-            ["Nhóm chưa ra: đến ngày CT kết cục", str(n_fail), fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), "—"],
+            ["Toàn bộ: đến ngày CT kết cục, ngày", str(n), khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
+            ["Nhóm chưa ra: đến ngày CT kết cục, ngày", str(n_fail), fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), "—"],
             ["CT kết cục ở ngày 30", str(n_du_30), "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
             ["CT kết cục trước ngày 30 vì báo ra sớm", str(n_truoc_30), "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
+            ["Creatinin ngày CT kết cục, µmol/L", str(cr1["n"]), cr1["hien_thi"], ktc_median_cell(cr1, True), cr1["min_max"], n_mau(cr1["n"], n), "—"],
         ],
         extra=(
             "Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. "
             "Mốc là ngày CT kết cục, không phải ngày báo. "
+            "Creatinin ngày CT kết cục đơn vị µmol/L, trình bày cùng kết quả theo dõi. Không đặt ngưỡng suy thận. "
             f"Nhóm chưa ra: đọc trung vị cùng nhỏ nhất–lớn nhất {fail_minmax} ngày, "
             "vì có CT trước ngày 30 khi người bệnh báo ra mà CT còn sỏi. "
-            f"{khoang['ly_do_lech']}."
+            f"{khoang['ly_do_lech']}. Creatinin ngày CT kết cục: {cr1['ly_do_lech']}."
         ),
         n=n,
     )
@@ -1219,6 +1292,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         values["theo_doi.khoang_ktc95"] = khoang["ktc_trung_vi"]["hien_thi"]
     if co0.get("ktc_trung_vi"):
         values["nen.co_soi_ktc95"] = co0["ktc_trung_vi"]["hien_thi"]
+    values.setdefault("nen.co_soi_ktc95", "—")
+    values.setdefault("nen.tuoi_ktc95", "—")
+    values.setdefault("ket_cuc.so_ngay_ktc95", "—")
+    values.setdefault("theo_doi.khoang_ktc95", "—")
     values["nen.co_soi_min_max"] = co0["min_max"]
     values["nen.co_duoi_5mm.ktc95_wilson"] = wilson_ci_pct(n_lt5, n)
     values["nen.co_tu_5mm_hien_thi"] = f"{n_mau(n_ge5, n)} ({pct(n_ge5, n)}%)"
@@ -1263,6 +1340,15 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     values["ket_cuc.da_ra_giam_dau_hien_thi"] = ty_le(n_pass_pain, n_pain)
     values["ket_cuc.da_ra_khong_giam_dau_hien_thi"] = ty_le(n_pass_nopain, n - n_pain)
     values["nen.khong_giam_dau_hien_thi"] = ty_le(n - n_pain, n)
+    values["nen.ben_trai_hien_thi"] = ty_le(n_trai, n)
+    values["nen.ben_phai_hien_thi"] = ty_le(n_phai, n)
+    values["nen.creatinin_luc_chon_hien_thi"] = cr0["hien_thi"]
+    values["nen.creatinin_luc_chon_ktc95"] = ktc_median_cell(cr0, True)
+    values["theo_doi.creatinin_ngay_ct_hien_thi"] = cr1["hien_thi"]
+    values["theo_doi.creatinin_ngay_ct_ktc95"] = ktc_median_cell(cr1, True)
+    values["nen.voltaren_hien_thi"] = voltaren["hien_thi"]
+    values["nen.voltaren_ktc95"] = ktc_median_cell(voltaren, True)
+    values["nen.chuyen_voltaren_lan_3_hien_thi"] = ty_le(n_switch, n)
 
     n_chon_dat = int((df["tc_chon_soi_doan_xa_duoi_10mm"] == 1).sum())
     n_loai = int((df["tc_loai_chi_dinh_lay_soi"] == 1).sum())
@@ -1342,7 +1428,7 @@ def write_report(results: dict, out_dir: Path) -> Path:
     report = ROOT / "analysis" / "reports" / "C-T12-bang-ket-qua-sim.md"
     n = results["n_sim"]
     lines = [
-        f"# C-T12 — Bảng kết quả mô phỏng {DATA_VERSION} theo định nghĩa CT xác nhận",
+        f"# C-T15 — Bảng kết quả mô phỏng {DATA_VERSION} theo định nghĩa đã chốt",
         "",
         footnote(n),
         "",

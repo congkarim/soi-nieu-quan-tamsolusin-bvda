@@ -45,6 +45,8 @@ data/sim/**
 !data/sim/tamsulosin-sim-v1.2.csv
 # C-T12: CSV SIM sinh lại đã khóa LOCK-SIM sim-v1.3
 !data/sim/tamsulosin-sim-v1.3.csv
+# C-T15: CSV SIM sinh lại đã khóa LOCK-SIM sim-v1.4
+!data/sim/tamsulosin-sim-v1.4.csv
 .~lock.*
 *.sav
 *.zsav

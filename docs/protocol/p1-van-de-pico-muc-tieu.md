@@ -1,8 +1,8 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.3 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
 # Vấn đề nghiên cứu, PICO và mục tiêu
 
-Cập nhật lần cuối: `2026-12-31`  
-Task: `A-T4`  
+Cập nhật lần cuối: `2027-01-01`  
+Task: `C-T15`  
 Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/thong-tin-can-cung-cap.md`, `.ai/context.md` và `start.md`. Không suy diễn ô chưa chốt.
 
 ## 1. Vấn đề nghiên cứu
@@ -11,7 +11,7 @@ Nguồn: thông tin người dùng đã xác nhận trong `docs/requirements/tho
 
 Tên đề tài chính thức: **Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.**
 
-Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang, đường kính lớn nhất là biến phân tích chính; tuổi trên 18; giới không cố định; không có nhóm so sánh; chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản; người báo sỏi ra trước 1 tháng thì chụp CT ngay khi báo; người chưa báo ra thì chụp CT ở mốc 1 tháng; ngày báo vẫn ghi để dừng thuốc, không thay CT; nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu. Đơn vị phân tích là người bệnh.
+Người dùng đã xác nhận: sỏi niệu quản đoạn xa; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang, đường kính lớn nhất là biến phân tích chính; tuổi trên 18; giới không cố định; không có nhóm so sánh; chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản; người báo sỏi ra trước 1 tháng thì chụp CT ngay khi báo; người chưa báo ra thì chụp CT ở mốc 1 tháng; ngày báo vẫn ghi để dừng thuốc, không thay CT; nếu sỏi chưa ra thì phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí; tuyển liên tiếp người đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh, lấy hết người đủ tiêu chuẩn, không tính cỡ mẫu. Đơn vị phân tích là người bệnh. Chủ nhiệm chốt ngày 2027-01-01: bên sỏi chỉ trái hoặc phải trên CT lúc chọn; không nhận sỏi hai bên vì chỉ định ngoại khoa; creatinin µmol/L lúc chọn và ngày CT kết cục, không đặt ngưỡng suy thận; Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày, lần thứ 3 trong ngày thì chuyển ngoại khoa.
 
 Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận, ghi ở mục 4. Mục tiêu cụ thể đã được người dùng xác nhận. Kế hoạch thống kê mô tả đã được người dùng đồng ý, ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md` mục 8. Không dùng kiểm định so sánh.
 
@@ -32,7 +32,7 @@ Tuổi đã xác nhận: trên 18 tuổi. Giới đã xác nhận: không cố �
 | Thành phần | Nội dung đã xác nhận | Chưa xác nhận |
 | --- | --- | --- |
 | P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang, đường kính lớn nhất là biến phân tích chính; tuổi trên 18; giới không cố định; tiêu chuẩn chọn và loại ở mục 4 | — |
-| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng; viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn. Thuốc dùng kèm: chỉ thuốc giảm đau theo thực hành hiện tại khi đau; không dùng thuốc hỗ trợ tống sỏi khác. Nếu người bệnh báo sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi ngày báo; ngày báo không thay CT xác nhận | — |
+| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng; viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn. Thuốc dùng kèm: Voltaren 100 mg đặt hậu môn khi đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ tống sỏi khác. Nếu cần đặt Voltaren lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Nếu người bệnh báo sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi ngày báo; ngày báo không thay CT xác nhận | — |
 | C — So sánh | Không có nhóm so sánh. Loại thiết kế đã xác nhận: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh | — |
 | O — Kết cục | Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Người báo sỏi ra trước 1 tháng: chụp CT ngay khi báo. Người chưa báo ra: chụp CT ở mốc 1 tháng. Người báo ra nhưng không có CT: không ghi đã ra; không bịa CT. Nếu CT còn sỏi, phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí sỏi. Cỡ sỏi lấy từ CT tiết niệu không cản quang; đường kính lớn nhất là biến phân tích chính. Kết cục phụ: số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra; không lấy ngày báo | — |
 
@@ -51,9 +51,11 @@ Thời gian nghiên cứu đã xác nhận: 01/2026 đến 08/2027. Địa đi�
 ### Tiêu chuẩn loại
 
 - Có chỉ định lấy sỏi: khả năng sỏi tự ra thấp, đau kéo dài dù đã giảm đau đủ, tắc nghẽn kéo dài, hoặc suy thận.
+- Sỏi niệu quản hai bên, vì sỏi hai bên là chỉ định ngoại khoa.
 - Nhiễm khuẩn tiết niệu, đau không kiểm soát được, hoặc chức năng thận xấu đi.
 - Sỏi từ 10 mm trở lên, hoặc không phải sỏi niệu quản đoạn xa.
 - Quá mẫn với tamsulosin, tiền sử hạ huyết áp tư thế, hoặc suy gan nặng.
+- Trong thời gian điều trị, cần đặt Voltaren lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa.
 
 Nguồn đối chiếu tiêu chuẩn loại liên quan thuốc, không phải nhãn Việt Nam:
 

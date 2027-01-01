@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.3 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
 # Thông tin cần người dùng cung cấp
 
 Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay người dùng.

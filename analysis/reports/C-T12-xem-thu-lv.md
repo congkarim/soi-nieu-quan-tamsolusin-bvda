@@ -1,6 +1,6 @@
-# Xem thử bộ gọn LV-1 đến LV-7 C-T12 — chưa phải bản nộp
+# Xem thử bộ gọn LV-1 đến LV-7 C-T15 — chưa phải bản nộp
 
-Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. File này để chủ nhiệm duyệt cách trình bày. Không đưa vào bản nộp luận văn. Không mở Phase D/E. Không kiểm định so sánh, không p-value. Phân tích cỡ sỏi dùng đường kính lớn nhất. Đơn vị phân tích là người bệnh. Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Ngày báo không thay CT. Kết cục phụ lấy ngày CT xác nhận. Bảng cắt tầng giữ kiểm toán nội bộ trong bundle, không đưa vào bộ xem thử này.
+Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.4`. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. File này để chủ nhiệm duyệt cách trình bày. Không đưa vào bản nộp luận văn. Không mở Phase D/E. Không kiểm định so sánh, không p-value. Phân tích cỡ sỏi dùng đường kính lớn nhất. Đơn vị phân tích là người bệnh. Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Ngày báo không thay CT. Kết cục phụ lấy ngày CT xác nhận. Bảng cắt tầng giữ kiểm toán nội bộ trong bundle, không đưa vào bộ xem thử này.
 
 ## LV-1. Đặc điểm lúc chọn
 
@@ -8,9 +8,9 @@ Caption đã duyệt: Bảng LV-1. Đặc điểm người bệnh và sỏi ni�
 
 {{TABLE:LV-1}}
 
-Tuổi lúc chọn: {{VALUE:nen.tuoi_hien_thi}}. Giới nam {{VALUE:nen.nam_hien_thi}}; giới nữ {{VALUE:nen.nu_hien_thi}}. Đường kính lớn nhất lúc chọn: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}.
+Tuổi lúc chọn: {{VALUE:nen.tuoi_hien_thi}}. Giới nam {{VALUE:nen.nam_hien_thi}}; giới nữ {{VALUE:nen.nu_hien_thi}}. Đường kính lớn nhất lúc chọn: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% {{VALUE:nen.co_soi_ktc95}}. Bên sỏi trái {{VALUE:nen.ben_trai_hien_thi}}; bên sỏi phải {{VALUE:nen.ben_phai_hien_thi}}. Creatinin lúc chọn: {{VALUE:nen.creatinin_luc_chon_hien_thi}}; KTC 95% {{VALUE:nen.creatinin_luc_chon_ktc95}}.
 
-Bên sỏi và creatinin đã được chủ nhiệm chốt, nhưng `sim-v1.3` chưa có cột và chưa có giá trị đã khóa. Không điền số vào bảng này. Bên sỏi chỉ trái hoặc phải, nguồn CT lúc chọn; không nhận sỏi hai bên. Creatinin đơn vị µmol/L, lấy lúc chọn và ngày CT kết cục.
+Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận.
 
 ## LV-2. Kích thước trên cắt lớp vi tính
 
@@ -20,15 +20,15 @@ Caption đã duyệt: Bảng LV-2. Kích thước sỏi niệu quản đoạn xa
 
 Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
 
-## LV-3. Dùng tamsulosin và giảm đau
+## LV-3. Dùng tamsulosin và số lần đặt Voltaren
 
 Caption đã duyệt: Bảng LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị.
 
 {{TABLE:LV-3}}
 
-Dùng giảm đau khi đau: {{VALUE:nen.giam_dau_hien_thi}}. Không dùng giảm đau: {{VALUE:nen.khong_giam_dau_hien_thi}}.
+Dùng giảm đau khi đau: {{VALUE:nen.giam_dau_hien_thi}}. Không dùng giảm đau: {{VALUE:nen.khong_giam_dau_hien_thi}}. Số lần đặt Voltaren: {{VALUE:nen.voltaren_hien_thi}}; KTC 95% {{VALUE:nen.voltaren_ktc95}}. Chuyển ngoại khoa vì đặt lần thứ 3 trong ngày: {{VALUE:nen.chuyen_voltaren_lan_3_hien_thi}}.
 
-Số lần đặt Voltaren đã được chủ nhiệm chốt: Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày; cần lần thứ 3 trong ngày thì chuyển ngoại khoa; đếm số lần đặt khi không quá 2 lần mỗi ngày. `sim-v1.3` chưa có cột số lần đặt và chưa có giá trị đã khóa. Không điền số lần đặt vào bảng này. Các hàng hiện có vẫn là số đã khóa của biến dùng giảm đau khi đau.
+Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. Đếm số lần đặt khi không quá 2 lần mỗi ngày, từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc.
 
 ## LV-4. Tỷ lệ đào thải sỏi
 
@@ -60,28 +60,28 @@ Caption đã duyệt: Bảng LV-7. Thời gian theo dõi đến ngày cắt lớ
 
 {{TABLE:LV-7}}
 
-Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung vị {{VALUE:theo_doi.khoang_ktc95}}. Tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo.
+Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung vị {{VALUE:theo_doi.khoang_ktc95}}. Creatinin ngày CT kết cục: {{VALUE:theo_doi.creatinin_ngay_ct_hien_thi}}; KTC 95% {{VALUE:theo_doi.creatinin_ngay_ct_ktc95}}. Tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận.
 
 ## Bảng kiểm toán nội bộ, không đưa vào bộ gọn
 
-Bảng 3.3, 3.4, 3.8, 3.9, 3.10, 3.11, 3.12, 3.17 và hàng tầng của Bảng 3.6, 3.13 giữ trong `analysis/outputs/sim-v1.3/` để kiểm toán nội bộ.
+Bảng 3.3, 3.4, 3.8, 3.9, 3.10, 3.11, 3.12, 3.17 và hàng tầng của Bảng 3.6, 3.13 giữ trong `analysis/outputs/sim-v1.4/` để kiểm toán nội bộ.
 
 ## Hình đề xuất kèm bộ gọn
 
 Hình 3.3. Phân bố đường kính lớn nhất của sỏi lúc chọn trên CT tiết niệu không cản quang.
 
-![Hình 3.3](../outputs/sim-v1.3/hinh-3-3-co-soi-luc-chon.png)
+![Hình 3.3](../outputs/sim-v1.4/hinh-3-3-co-soi-luc-chon.png)
 
 Hình 3.4. Sỏi niệu quản đoạn xa đã ra và chưa ra sau dùng tamsulosin.
 
-![Hình 3.4](../outputs/sim-v1.3/hinh-3-4-soi-da-ra.png)
+![Hình 3.4](../outputs/sim-v1.4/hinh-3-4-soi-da-ra.png)
 
 Hình 3.6. Vị trí sỏi còn lại ở người bệnh sỏi chưa ra.
 
-![Hình 3.6](../outputs/sim-v1.3/hinh-3-6-doi-doan.png)
+![Hình 3.6](../outputs/sim-v1.4/hinh-3-6-doi-doan.png)
 
 Hình 3.10. Số sỏi đã ra tích lũy theo mốc ngày 7, 14, 21 và 30.
 
-![Hình 3.10](../outputs/sim-v1.3/hinh-3-10-moc-tich-luy.png)
+![Hình 3.10](../outputs/sim-v1.4/hinh-3-10-moc-tich-luy.png)
 
-Chú thích mọi hình: SIM `sim-v1.3`, n_sim không phải cỡ mẫu nghiên cứu, không dùng để kết luận.
+Chú thích mọi hình: SIM `sim-v1.4`, n_sim không phải cỡ mẫu nghiên cứu, không dùng để kết luận.

@@ -1,8 +1,8 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.3 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
 # Đề cương chi tiết
 
-Cập nhật lần cuối: `2026-12-31`  
-Task: `A-T6`  
+Cập nhật lần cuối: `2027-01-01`  
+Task: `C-T15`  
 Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md` và `docs/protocol/p2-thiet-ke-chon-mau.md`. Chỉ ghi dữ kiện đã xác nhận. Ô chưa chốt giữ `TODO: Cần người dùng cung cấp`.
 
 Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: người dùng xác nhận đơn vị không có file mẫu trình bày. Dùng dàn ý đã chốt làm khung. Không có file mẫu trong repo; không tạo file mẫu.
@@ -65,9 +65,11 @@ Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4.
 ### 6.2. Tiêu chuẩn loại
 
 - Có chỉ định lấy sỏi: khả năng sỏi tự ra thấp, đau kéo dài dù đã giảm đau đủ, tắc nghẽn kéo dài, hoặc suy thận.
+- Sỏi niệu quản hai bên, vì sỏi hai bên là chỉ định ngoại khoa.
 - Nhiễm khuẩn tiết niệu, đau không kiểm soát được, hoặc chức năng thận xấu đi.
 - Sỏi từ 10 mm trở lên, hoặc không phải sỏi niệu quản đoạn xa.
 - Quá mẫn với tamsulosin, tiền sử hạ huyết áp tư thế, hoặc suy gan nặng.
+- Trong thời gian điều trị, cần đặt Voltaren lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa.
 
 Nguồn đối chiếu tiêu chuẩn loại liên quan thuốc đã ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md`. Nhãn sản phẩm tamsulosin đang dùng tại Bệnh viện Đa khoa Đông Anh và nhãn đang lưu hành tại Việt Nam: `CHƯA XÁC MINH`.
 
@@ -81,7 +83,7 @@ Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
 
 - Hoạt chất và liều: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 - Dạng bào chế và cách dùng: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
-- Thuốc dùng kèm: chỉ dùng thuốc giảm đau theo thực hành hiện tại khi người bệnh đau; không dùng thuốc hỗ trợ tống sỏi khác.
+- Thuốc dùng kèm: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ tống sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt khi không quá 2 lần mỗi ngày, từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc.
 - Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
 
 ## 9. Theo dõi và kết cục
@@ -94,6 +96,8 @@ Nếu CT còn sỏi, dùng kết quả CT để ghi nhận thay đổi vị trí
 
 Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra. Không lấy ngày báo.
 
+Bên sỏi lúc chọn: chỉ trái hoặc phải, đọc trên CT tiết niệu không cản quang. Creatinin đơn vị µmol/L, lấy lúc chọn và ngày CT kết cục. Không đặt ngưỡng creatinin để xác định suy thận khi chưa có quyết định ngưỡng.
+
 ## 10. Chọn mẫu và cỡ mẫu
 
 Tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
@@ -104,13 +108,14 @@ Chỉ ghi các mục đã xác nhận. Bộ biến số chi tiết, bảng mã b
 
 | Mục đã xác nhận | Nội dung |
 | --- | --- |
-| Đối tượng | Tuổi trên 18; giới không cố định; sỏi niệu quản đoạn xa |
+| Đối tượng | Tuổi trên 18; giới không cố định; sỏi niệu quản đoạn xa; bên sỏi trái hoặc phải trên CT lúc chọn; không nhận sỏi hai bên |
 | Cỡ sỏi lúc chọn | Dưới 10 mm trên CT tiết niệu không cản quang |
+| Creatinin | µmol/L lúc chọn và ngày CT kết cục; không dùng ngưỡng chưa chốt |
 | Can thiệp | Tamsulosin 0,4 mg mỗi ngày trong 1 tháng; Harnal Ocas, một viên mỗi sáng, trước bữa ăn |
 | Kết cục sỏi đã ra | Chỉ công nhận khi CT tiết niệu không cản quang không còn sỏi niệu quản |
 | Lịch CT kết cục | Báo ra trước 1 tháng: CT ngay khi báo; chưa báo ra: CT ở mốc 1 tháng; báo ra nhưng không có CT: không ghi đã ra |
 | Sỏi chưa ra | Phân loại đoạn gần và đoạn xa; thay đổi đường kính lớn nhất trên CT tiết niệu không cản quang |
-| Thuốc dùng kèm | Chỉ thuốc giảm đau theo thực hành hiện tại khi đau; không thuốc hỗ trợ tống sỏi khác |
+| Thuốc dùng kèm | Voltaren 100 mg đặt hậu môn khi đau, tối đa 2 lần mỗi ngày; đếm số lần đặt; lần thứ 3 trong ngày thì chuyển ngoại khoa; không thuốc hỗ trợ tống sỏi khác |
 | Người báo sỏi ra trước hết 1 tháng | Dừng tamsulosin; ghi ngày báo; ngày báo không thay CT |
 | Kết cục phụ | Số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra |
 

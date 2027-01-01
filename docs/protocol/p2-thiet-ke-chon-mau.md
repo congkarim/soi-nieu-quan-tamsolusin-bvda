@@ -1,8 +1,8 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.3 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
 # Thiết kế nghiên cứu và chọn mẫu
 
-Cập nhật lần cuối: `2026-12-31`  
-Task: `A-T6`  
+Cập nhật lần cuối: `2027-01-01`  
+Task: `C-T15`  
 Nguồn: thông tin người dùng đã xác nhận trong `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/requirements/thong-tin-can-cung-cap.md` và `.ai/context.md`. Không suy diễn ô chưa chốt.
 
 ## 1. Loại thiết kế
@@ -25,7 +25,7 @@ Tuổi đã xác nhận: trên 18 tuổi.
 
 Giới đã xác nhận: không cố định.
 
-Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận. Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4, gồm tuổi trên 18. File này không thêm tiêu chuẩn mới ngoài các điểm đã xác nhận.
+Tiêu chuẩn chọn và tiêu chuẩn loại ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4, gồm tuổi trên 18. Chủ nhiệm chốt thêm ngày 2027-01-01: bên sỏi chỉ trái hoặc phải trên CT lúc chọn; không nhận sỏi hai bên vì chỉ định ngoại khoa; creatinin µmol/L lúc chọn và ngày CT kết cục, không đặt ngưỡng suy thận.
 
 ## 4. Nhóm nghiên cứu và can thiệp
 
@@ -35,7 +35,7 @@ Can thiệp đã xác nhận: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 
 Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
 
-Thuốc dùng kèm đã xác nhận: chỉ dùng thuốc giảm đau theo thực hành hiện tại khi người bệnh đau; không dùng thuốc hỗ trợ tống sỏi khác.
+Thuốc dùng kèm đã xác nhận: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ tống sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa.
 
 Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
 

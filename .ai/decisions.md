@@ -857,3 +857,30 @@ Chủ nhiệm chưa duyệt bộ tiêu đề dài của ADR-036 và bộ tiêu �
 
 Khi chủ nhiệm đổi tiêu đề, đánh số chương, hoặc cho mở khóa để thêm ba nhóm biến.
 
+## ADR-038 — Bên sỏi, creatinin và số lần đặt Voltaren trên SIM mới
+
+- ID: `ADR-038`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn sinh lại dữ liệu mô phỏng và thêm ba nhóm biến vào bảng LV. Phase C chưa đóng.
+
+### Phương án được chọn
+
+- Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên vì chỉ định ngoại khoa. Đưa vào LV-1.
+- Creatinin µmol/L lúc chọn vào LV-1. Creatinin ngày CT kết cục trình bày cùng LV-7. Không đặt ngưỡng suy thận.
+- Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. Cần lần thứ 3 trong ngày thì chuyển ngoại khoa. Đếm số lần đặt khi không quá 2 lần mỗi ngày, từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc. Đưa vào LV-3.
+- Giữ `dung_giam_dau_khi_dau`, khớp với số lần đặt lớn hơn 0.
+- Giữ `sim-v1.3`. Khóa `var-v1.3` và `sim-v1.4`. Giữ bảy tiêu đề đã duyệt.
+
+### Hệ quả
+
+- Bundle `sim-v1.4` và bộ xem thử dùng số SIM mới, nhãn SIM.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi định nghĩa ba nhóm biến, đặt ngưỡng creatinin, hoặc đóng phase C.
+

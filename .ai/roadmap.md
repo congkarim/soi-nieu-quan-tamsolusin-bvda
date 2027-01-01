@@ -20,8 +20,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T14; SIM `sim-v1.3`; áp tiêu đề rút gọn LV-1 đến LV-7). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.2`). Khóa sim: `LOCKED` (`sim-v1.3`). Khóa real: `OPEN`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T15; SIM `sim-v1.4`; thêm bên sỏi, creatinin và số lần đặt Voltaren). Phase D–F: `TODO`.
+- Khóa variables: `LOCKED` (`var-v1.3`). Khóa sim: `LOCKED` (`sim-v1.4`). Khóa real: `OPEN`.
 
 ## Bảng các phase
 
@@ -82,6 +82,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T11 | Áp dụng danh mục đã duyệt; thêm bảng hai chiều CT; xem thử | `DONE` / `HANDOFF` |
 | C-T12 | Áp dụng định nghĩa sỏi đã ra chỉ khi CT xác nhận; sinh sim-v1.3; xem thử LV | `DONE` / `HANDOFF` |
 | C-T13 | Áp tiêu đề LV đã duyệt; sửa trình bày B1–B12; giữ nguyên số | `DONE` / `HANDOFF` |
+| C-T14 | Áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số | `DONE` / `HANDOFF` |
+| C-T15 | Sinh lại SIM sim-v1.4; thêm bên sỏi, creatinin và số lần đặt Voltaren | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -126,3 +128,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: C-T12 áp dụng định nghĩa CT xác nhận; khóa `var-v1.2` / `sim-v1.3`; xuất bộ xem thử LV-1 đến LV-7; phase C vẫn `DOING`.
 - `2027-01-01`: C-T13 áp tiêu đề LV đã duyệt và sửa trình bày B1–B12; giữ nguyên số; phase C vẫn `DOING`.
 - `2027-01-01`: C-T14 áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số; không điền bên sỏi, creatinin, số lần đặt Voltaren; phase C vẫn `DOING`.
+- `2027-01-01`: C-T15 sinh lại SIM `sim-v1.4`; khóa `var-v1.3` / `sim-v1.4`; thêm bên sỏi, creatinin và số lần đặt Voltaren vào bảng LV; giữ `sim-v1.3`; phase C vẫn `DOING`.

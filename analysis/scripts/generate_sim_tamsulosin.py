@@ -7,10 +7,10 @@ không dùng để kết luận. CSV ghi vào data/sim/ và không commit.
 Không chạy phân tích, không tính p-value.
 
 Ví dụ:
-  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2026123113 --n 20 \\
-    --out data/sim/tamsulosin-sim-v1.3.csv
+  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010101 --n 20 \\
+    --out data/sim/tamsulosin-sim-v1.4.csv
 
-Không ghi đè sim-v1.0, sim-v1.1 hoặc sim-v1.2.
+Không ghi đè sim-v1.0 đến sim-v1.3.
 """
 
 from __future__ import annotations
@@ -26,12 +26,13 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.3.csv"
+DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.4.csv"
 SIM_LABEL = "SIM"
 PROTECTED_OUT = {
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.2.csv").resolve(),
+    (ROOT / "data" / "sim" / "tamsulosin-sim-v1.3.csv").resolve(),
 }
 
 
@@ -96,6 +97,11 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
         size0_ct = sinh_kich_thuoc_axb(rng, 3.0, 9.5)
         size0 = float(size0_ct["max"])
         start = start0 + timedelta(days=int(rng.integers(0, 200)))
+        side = str(rng.choice(["trai", "phai"]))
+        # Khoảng giả định chỉ để thực hành cột SIM. Không phải giá trị Bệnh viện Đa khoa Đông Anh.
+        # Không dùng để phân loại suy thận.
+        creat0 = int(np.clip(np.rint(rng.normal(78, 12)), 45, 120))
+        creat1 = int(np.clip(creat0 + int(rng.integers(-8, 9)), 45, 125))
         analgesic = bool(rng.random() < 0.5)
         # Xác suất giả định — chỉ để có nhánh báo sớm / chưa báo và CT còn sỏi trên bản SIM.
         reported_early = bool(rng.random() < 0.45)
@@ -125,12 +131,27 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
             size1 = float(size1_ct["max"])
             change_seg = "giu_doan_xa" if remain_loc == "doan_xa" else "chuyen_doan_gan"
             change_size = round(size1 - size0, 1)
+        # Bản SIM thực hành không đưa sỏi hai bên và không đưa lần đặt thứ 3.
+        switch_third = 0
+        count_end = ct_date
+        n_days = (count_end - start).days + 1
+        if n_days < 1:
+            raise SystemExit("Khoảng đếm Voltaren không hợp lệ")
+        voltaren = 0
+        if analgesic:
+            for _day in range(n_days):
+                voltaren += int(rng.choice([0, 1, 2], p=[0.55, 0.35, 0.10]))
+            if voltaren == 0:
+                voltaren = 1
+            if voltaren > 2 * n_days:
+                raise SystemExit("Số lần đặt Voltaren vượt tối đa 2 lần mỗi ngày")
         rows.append(
             {
                 "ma_nc": f"SIM-{i:03d}",
                 "nhan_du_lieu": SIM_LABEL,
                 "tuoi_nam": age,
                 "gioi": sex,
+                "ben_soi": side,
                 "soi_nq_doan_xa": 1,
                 "kich_thuoc_ct_luc_chon_nguyen_ban": size0_ct["nguyen_ban"],
                 "chieu_dai_soi_luc_chon_mm": size0_ct["dai"],
@@ -138,6 +159,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "duong_kinh_lon_nhat_luc_chon_mm": size0_ct["max"],
                 "co_soi_luc_chon_mm": size0_ct["max"],
                 "ct_khong_can_quang_luc_chon": 1,
+                "creatinin_luc_chon_umol_l": creat0,
                 "tc_chon_soi_doan_xa_duoi_10mm": 1,
                 "tc_chon_tuoi_tren_18": 1,
                 "tc_chon_con_chi_dinh_noi_khoa": 1,
@@ -147,9 +169,13 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "tc_loai_nhiem_khuan_hoac_dau_hoac_than": 0,
                 "tc_loai_soi_khong_dat": 0,
                 "tc_loai_chong_chi_dinh_thuoc": 0,
+                "tc_loai_soi_hai_ben": 0,
                 "dung_tamsulosin_0_4mg": 1,
                 "harnal_ocas_sang_truoc_an": 1,
-                "dung_giam_dau_khi_dau": int(analgesic),
+                "dung_giam_dau_khi_dau": int(voltaren > 0),
+                "so_lan_dat_voltaren": voltaren,
+                "chuyen_ngoai_khoa_dat_voltaren_lan_3": switch_third,
+                "ngay_dung_dem_giam_dau": _iso(count_end),
                 "dung_thuoc_ho_tro_tong_soi_khac": 0,
                 "ngay_bat_dau_tamsulosin": _iso(start),
                 "soi_ra_truoc_het_1_thang": int(early),
@@ -157,6 +183,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "ngay_soi_ra": _iso(day_out) if day_out else "",
                 "da_dung_tamsulosin_khi_soi_ra": stop_early,
                 "ngay_ct_sau_1_thang": ct_day,
+                "creatinin_ngay_ct_ket_cuc_umol_l": creat1,
                 "ct_sau_1_thang_khong_con_soi_nq": ct_clear,
                 "soi_da_ra": int(passed),
                 "vi_tri_soi_con_lai": remain_loc,
@@ -183,7 +210,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sinh CSV SIM thực hành trình bày")
-    ap.add_argument("--seed", type=int, default=2026123113)
+    ap.add_argument("--seed", type=int, default=2027010101)
     ap.add_argument(
         "--n",
         type=int,
