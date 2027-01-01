@@ -1,20 +1,20 @@
-# Plan — A-T22
+# Plan — A-T23
 
 ## Mục tiêu
 
-Ghi lời chủ nhiệm về can thiệp. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi xác nhận của chủ nhiệm về mốc xác nhận hết sỏi. Không tự điền. Không sửa dictionary. Không lập dàn ý.
 
 ## Đã ghi
 
-- A-T21 đã ghi tuyển chọn khi không muốn mổ và mốc 30 viên
-- Đương nhiên không tính vì NB chưa được can thiệp ngoại khoa
-- Chỉ định chưa làm thủ thuật không tính vào kết cục cần can thiệp
-- Chỉ tính khi đã được can thiệp ngoại khoa
-- Tuyển vào nghiên cứu khác với tính là đã can thiệp
+- Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó
+- Chủ nhiệm trả lời: Đúng
+- Điểm f: mốc xác nhận hết sỏi là CT sau khi hết 30 viên
+- Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên
+- Lời cũ giữ nguyên; kết cục đã khóa không xóa
+- Không đổi “1 tháng” thành 30 ngày hay một tháng lịch
 
 ## Còn TODO
 
-- Phần còn khác chữ giữa mốc 30 viên và lời 1 tháng
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi

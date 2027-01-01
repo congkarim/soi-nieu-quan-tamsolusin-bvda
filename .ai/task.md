@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T22`
+`A-T23`
 
 ## Phase
 
@@ -14,12 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi đúng lời chủ nhiệm về can thiệp: chỉ định chưa làm thủ thuật không tính là đã can thiệp. Không tự điền. Không sửa dictionary.
+Ghi đúng câu hỏi đã hỏi và câu trả lời “Đúng” về mốc xác nhận hết sỏi. Áp vào điểm f. Không tự điền. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
 - Tự điền TODO còn lại
-- Hòa phần còn khác chữ giữa mốc 30 viên và lời 1 tháng
+- Đổi “1 tháng” thành 30 ngày hay một tháng lịch
+- Xóa lời cũ hoặc kết cục đã khóa
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -28,7 +29,6 @@ Ghi đúng lời chủ nhiệm về can thiệp: chỉ định chưa làm thủ 
 
 ## Còn chờ chủ nhiệm
 
-- Phần còn khác chữ giữa mốc 30 viên và lời 1 tháng
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến

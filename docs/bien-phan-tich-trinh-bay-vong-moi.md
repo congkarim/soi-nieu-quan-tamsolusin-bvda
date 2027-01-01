@@ -1,13 +1,13 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, rồi sau khi chủ nhiệm trả lời câu can thiệp. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, rồi sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
 - Tên: Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh.
 - Phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn.
 - Thiết kế: tiến cứu kết hợp hồi cứu.
-- Kết cục chính: hết sỏi trên chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng. Ngày người bệnh báo sỏi đã ra không thay ngày chụp cắt lớp vi tính. Ngày đái ra sỏi không xác nhận hết sỏi.
+- Kết cục chính: hết sỏi trên chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng. Ngày người bệnh báo sỏi đã ra không thay ngày chụp cắt lớp vi tính. Ngày đái ra sỏi không xác nhận hết sỏi. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên.
 - Quyết định mới về CT: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Quyết định này thay lời trước đó giữ người tiến cứu không có CT trong mẫu số.
 - Đái ra sỏi là biến phân tích thêm, không dùng để đánh giá kết cục.
 - Kết cục phụ đã chọn: thời gian đến ngày chụp cắt lớp vi tính xác nhận hết sỏi; cần can thiệp lấy sỏi; đau và dùng giảm đau; biến cố phải dừng điều trị nội khoa. Không chọn kết cục phụ về vị trí và cỡ sỏi còn lại.
@@ -86,9 +86,9 @@ b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng 
 c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
 e. Đã chốt cách đọc độ thận giãn theo bốn điểm chủ nhiệm chấp nhận. Lời yêu cầu đề xuất vẫn giữ nguyên văn.
-f. Lời cũ giữ nguyên: tối đa 4 tuần (30 viên). Lời cũ giữ nguyên: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời cũ giữ nguyên: sau 1 tháng dùng thuốc. Lời mới: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Phần đã được lời mới làm rõ: giữa 4 tuần và 30 viên thì lấy mốc 30 viên; NB hết thuốc thì khám lại, chụp CT để xác định. Phần còn khác chữ: “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và “sau 1 tháng dùng thuốc” còn khác chữ với mốc 30 viên. Kết cục đã khóa vẫn ghi “trong 1 tháng”. Không tự hòa quá lời. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
+f. Lời cũ giữ nguyên: tối đa 4 tuần (30 viên). Lời cũ giữ nguyên: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời cũ giữ nguyên: sau 1 tháng dùng thuốc. Lời mới giữ nguyên: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng. Mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Kết cục đã khóa không xóa. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
-Chưa hòa giải điểm a, điểm c, điểm d và phần còn khác chữ của điểm f. Chưa sửa dictionary.
+Chưa hòa giải điểm a, điểm c và điểm d. Điểm f đã được chủ nhiệm xác nhận. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -171,10 +171,19 @@ Ghi nguyên văn. Không tự điền phần chưa nói.
 
 Nghĩa đã hỏi: chỉ định lấy sỏi mà chưa làm thủ thuật thì không tính vào kết cục cần can thiệp. Chỉ tính khi đã được can thiệp ngoại khoa. Người có chỉ định nhưng không muốn mổ vẫn có thể được tuyển theo lời trước đó; tuyển vào nghiên cứu khác với tính là đã can thiệp.
 
+## Câu hỏi đã hỏi ngày 2027-01-01 về mốc xác nhận hết sỏi
+
+Ghi đúng câu hỏi đã hỏi và câu trả lời. Không tự điền thêm.
+
+Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó.
+
+Chủ nhiệm trả lời: Đúng.
+
+Áp vào điểm f: mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Giữ nguyên văn các lời cũ. Kết cục đã khóa không xóa. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
-- Phần còn khác chữ ở điểm f: “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và “sau 1 tháng dùng thuốc” còn khác chữ với mốc 30 viên. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
@@ -216,7 +225,7 @@ Cách đo: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nguồn 
 
 Lời chủ nhiệm về mốc 1 tháng, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc.
 
-Lời cũ giữ nguyên: mốc 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Phần đã được lời mới làm rõ: mốc theo dõi lấy 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Phần còn khác chữ với lời “1 tháng tính từ thời điểm NB khám được cho dùng thuốc”: còn mở ở điểm f. Không tự hòa. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
+Lời cũ giữ nguyên: mốc 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng. Chữ “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
 ### Dùng thuốc đúng phác đồ
 
@@ -282,7 +291,9 @@ Lời chủ nhiệm, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB 
 
 Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định.
 
-Cách đo phần đã nói: CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Lời cũ: đối chiếu ngày chụp với thời điểm NB khám được cho dùng thuốc; cửa sổ ghi “1 tháng”. Lời mới: mốc theo dõi lấy 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Phần đã được lời mới làm rõ: lấy mốc 30 viên, và CT xác định khi hết thuốc rồi khám lại. Phần còn khác chữ với lời “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và lời hồi cứu “sau 1 tháng dùng thuốc”: còn mở ở điểm f. Không tự hòa. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch. Không áp lời không tiêm thuốc cản quang sang siêu âm.
+Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng.
+
+Cách đo phần đã nói: CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Lời cũ giữ nguyên. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Không áp lời không tiêm thuốc cản quang sang siêu âm.
 
 Quyết định mới: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu.
 
@@ -316,9 +327,11 @@ Cách đo: ghi có đái ra sỏi hay không và ngày nếu có. Biến này kh
 
 ### Xác nhận hết sỏi trên chụp cắt lớp vi tính trong 1 tháng
 
-Định nghĩa: kết cục chính. Đạt khi phim chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng không còn sỏi niệu quản đoạn xa chỉ điểm.
+Định nghĩa: kết cục chính. Đạt khi phim chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng không còn sỏi niệu quản đoạn xa chỉ điểm. Kết cục đã khóa không xóa.
 
-Cách đo: đạt chỉ khi có phim trong cửa sổ đã chốt và phim ghi hết sỏi. Ngày đái ra sỏi không xác nhận hết sỏi, chỉ CT. Trạng thái đái ra sỏi không dùng để đánh giá kết cục.
+Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng.
+
+Cách đo: đạt chỉ khi có phim và phim ghi hết sỏi. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên: hết sỏi được xác nhận bằng CT sau khi hết 30 viên. Chữ “1 tháng” được hiểu là cách gọi của mốc đó. Ngày đái ra sỏi không xác nhận hết sỏi, chỉ CT. Trạng thái đái ra sỏi không dùng để đánh giá kết cục. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
 Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Người bị loại vì không có CT không vào mẫu phân tích kết cục.
 
@@ -546,7 +559,7 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Hòa điểm a, điểm c, điểm d và phần còn khác chữ của điểm f nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+3. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
 4. Xác nhận có thu biến cố bất lợi khác hay không.
 5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 

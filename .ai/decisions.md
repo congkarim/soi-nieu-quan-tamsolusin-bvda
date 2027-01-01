@@ -1491,6 +1491,44 @@ Chủ nhiệm đã trả lời câu can thiệp. Phần chưa nói không đư�
 
 Khi chủ nhiệm hòa phần còn khác chữ, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-057 — Xác nhận mốc hết sỏi theo CT sau 30 viên
+
+- ID: `ADR-057`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi.
+
+### Phương án được chọn
+
+- Ghi đúng câu hỏi đã hỏi và câu trả lời “Đúng” vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó.
+- Áp vào điểm f: mốc xác nhận hết sỏi là CT sau khi hết 30 viên.
+- Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó.
+- Giữ nguyên văn các lời cũ. Không xóa kết cục đã khóa.
+- Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên.
+- Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T23.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm f không còn mở.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 
