@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T17; đã ghi chủ nhiệm chấp nhận NKTN, thang SFU và cách ghi creatinin; cách đọc độ SFU trên CT còn mở; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T18; đã ghi lời chủ nhiệm yêu cầu đề xuất cách đọc độ SFU; ĐỀ XUẤT chưa khóa; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -62,7 +62,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T14 | Ghi lời chủ nhiệm về các câu còn mở; đề xuất creatinin chưa khóa; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T15 | Ghi chấp nhận creatinin KDIGO và quy tắc CT khác nhau của hai nhánh; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T16 | Ghi loại cả hai nhánh khi không có CT; đề xuất NKTN, thang thận giãn và cách ghi creatinin; chưa khóa đề xuất | `DONE` / `HANDOFF` |
-| A-T17 | Ghi chấp nhận NKTN, thang SFU và cách ghi creatinin; cách đọc độ SFU trên CT còn mở | `DOING` |
+| A-T17 | Ghi chấp nhận NKTN, thang SFU và cách ghi creatinin; cách đọc độ SFU trên CT còn mở | `DONE` / `HANDOFF` |
+| A-T18 | Ghi lời yêu cầu đề xuất cách đọc độ SFU; đề xuất chưa khóa | `DOING` |
 
 ## Task Phase B
 
@@ -161,3 +162,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T15 ghi chủ nhiệm chấp nhận creatinin KDIGO, đơn vị µmol/l, không thêm tiêu chí nước tiểu; mức nền lấy lúc nào vẫn TODO. Tiến cứu giữ người không có CT sau 1 tháng trong mẫu số; hồi cứu loại người không có CT. NKTN và thang độ thận giãn vẫn TODO. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T16 ghi chủ nhiệm đổi: cả hồi cứu và tiến cứu không có CT thì loại khỏi nghiên cứu; đái ra sỏi là biến phân tích thêm, không đánh giá kết cục. Ghi ĐỀ XUẤT NKTN, thang thận giãn và cách ghi creatinin, chưa khóa. Nguồn đề xuất không đưa vào `library.bib`. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T17 ghi chủ nhiệm chấp nhận ba đề xuất: NKTN theo cấy khuẩn nước tiểu dương tính, không khóa ngưỡng CFU; thang SFU độ 0 đến 4, dừng khi độ 2 trở lên, cách đọc trên CT còn mở; giữ creatinin, mức nền là số gần nhất nếu hồ sơ có, thiếu số thì ghi thiếu. Nguồn đề xuất không đưa vào `library.bib`. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T18 ghi nguyên văn lời chủ nhiệm: Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng. Ghi ĐỀ XUẤT đọc độ SFU, chưa khóa. Không bịa nguồn mới. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.

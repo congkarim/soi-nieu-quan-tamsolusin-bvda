@@ -1,17 +1,17 @@
-# Checklist — A-T17
+# Checklist — A-T18
 
-- [x] Ghi NKTN: cấy khuẩn nước tiểu kết luận dương tính; ghi số khuẩn lạc nếu có; không khóa ngưỡng CFU
-- [x] Ghi sốt hoặc rét run riêng; không có kết quả cấy thì không ghi bằng chứng NKTN
-- [x] Ghi thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên
-- [x] Ghi độ 2: giãn bể thận và đài, chưa teo nhu mô
-- [x] Không đổi sang thang Leo
-- [x] Ghi cách đọc độ SFU trên CT còn mở; không tự đặt
-- [x] Ghi giữ tiêu chí creatinin; mức nền là số gần nhất nếu hồ sơ có
-- [x] Ghi nội trú, ngoại trú và hồi cứu chỉ dùng số đã có; thiếu số thì ghi thiếu
-- [x] Không bỏ tiêu chí creatinin
+- [x] Ghi nguyên văn: Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng
+- [x] Ghi đây là yêu cầu đề xuất, chưa khóa cách đọc
+- [x] Tách lời chủ nhiệm với đề xuất thêm
+- [x] Ghi ĐỀ XUẤT: dừng khi báo cáo siêu âm hoặc báo cáo CT kết luận thận giãn độ SFU 2 trở lên
+- [x] Ghi ĐỀ XUẤT: chỉ lấy kết luận đã ghi trên báo cáo; không suy độ nếu báo cáo không ghi độ
+- [x] Ghi ĐỀ XUẤT: một phương tiện kết luận độ 2 trở lên thì dừng
+- [x] Ghi ĐỀ XUẤT: báo cáo không ghi độ thì ghi thiếu độ, không ghi là không phải dừng vì thận giãn
+- [x] Không khóa ĐỀ XUẤT
+- [x] Không bịa nguồn mới
 - [x] Không đưa nguồn đề xuất vào `library.bib`
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3
 - [ ] Chủ nhiệm duyệt kế hoạch biến số và bảng
-- [ ] Chủ nhiệm nêu cách đọc độ SFU trên CT
+- [ ] Chủ nhiệm duyệt hay sửa ĐỀ XUẤT đọc độ SFU

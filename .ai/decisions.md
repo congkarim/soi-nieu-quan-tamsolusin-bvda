@@ -1311,6 +1311,42 @@ Chủ nhiệm đã chọn ba điểm đã hiện. Phần chưa nói, gồm cách
 
 Khi chủ nhiệm nêu cách đọc độ SFU trên CT, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-052 — Ghi lời yêu cầu đề xuất cách đọc độ SFU; đề xuất chưa khóa
+
+- ID: `ADR-052`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời câu đọc độ SFU bằng lời yêu cầu đề xuất. Đây chưa phải chấp nhận một cách đọc đã khóa.
+
+### Phương án được chọn
+
+- Ghi nguyên văn: Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng.
+- Ghi ĐỀ XUẤT đọc độ SFU vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`, chưa khóa.
+- Tách lời chủ nhiệm với đề xuất thêm.
+- Không bịa nguồn mới.
+- Không đưa nguồn đề xuất vào `library.bib`.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm yêu cầu đề xuất. Đề xuất chưa được chấp nhận thì không được ghi như đã khóa.
+
+### Hệ quả
+
+- Task hiện tại là A-T18.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Thang SFU và ngưỡng dừng độ 2 trở lên trong ADR-051 vẫn giữ. Cách đọc độ chưa khóa.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt hay sửa ĐỀ XUẤT đọc độ SFU, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

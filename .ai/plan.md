@@ -1,19 +1,18 @@
-# Plan — A-T17
+# Plan — A-T18
 
 ## Mục tiêu
 
-Ghi ba lựa chọn đã chấp nhận. Không tự điền phần còn mở. Không sửa dictionary. Không lập dàn ý.
+Ghi nguyên văn lời chủ nhiệm và viết ĐỀ XUẤT đọc độ SFU. Không khóa. Không sửa dictionary. Không lập dàn ý.
 
 ## Đã ghi
 
-- NKTN: cấy khuẩn nước tiểu kết luận dương tính; ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN
-- Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô; đánh giá bằng siêu âm hoặc CT; không đổi sang thang Leo
-- Cách đọc độ SFU trên CT còn mở
-- Creatinin: giữ tiêu chí; mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị nếu hồ sơ có; ba nhóm chỉ dùng số đã có; thiếu số thì ghi thiếu; không bỏ tiêu chí
+- Lời nguyên văn: Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng
+- Đây là yêu cầu đề xuất, chưa phải chấp nhận cách đọc đã khóa
+- ĐỀ XUẤT chưa khóa, tách lời chủ nhiệm với đề xuất thêm
 
 ## Còn TODO
 
-- Cách đọc độ SFU trên CT
+- Chủ nhiệm duyệt hay sửa ĐỀ XUẤT đọc độ SFU
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi
