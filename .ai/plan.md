@@ -1,19 +1,18 @@
-# Plan — A-T35
+# Plan — A-T36
 
 ## Mục tiêu
 
-Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt. Không lập dàn ý. Không đóng bước biến.
+Ghi hai mục chủ nhiệm vừa làm rõ. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-- Mã nghiên cứu: mỗi người một mã `NC-` và bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu định danh giữ ngoài bộ phân tích và ngoài Git.
-- Khi có nhiều lý do dừng, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng.
-- Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Giữ nguyên văn lời cũ có số 5, nhưng không áp số 5.
-- Giữ mở: “Ghi thêm”; “Chắc chắn đủ”.
+- Câu đã hỏi về “Ghi thêm”. Chủ nhiệm trả lời: “Ghi là Can thiệp khác”. Áp: thủ thuật đã làm mà không khớp ba mục thì ghi là “Can thiệp khác”. Giữ nguyên văn cụm này. Không thêm tên thủ thuật cụ thể. Không thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng. Giữ lời cũ: chỉ định chưa làm thủ thuật không tính là đã can thiệp; đặt stent JJ mà chưa lấy sỏi vẫn tính là can thiệp.
+- Câu đã hỏi về giới. Chủ nhiệm trả lời: “Đúng vậy”. Áp: giới lấy từ hồ sơ; hồ sơ luôn có giới; không đặt quy tắc khi thiếu giới.
+- Liệt kê TODO còn lại, chỉ những mục chủ nhiệm chưa nói.
 
 ## Ngoài phạm vi
 
-Bịa quy tắc; tự điền hai mục còn mở; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
+Bịa quy tắc; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 

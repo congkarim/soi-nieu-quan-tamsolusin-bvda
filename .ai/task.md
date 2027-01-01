@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T35`
+`A-T36`
 
 ## Phase
 
@@ -10,18 +10,18 @@ A — Vấn đề & đề cương
 
 ## Trạng thái
 
-`DOING`
+`DONE` / `HANDOFF`
 
 ## Mục tiêu
 
-Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt: mã nghiên cứu; một lý do chính khi nhiều lý do dừng; đau không kiểm soát. Giữ mở “Ghi thêm” và “Chắc chắn đủ”. Không đóng bước biến.
+Ghi hai mục chủ nhiệm vừa làm rõ: thủ thuật không khớp ba mục ghi là “Can thiệp khác”; hồ sơ luôn có giới. Giữ các quy tắc đã chốt. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
 - Bịa quy tắc
-- Tự điền “Ghi thêm” hoặc “Chắc chắn đủ”
-- Dùng đề xuất cũ có can thiệp ở vị trí thứ tư
-- Áp số 5 như quy tắc
+- Thêm tên thủ thuật cụ thể vào danh mục
+- Thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng
+- Đặt quy tắc khi thiếu giới
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -30,9 +30,8 @@ Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt: mã 
 
 ## Còn chờ chủ nhiệm
 
-- Thủ thuật không khớp ba mục: “Ghi thêm”, còn mở
-- Giới khi hồ sơ thiếu: “Chắc chắn đủ”, còn mở
 - Kiểm định thống kê cho phần so sánh
 - Người mất theo dõi còn trong mẫu phân tích hay không
 - Tiêu chuẩn chọn và loại chi tiết
+- Hòa điểm a nếu còn khác chữ
 - Duyệt bộ biến và bộ bảng dự kiến

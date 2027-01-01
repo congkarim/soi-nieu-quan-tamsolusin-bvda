@@ -1,13 +1,12 @@
-# Checklist — A-T35
+# Checklist — A-T36
 
-- [x] Ghi mã nghiên cứu `NC-` và bốn chữ số; không dùng họ tên, số hồ sơ hay địa chỉ
-- [x] Ghi bảng đối chiếu định danh ngoài bộ phân tích và ngoài Git
-- [x] Ghi một lý do chính: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi
-- [x] Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng
-- [x] Không dùng đề xuất cũ có can thiệp ở vị trí thứ tư
-- [x] Ghi đau không kiểm soát: nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày
-- [x] Giữ nguyên văn lời cũ có số 5; không áp số 5
-- [x] Giữ mở “Ghi thêm” và “Chắc chắn đủ”
+- [x] Ghi câu đã hỏi và câu trả lời “Ghi là Can thiệp khác”
+- [x] Thủ thuật không khớp ba mục ghi là “Can thiệp khác”
+- [x] Không thêm tên thủ thuật cụ thể vào danh mục
+- [x] Giữ lời cũ về chỉ định chưa làm thủ thuật và đặt stent JJ
+- [x] Ghi câu đã hỏi và câu trả lời “Đúng vậy” về giới
+- [x] Giới lấy từ hồ sơ; hồ sơ luôn có giới; không đặt quy tắc khi thiếu giới
+- [x] Liệt kê TODO còn lại, chỉ mục chủ nhiệm chưa nói
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3

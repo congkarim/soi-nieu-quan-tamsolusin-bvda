@@ -1973,6 +1973,40 @@ Chủ nhiệm đã chọn cả ba đề xuất. Hai mục chưa đủ rõ không
 
 Khi chủ nhiệm làm rõ hai mục còn mở, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-070 — Làm rõ “Can thiệp khác” và giới trên hồ sơ
+
+- ID: `ADR-070`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm làm rõ hai mục còn mở sau A-T35. Câu đã hỏi về “Ghi thêm”, chủ nhiệm trả lời “Ghi là Can thiệp khác”. Câu đã hỏi về giới, chủ nhiệm trả lời “Đúng vậy”.
+
+### Phương án được chọn
+
+- Ghi đúng câu hỏi đã hỏi và câu trả lời vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Thủ thuật đã làm mà không khớp mổ mở lấy sỏi, nội soi lấy sỏi, hoặc đặt stent JJ thì ghi là “Can thiệp khác”. Giữ nguyên văn cụm này. Không tự thêm tên thủ thuật cụ thể vào danh mục. Không tự thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng.
+- Giữ lời cũ: chỉ định chưa làm thủ thuật không tính là đã can thiệp; đặt stent JJ mà chưa lấy sỏi vẫn tính là can thiệp.
+- Giới lấy từ hồ sơ. Hồ sơ luôn có giới. Không đặt quy tắc khi thiếu giới.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Chủ nhiệm đã làm rõ hai mục còn mở bằng đúng lời đã trả lời.
+
+### Hệ quả
+
+- Task hiện tại là A-T36.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- TODO còn lại chỉ gồm mục chủ nhiệm chưa nói.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, trả lời TODO còn lại, hoặc yêu cầu sửa dictionary.
+
 
 
 
