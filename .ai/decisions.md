@@ -1635,6 +1635,44 @@ Chủ nhiệm đưa danh mục bằng lời riêng. Phần chưa nói không đ�
 
 Khi chủ nhiệm nói đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ ghi nhận, hoặc yêu cầu sửa dictionary.
 
+## ADR-061 — Đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp
+
+- ID: `ADR-061`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời câu về đặt stent JJ mà chưa lấy sỏi và kết cục cần can thiệp.
+
+### Phương án được chọn
+
+- Ghi đúng câu hỏi đã hỏi và câu trả lời vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Câu đã hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không?
+- Chủ nhiệm trả lời: “Có tính”.
+- Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp.
+- Giữ danh mục đã ghi: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ.
+- Không tự thêm thủ thuật khác.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T27.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm stent JJ và kết cục không còn mở.
+- Điều kiện xem xét lại của ADR-060 về điểm này đã được chủ nhiệm trả lời.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

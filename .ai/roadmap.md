@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T26; đã ghi danh mục chủ nhiệm đưa ra: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ; stent JJ và kết cục còn mở; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T27; đã ghi “Có tính”: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -71,7 +71,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T23 | Ghi chủ nhiệm trả lời Đúng: hết sỏi xác nhận bằng CT sau 30 viên; chữ 1 tháng là cách gọi mốc đó | `DONE` / `HANDOFF` |
 | A-T24 | Ghi hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T25 | Ghi tuổi >= 18 và sỏi dưới 10 mm; đề xuất danh mục can thiệp chưa khóa | `DONE` / `HANDOFF` |
-| A-T26 | Ghi danh mục chủ nhiệm đưa ra; stent JJ và kết cục còn mở | `DOING` |
+| A-T26 | Ghi danh mục chủ nhiệm đưa ra; stent JJ và kết cục còn mở | `DONE` / `HANDOFF` |
+| A-T27 | Ghi “Có tính”: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp | `DOING` |
 
 ## Task Phase B
 
@@ -179,3 +180,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T24 ghi câu đã hỏi về hồi cứu và phác đồ. Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.” Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Lời cũ “thuốc có tamsulosin” giữ nguyên. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T25 ghi nguyên văn ý: Tuổi: chỉ tính >= 18 tuổi; Sỏi: kth dưới 10mm; Danh mục can thiệp (đề xuất cho tôi). Không chọn ngày tính tuổi. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Đề xuất danh mục bốn mục, chỉ gồm can thiệp đã làm, chưa khóa. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T26 ghi chủ nhiệm không chấp nhận đề xuất bốn mục. Khi được hỏi duyệt danh mục, chủ nhiệm trả lời nguyên văn: “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”. Không thêm mục ngoài ba mục. Không gộp tán sỏi ngoài cơ thể vào nội soi lấy sỏi. Thủ thuật không khớp ba mục còn mở. Đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ ghi nhận: còn mở. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T27 ghi câu đã hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không? Chủ nhiệm trả lời: “Có tính”. Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Giữ danh mục đã ghi. Không tự thêm thủ thuật khác. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.

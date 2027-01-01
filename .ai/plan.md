@@ -1,26 +1,24 @@
-# Plan — A-T26
+# Plan — A-T27
 
 ## Mục tiêu
 
-Ghi danh mục can thiệp chủ nhiệm đưa ra. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi xác nhận đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Không tự điền. Không sửa dictionary. Không lập dàn ý.
 
 ## Phạm vi
 
-- Ghi nguyên văn: “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”.
-- Ghi đây không phải chấp nhận đề xuất bốn mục.
-- Không thêm mục ngoài ba mục. Không gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”.
-- Thủ thuật không khớp ba mục để còn mở.
-- Để mở việc đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là mục ghi nhận.
+- Ghi câu hỏi và câu trả lời “Có tính”.
+- Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp.
+- Giữ danh mục đã ghi: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ.
+- Không tự thêm thủ thuật khác.
 
 ## Đã ghi
 
-- Lời nguyên văn của chủ nhiệm
-- Đề xuất bốn mục giữ như đề xuất cũ, không được chấp nhận
-- Hai điểm còn mở: stent JJ và thủ thuật không khớp
+- Câu hỏi và câu trả lời
+- Áp dụng vào cách đo kết cục cần can thiệp
+- Danh mục ba mục giữ nguyên
 
 ## Còn TODO
 
-- Stent JJ và kết cục cần can thiệp
 - Thủ thuật không khớp ba mục
 - Ngày tính tuổi
 - Cách làm tròn cỡ sỏi

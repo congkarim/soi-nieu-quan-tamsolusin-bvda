@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, rồi sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, rồi sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -213,7 +213,17 @@ Khi được hỏi duyệt danh mục, chủ nhiệm trả lời nguyên văn:
 
 Đây là danh mục chủ nhiệm đưa ra, không phải chấp nhận đề xuất bốn mục cũ. Không thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng vào danh mục này. Không gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”. Thủ thuật không khớp ba mục thì ghi còn mở, không tự xếp.
 
-Đề xuất cũ nói đặt thông niệu quản đơn thuần không tính là lấy sỏi. Lời mới đưa “đặt stent JJ” vào danh mục. Ghi lời mới. Chưa có lời chủ nhiệm về việc đặt stent JJ có tính vào kết cục “cần can thiệp lấy sỏi” hay chỉ là một mục ghi nhận. Điểm này còn mở. Không tự quyết.
+Đề xuất cũ nói đặt thông niệu quản đơn thuần không tính là lấy sỏi. Lời danh mục đưa “đặt stent JJ” vào danh mục. Giữ nguyên hai lời đó.
+
+## Câu hỏi đã hỏi ngày 2027-01-01 về đặt stent JJ và kết cục
+
+Ghi đúng câu hỏi đã hỏi và câu trả lời. Không tự điền thêm.
+
+Câu đã hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không?
+
+Chủ nhiệm trả lời: “Có tính”.
+
+Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Giữ danh mục đã ghi: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Không tự thêm thủ thuật khác. Chỉ định chưa làm thủ thuật vẫn không tính là đã can thiệp.
 
 ## Còn TODO, không tự điền
 
@@ -221,7 +231,6 @@ Khi được hỏi duyệt danh mục, chủ nhiệm trả lời nguyên văn:
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Ngày tính tuổi: `TODO: Cần người dùng cung cấp`. Không tự chọn mốc.
 - Cách làm tròn cỡ sỏi: `TODO: Cần người dùng cung cấp`.
-- Đặt stent JJ: đã có trong danh mục chủ nhiệm đưa ra. Còn mở việc stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là một mục ghi nhận.
 - Thủ thuật không khớp ba mục “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”: còn mở, không tự xếp.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
@@ -395,7 +404,7 @@ Lời chủ nhiệm, ghi nguyên văn: Đương nhiên không tính vì NB chưa
 
 Cách đo: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định lấy sỏi mà chưa làm thủ thuật thì không tính vào kết cục cần can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể được tuyển theo lời trước đó; tuyển vào nghiên cứu khác với tính là đã can thiệp. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
 
-Lời mới đưa “đặt stent JJ” vào danh mục chủ nhiệm đưa ra. Đặt stent JJ có tính vào kết cục này hay chỉ là một mục ghi nhận: còn mở. Không tự quyết.
+Câu đã hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không? Chủ nhiệm trả lời: “Có tính”. Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Giữ danh mục đã ghi. Không tự thêm thủ thuật khác.
 
 ### Ngày và loại can thiệp lấy sỏi
 
@@ -422,7 +431,7 @@ Danh mục chủ nhiệm đưa ra, ghi đúng ba mục đó:
 
 Không thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng vào danh mục này. Không gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”. Nếu hồ sơ ghi một thủ thuật đã làm mà không khớp ba mục, ghi nguyên tên trên hồ sơ và để còn mở, không tự xếp loại. Điều trị nội khoa hỗ trợ đào thải và theo dõi chưa làm thủ thuật không tính là đã can thiệp.
 
-Đề xuất cũ nói đặt thông niệu quản đơn thuần không tính là lấy sỏi. Lời mới đưa “đặt stent JJ” vào danh mục. Ghi lời mới. Đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là một mục ghi nhận: còn mở. Không tự quyết.
+Đề xuất cũ nói đặt thông niệu quản đơn thuần không tính là lấy sỏi. Lời danh mục đưa “đặt stent JJ” vào danh mục. Câu đã hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không? Chủ nhiệm trả lời: “Có tính”. Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Giữ ba mục danh mục. Không tự thêm thủ thuật khác.
 
 Nguồn đã mở lại trong 15 nguồn chủ nhiệm đã chấp nhận, chỉ dùng khi nguồn nêu loại can thiệp:
 
@@ -557,13 +566,13 @@ Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi;
 
 Tiêu đề trình bày: Kết quả chụp cắt lớp vi tính hệ tiết niệu ở người bệnh còn sỏi niệu quản đoạn xa sau một tháng điều trị nội khoa
 
-Câu hỏi bảng trả lời: Ở người bệnh có CT mà chưa được xác nhận hết sỏi, phim còn sỏi như thế nào, và đã được can thiệp ngoại khoa lấy sỏi trước khi có phim hết sỏi hay không? Chỉ định chưa làm thủ thuật không tính là đã can thiệp.
+Câu hỏi bảng trả lời: Ở người bệnh có CT mà chưa được xác nhận hết sỏi, phim còn sỏi như thế nào, và đã được can thiệp trước khi có phim hết sỏi hay không? Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp.
 
 Biến dùng: kết quả chụp trong 1 tháng; can thiệp lấy sỏi trong 1 tháng.
 
 Mẫu số: người bệnh có CT mà chưa được xác nhận hết sỏi. Người không có CT không vào bảng này vì đã bị loại khỏi nghiên cứu.
 
-Chỉ số: số người bệnh theo kết quả phim và theo can thiệp đã thực hiện. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Thứ tự ưu tiên khi có nhiều lý do: `TODO: Cần người dùng cung cấp`.
+Chỉ số: số người bệnh theo kết quả phim và theo can thiệp đã thực hiện. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Thứ tự ưu tiên khi có nhiều lý do: `TODO: Cần người dùng cung cấp`.
 
 ### Bảng nội bộ 5
 
@@ -581,13 +590,13 @@ Chỉ số: các chỉ số thời gian theo cách trình bày biến định l�
 
 Tiêu đề trình bày: Tỷ lệ người bệnh cần can thiệp lấy sỏi niệu quản trong vòng một tháng điều trị nội khoa
 
-Câu hỏi bảng trả lời: Bao nhiêu người bệnh đã được can thiệp ngoại khoa lấy sỏi trong thời gian theo dõi đã chốt?
+Câu hỏi bảng trả lời: Bao nhiêu người bệnh đã được can thiệp trong thời gian theo dõi đã chốt, kể cả đặt stent JJ mà chưa lấy sỏi?
 
 Biến dùng: can thiệp lấy sỏi trong 1 tháng; ngày và loại can thiệp lấy sỏi.
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả. Người bệnh thiếu thông tin can thiệp được báo riêng.
 
-Chỉ số: số và tỷ lệ người bệnh đã được can thiệp ngoại khoa; phân bố theo ba mục chủ nhiệm đưa ra: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Thủ thuật không khớp ba mục ghi còn mở, không tự xếp. Đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là một mục ghi nhận: còn mở. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể đã được tuyển; tuyển vào nghiên cứu khác với tính là đã can thiệp.
+Chỉ số: số và tỷ lệ người bệnh đã được can thiệp; phân bố theo ba mục chủ nhiệm đưa ra: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Thủ thuật không khớp ba mục ghi còn mở, không tự xếp. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể đã được tuyển; tuyển vào nghiên cứu khác với tính là đã can thiệp.
 
 ### Bảng nội bộ 7
 
@@ -647,7 +656,6 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 4. Xác nhận có thu biến cố bất lợi khác hay không.
 5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 6. Ngày tính tuổi và cách làm tròn cỡ sỏi còn TODO.
-7. Đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là một mục ghi nhận: còn mở.
-8. Thủ thuật không khớp ba mục danh mục chủ nhiệm đưa ra: còn mở, không tự xếp.
+7. Thủ thuật không khớp ba mục danh mục chủ nhiệm đưa ra: còn mở, không tự xếp.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

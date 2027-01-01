@@ -1,11 +1,10 @@
-# Checklist — A-T26
+# Checklist — A-T27
 
-- [x] Ghi chủ nhiệm không chấp nhận đề xuất bốn mục
-- [x] Ghi nguyên văn: “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”
-- [x] Không thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hoặc nội soi ổ bụng vào danh mục
-- [x] Không gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”
-- [x] Thủ thuật không khớp ba mục để còn mở
-- [x] Ghi lời mới về đặt stent JJ; để mở việc tính vào kết cục hay chỉ ghi nhận
+- [x] Ghi câu hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không?
+- [x] Ghi câu trả lời: “Có tính”
+- [x] Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp
+- [x] Giữ danh mục đã ghi: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ
+- [x] Không tự thêm thủ thuật khác
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3
