@@ -2,87 +2,110 @@
 # Thiết kế nghiên cứu và chọn mẫu
 
 Cập nhật lần cuối: `2027-01-01`  
-Task: `C-T15`  
-Nguồn: thông tin người dùng đã xác nhận trong `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/requirements/thong-tin-can-cung-cap.md` và `.ai/context.md`. Không suy diễn ô chưa chốt.
+Task: `A-T42`  
+Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/bien-phan-tich-trinh-bay-vong-moi.md`, và các quyết định vòng mới đã chốt. Không lấy thiết kế cũ làm mặc định khi vòng mới đã thay. Không suy diễn ô chưa chốt.
 
 ## 1. Loại thiết kế
 
-Loại thiết kế đã xác nhận: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh. Người dùng đã xác nhận nguồn dữ liệu là tiến cứu. Người bệnh trong nghiên cứu dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng.
+Thiết kế đã chốt: tiến cứu kết hợp hồi cứu.
+
+- Phần hồi cứu: từ tháng 01/2025 đến 12/2026. Ghi đúng “Từ 01/2025”. Không tự thêm ngày 01.
+- Phần tiến cứu: từ 01/2027.
+- Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
+
+Thiết kế cũ, nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh, chỉ còn là mốc lịch sử.
 
 Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
 
 ## 2. Địa điểm và thời gian
 
 - Địa điểm: Bệnh viện Đa khoa Đông Anh.
-- Thời gian nghiên cứu: 01/2026 đến 08/2027.
-- Nơi tuyển người bệnh: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh.
+- Phần hồi cứu bắt đầu từ tháng 01/2025. Từ 2025 đến 12/2026 là hồi cứu. Từ 01/2027 là tiến cứu.
+- Thời gian nghiên cứu 01/2026 đến 08/2027 là mốc đã ghi trước khi mở lại Phase A. Vòng mới chưa nói lại mốc kết thúc 08/2027.
+- Nơi tuyển trên hồ sơ cũ: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Vòng mới chưa nói lại cách tuyển.
 
 ## 3. Đối tượng nghiên cứu
 
-Đối tượng đã xác nhận: người bệnh sỏi niệu quản đoạn xa, cỡ dưới 10 mm, tại Bệnh viện Đa khoa Đông Anh.
+Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh.
 
-Tuổi đã xác nhận: trên 18 tuổi.
-
-Giới đã xác nhận: không cố định.
-
-Tiêu chuẩn chọn và tiêu chuẩn loại ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4, gồm tuổi trên 18. Chủ nhiệm chốt thêm ngày 2027-01-01: bên sỏi chỉ trái hoặc phải trên CT lúc chọn; không nhận sỏi hai bên vì chỉ định ngoại khoa; creatinin µmol/L lúc chọn và ngày CT kết cục, không đặt ngưỡng suy thận.
+- Đoạn xa: đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Đoạn gần là đoạn 1/3 trên.
+- Tuổi chỉ tính >= 18. Tuổi tính trên EMR, lấy tại thời điểm khám dùng thuốc, theo năm tuổi tròn.
+- Giới lấy từ hồ sơ. Hồ sơ luôn có giới. Không đặt quy tắc khi thiếu giới.
+- Bên có sỏi: phải hoặc trái. Sỏi hai bên loại khỏi nghiên cứu.
+- Cỡ sỏi: kích thước lớn nhất trên CT, làm tròn đến 0,1 mm. Giữ lời “kth dưới 10mm”. Sỏi đúng 10 mm thì nhận. Sỏi > 10, ví dụ 10,1, cũng loại. Nếu nhiều viên, dùng kích thước sỏi lớn nhất.
+- CT: CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Không áp lời này sang siêu âm.
 
 ## 4. Nhóm nghiên cứu và can thiệp
 
-Chỉ có một nhóm. Không có nhóm so sánh.
+Có phần tiến cứu và phần hồi cứu. Có so sánh giữa các nhóm theo đúng các ví dụ chủ nhiệm nêu. Không tự thêm nhóm so sánh. Không thêm so sánh tiến cứu với hồi cứu.
 
-Can thiệp đã xác nhận: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
+Phác đồ đã nói: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Thời gian dùng tối đa 4 tuần (30 viên). Mốc theo dõi lấy 30 viên. Hết thuốc thì khám lại, chụp CT để xác định. Ngày bắt đầu lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
 
-Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
+Dạng bào chế Harnal Ocas và cách uống trước bữa ăn thuộc mốc cũ. Vòng mới chưa nói lại. Không lấy làm mặc định.
 
-Thuốc dùng kèm đã xác nhận: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ đào thải sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa.
+Giảm đau đã nói: voltarel 100mg đặt hậu môn. Ghi đúng chữ “voltarel”. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Lời cũ có số 5 giữ nguyên văn trên hồ sơ biến. Số 5 không phải quy tắc. Không áp số 5.
 
-Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
+Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CT để xác nhận. Nếu sạch sỏi thì lưu. Còn sỏi thì dùng thuốc đủ 4 tuần rồi dừng. Ngày đái ra sỏi không xác nhận hết sỏi. Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Chữ “1 tháng” được hiểu là cách gọi của mốc 30 viên. Không đổi thành 30 ngày hay một tháng lịch.
 
 ## 5. Theo dõi và kết cục trên CT
 
-Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản.
+Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.
 
-Người báo sỏi ra trước 1 tháng: chụp CT tiết niệu không cản quang ngay khi báo. Người chưa báo ra: chụp CT tiết niệu không cản quang ở mốc 1 tháng. Người báo ra nhưng không có CT: không ghi đã ra; không bịa CT.
+Mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
 
-Nếu CT còn sỏi, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
+Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Nếu có nhiều phim, lấy phim có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau.
 
-Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. Quy tắc đo ghi ở mục 8a. Đơn vị phân tích: người bệnh.
+Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Khi kết luận phim không rõ: loại khỏi nghiên cứu.
 
-Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra. Không lấy ngày báo làm mốc kết cục phụ. Không thêm mốc theo dõi ngoài lịch CT đã xác nhận.
+Khi đã có phim CT mà không liên lạc lại được: đánh dấu mất theo dõi. Người hồi cứu đã có phim CT, dù mất theo dõi, vẫn vào mẫu phân tích kết cục. Người tiến cứu đã có phim CT, dù mất theo dõi, vẫn vào mẫu phân tích kết cục, giống người hồi cứu. Ghi những gì hồ sơ còn có.
+
+Đái ra sỏi là biến phân tích thêm, không dùng để đánh giá kết cục.
+
+Kết cục phụ đã chọn:
+
+- Thời gian đến ngày CT: số ngày từ ngày dùng thuốc đến ngày chụp CT; tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Ngày đái ra sỏi không dùng để tính. Nếu có nhiều phim, ngày chụp lấy theo phim đã chọn: gần nhất với ngày hết 30 viên; nếu hai phim cách bằng nhau thì lấy phim chụp sau.
+- Cần can thiệp lấy sỏi: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định chưa làm thủ thuật thì không tính. Đặt stent JJ mà chưa lấy sỏi vẫn tính. Danh mục: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Thủ thuật đã làm không khớp ba mục ghi là “Can thiệp khác”. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
+- Đau và dùng giảm đau: đau nếu phải hỗ trợ bằng thuốc giảm đau. Đếm số lần đặt voltarel 100mg đặt hậu môn. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Hồ sơ thiếu thì báo thiếu, không điền là không đau.
+- Biến cố phải dừng điều trị nội khoa: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Khi nhiều lý do, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng.
+
+Ngưỡng đã chốt cho dừng điều trị:
+
+- Nhiễm khuẩn: sốt hoặc rét run, hoặc bằng chứng NKTN. NKTN là cấy khuẩn nước tiểu kết luận dương tính; ghi số khuẩn lạc nếu có; không khóa ngưỡng CFU; không có kết quả cấy thì không ghi bằng chứng NKTN.
+- Thận giãn: thang SFU độ 0 đến 4; dừng khi báo cáo siêu âm hoặc báo cáo CT kết luận độ 2 trở lên; chỉ lấy kết luận đã ghi; một phương tiện kết luận độ 2 trở lên thì dừng; báo cáo không ghi độ thì ghi thiếu độ.
+- Creatinin: KDIGO; đơn vị µmol/l; tăng ≥26,5 µmol/l trong 48 giờ, hoặc tăng lên ≥1,5 lần mức nền trong 7 ngày. Mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị, nếu hồ sơ có. Thiếu số thì ghi thiếu, không ghi là thận không xấu đi.
+
+Có thu thập biến cố không dẫn đến dừng. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
+
+Mỗi người một mã `NC-` và bốn chữ số, ví dụ `NC-0001`. Bảng đối chiếu định danh giữ ngoài bộ phân tích và ngoài Git.
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
-Tuyển mẫu đã xác nhận: tuyển liên tiếp người bệnh đủ tiêu chuẩn chọn, trong số người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Cách này thay cho chọn mẫu thuận tiện đã ghi trước đó.
-
-Khung mẫu đã xác nhận: lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu. Không ghi số cỡ mẫu.
+Cách tuyển liên tiếp, lấy hết người đủ tiêu chuẩn, và không tính cỡ mẫu là mốc đã ghi trước khi mở lại Phase A. Vòng mới chưa nói lại. Không ghi số cỡ mẫu.
 
 ## 7. Dữ liệu
 
-Hiện dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu. Dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F trong task này.
+Hiện dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả. Dữ liệu thật sẽ báo sau. Profile xuất bản giữ SIM. Không mở Phase F. Không tạo SIM mới trong task này. Không điền số liệu thật.
 
-Bộ biến số chi tiết thuộc Phase C. Task này không lập dictionary và không bịa biến chưa xác nhận.
+Bộ biến vòng mới đã được chủ nhiệm duyệt trên hồ sơ biến. Dictionary cũ chưa sửa. Không lập dictionary mới trong task này.
 
 ## 8. Kế hoạch thống kê
 
-Kế hoạch thống kê đã được người dùng đồng ý. Phân tích là mô tả, trên một nhóm.
+Phân tích mô tả, và có so sánh giữa các nhóm. Trình bày riêng phần tiến cứu và phần hồi cứu.
 
-- Sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản: mô tả số lượng và tỷ lệ.
-- Sỏi chưa ra: mô tả thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ sỏi trên CT tiết niệu không cản quang.
-- Biến định lượng: mô tả bằng trung bình và độ lệch chuẩn, hoặc bằng trung vị nếu phân bố lệch.
+- Biến định tính: số người và tỷ lệ, luôn kèm mẫu số.
+- Biến định lượng: cách trình bày chọn sau khi xem phân bố trên dữ liệu vòng mới. Chưa có dữ liệu thì chưa chốt trung bình hay trung vị cho từng biến.
+- Kết cục chính: số người được CT xác nhận hết sỏi trên số người có CT và vào nghiên cứu.
+- So sánh đúng các ví dụ đã nêu: tỉ lệ sạch sỏi giữa nam và nữ; giữa nhóm dưới 5mm và 5-10 mm; giữa đoạn chậu và sát bàng quang.
+- Kiểm định đã chốt: Chi-square khi bảng 2×2 đủ tần số; Fisher exact khi tần số ô nhỏ. Kết cục so sánh là hết sỏi xác nhận bằng CT. Không đặt ngưỡng p. Không bịa p. Không tự đặt một con số cho “đủ tần số” hay “tần số ô nhỏ”. Đây là lựa chọn của chủ nhiệm trên đề xuất phương pháp. 15 nguồn đã chấp nhận không nêu tên kiểm định.
+- Không dùng số của các nguồn đã chấp nhận làm kết quả của bệnh viện.
 
-Nghiên cứu một nhóm nên không dùng kiểm định so sánh. Không ghi mức ý nghĩa. Phân bố lệch đã xác nhận: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn.
+Kế hoạch cũ không kiểm định so sánh vì một nhóm chỉ còn là mốc lịch sử.
 
 ## 8a. Quy tắc đo kích thước sỏi trên CT
 
-Chủ nhiệm xác nhận ngày 2026-12-31:
+Vòng mới đã chốt: lấy kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang; nếu nhiều viên thì dùng kích thước sỏi lớn nhất; làm tròn đến 0,1 mm.
 
-- Ghi kích thước CT nguyên bản, chiều dài mm, chiều rộng mm và đường kính lớn nhất mm.
-- CT dạng A × B: chiều dài = số lớn hơn, chiều rộng = số nhỏ hơn, đường kính lớn nhất = số lớn hơn.
-- CT chỉ một kích thước: đường kính lớn nhất = số đó; chiều còn lại để trống; không suy diễn.
-- Không lấy trung bình hai kích thước. Không bịa số khi CT thiếu. Không rõ thì đánh dấu cần xác minh, không đoán.
-- Đường kính lớn nhất là biến phân tích chính. Giữ dữ liệu CT gốc để đối chiếu.
-- Cỡ dưới 10 mm trên tiêu chuẩn chọn đọc theo đường kính lớn nhất.
+Quy tắc cũ ghi chiều dài, chiều rộng theo dạng A × B thuộc dictionary cũ. Vòng mới lấy kích thước lớn nhất làm cách đo đã duyệt. Không bịa số khi CT thiếu.
 
 ## 9. Đạo đức nghiên cứu
 
@@ -91,6 +114,21 @@ Chủ nhiệm xác nhận ngày 2026-12-31:
 ## 10. Những gì chưa chốt ở task này
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
-- Bộ biến số chi tiết (Phase C).
+- Cách chọn mẫu của vòng mới: chưa nói lại.
+- Dàn ý vòng mới: chưa lập.
+- Dictionary vòng mới: chưa ghi.
 
-Dàn ý đề cương chi tiết đã chốt tại `docs/protocol/de-cuong-chi-tiet.md` (A-T5). Các ô để trống có chủ đích vẫn giữ tại file đó, gồm số phê duyệt đạo đức.
+## 11. Mười tiêu đề bảng đã duyệt
+
+Chủ nhiệm đã duyệt mười tiêu đề trình bày đã hiện. Không đổi các tiêu đề đó.
+
+1. Số người bệnh thuộc mẫu nghiên cứu điều trị nội khoa sỏi niệu quản đoạn xa
+2. Đặc điểm người bệnh và đặc điểm sỏi niệu quản đoạn xa lúc bắt đầu điều trị nội khoa
+3. Tỷ lệ người bệnh được chụp cắt lớp vi tính hệ tiết niệu xác nhận hết sỏi niệu quản đoạn xa trong vòng một tháng điều trị nội khoa
+4. Kết quả chụp cắt lớp vi tính hệ tiết niệu ở người bệnh còn sỏi niệu quản đoạn xa sau một tháng điều trị nội khoa
+5. Thời gian từ ngày dùng thuốc đến ngày chụp cắt lớp vi tính hệ tiết niệu sau điều trị nội khoa sỏi niệu quản đoạn xa
+6. Tỷ lệ người bệnh cần can thiệp lấy sỏi niệu quản trong vòng một tháng điều trị nội khoa
+7. Đau và sử dụng thuốc giảm đau trong thời gian theo dõi điều trị nội khoa sỏi niệu quản đoạn xa
+8. Tỷ lệ người bệnh phải dừng điều trị nội khoa vì biến cố trong thời gian theo dõi sỏi niệu quản đoạn xa
+9. Biến cố bất lợi khác được ghi nhận trong thời gian điều trị nội khoa sỏi niệu quản đoạn xa, không nhất thiết dẫn đến dừng điều trị
+10. Số người bệnh đái ra sỏi niệu quản đoạn xa trong thời gian điều trị nội khoa

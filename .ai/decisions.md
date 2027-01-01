@@ -2180,6 +2180,41 @@ Ghi đúng việc duyệt. Không đổi nội dung đã duyệt. Không nhảy 
 
 Khi chủ nhiệm yêu cầu lập dàn ý, sửa nội dung đã duyệt, sửa protocol, mở phase khác, hoặc yêu cầu sửa dictionary.
 
+## ADR-076 — Cập nhật protocol vòng mới và đánh STALE khóa cũ
+
+- ID: `ADR-076`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn cập nhật protocol vòng mới trước, chưa lập dàn ý. Nội dung vòng mới đã được duyệt. Protocol cũ vẫn ghi thiết kế một nhóm.
+
+### Phương án được chọn
+
+- Cập nhật protocol hiện có cho khớp vòng mới. Giữ tên đã khóa.
+- Không lấy thiết kế cũ làm mặc định khi vòng mới đã thay.
+- Không lập dàn ý mới. Dàn ý ngày 2026-12-31 chỉ còn là mốc cũ.
+- Không đóng Phase A. Không mở phase khác.
+- Đánh `locks.variables` và `locks.sim` thành `STALE` vì nội dung Phase A đổi và khóa cũ không còn khớp. Không tự mở khóa. Không tạo SIM mới.
+- Không sửa dictionary, SIM, bảng kết quả, `library.bib`.
+
+### Lý do
+
+Protocol phải ghi nội dung đã duyệt. ADR-029 và bản đồ phase yêu cầu đánh STALE khi thượng nguồn đổi. Không im lặng giữ khóa cũ.
+
+### Hệ quả
+
+- Task hiện tại là A-T42.
+- Protocol vòng mới đã cập nhật.
+- Khóa biến và SIM cũ `STALE`.
+- Dàn ý vòng mới chưa lập. Phase A vẫn `DOING`.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm yêu cầu lập dàn ý, mở khóa để làm lại dictionary hoặc SIM, hoặc sửa protocol.
+
+
 
 
 

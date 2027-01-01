@@ -20,8 +20,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T41; chủ nhiệm đã duyệt bộ biến và mười tiêu đề bảng; bước biến vòng làm lại đã duyệt; chưa lập dàn ý; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
+- Phase A: `DOING` (A-T42; đã cập nhật protocol vòng mới; chưa lập dàn ý; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
+- Khóa variables: `STALE` (`var-v1.5`). Khóa sim: `STALE` (`sim-v1.6`). Khóa real: `OPEN`. Đánh `STALE` vì protocol vòng mới đổi nội dung Phase A; dictionary và SIM cũ không còn khớp. Không tự mở khóa.
 
 ## Bảng các phase
 
@@ -87,6 +87,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T39 | Ghi người hồi cứu đã có CT mà mất theo dõi vẫn vào mẫu phân tích kết cục; tiến cứu chưa nói; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T40 | Ghi hai mục chủ nhiệm chọn: kiểm định Chi-square và Fisher exact; mất theo dõi tiến cứu giống hồi cứu; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T41 | Ghi chủ nhiệm duyệt bộ biến và mười tiêu đề bảng; bước biến vòng làm lại đã duyệt; chưa lập dàn ý; chưa đóng Phase A | `DONE` / `HANDOFF` |
+| A-T42 | Cập nhật protocol vòng mới; đánh STALE khóa cũ; chưa lập dàn ý; chưa đóng Phase A | `DONE` / `HANDOFF` |
 
 ## Task Phase B
 
@@ -209,3 +210,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T39 ghi lời “Đúng”: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Ghi những gì hồ sơ còn có. Phần tiến cứu: chủ nhiệm chưa nói. Đề xuất kiểm định chưa khóa. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T40 ghi hai mục chủ nhiệm chọn. Kiểm định: “Đồng ý đề xuất Chi-square và Fisher exact”. Không đặt ngưỡng p; không bịa p; không đặt con số tần số. Mất theo dõi tiến cứu: “Có, giống người hồi cứu”. Chỉ còn chờ duyệt bộ biến và bộ bảng. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T41 ghi chủ nhiệm duyệt bộ biến và mười tiêu đề bảng. Câu trên form: “Duyệt bộ biến và mười tiêu đề bảng”. Không đổi nội dung đã duyệt. Hồ sơ không còn mục đo lường chờ làm rõ. Bước biến vòng làm lại đã duyệt. Chưa lập dàn ý. Chưa đóng Phase A. Chưa mở phase khác. Chưa sửa dictionary, SIM, bảng kết quả, `library.bib`, protocol. Chưa đánh STALE.
+- `2027-01-01`: A-T42 cập nhật protocol vòng mới theo nội dung đã duyệt. Chưa lập dàn ý. Chưa đóng Phase A. Khóa cũ đánh STALE. Không mở khóa. Chưa sửa dictionary, SIM, bảng kết quả, `library.bib`.

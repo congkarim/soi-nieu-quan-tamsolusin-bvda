@@ -21,12 +21,12 @@ phases:
     gate_passed: null
 locks:
   variables:
-    status: LOCKED
+    status: STALE
     version: var-v1.5
     source: data/dictionaries/bien-so-tamsulosin.yaml
     sha256: 16374d6b962799930539747f392d24f7652422cc1016a093276b407f8b03c20b
   sim:
-    status: LOCKED
+    status: STALE
     version: sim-v1.6
     seed: 2027010118
     n_analytic: 20
