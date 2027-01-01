@@ -1,9 +1,11 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
+<!-- provenance: phase=A profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
 # Thông tin cần người dùng cung cấp
 
 Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay người dùng.
 
-Cập nhật lần cuối: `2026-12-31`
+Cập nhật lần cuối: `2027-01-01`
+
+Phase A đã được chủ nhiệm đồng ý mở lại. Các ô R1 và R4 bên dưới là mốc cũ. Chưa chọn lại chủ đề và chưa chốt lại tên. Không dùng các ô đó làm mặc định cho vòng làm lại.
 
 ## Bắt buộc trước khi đi sâu Phase A
 

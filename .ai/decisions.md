@@ -938,3 +938,36 @@ Chủ nhiệm yêu cầu tách riêng bảng đặc điểm người bệnh và 
 
 Khi chủ nhiệm đổi danh mục bảng hoặc quyết định bỏ/đổi bảng so sánh theo nhóm.
 
+## ADR-041 — Mở lại Phase A để so sánh chủ đề
+
+- ID: `ADR-041`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm đồng ý mở lại Phase A và bắt đầu bằng việc so sánh các chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Mốc cũ vẫn còn: Phase A từng đóng ngày 2026-12-31 tại A-T6; Phase B từng đóng tại B-T7; Phase C đang `DOING` tại C-T20; khóa `var-v1.5` và `sim-v1.6` đang `LOCKED`. Chủ đề, kết cục và tên cũ không được coi là mặc định của vòng làm lại.
+
+### Phương án được chọn
+
+- Đặt `active_phase` thành `A` và Phase A thành `DOING`.
+- Giữ ngày cổng cũ trong nhật ký và ADR này. `gate_passed` của Phase A trên state để `null` vì cổng đang mở lại.
+- Giữ Phase B `DONE` và Phase C `DOING`. Không mở D/E/F.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì nội dung protocol Phase A chưa đổi.
+- Chưa mở khóa C. Bản đồ phase ghi đổi mục tiêu kéo theo mở khóa C; việc đó chỉ làm khi nội dung Phase A thật sự đổi và có lệnh.
+- Không chốt chủ đề trong ADR này.
+
+### Lý do
+
+ADR-031 cho phép ghi phase khi người dùng đã xác nhận. Chủ nhiệm đã đồng ý mở lại Phase A. Bản đồ phase mục 5 chỉ đánh STALE khi đổi nội dung Phase A đã `DONE`. Lượt này chưa sửa protocol, dictionary, SIM hay bảng.
+
+### Hệ quả
+
+- Task hiện tại là A-T7.
+- Bước tiếp theo là chủ nhiệm chọn một chủ đề từ danh sách so sánh.
+- Khi chủ đề được chọn và file Phase A bị sửa, phải đánh `STALE` khóa biến trước khi sửa hạ nguồn.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chọn chủ đề, hoặc yêu cầu đánh STALE và mở khóa C.
+

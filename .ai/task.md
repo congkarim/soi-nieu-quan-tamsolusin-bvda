@@ -2,24 +2,34 @@
 
 ## ID
 
-`C-T20`
+`A-T7`
 
 ## Phase
 
-C — Biến số & dữ liệu
+A — Vấn đề & đề cương
 
 ## Trạng thái
 
-`DONE`
+`DOING`
 
 ## Mục tiêu
 
-Áp dụng rà soát trình bày: bỏ LV-2 khỏi bộ gọn; chỉnh LV-5 theo mẫu số nhóm đã đào thải; rút gọn LV-6; tách creatinin khỏi LV-7 sang bảng riêng cạnh creatinin lúc chọn; giữ các bảng chủ nhiệm yêu cầu.
+Ghi nhận chủ nhiệm đồng ý mở lại Phase A. So sánh các chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Không chốt chủ đề thay chủ nhiệm.
 
 ## Ngoài phạm vi
 
-- Đóng phase C
-- Mở Phase D/E
-- Viết chương
-- Dữ liệu thật
-- Merge PR
+- Chọn chủ đề thay chủ nhiệm
+- Xác định outcome chính thức
+- Chốt tên đề tài
+- Lập dàn ý
+- Sửa biến, SIM, bảng
+- Đánh STALE hoặc mở khóa khi nội dung Phase A chưa đổi
+- Mở Phase B, D, E, F
+- Merge PR #2
+
+## Mốc giữ lại
+
+- A-T6: Phase A từng đóng ngày 2026-12-31
+- B-T7: Phase B từng đóng
+- C-T20: Phase C vẫn `DOING`, tạm dừng
+- LOCK-VAR `var-v1.5`, LOCK-SIM `sim-v1.6`

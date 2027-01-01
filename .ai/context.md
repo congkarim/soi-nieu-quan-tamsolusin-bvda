@@ -1,5 +1,9 @@
 # Bối cảnh dự án
 
+## Quyết định mở lại Phase A
+
+Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và bắt đầu bằng việc so sánh các chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Chủ đề, kết cục và tên đang ghi trong các mục dưới đây là mốc cũ. Chúng không phải lựa chọn mặc định của vòng làm lại. Chưa chọn chủ đề mới. Chưa xác định outcome chính thức. Chưa chốt tên mới. Chưa lập dàn ý. Nội dung protocol, dictionary, SIM và bảng chưa đổi. Vì nội dung Phase A chưa bị sửa, khóa biến và khóa SIM vẫn `LOCKED` `var-v1.5` / `sim-v1.6`. Khi chủ đề được chọn và nội dung Phase A thay đổi, quy tắc hiện hành yêu cầu đánh `STALE` khóa C trước khi sửa hạ nguồn.
+
 ## Tên dự án
 
 Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.

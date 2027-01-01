@@ -19,15 +19,15 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 ## Trạng thái hiện tại
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
-- `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T20; SIM `sim-v1.6`; áp vòng rà soát trình bày bộ gọn). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`.
+- `active_phase` trong `.ai/state.yaml`: **A**.
+- Phase A: `DOING` (A-T7; chủ nhiệm đồng ý mở lại Phase A ngày 2027-01-01). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt). Phase D–F: `TODO`.
+- Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì nội dung Phase A chưa đổi.
 
 ## Bảng các phase
 
 | Phase | Tên | Trạng thái |
 | --- | --- | --- |
-| A | Vấn đề & đề cương | `DONE` |
+| A | Vấn đề & đề cương | `DOING` |
 | B | Tài liệu & trích dẫn | `DONE` |
 | C | Biến số & dữ liệu | `DOING` |
 | D | Viết chương (.md) | `TODO` |
@@ -52,6 +52,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T4 | Soạn thiết kế nghiên cứu; chốt kế hoạch thống kê mô tả; ô chưa chốt giữ TODO | `DONE` / `HANDOFF` |
 | A-T5 | Soạn dàn ý đề cương chi tiết; chốt dàn ý; ô để trống có chủ đích giữ nguyên | `DONE` / `HANDOFF` |
 | A-T6 | Ghi nhận không có mẫu đơn vị và chốt tên thiết kế | `DONE` / `HANDOFF` |
+| A-T7 | Mở lại Phase A; so sánh chủ đề khả thi; chưa chốt chủ đề | `DOING` |
 
 ## Task Phase B
 
@@ -139,3 +140,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: C-T18 rút gọn nội dung bảng `sim-v1.5`: bỏ hàng lặp và hàng kỹ thuật khỏi bảng chính, giữ các chỉ số có ý nghĩa; phần kỹ thuật chuyển vào chú thích; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
 - `2027-01-01`: C-T19 mở khóa C, thêm biến đoạn sỏi lúc chọn, sinh `sim-v1.6`, khóa `var-v1.5` / `sim-v1.6`; tách LV-1 thành hai bảng, đổi tiêu đề LV-3 và thêm bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM; phase C vẫn `DOING`.
 - `2027-01-01`: C-T20 áp vòng rà soát trình bày trên `sim-v1.6`: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng; không đổi CSV `sim-v1.6`; phase C vẫn `DOING`.
+- `2027-01-01`: A-T7 chủ nhiệm đồng ý mở lại Phase A và bắt đầu bằng so sánh chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Giữ mốc A-T6, B-T7, C-T20, khóa `var-v1.5` / `sim-v1.6`. Chưa chọn chủ đề, chưa chốt outcome, chưa chốt tên, chưa lập dàn ý. Chưa sửa biến, SIM, bảng. Chưa mở D/E/F. Chưa đánh STALE vì nội dung Phase A chưa đổi.

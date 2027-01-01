@@ -1,38 +1,34 @@
-# Plan — C-T20
+# Plan — A-T7
 
 ## Mục tiêu
 
-Tinh chỉnh trình bày bộ gọn trên `sim-v1.6` theo vòng rà soát mới: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng cạnh lúc chọn. Phase C vẫn `DOING`.
+Mở lại Phase A theo quyết định của chủ nhiệm. Bắt đầu bằng so sánh chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Không chốt chủ đề, outcome hoặc tên.
 
 ## Phạm vi
 
-- Dictionary + script sinh SIM + script phân tích bảng LV và báo cáo xem thử
-- Bundle `analysis/outputs/sim-v1.6/` và bộ xem thử LV
+- Trạng thái quản lý: `active_phase`, Phase A, task, roadmap, quyết định
+- Danh sách so sánh chủ đề để chủ nhiệm chọn
 
 ## Ngoài phạm vi
 
-Đóng phase C; mở D/E; viết chương; dữ liệu thật; merge PR.
+Outcome chính thức; tên chính thức; dàn ý; biến; SIM; bảng; Phase D/E/F; merge PR #2.
 
 ## Dữ kiện khóa lúc bắt đầu
 
-- `active_phase` C; Phase C `DOING`
+- Trước khi mở lại: `active_phase` C; Phase A `DONE` cổng 2026-12-31; Phase B `DONE`; Phase C `DOING`
 - LOCK-VAR `var-v1.5`; LOCK-SIM `sim-v1.6`; LOCK-REAL OPEN
 - Binding SIM / `sim-v1.6`
 
 ## PLAN-FIRST
 
-Phase chính: C. Agent: C1 dictionary, C2 sinh SIM, C3 phân tích bảng.
+Phase chính: A. Agent: A1 vấn đề, chưa viết PICO.
 
-Định nghĩa đã chốt:
+Quyết định đã có: chủ nhiệm đồng ý mở lại Phase A và so sánh chủ đề.
 
-- Tiêu đề bảng LV giữ phần đã duyệt và thêm hậu tố `(n = …)`.
-- Bỏ cột `n` trong bảng LV.
-- Tách LV-1 thành bảng đặc điểm người bệnh và bảng đặc điểm sỏi.
-- Thêm biến đoạn sỏi lúc chọn: đoạn chậu hoặc đoạn sát bàng quang.
-- Giữ các bảng rút gọn, thêm một bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM.
+Chưa làm: chọn chủ đề; đánh STALE. STALE chỉ khi nội dung Phase A đổi, theo bản đồ phase mục 5 và ADR-026, ADR-029. Mở khóa C là bước sau, chưa được lệnh này cho phép.
 
 ## Kiểm tra
 
-- Checksum khóa cập nhật theo var-v1.5 và sim-v1.6
-- `check_state.py`, provenance, `check_results_tables.py`
-- Bộ xem thử LV dùng `sim-v1.6`, nhãn SIM, tiêu đề có hậu tố mẫu số, có bảng so sánh theo nhóm
+- `python3 scripts/check_state.py --dry-run`
+- `python3 scripts/stamp_provenance.py --check`
+- Protocol, dictionary, CSV, bảng không đổi
