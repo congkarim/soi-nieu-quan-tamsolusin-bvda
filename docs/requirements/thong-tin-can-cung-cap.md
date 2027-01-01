@@ -5,7 +5,7 @@ Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay ngư�
 
 Cập nhật lần cuối: `2027-01-01`
 
-Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Phác đồ thuốc vòng mới chưa khóa. Ngưỡng chi tiết an toàn KP-5: `TODO: Cần người dùng cung cấp`.
+Phase A đã được chủ nhiệm đồng ý mở lại. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Chủ nhiệm đã chấp nhận 15 nguồn đã xác minh. Phác đồ thuốc vòng mới chưa khóa. Ngưỡng chi tiết an toàn KP-5: `TODO: Cần người dùng cung cấp`. Kế hoạch biến số vòng mới chưa được duyệt và chưa ghi vào dictionary.
 
 ## Bắt buộc trước khi đi sâu Phase A
 

@@ -1097,3 +1097,35 @@ Chủ nhiệm đã chốt tên và hai điểm phạm vi. Tìm tài liệu là b
 
 Khi chủ nhiệm khóa phác đồ, chốt ngưỡng an toàn, hoặc yêu cầu sửa protocol hay mở lại Phase B.
 
+## ADR-046 — Nhận 15 nguồn và mở kế hoạch biến số vòng mới
+
+- ID: `ADR-046`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chấp nhận 15 nguồn đã xác minh. Bước 5 là xây biến số, kế hoạch phân tích và cách trình bày. Dictionary cũ vẫn khóa.
+
+### Phương án được chọn
+
+- Dùng 15 nguồn đã xác minh. Không dùng 8 nguồn chưa xác minh.
+- Khi nêu tài liệu Việt Nam, ghi đủ họ và tên.
+- Lập kế hoạch trên store. Không lấy bộ biến hay bảng cũ làm mặc định.
+- Phác đồ thuốc và ngưỡng KP-5 ghi `TODO: Cần người dùng cung cấp`.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm yêu cầu bắt đầu bước 5 nhưng chưa cho sửa dictionary. Kế hoạch phải chờ duyệt trước khi khóa biến.
+
+### Hệ quả
+
+- Task hiện tại là A-T12.
+- Bộ biến cũ chỉ còn là mốc lịch sử cho đến khi chủ nhiệm duyệt bộ mới.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, khóa phác đồ, chốt ngưỡng KP-5, hoặc yêu cầu sửa dictionary.
+

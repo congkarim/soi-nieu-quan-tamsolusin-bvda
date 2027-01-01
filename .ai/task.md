@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T11`
+`A-T12`
 
 ## Phase
 
@@ -14,22 +14,21 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi tên đề tài và phạm vi chủ nhiệm đã chốt. Bắt đầu tìm tài liệu vòng mới theo tên và kết cục đã chốt. Chỉ giữ nguồn thật, kiểm chứng được.
+Ghi việc chủ nhiệm chấp nhận 15 nguồn đã xác minh. Lập kế hoạch biến số, phân tích và cách trình bày kết quả vòng mới trên store. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Khóa phác đồ thuốc thay chủ nhiệm
-- Tự đặt ngưỡng an toàn KP-5
-- Xây biến số
+- Dùng 8 nguồn chưa xác minh
+- Tự đặt thuốc, liều hoặc ngưỡng KP-5
+- Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
-- Sửa protocol, dictionary, SIM, bảng, `library.bib`
-- Mở lại Phase B hoặc mở Phase D, E, F
 - Đánh STALE khi file protocol chưa đổi
+- Mở Phase D, E, F
 - Merge PR #2
 
-## Còn lại
+## Còn chờ chủ nhiệm
 
-- Chủ nhiệm khóa phác đồ thuốc vòng mới
-- Chủ nhiệm chốt ngưỡng chi tiết an toàn KP-5
-- Xác nhận điều kiện hồi cứu với quy tắc mẫu số
-- Hoàn tất tìm tài liệu nếu còn nguồn chưa xác minh cần mở lại
+- Phác đồ thuốc vòng mới
+- Ngưỡng chi tiết KP-5
+- Điều kiện hồi cứu với quy tắc mẫu số
+- Duyệt bộ biến và bộ bảng dự kiến

@@ -1,11 +1,13 @@
-# Checklist — A-T11
+# Checklist — A-T12
 
-- [x] Ghi tên chính thức đúng lời chủ nhiệm
-- [x] Ghi phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn
-- [x] Ghi KP-5 đã chọn; ngưỡng chi tiết an toàn là TODO, không tự đặt ngưỡng
-- [x] Bắt đầu tìm tài liệu theo tên và kết cục đã chốt
-- [x] Không dùng tên thuốc cũ làm phác đồ đã khóa
-- [x] Không xây biến số; không lập dàn ý; không sửa protocol, dictionary, SIM, bảng, `library.bib`
-- [x] Không mở lại Phase B; không mở D/E/F; không merge PR #2
+- [x] Ghi chủ nhiệm chấp nhận 15 nguồn đã xác minh
+- [x] Không dùng 8 nguồn chưa xác minh
+- [x] Khi nêu tài liệu Việt Nam, ghi đủ họ và tên
+- [x] Lập kế hoạch biến số, phân tích và trình bày từ tên, kết cục và 15 nguồn
+- [x] Mỗi bảng dự kiến nêu câu hỏi, biến, mẫu số và chỉ số
+- [x] Phác đồ thuốc và ngưỡng KP-5 ghi TODO
+- [x] Không sửa dictionary, SIM, bảng, `library.bib`
+- [x] Không lập dàn ý; không mở D/E/F; không merge PR #2
+- [ ] Chủ nhiệm duyệt kế hoạch biến số và bảng
 - [ ] Chủ nhiệm khóa phác đồ thuốc
-- [ ] Chủ nhiệm chốt ngưỡng an toàn KP-5
+- [ ] Chủ nhiệm chốt ngưỡng KP-5
