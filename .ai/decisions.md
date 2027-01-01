@@ -1065,3 +1065,35 @@ Chủ nhiệm đã chốt các điểm kết cục được yêu cầu ở bư�
 
 Khi chủ nhiệm chọn tên, hoặc yêu cầu khóa protocol.
 
+## ADR-045 — Chốt tên, phạm vi đoạn xa và đánh giá an toàn
+
+- ID: `ADR-045`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chốt tên đề tài và khóa thêm phạm vi. Phác đồ thuốc vòng mới chưa khóa. Protocol chưa sửa.
+
+### Phương án được chọn
+
+- Tên chính thức: Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh.
+- Phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn.
+- KP-5 vẫn là kết cục phụ đã chọn. Ngưỡng chi tiết an toàn chưa chốt: `TODO: Cần người dùng cung cấp`. Không tự đặt ngưỡng.
+- Bắt đầu tìm tài liệu vòng mới. Không dùng tên thuốc cũ làm phác đồ đã khóa.
+- Không xây biến số, không lập dàn ý, không sửa protocol, dictionary, SIM, bảng, `library.bib`.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`. Chưa mở lại Phase B.
+
+### Lý do
+
+Chủ nhiệm đã chốt tên và hai điểm phạm vi. Tìm tài liệu là bước 4 của vòng làm lại. Sửa BibTeX thuộc Phase B, chưa được lệnh mở lại.
+
+### Hệ quả
+
+- Task hiện tại là A-T11.
+- Tên cũ chỉ còn là mốc lịch sử.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm khóa phác đồ, chốt ngưỡng an toàn, hoặc yêu cầu sửa protocol hay mở lại Phase B.
+

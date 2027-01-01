@@ -1,25 +1,29 @@
-# Plan — A-T10
+# Plan — A-T11
 
 ## Mục tiêu
 
-Ghi đủ quyết định kết cục để đề xuất tên. Chưa chốt tên. Chưa khóa protocol.
+Ghi tên và phạm vi đã chốt. Tìm tài liệu vòng mới. Không xây biến số. Không lập dàn ý.
 
 ## Đã chốt
 
-- Chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải
-- Thiết kế: tiến cứu kết hợp hồi cứu
-- Xác nhận: CT hệ tiết niệu trong 1 tháng, cả hai phần
-- Kết cục chính: KC-1
-- Mẫu số: người không có phim hoặc mất theo dõi giữ lại, ghi chưa xác nhận hết sỏi
+- Tên: Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh
+- Phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn
+- Kết cục chính: KC-1, CT hệ tiết niệu trong 1 tháng
 - Kết cục phụ: KP-1, KP-2, KP-3, KP-5
-- Không chọn KP-4
+- Ngưỡng chi tiết KP-5: `TODO: Cần người dùng cung cấp`
+
+## Chưa chốt
+
+- Phác đồ thuốc vòng mới
+- Điều kiện hồi cứu với mẫu số
+- Ngưỡng an toàn chi tiết
 
 ## Ngoài phạm vi
 
-Chốt tên; sửa protocol, dictionary, SIM, bảng; lập dàn ý; mở Phase D/E/F; merge PR #2.
+Xây biến số; lập dàn ý; sửa protocol, dictionary, SIM, bảng, `library.bib`; mở lại Phase B; mở Phase D/E/F; merge PR #2.
 
 ## Kiểm tra
 
 - `python3 scripts/check_state.py --dry-run`
 - `python3 scripts/stamp_provenance.py --check`
-- Protocol, dictionary, CSV, bảng không đổi
+- Protocol, dictionary, CSV, bảng, `library.bib` không đổi

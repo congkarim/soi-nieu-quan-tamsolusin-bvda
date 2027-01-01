@@ -5,7 +5,7 @@ Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay ngư�
 
 Cập nhật lần cuối: `2027-01-01`
 
-Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Kết cục đã chốt đủ để đề xuất tên. Ô R4 bên dưới là tên cũ, chưa chốt lại. Không dùng tên cũ làm mặc định.
+Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Phác đồ thuốc vòng mới chưa khóa. Ngưỡng chi tiết an toàn KP-5: `TODO: Cần người dùng cung cấp`.
 
 ## Bắt buộc trước khi đi sâu Phase A
 
@@ -14,7 +14,7 @@ Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã ch
 | R1 | Ý tưởng nghiên cứu ban đầu | Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa khi dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng | Chính tả hoạt chất trên hồ sơ: tamsulosin |
 | R2 | Loại công trình | Đề tài cơ sở | |
 | R3 | Lĩnh vực / chuyên ngành | Thận Tiết niệu | |
-| R4 | Tên dự án chính thức | Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh | Tên chính thức đã đổi; chính tả hoạt chất: tamsulosin |
+| R4 | Tên dự án chính thức | Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh | Tên vòng mới, ghi đúng lời chủ nhiệm ngày 2027-01-01. Tên cũ có tamsulosin 0,4 mg là mốc lịch sử, không phải phác đồ đã khóa lại |
 | R4b | Thành viên nhóm nghiên cứu | Chủ nhiệm: BS CKI Nguyễn Chúc Công. Thành viên khác: TODO: Cần người dùng cung cấp | Chỉ chủ nhiệm đã được xác nhận |
 
 ## Bắt buộc trước thiết kế trong Phase A

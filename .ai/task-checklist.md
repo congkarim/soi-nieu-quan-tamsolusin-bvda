@@ -1,10 +1,11 @@
-# Checklist — A-T10
+# Checklist — A-T11
 
-- [x] Ghi tiến cứu xác nhận bằng CT hệ tiết niệu trong 1 tháng
-- [x] Ghi mẫu số: người không có phim hoặc mất theo dõi giữ lại, ghi chưa xác nhận hết sỏi
-- [x] Ghi kết cục phụ KP-1, KP-2, KP-3, KP-5; không chọn KP-4
-- [x] Đánh dấu bước kết cục đủ để đề xuất tên
-- [x] Đề xuất tên; chưa chốt tên
-- [x] Không sửa protocol, dictionary, SIM, bảng
-- [x] Không lập dàn ý; không mở D/E/F; không merge PR #2
-- [ ] Chủ nhiệm chọn tên
+- [x] Ghi tên chính thức đúng lời chủ nhiệm
+- [x] Ghi phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn
+- [x] Ghi KP-5 đã chọn; ngưỡng chi tiết an toàn là TODO, không tự đặt ngưỡng
+- [x] Bắt đầu tìm tài liệu theo tên và kết cục đã chốt
+- [x] Không dùng tên thuốc cũ làm phác đồ đã khóa
+- [x] Không xây biến số; không lập dàn ý; không sửa protocol, dictionary, SIM, bảng, `library.bib`
+- [x] Không mở lại Phase B; không mở D/E/F; không merge PR #2
+- [ ] Chủ nhiệm khóa phác đồ thuốc
+- [ ] Chủ nhiệm chốt ngưỡng an toàn KP-5

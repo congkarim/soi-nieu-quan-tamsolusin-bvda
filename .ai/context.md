@@ -2,11 +2,11 @@
 
 ## Quyết định mở lại Phase A
 
-Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Kết cục đã chốt đủ để đề xuất tên, chưa chốt tên: thiết kế tiến cứu kết hợp hồi cứu; cả hai phần xác nhận bằng CT hệ tiết niệu trong 1 tháng; kết cục chính KC-1; người không có phim hoặc mất theo dõi giữ trong mẫu số và ghi chưa xác nhận hết sỏi; kết cục phụ KP-1, KP-2, KP-3, KP-5; không chọn KP-4. Hồi cứu chỉ lấy người dùng thuốc đúng phác đồ. Phác đồ vòng mới chưa khóa lại. Câu hồi cứu trước đó chỉ nhận người có CT xác nhận hết sỏi vẫn được giữ như lời đã ghi; quan hệ với mẫu số mới cần chủ nhiệm xác nhận khi khóa protocol. Chưa lập dàn ý. File protocol chưa sửa thành bản khóa. Tên ở mục dưới là mốc cũ. Khóa `var-v1.5` / `sim-v1.6` vẫn `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Kết cục đã chốt: thiết kế tiến cứu kết hợp hồi cứu; cả hai phần xác nhận bằng CT hệ tiết niệu trong 1 tháng; kết cục chính KC-1; người không có phim hoặc mất theo dõi giữ trong mẫu số và ghi chưa xác nhận hết sỏi; kết cục phụ KP-1, KP-2, KP-3, KP-5; không chọn KP-4. Hồi cứu chỉ lấy người dùng thuốc đúng phác đồ. Phác đồ vòng mới chưa khóa lại. Câu hồi cứu trước đó chỉ nhận người có CT xác nhận hết sỏi vẫn được giữ như lời đã ghi; quan hệ với mẫu số mới cần chủ nhiệm xác nhận khi khóa protocol. Cùng ngày, chủ nhiệm chốt tên và phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. KP-5 đã chọn; ngưỡng chi tiết an toàn chưa chốt, ghi `TODO: Cần người dùng cung cấp`. Đã bắt đầu bước tìm tài liệu vòng mới trên store. Chưa xây biến số. Chưa lập dàn ý. File protocol chưa sửa thành bản khóa. Tên ở các mục sau mục Tên dự án là mốc cũ. Khóa `var-v1.5` / `sim-v1.6` vẫn `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi. Chưa mở lại Phase B; `library.bib` chưa sửa.
 
 ## Tên dự án
 
-Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh.
+Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh.
 
 Thư mục repository: `soi-nieu-quan-tamsolusin-bvda` (tên thư mục giữ như người dùng đặt; chính tả hoạt chất trên hồ sơ đề tài là **tamsulosin**).
 
