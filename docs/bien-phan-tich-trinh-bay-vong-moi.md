@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, rồi sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, rồi sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -83,12 +83,12 @@ Quyết định đã chốt:
 
 a. Kết cục chính đã khóa: hết sỏi trên CT hệ tiết niệu trong 1 tháng; ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời hồi cứu trước đó cho phép xác nhận bằng CT sau khi người bệnh tiểu ra sỏi. Lời sau đó: ngày người bệnh tiểu ra sỏi không được dùng để xác nhận hết sỏi; Không, chỉ xác nhận bằng CT. Lời mới: trạng thái đái ra sỏi là biến phân tích thêm, không đánh giá kết cục. Hồ sơ không xóa lời hồi cứu trước đó.
 b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Lời trước đó giữ người tiến cứu không có CT trong mẫu số không còn hiệu lực cho vòng này.
-c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
+c. Lời cũ giữ nguyên: “thuốc có tamsulosin theo phác đồ trên”. Lời phác đồ giữ nguyên: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Câu đã hỏi: lời hồi cứu đầu nói “thuốc có tamsulosin”, trong khi phác đồ đã chốt là tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Hồi cứu chỉ nhận người dùng đúng phác đồ đó phải không? Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.” Áp điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
 e. Đã chốt cách đọc độ thận giãn theo bốn điểm chủ nhiệm chấp nhận. Lời yêu cầu đề xuất vẫn giữ nguyên văn.
 f. Lời cũ giữ nguyên: tối đa 4 tuần (30 viên). Lời cũ giữ nguyên: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời cũ giữ nguyên: sau 1 tháng dùng thuốc. Lời mới giữ nguyên: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng. Mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Kết cục đã khóa không xóa. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
-Chưa hòa giải điểm a, điểm c và điểm d. Điểm f đã được chủ nhiệm xác nhận. Chưa sửa dictionary.
+Chưa hòa giải điểm a và điểm d. Điểm c và điểm f đã được chủ nhiệm xác nhận. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -181,6 +181,16 @@ Chủ nhiệm trả lời: Đúng.
 
 Áp vào điểm f: mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Giữ nguyên văn các lời cũ. Kết cục đã khóa không xóa. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
+## Câu hỏi đã hỏi ngày 2027-01-01 về hồi cứu và phác đồ
+
+Ghi đúng câu hỏi đã hỏi và câu trả lời. Không tự điền thêm.
+
+Câu đã hỏi: lời hồi cứu đầu nói “thuốc có tamsulosin”, trong khi phác đồ đã chốt là tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Hồi cứu chỉ nhận người dùng đúng phác đồ đó phải không?
+
+Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.”
+
+Áp điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Giữ nguyên văn lời cũ “thuốc có tamsulosin”.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
@@ -215,6 +225,8 @@ Cách đo: ghi theo thời điểm thu nhận so với lúc bắt đầu điều
 
 Lời chủ nhiệm về hồi cứu trước đó, ghi nguyên văn ý: BN có bằng chứng sỏi niệu quản đoạn xa được xác nhận bằng CT + điều trị thuốc có tamsulosin theo phác đồ trên, được xác nhận đã hết sỏi niệu quản bằng CT hệ tiết niệu sau khi dùng thuốc 1 tháng hoặc sau thời điểm BN tiểu ra sỏi.
 
+Câu đã hỏi: lời hồi cứu đầu nói “thuốc có tamsulosin”, trong khi phác đồ đã chốt là tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Hồi cứu chỉ nhận người dùng đúng phác đồ đó phải không? Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.” Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Lời cũ “thuốc có tamsulosin” giữ nguyên.
+
 Quyết định mới, ghi nguyên văn ý: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu.
 
 ### Ngày bắt đầu điều trị nội khoa
@@ -237,7 +249,9 @@ Lời chủ nhiệm về thời gian dùng thuốc, ghi nguyên văn ý: tối �
 
 Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định.
 
-Cách đo phần đã nói: đối chiếu hồ sơ với phác đồ tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Lời mới: lấy mốc 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch. Không lấy phác đồ cũ làm cách đo. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”. Điểm lệch này còn mở ở điểm c. Không tự chọn một phía.
+Câu đã hỏi: lời hồi cứu đầu nói “thuốc có tamsulosin”, trong khi phác đồ đã chốt là tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Hồi cứu chỉ nhận người dùng đúng phác đồ đó phải không? Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.”
+
+Cách đo phần đã nói: đối chiếu hồ sơ với phác đồ tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Lời mới: lấy mốc 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch. Không lấy phác đồ cũ làm cách đo. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời này giữ nguyên. Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
 
 ### Tuổi
 
@@ -559,7 +573,7 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+3. Hòa điểm a và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
 4. Xác nhận có thu biến cố bất lợi khác hay không.
 5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 

@@ -1528,6 +1528,42 @@ Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được t�
 
 Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-058 — Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg
+
+- ID: `ADR-058`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời câu về lời hồi cứu “thuốc có tamsulosin” và phác đồ đã chốt.
+
+### Phương án được chọn
+
+- Ghi đúng câu hỏi đã hỏi và câu trả lời vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Câu đã hỏi: lời hồi cứu đầu nói “thuốc có tamsulosin”, trong khi phác đồ đã chốt là tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Hồi cứu chỉ nhận người dùng đúng phác đồ đó phải không?
+- Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.”
+- Áp điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
+- Giữ nguyên văn lời cũ “thuốc có tamsulosin”.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T24.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm c không còn mở.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T23; đã ghi xác nhận mốc hết sỏi theo CT sau 30 viên; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T24; đã ghi hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -68,7 +68,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T20 | Ghi mốc 1 tháng, CT không cản quang và loại sỏi hai bên; điểm lệch 4 tuần với 1 tháng còn mở | `DONE` / `HANDOFF` |
 | A-T21 | Ghi tuyển chọn khi không muốn mổ và mốc 30 viên; phần còn khác chữ với 1 tháng còn mở | `DONE` / `HANDOFF` |
 | A-T22 | Ghi chỉ định chưa làm thủ thuật không tính là đã can thiệp; bước biến chưa đóng | `DONE` / `HANDOFF` |
-| A-T23 | Ghi chủ nhiệm trả lời Đúng: hết sỏi xác nhận bằng CT sau 30 viên; chữ 1 tháng là cách gọi mốc đó | `DOING` |
+| A-T23 | Ghi chủ nhiệm trả lời Đúng: hết sỏi xác nhận bằng CT sau 30 viên; chữ 1 tháng là cách gọi mốc đó | `DONE` / `HANDOFF` |
+| A-T24 | Ghi hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg; bước biến chưa đóng | `DOING` |
 
 ## Task Phase B
 
@@ -173,3 +174,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T21 ghi nguyên văn ý: NB mới có chỉ định can thiệp nhưng NB không muốn chỉ định ngoại khoa (chấp nhận nguy cơ và đồng ya tham gia) vẫn tuyển vào nghiên cứu; Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Chữ “đồng ya” giữ nguyên. Không đổi tiêu chuẩn loại sỏi hai bên. Không đổi mốc 30 viên thành 30 ngày hay tháng lịch. Lời cũ không xóa. Phần còn khác chữ với lời 1 tháng ghi còn mở. TODO tính can thiệp khi chỉ có chỉ định giữ nguyên lúc đó. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T22 ghi nguyên văn: Đương nhiên không tính vì NB chưa được can thiệp ngoại khoa. Chỉ định chưa làm thủ thuật không tính vào kết cục cần can thiệp. Chỉ tính khi đã được can thiệp ngoại khoa. Tuyển vào nghiên cứu khác với tính là đã can thiệp. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T23 ghi câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng. Giữ nguyên văn lời cũ. Kết cục đã khóa không xóa. Cách đo mốc xác nhận theo 30 viên. Không đổi 1 tháng thành 30 ngày hay tháng lịch. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T24 ghi câu đã hỏi về hồi cứu và phác đồ. Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.” Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Lời cũ “thuốc có tamsulosin” giữ nguyên. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.

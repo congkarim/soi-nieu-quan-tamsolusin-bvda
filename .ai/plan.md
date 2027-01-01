@@ -1,17 +1,15 @@
-# Plan — A-T23
+# Plan — A-T24
 
 ## Mục tiêu
 
-Ghi xác nhận của chủ nhiệm về mốc xác nhận hết sỏi. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi xác nhận hồi cứu chỉ nhận người dùng đúng phác đồ. Không tự điền. Không sửa dictionary. Không lập dàn ý.
 
 ## Đã ghi
 
-- Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó
-- Chủ nhiệm trả lời: Đúng
-- Điểm f: mốc xác nhận hết sỏi là CT sau khi hết 30 viên
-- Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên
-- Lời cũ giữ nguyên; kết cục đã khóa không xóa
-- Không đổi “1 tháng” thành 30 ngày hay một tháng lịch
+- Câu đã hỏi về lời hồi cứu “thuốc có tamsulosin” và phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng
+- Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.”
+- Điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng
+- Lời cũ “thuốc có tamsulosin” giữ nguyên
 
 ## Còn TODO
 
