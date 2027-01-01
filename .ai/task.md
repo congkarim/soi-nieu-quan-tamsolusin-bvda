@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T9`
+`C-T20`
 
 ## Phase
 
@@ -10,20 +10,16 @@ C — Biến số & dữ liệu
 
 ## Trạng thái
 
-`DONE` / `HANDOFF`
+`DONE`
 
 ## Mục tiêu
 
-Áp dụng quy tắc đo sỏi: mở khóa VAR/SIM, thêm biến đo CT, dẫn xuất CSV từ SIM hiện có, khóa lại, phân tích lại trên đường kính lớn nhất.
+Áp dụng rà soát trình bày: bỏ LV-2 khỏi bộ gọn; chỉnh LV-5 theo mẫu số nhóm đã đào thải; rút gọn LV-6; tách creatinin khỏi LV-7 sang bảng riêng cạnh creatinin lúc chọn; giữ các bảng chủ nhiệm yêu cầu.
 
 ## Ngoài phạm vi
 
-- Viết chương luận văn
-- Dữ liệu thật
-- Bịa kích thước A × B
-- p-value / so sánh tầng
+- Đóng phase C
 - Mở Phase D/E
-
-## Việc tiếp theo
-
-- Phase D chỉ khi người dùng yêu cầu. Không tự mở.
+- Viết chương
+- Dữ liệu thật
+- Merge PR

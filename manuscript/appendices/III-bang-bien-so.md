@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.1 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
 # PHỤ LỤC III
 ## BẢNG BIẾN SỐ
 

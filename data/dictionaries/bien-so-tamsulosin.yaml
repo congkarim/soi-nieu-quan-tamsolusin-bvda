@@ -1,21 +1,26 @@
-# Từ điển biến số — Phase C / C-T9
-# Nguồn: đề cương đã chốt + xác nhận người dùng + quy tắc đo sỏi chủ nhiệm 2026-12-31.
+# Từ điển biến số — Phase C / C-T15
+# Nguồn: đề cương đã chốt + xác nhận người dùng + quy tắc đo sỏi chủ nhiệm 2026-12-31
+# + định nghĩa sỏi đã ra chỉ khi CT xác nhận, chủ nhiệm chốt 2026-12-31
+# + bên sỏi, creatinin và Voltaren, chủ nhiệm chốt 2027-01-01.
 # Không chứa dòng người bệnh.
 
 meta:
   de_tai: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
-  task: C-T9
+  task: C-T18
   trang_thai: CONFIRMED
-  lock_var: LOCKED
-  version: var-v1.1
+  lock_var: OPEN
+  version: var-v1.5
   nguon:
     - docs/protocol/de-cuong-chi-tiet.md
     - docs/protocol/p1-van-de-pico-muc-tieu.md
     - docs/protocol/p2-thiet-ke-chon-mau.md
   nguyen_tac:
     - Chỉ biến suy ra được từ protocol đã xác nhận.
-    - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến đo CT do chủ nhiệm xác nhận ở C-T9.
+    - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến đo CT do chủ nhiệm xác nhận ở C-T9, biến ngày báo sỏi ra do chủ nhiệm chốt ở C-T12, bên sỏi, creatinin, số lần đặt Voltaren do chủ nhiệm chốt ở C-T15, và đoạn sỏi lúc chọn do chủ nhiệm chốt ở C-T18.
+    - Không đặt ngưỡng creatinin để xác định suy thận.
     - Đường kính lớn nhất là biến phân tích chính. Không lấy trung bình hai kích thước.
+    - Đơn vị phân tích là người bệnh.
+    - Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Ngày báo không thay CT.
     - Không ghi cỡ mẫu nghiên cứu; đề cương không tính cỡ mẫu.
     - Dữ liệu mô phỏng chỉ để thực hành trình bày; không phải dữ liệu người bệnh.
 
@@ -24,6 +29,8 @@ cot_csv_thu_tu:
   - nhan_du_lieu
   - tuoi_nam
   - gioi
+  - ben_soi
+  - doan_soi_luc_chon
   - soi_nq_doan_xa
   - kich_thuoc_ct_luc_chon_nguyen_ban
   - chieu_dai_soi_luc_chon_mm
@@ -31,6 +38,7 @@ cot_csv_thu_tu:
   - duong_kinh_lon_nhat_luc_chon_mm
   - co_soi_luc_chon_mm
   - ct_khong_can_quang_luc_chon
+  - creatinin_luc_chon_umol_l
   - tc_chon_soi_doan_xa_duoi_10mm
   - tc_chon_tuoi_tren_18
   - tc_chon_con_chi_dinh_noi_khoa
@@ -40,15 +48,21 @@ cot_csv_thu_tu:
   - tc_loai_nhiem_khuan_hoac_dau_hoac_than
   - tc_loai_soi_khong_dat
   - tc_loai_chong_chi_dinh_thuoc
+  - tc_loai_soi_hai_ben
   - dung_tamsulosin_0_4mg
   - harnal_ocas_sang_truoc_an
   - dung_giam_dau_khi_dau
-  - dung_thuoc_ho_tro_tong_soi_khac
+  - so_lan_dat_voltaren
+  - chuyen_ngoai_khoa_dat_voltaren_lan_3
+  - ngay_dung_dem_giam_dau
+  - dung_thuoc_ho_tro_dao_thai_soi_khac
   - ngay_bat_dau_tamsulosin
   - soi_ra_truoc_het_1_thang
+  - ngay_bao_soi_ra
   - ngay_soi_ra
   - da_dung_tamsulosin_khi_soi_ra
   - ngay_ct_sau_1_thang
+  - creatinin_ngay_ct_ket_cuc_umol_l
   - ct_sau_1_thang_khong_con_soi_nq
   - soi_da_ra
   - vi_tri_soi_con_lai
@@ -270,80 +284,92 @@ bien:
     gia_tri: {1: Có, 0: Không}
     thong_ke: Số lượng và tỷ lệ nếu mô tả
     bat_buoc: true
-    ghi_chu: Protocol chỉ xác nhận dùng thuốc giảm đau theo thực hành hiện tại khi đau. Không thêm biến tên thuốc vì người dùng xác nhận không thêm biến ngoài protocol.
+    ghi_chu: Giữ biến có hoặc không. Tên thuốc và số lần đặt ghi ở biến riêng theo quyết định chủ nhiệm 2027-01-01. Có dùng giảm đau khi số lần đặt Voltaren lớn hơn 0.
 
-  - ten: dung_thuoc_ho_tro_tong_soi_khac
-    nhan: Dùng thuốc hỗ trợ tống sỏi khác
+  - ten: dung_thuoc_ho_tro_dao_thai_soi_khac
+    nhan: Dùng thuốc hỗ trợ đào thải sỏi khác
     kieu: binary
     vai_tro: thuoc_dung_kem
-    nguon_protocol: Không dùng thuốc hỗ trợ tống sỏi khác
+    nguon_protocol: Không dùng thuốc hỗ trợ đào thải sỏi khác
     gia_tri: {1: Có, 0: Không}
     bat_buoc: true
-    ghi_chu: Protocol đã xác nhận không dùng thuốc hỗ trợ tống sỏi khác. Biến này để ghi nhận lệch protocol nếu xảy ra.
+    ghi_chu: Protocol đã xác nhận không dùng thuốc hỗ trợ đào thải sỏi khác. Biến này để ghi nhận lệch protocol nếu xảy ra.
 
   - ten: ngay_bat_dau_tamsulosin
     nhan: Ngày bắt đầu dùng tamsulosin
     kieu: date
     vai_tro: theo_doi
-    nguon_protocol: Kết cục phụ là số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+    nguon_protocol: Kết cục phụ là số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra
     dinh_dang: YYYY-MM-DD
     bat_buoc: true
 
   - ten: soi_ra_truoc_het_1_thang
-    nhan: Sỏi ra trước hết 1 tháng
+    nhan: Người bệnh báo sỏi ra trước hết 1 tháng
     kieu: binary
     vai_tro: theo_doi
-    nguon_protocol: Nếu sỏi ra trước hết 1 tháng thì dừng tamsulosin và ghi thời điểm sỏi ra
-    gia_tri: {1: Có, 0: Không}
+    nguon_protocol: Nếu người bệnh báo sỏi ra trước hết 1 tháng thì dừng tamsulosin và ghi ngày báo
+    gia_tri: {1: Có báo ra trước hết 1 tháng, 0: Không báo ra trước hết 1 tháng}
     bat_buoc: true
+    ghi_chu: Ngày báo dùng để dừng thuốc và chỉ định CT ngay khi báo. Không dùng ngày báo để ghi sỏi đã ra.
 
-  - ten: ngay_soi_ra
-    nhan: Ngày ghi nhận sỏi ra
+  - ten: ngay_bao_soi_ra
+    nhan: Ngày người bệnh báo sỏi ra
     kieu: date
     vai_tro: theo_doi
-    nguon_protocol: Ghi thời điểm sỏi ra
+    nguon_protocol: Ngày báo vẫn ghi để dừng thuốc, không thay CT
     dinh_dang: YYYY-MM-DD
     bat_buoc: false
-    cach_ghi: Ngày người bệnh báo sỏi ra, hoặc ngày khám
-    ghi_chu: Để trống nếu sỏi chưa ra. Người dùng xác nhận ghi theo ngày người bệnh báo hoặc ngày khám. Không thêm biến nguồn ngày.
+    cach_ghi: Ngày người bệnh báo sỏi ra
+    ghi_chu: Để trống nếu người bệnh không báo sỏi ra. Ngày báo không thay CT xác nhận và không dùng làm mốc kết cục phụ.
+
+  - ten: ngay_soi_ra
+    nhan: Ngày CT xác nhận sỏi đã ra
+    kieu: date
+    vai_tro: ket_cuc_phu
+    nguon_protocol: Kết cục phụ lấy ngày CT xác nhận, không lấy ngày báo
+    dinh_dang: YYYY-MM-DD
+    bat_buoc: false
+    cach_ghi: Ngày CT tiết niệu không cản quang xác nhận không còn sỏi niệu quản
+    ghi_chu: Bằng ngày CT kết cục khi soi_da_ra=1. Để trống nếu chưa có CT xác nhận không còn sỏi. Không lấy ngày báo.
 
   - ten: da_dung_tamsulosin_khi_soi_ra
-    nhan: Đã dừng tamsulosin khi sỏi ra sớm
+    nhan: Đã dừng tamsulosin khi người bệnh báo sỏi ra sớm
     kieu: binary
     vai_tro: theo_doi
-    nguon_protocol: Nếu sỏi ra trước hết 1 tháng thì dừng tamsulosin
+    nguon_protocol: Nếu người bệnh báo sỏi ra trước hết 1 tháng thì dừng tamsulosin
     gia_tri: {1: Đã dừng, 0: Không áp dụng hoặc chưa dừng}
     bat_buoc: false
+    ghi_chu: Dừng thuốc theo ngày báo. Dừng thuốc không thay CT xác nhận sỏi đã ra.
 
   - ten: ngay_ct_sau_1_thang
-    nhan: Ngày CT tiết niệu không cản quang sau 1 tháng dùng thuốc
+    nhan: Ngày CT tiết niệu không cản quang kết cục
     kieu: date
     vai_tro: ket_cuc
-    nguon_protocol: CT tiết niệu sau 1 tháng dùng thuốc
+    nguon_protocol: Báo ra trước 1 tháng thì CT ngay khi báo; chưa báo ra thì CT ở mốc 1 tháng
     cach_do: CT tiết niệu không cản quang
     dinh_dang: YYYY-MM-DD
     bat_buoc: false
-    ghi_chu: Không bắt buộc CT sau 1 tháng nếu sỏi đã ra. Bắt buộc khi sỏi chưa ra, để đánh giá vị trí và cỡ.
+    ghi_chu: Giữ tên cột cũ để bảng và script còn dùng được. Ngày này là ngày CT kết cục, không bắt buộc luôn là sau 1 tháng. Người báo ra trước 1 tháng thì CT ngay khi báo. Người chưa báo ra thì CT ở mốc 1 tháng. Để trống nếu chưa chụp; không bịa ngày CT.
 
   - ten: ct_sau_1_thang_khong_con_soi_nq
-    nhan: CT tiết niệu không cản quang sau 1 tháng không còn sỏi niệu quản
+    nhan: CT tiết niệu không cản quang kết cục không còn sỏi niệu quản
     kieu: binary
     vai_tro: ket_cuc_chinh
-    nguon_protocol: Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản
+    nguon_protocol: Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản
     cach_do: CT tiết niệu không cản quang
     gia_tri: {1: Không còn sỏi niệu quản, 0: Còn sỏi niệu quản}
     bat_buoc: false
-    ghi_chu: Để trống nếu sỏi đã ra và không chụp CT sau 1 tháng.
+    ghi_chu: Để trống nếu chưa có CT. Không ghi 1 khi thiếu CT.
 
   - ten: soi_da_ra
     nhan: Sỏi đã ra
     kieu: binary
     vai_tro: ket_cuc_chinh
-    nguon_protocol: Sỏi đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản
+    nguon_protocol: Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản
     gia_tri: {1: Đã ra, 0: Chưa ra}
     thong_ke: Số lượng và tỷ lệ
     bat_buoc: true
-    ghi_chu: "Nếu sỏi đã ra theo ngày người bệnh báo hoặc ngày khám: soi_da_ra=1 và không bắt buộc CT sau 1 tháng. Nếu sỏi chưa ra: đánh giá bằng CT tiết niệu không cản quang sau 1 tháng; không còn sỏi niệu quản thì soi_da_ra=1."
+    ghi_chu: "soi_da_ra=1 chỉ khi CT kết cục xác nhận không còn sỏi niệu quản. Người báo ra nhưng không có CT: soi_da_ra=0; không bịa CT. Ngày báo không làm soi_da_ra=1."
 
   - ten: vi_tri_soi_con_lai
     nhan: Vị trí sỏi còn lại trên CT tiết niệu không cản quang
@@ -427,7 +453,7 @@ bien:
     bat_buoc: false
 
   - ten: so_ngay_den_khi_soi_ra
-    nhan: Số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra
+    nhan: Số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra
     kieu: integer
     don_vi: ngày
     vai_tro: ket_cuc_phu
@@ -435,24 +461,97 @@ bien:
     cong_thuc: ngay_soi_ra - ngay_bat_dau_tamsulosin
     thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
     bat_buoc: false
-    ghi_chu: Để trống nếu sỏi chưa ra.
+    ghi_chu: ngay_soi_ra là ngày CT xác nhận. Không lấy ngày báo. Để trống nếu sỏi chưa ra hoặc chưa có CT xác nhận.
+
+  - ten: ben_soi
+    nhan: Bên sỏi lúc chọn
+    kieu: categorical
+    vai_tro: dac_diem_nen
+    nguon_protocol: Chủ nhiệm chốt 2027-01-01; CT lúc chọn
+    gia_tri: {trai: Trái, phai: Phải}
+    thong_ke: Số lượng và tỷ lệ
+    bat_buoc: true
+    ghi_chu: Chỉ trái hoặc phải. Không nhận sỏi hai bên.
+
+  - ten: doan_soi_luc_chon
+    nhan: Đoạn sỏi lúc chọn
+    kieu: categorical
+    vai_tro: dac_diem_soi
+    nguon_protocol: Chủ nhiệm chốt 2027-01-01; đoạn xa gồm đoạn chậu và đoạn sát bàng quang
+    gia_tri: {doan_chau: Đoạn chậu, doan_sat_bang_quang: Đoạn sát bàng quang}
+    thong_ke: Số lượng và tỷ lệ
+    bat_buoc: true
+    ghi_chu: "Chỉ nhận hai mức trong nhóm đoạn xa: đoạn chậu hoặc đoạn sát bàng quang."
+
+  - ten: creatinin_luc_chon_umol_l
+    nhan: Creatinin lúc chọn, µmol/L
+    kieu: numeric
+    vai_tro: dac_diem_nen
+    nguon_protocol: Chủ nhiệm chốt 2027-01-01
+    don_vi: µmol/L
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: true
+    ghi_chu: Không đặt ngưỡng suy thận.
+
+  - ten: tc_loai_soi_hai_ben
+    nhan: Tiêu chuẩn loại sỏi hai bên
+    kieu: binary
+    vai_tro: tieu_chuan_loai
+    nguon_protocol: Sỏi hai bên là chỉ định ngoại khoa
+    gia_tri: {1: Có, 0: Không}
+    bat_buoc: true
+
+  - ten: so_lan_dat_voltaren
+    nhan: Số lần đặt Voltaren 100 mg hậu môn
+    kieu: integer
+    vai_tro: thuoc_dung_kem
+    nguon_protocol: Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: true
+    ghi_chu: Đếm từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc. Chỉ đếm khi không quá 2 lần mỗi ngày.
+
+  - ten: chuyen_ngoai_khoa_dat_voltaren_lan_3
+    nhan: Chuyển ngoại khoa vì cần đặt Voltaren lần thứ 3 trong ngày
+    kieu: binary
+    vai_tro: thuoc_dung_kem
+    nguon_protocol: Cần lần thứ 3 trong ngày thì chuyển ngoại khoa
+    gia_tri: {1: Có, 0: Không}
+    bat_buoc: true
+
+  - ten: ngay_dung_dem_giam_dau
+    nhan: Ngày kết thúc khoảng đếm số lần đặt Voltaren
+    kieu: date
+    vai_tro: thuoc_dung_kem
+    nguon_protocol: Ngày CT kết cục, hoặc ngày dừng thuốc nếu chuyển ngoại khoa
+    bat_buoc: true
+
+  - ten: creatinin_ngay_ct_ket_cuc_umol_l
+    nhan: Creatinin ngày CT kết cục, µmol/L
+    kieu: numeric
+    vai_tro: theo_doi
+    nguon_protocol: Chủ nhiệm chốt 2027-01-01
+    don_vi: µmol/L
+    thong_ke: Biến định lượng; trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch
+    bat_buoc: true
+    ghi_chu: Lấy ngày CT kết cục. Không đặt ngưỡng suy thận.
 
 khong_dua_vao_dictionary:
-  - Người dùng xác nhận không thêm biến ngoài protocol.
-  - Bên sỏi trái/phải
-  - Số viên sỏi hoặc sỏi hai bên
+  - Người dùng xác nhận không thêm biến ngoài protocol, trừ biến ngày báo sỏi ra, biến đo CT, bên sỏi, creatinin, số lần đặt Voltaren và đoạn sỏi lúc chọn đã được chủ nhiệm chốt.
+  - Siêu âm hoặc phương tiện xác nhận sỏi ra khác CT tiết niệu không cản quang
+  - Số viên sỏi
   - Mức độ ứ nước thận
   - Điểm đau, IPSS, hoặc thang điểm triệu chứng
   - Tỷ trọng sỏi HU
   - Biến cố bất lợi ngoài tiêu chuẩn loại đã xác nhận
   - Mất theo dõi / bỏ cuộc
   - Khoa hoặc buồng tuyển cụ thể
-  - Tên thuốc giảm đau cụ thể
+  - Ngưỡng creatinin để xác định suy thận
   - Nhãn tamsulosin đang lưu hành tại Việt Nam
 
 thong_ke_da_xac_nhan:
-  - Một nhóm; không kiểm định so sánh; không ghi mức ý nghĩa; không p-value.
-  - Sỏi đã ra sau 1 tháng: số lượng và tỷ lệ.
-  - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang.
-  - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ cho thấy lệch.
+  - Một nhóm. Bảng mô tả chính không kiểm định so sánh. Bảng so sánh tỷ lệ đào thải theo nhóm dùng p-value chỉ để tham khảo trình bày trên dữ liệu SIM.
+  - Sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản: số lượng và tỷ lệ.
+  - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi đường kính lớn nhất trên CT không cản quang.
+  - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ cho thấy lệch. Creatinin và số lần đặt Voltaren dùng cùng quy tắc. Không phân loại creatinin theo ngưỡng suy thận.
   - Cỡ sỏi phân tích theo đường kính lớn nhất. Không lấy trung bình hai kích thước CT.
+  - Đơn vị phân tích: người bệnh. Kết cục phụ lấy ngày CT xác nhận, không lấy ngày báo.

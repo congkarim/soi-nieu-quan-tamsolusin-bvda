@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.1 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
 # Thông tin cần người dùng cung cấp
 
 Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay người dùng.
@@ -29,9 +29,9 @@ Cập nhật lần cuối: `2026-12-31`
 
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
-| R10 | Dữ liệu hiện có | Dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau | Profile SIM; `LOCK-SIM` `sim-v1.1`; chưa có dữ liệu thật; không mở Phase F |
+| R10 | Dữ liệu hiện có | Dùng dữ liệu mô phỏng để hiểu cách trình bày kết quả nghiên cứu; dữ liệu thật sẽ báo sau | Profile SIM; `LOCK-SIM` `sim-v1.3`; chưa có dữ liệu thật; không mở Phase F |
 | R11 | Công cụ thống kê | Python (mặc định ADR-007) | Xác nhận lại nếu khác |
-| R12 | Kế hoạch thống kê / biến số | Kế hoạch thống kê mô tả đã đồng ý: số lượng và tỷ lệ sỏi đã ra sau 1 tháng; với sỏi chưa ra, mô tả thay đổi đoạn gần–đoạn xa và thay đổi cỡ trên CT không cản quang; biến định lượng dùng trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch; không kiểm định so sánh vì một nhóm. Phân bố lệch: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn. Dictionary C-T9 tại `data/dictionaries/bien-so-tamsulosin.yaml`; chủ nhiệm xác nhận quy tắc đo sỏi, đường kính lớn nhất là biến phân tích chính | LOCK-VAR `var-v1.1`; LOCK-SIM `sim-v1.1` |
+| R12 | Kế hoạch thống kê / biến số | Kế hoạch thống kê mô tả đã đồng ý: số lượng và tỷ lệ sỏi đã ra khi CT xác nhận; với sỏi chưa ra, mô tả thay đổi đoạn gần–đoạn xa và thay đổi đường kính lớn nhất trên CT không cản quang; biến định lượng dùng trung bình và độ lệch chuẩn, hoặc trung vị nếu phân bố lệch; không kiểm định so sánh vì một nhóm. Phân bố lệch: dùng trung vị khi biểu đồ cho thấy lệch; nếu không thì dùng trung bình và độ lệch chuẩn. Dictionary C-T12 tại `data/dictionaries/bien-so-tamsulosin.yaml`; chủ nhiệm xác nhận quy tắc đo sỏi, đường kính lớn nhất là biến phân tích chính; sỏi đã ra chỉ khi CT xác nhận | LOCK-VAR `var-v1.2`; LOCK-SIM `sim-v1.3` |
 
 ## Bắt buộc trước Phase E (đóng gói bản SIM)
 

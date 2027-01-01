@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Phân tích mô tả bản SIM sim-v1.1 cho đề tài tamsulosin.
+"""Phân tích mô tả bản SIM đang LOCK-SIM cho đề tài tamsulosin.
 
 Chỉ đọc CSV đã LOCK-SIM và dictionary đã LOCK-VAR.
-Không kiểm định so sánh. Không tính p-value. Không hồi quy. Không Kaplan–Meier.
+Bảng mô tả chính không kiểm định so sánh, không hồi quy, không Kaplan–Meier.
+Có một bảng so sánh tỷ lệ đào thải theo nhóm lúc chọn trên dữ liệu SIM với giá trị p tham khảo.
 KTC 95% chỉ cho một tỷ lệ (Wilson) hoặc một trung vị (khoảng nhị thức), không so sánh tầng.
 Mọi số là mô phỏng — không phải kết quả nghiên cứu thật.
 
@@ -26,6 +27,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import yaml
+from scipy.stats import chi2_contingency
+from scipy.stats import fisher_exact
 from scipy.stats import skew as scipy_skew
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -45,30 +48,55 @@ from stats_mo_ta import (  # noqa: E402
     wilson_ci_pct,
 )
 
-DEFAULT_CSV = ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv"
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
 DEFAULT_STATE = ROOT / ".ai" / "state.yaml"
-DATA_VERSION = "sim-v1.1"
+
+
+def load_sim_lock() -> dict:
+    with DEFAULT_STATE.open(encoding="utf-8") as f:
+        state = yaml.safe_load(f)
+    sim = (state.get("locks") or {}).get("sim") or {}
+    if not sim.get("version") or not sim.get("source"):
+        raise SystemExit("LOCK-SIM thiếu version hoặc source")
+    return sim
+
+
+SIM_LOCK = load_sim_lock()
+DATA_VERSION = str(SIM_LOCK["version"])
+DEFAULT_CSV = ROOT / str(SIM_LOCK["source"])
 
 TABLES = [
-    ("3.1", "bang-3-1-tuoi-gioi.md", "Bảng 3.1. Đặc điểm tuổi và giới của người bệnh sỏi niệu quản đoạn xa tại thời điểm chọn vào"),
-    ("3.2", "bang-3-2-co-soi-luc-chon.md", "Bảng 3.2. Đường kính lớn nhất sỏi lúc chọn trên CT tiết niệu không cản quang, gồm phân tầng dưới 5 mm và từ 5 mm đến dưới 10 mm"),
-    ("3.3", "bang-3-3-tuoi-co-theo-gioi.md", "Bảng 3.3. Tuổi và cỡ sỏi lúc chọn theo giới ở người bệnh sỏi niệu quản đoạn xa"),
-    ("3.4", "bang-3-4-tuoi-co-theo-nhom-tuoi.md", "Bảng 3.4. Tuổi và cỡ sỏi lúc chọn theo nhóm tuổi ở người bệnh sỏi niệu quản đoạn xa"),
-    ("3.5", "bang-3-5-tuan-thu.md", "Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin"),
-    ("3.6", "bang-3-6-giam-dau.md", "Bảng 3.6. Dùng thuốc giảm đau khi đau trong thời gian theo dõi"),
-    ("3.7", "bang-3-7-soi-da-ra.md", "Bảng 3.7. Sỏi niệu quản đã ra trong 1 tháng dùng tamsulosin"),
-    ("3.8", "bang-3-8-soi-da-ra-theo-tuoi.md", "Bảng 3.8. Sỏi niệu quản đã ra theo nhóm tuổi trong 1 tháng dùng tamsulosin"),
-    ("3.9", "bang-3-9-soi-da-ra-theo-gioi.md", "Bảng 3.9. Sỏi niệu quản đã ra theo giới trong 1 tháng dùng tamsulosin"),
-    ("3.10", "bang-3-10-soi-da-ra-theo-co.md", "Bảng 3.10. Sỏi niệu quản đã ra theo tầng cỡ sỏi lúc chọn trong 1 tháng dùng tamsulosin"),
-    ("3.11", "bang-3-11-soi-da-ra-theo-giam-dau.md", "Bảng 3.11. Sỏi niệu quản đã ra theo dùng giảm đau khi đau trong 1 tháng dùng tamsulosin"),
+    ("3.1", "bang-3-1-tuoi-gioi.md", "Bảng 3.1. Tuổi và giới của người bệnh sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu"),
+    ("3.2", "bang-3-2-co-soi-luc-chon.md", "Bảng 3.2. Đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn trên CT tiết niệu không cản quang"),
+    ("3.3", "bang-3-3-tuoi-co-theo-gioi.md", "Bảng 3.3. Tuổi và đường kính lớn nhất lúc chọn theo giới"),
+    ("3.4", "bang-3-4-tuoi-co-theo-nhom-tuoi.md", "Bảng 3.4. Tuổi và đường kính lớn nhất lúc chọn theo nhóm tuổi trình bày"),
+    ("3.5", "bang-3-5-tuan-thu.md", "Bảng 3.5. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin 0,4 mg"),
+    ("3.6", "bang-3-6-giam-dau.md", "Bảng 3.6. Dùng thuốc giảm đau khi đau trong thời gian dùng tamsulosin"),
+    ("3.7", "bang-3-7-soi-da-ra.md", "Bảng 3.7. Tỷ lệ sỏi niệu quản đoạn xa đã ra sau khi dùng tamsulosin"),
+    ("3.8", "bang-3-8-soi-da-ra-theo-tuoi.md", "Bảng 3.8. Sỏi niệu quản đã ra theo nhóm tuổi trình bày"),
+    ("3.9", "bang-3-9-soi-da-ra-theo-gioi.md", "Bảng 3.9. Sỏi niệu quản đã ra theo giới"),
+    ("3.10", "bang-3-10-soi-da-ra-theo-co.md", "Bảng 3.10. Sỏi niệu quản đã ra theo tầng đường kính lớn nhất lúc chọn"),
+    ("3.11", "bang-3-11-soi-da-ra-theo-giam-dau.md", "Bảng 3.11. Sỏi niệu quản đã ra theo dùng thuốc giảm đau khi đau"),
     ("3.12", "bang-3-12-co-soi-theo-ket-cuc.md", "Bảng 3.12. Đường kính lớn nhất lúc chọn ở nhóm sỏi đã ra và nhóm sỏi chưa ra"),
-    ("3.13", "bang-3-13-so-ngay-soi-ra.md", "Bảng 3.13. Số ngày đến khi sỏi ra, chung và theo tầng cỡ sỏi lúc chọn"),
-    ("3.14", "bang-3-14-moc-tich-luy.md", "Bảng 3.14. Phân bố thời điểm sỏi ra theo mốc tích lũy đến ngày 7, 14, 21 và 30"),
-    ("3.15", "bang-3-15-soi-chua-ra-vi-tri.md", "Bảng 3.15. Vị trí sỏi còn lại và thay đổi đoạn ở nhóm sỏi chưa ra sau 1 tháng"),
-    ("3.16", "bang-3-16-co-soi-chua-ra.md", "Bảng 3.16. Cỡ sỏi và thay đổi cỡ khi chưa ra, chung và theo vị trí còn lại"),
-    ("3.17", "bang-3-17-ket-cuc-theo-co.md", "Bảng 3.17. Kết cục theo tầng cỡ sỏi lúc chọn: đã ra, còn đoạn xa, chuyển đoạn gần"),
-    ("3.18", "bang-3-18-khoang-theo-doi.md", "Bảng 3.18. Khoảng theo dõi từ lúc bắt đầu thuốc đến khi sỏi ra hoặc đến ngày CT"),
+    ("3.13", "bang-3-13-so-ngay-soi-ra.md", "Bảng 3.13. Số ngày từ lúc bắt đầu dùng tamsulosin đến khi sỏi niệu quản ra"),
+    ("3.14", "bang-3-14-moc-tich-luy.md", "Bảng 3.14. Số sỏi đã ra tích lũy theo mốc ngày 7, 14, 21 và 30"),
+    ("3.15", "bang-3-15-soi-chua-ra-vi-tri.md", "Bảng 3.15. Vị trí sỏi còn lại trên CT sau 1 tháng ở người bệnh sỏi chưa ra"),
+    ("3.16", "bang-3-16-co-soi-chua-ra.md", "Bảng 3.16. Đường kính lớn nhất và thay đổi đường kính ở người bệnh sỏi chưa ra"),
+    ("3.17", "bang-3-17-ket-cuc-theo-co.md", "Bảng 3.17. Kết cục theo tầng đường kính lớn nhất lúc chọn"),
+    ("3.18", "bang-3-18-khoang-theo-doi.md", "Bảng 3.18. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến khi sỏi ra hoặc đến ngày CT"),
+    ("3.19", "bang-3-19-chieu-dai-rong-ct.md", "Bảng 3.19. Chiều dài và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang"),
+]
+LV_TABLES = [
+    ("LV-1", "bang-lv-1-dac-diem-nguoi-benh.md", "Bảng LV-1. Đặc điểm người bệnh lúc chọn vào nghiên cứu"),
+    ("LV-1B", "bang-lv-1b-dac-diem-soi.md", "Bảng LV-1b. Đặc điểm sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu"),
+    ("LV-1C", "bang-lv-1c-creatinin-luc-chon-va-ct-ket-cuc.md", "Bảng LV-1c. Creatinin lúc chọn và ngày CT kết cục"),
+    ("LV-2", "bang-lv-2-mo-ta-do-ct.md", "Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính"),
+    ("LV-3", "bang-lv-3-tuan-thu-giam-dau.md", "Bảng LV-3. Dùng giảm đau trong thời gian điều trị"),
+    ("LV-4", "bang-lv-4-soi-da-ra.md", "Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa"),
+    ("LV-4B", "bang-lv-4b-so-sanh-ty-le-dao-thai.md", "Bảng LV-4b. So sánh tỷ lệ đào thải sỏi khi CT xác nhận theo nhóm lúc chọn"),
+    ("LV-5", "bang-lv-5-so-ngay-va-moc.md", "Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa"),
+    ("LV-6", "bang-lv-6-soi-chua-ra.md", "Bảng LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được"),
+    ("LV-7", "bang-lv-7-khoang-theo-doi.md", "Bảng LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả"),
 ]
 
 def sha256_file(path: Path) -> str:
@@ -112,12 +140,25 @@ def footnote(n: int) -> str:
     return (
         f"Chú thích: Số liệu SIM / mô phỏng từ bộ `{DATA_VERSION}`. "
         f"n = {n} không phải cỡ mẫu nghiên cứu. "
-        "Không kiểm định so sánh, không p-value. "
+        "Các bảng mô tả chính không kiểm định so sánh. "
         f"KTC 95% một tỷ lệ: phương pháp {WILSON_NAME}. "
         f"KTC 95% một trung vị: {MEDIAN_CI_NAME}. "
         "KTC không dùng để so sánh tầng. "
         "Không dùng để kết luận."
     )
+
+
+def dau_tru_trinh_bay(text: str) -> str:
+    """Đổi dấu trừ ASCII đứng trước chữ số thành dấu trừ typographic trên bảng LV."""
+    chars: list[str] = []
+    for i, ch in enumerate(text):
+        if ch == "-" and i + 1 < len(text) and text[i + 1].isdigit():
+            prev = text[i - 1] if i else ""
+            if prev == "" or prev in " ([:":
+                chars.append("−")
+                continue
+        chars.append(ch)
+    return "".join(chars)
 
 
 def md_table(title: str, headers: list[str], rows: list[list[str]], extra: str | None, n: int) -> str:
@@ -129,6 +170,31 @@ def md_table(title: str, headers: list[str], rows: list[list[str]], extra: str |
         parts.extend([extra, ""])
     parts.extend([footnote(n), ""])
     return "\n".join(parts)
+
+
+def p_text(p_val: float | None) -> str:
+    if p_val is None or np.isnan(p_val):
+        return "—"
+    if p_val < 0.001:
+        return "< 0,001"
+    return vn_num(p_val, 3)
+
+
+def compare_pass_rate(df: pd.DataFrame, col: str, low: str, high: str) -> tuple[int, int, int, int, str]:
+    g_low = df[df[col] == low]
+    g_high = df[df[col] == high]
+    low_pass = int((g_low["soi_da_ra"] == 1).sum())
+    low_fail = int((g_low["soi_da_ra"] == 0).sum())
+    high_pass = int((g_high["soi_da_ra"] == 1).sum())
+    high_fail = int((g_high["soi_da_ra"] == 0).sum())
+    table = np.array([[low_pass, low_fail], [high_pass, high_fail]])
+    if (table < 5).any():
+        _odds, p_val = fisher_exact(table)
+        test_name = "Fisher exact"
+    else:
+        _chi2, p_val, _dof, _exp = chi2_contingency(table, correction=False)
+        test_name = "Chi-square Pearson"
+    return low_pass, low_fail, high_pass, high_fail, f"{p_text(float(p_val))} ({test_name})"
 
 
 def write_text(path: Path, text: str) -> None:
@@ -313,9 +379,10 @@ def bind_analysis_size(df: pd.DataFrame) -> pd.DataFrame:
 def prepare(df: pd.DataFrame) -> pd.DataFrame:
     out = bind_analysis_size(df)
     out["ngay_bd"] = pd.to_datetime(out["ngay_bat_dau_tamsulosin"])
+    out["ngay_bao"] = pd.to_datetime(out["ngay_bao_soi_ra"]) if "ngay_bao_soi_ra" in out.columns else pd.NaT
     out["ngay_ra"] = pd.to_datetime(out["ngay_soi_ra"])
     out["ngay_ct"] = pd.to_datetime(out["ngay_ct_sau_1_thang"])
-    out["ngay_moc"] = out["ngay_ra"].fillna(out["ngay_ct"])
+    out["ngay_moc"] = out["ngay_ct"].fillna(out["ngay_ra"])
     out["khoang_theo_doi"] = (out["ngay_moc"] - out["ngay_bd"]).dt.days
     out["nhom_tuoi"] = age_group(out["tuoi_nam"])
     out["tang_co"] = size_group(out["co_soi_luc_chon_mm"])
@@ -367,6 +434,13 @@ def collect_series(df: pd.DataFrame) -> dict[str, pd.Series]:
         "khoang": df["khoang_theo_doi"],
         "khoang_pass": passed["khoang_theo_doi"],
         "khoang_fail": unpassed["khoang_theo_doi"],
+        "dai0": df["chieu_dai_soi_luc_chon_mm"],
+        "rong0": df["chieu_rong_soi_luc_chon_mm"],
+        "dai1": unpassed["chieu_dai_soi_sau_theo_doi_mm"],
+        "rong1": unpassed["chieu_rong_soi_sau_theo_doi_mm"],
+        "cr0": df["creatinin_luc_chon_umol_l"],
+        "cr1": df["creatinin_ngay_ct_ket_cuc_umol_l"],
+        "voltaren": df["so_lan_dat_voltaren"],
     }
     for key, label in [("19–40", "19_40"), ("41–60", "41_60"), ("≥ 61", "ge61")]:
         sub = df[df["nhom_tuoi"] == key]
@@ -383,9 +457,21 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "tuoi_nam",
         "gioi",
         "duong_kinh_lon_nhat_luc_chon_mm",
+        "chieu_dai_soi_luc_chon_mm",
+        "chieu_rong_soi_luc_chon_mm",
         "co_soi_luc_chon_mm",
         "soi_da_ra",
         "dung_giam_dau_khi_dau",
+        "ngay_bao_soi_ra",
+        "ngay_ct_sau_1_thang",
+        "ct_sau_1_thang_khong_con_soi_nq",
+        "ben_soi",
+        "creatinin_luc_chon_umol_l",
+        "creatinin_ngay_ct_ket_cuc_umol_l",
+        "so_lan_dat_voltaren",
+        "chuyen_ngoai_khoa_dat_voltaren_lan_3",
+        "ngay_dung_dem_giam_dau",
+        "tc_loai_soi_hai_ben",
     ):
         if col not in df.columns:
             raise SystemExit(f"CSV thiếu cột {col}")
@@ -396,6 +482,48 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             raise SystemExit(f"Dictionary {col} không ghi thống kê định lượng đã khóa")
 
     df = prepare(df)
+    passed_mask = df["soi_da_ra"] == 1
+    ct_clear = pd.to_numeric(df["ct_sau_1_thang_khong_con_soi_nq"], errors="coerce")
+    if (passed_mask & df["ngay_ct"].isna()).any():
+        raise SystemExit("Dòng sỏi đã ra thiếu CT xác nhận — không bịa CT")
+    if (passed_mask & (ct_clear != 1)).any():
+        raise SystemExit("Dòng sỏi đã ra không có CT xác nhận không còn sỏi niệu quản")
+    if (passed_mask & (df["ngay_ra"] != df["ngay_ct"])).any():
+        raise SystemExit("Ngày sỏi đã ra phải bằng ngày CT xác nhận")
+    days_num = pd.to_numeric(df["so_ngay_den_khi_soi_ra"], errors="coerce")
+    expected_days = (df["ngay_ct"] - df["ngay_bd"]).dt.days
+    if (passed_mask & (days_num != expected_days)).any():
+        raise SystemExit("Số ngày đào thải sỏi phải lấy ngày CT xác nhận")
+    report_no_ct = df["ngay_bao"].notna() & df["ngay_ct"].isna()
+    if (report_no_ct & passed_mask).any():
+        raise SystemExit("Báo ra nhưng không có CT thì không được ghi đã ra")
+    if not df["ben_soi"].isin(["trai", "phai"]).all():
+        raise SystemExit("Bên sỏi chỉ nhận trái hoặc phải")
+    if (pd.to_numeric(df["tc_loai_soi_hai_ben"], errors="coerce") != 0).any():
+        raise SystemExit("Mẫu phân tích không nhận sỏi hai bên")
+    creat0 = pd.to_numeric(df["creatinin_luc_chon_umol_l"], errors="coerce")
+    creat1 = pd.to_numeric(df["creatinin_ngay_ct_ket_cuc_umol_l"], errors="coerce")
+    if creat0.isna().any() or creat1.isna().any() or (creat0 <= 0).any() or (creat1 <= 0).any():
+        raise SystemExit("Creatinin thiếu hoặc không dương — không bịa số và không đặt ngưỡng")
+    volt = pd.to_numeric(df["so_lan_dat_voltaren"], errors="coerce")
+    switch = pd.to_numeric(df["chuyen_ngoai_khoa_dat_voltaren_lan_3"], errors="coerce")
+    pain = pd.to_numeric(df["dung_giam_dau_khi_dau"], errors="coerce")
+    if volt.isna().any() or (volt < 0).any() or ((volt % 1) != 0).any():
+        raise SystemExit("Số lần đặt Voltaren phải là số nguyên không âm")
+    if not switch.isin([0, 1]).all():
+        raise SystemExit("Cờ chuyển ngoại khoa vì Voltaren lần 3 không hợp lệ")
+    if ((pain == 1) != (volt > 0)).any():
+        raise SystemExit("Dùng giảm đau khi đau phải khớp số lần đặt Voltaren")
+    end_count = pd.to_datetime(df["ngay_dung_dem_giam_dau"], errors="coerce")
+    if end_count.isna().any():
+        raise SystemExit("Thiếu ngày kết thúc khoảng đếm Voltaren")
+    if (switch == 0).any() and (end_count[switch == 0] != df.loc[switch == 0, "ngay_ct"]).any():
+        raise SystemExit("Không chuyển ngoại khoa thì ngày hết đếm phải là ngày CT kết cục")
+    inclusive_days = (end_count - df["ngay_bd"]).dt.days + 1
+    if (inclusive_days < 1).any():
+        raise SystemExit("Khoảng đếm Voltaren không hợp lệ")
+    if (volt > 2 * inclusive_days).any():
+        raise SystemExit("Số lần đặt Voltaren vượt tối đa 2 lần mỗi ngày")
     n = int(len(df))
     passed = df[df["soi_da_ra"] == 1]
     unpassed = df[df["soi_da_ra"] == 0]
@@ -417,6 +545,13 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "co0": "Đường kính lớn nhất (mm)",
         "days": "Số ngày",
         "khoang": "Số ngày",
+        "dai0": "Chiều dài (mm)",
+        "rong0": "Chiều rộng (mm)",
+        "dai1": "Chiều dài (mm)",
+        "rong1": "Chiều rộng (mm)",
+        "cr0": "Creatinin (µmol/L)",
+        "cr1": "Creatinin (µmol/L)",
+        "voltaren": "Số lần đặt",
     }
     for key, series in series_map.items():
         fig_name = f"hinh-phan-bo-{key.replace('_', '-')}.png"
@@ -428,7 +563,12 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         )
         decisions[key] = decide_skew(series)
         decisions[key]["hinh"] = fig_name
-        summaries[key] = summarize(series, key, decisions[key], min_max_digits=0 if key.startswith("tuoi") else 1)
+        summaries[key] = summarize(
+            series,
+            key,
+            decisions[key],
+            min_max_digits=0 if key.startswith("tuoi") or key in {"cr0", "cr1", "voltaren"} else 1,
+        )
         phan_bo_files[key] = fig_name
 
     tuoi = summaries["tuoi"]
@@ -444,6 +584,12 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     n_lt5 = int((df["tang_co"] == "< 5 mm").sum())
     n_ge5 = int((df["tang_co"] == "5 đến < 10 mm").sum())
     n_pain = int((df["dung_giam_dau_khi_dau"] == 1).sum())
+    n_trai = int((df["ben_soi"] == "trai").sum())
+    n_phai = int((df["ben_soi"] == "phai").sum())
+    n_switch = int((df["chuyen_ngoai_khoa_dat_voltaren_lan_3"] == 1).sum())
+    cr0 = summaries["cr0"]
+    cr1 = summaries["cr1"]
+    voltaren = summaries["voltaren"]
     n_xa = int(len(xa))
     n_gan = int(len(gan))
     n_ct_fail = int(unpassed["ngay_ct"].notna().sum())
@@ -510,10 +656,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ],
         extra=(
             f"Mẫu số N = {n}. Ngưỡng cỡ dưới 5 mm chỉ là cách trình bày, không phải biến khóa mới. "
-            f"Đường kính lớn nhất toàn mẫu dùng trung vị vì hình `{co0['hinh_phan_bo']}` có hai đỉnh "
-            f"({co0['ly_do_lech']}). Đây là đổi cách tóm tắt so với bảng C-T6 dùng TB ± ĐLC; "
-            "giữ trung vị chỉ khi hình hai đỉnh đã lưu, chờ chủ nhiệm xác nhận. "
-            "KTC 95% trung vị và KTC 95% Wilson của tỷ lệ cỡ dưới 5 mm chỉ gắn hàng toàn mẫu, không so sánh tầng."
+            f"Phân tích dùng đường kính lớn nhất. Cách tóm tắt toàn mẫu: {co0['hien_thi']}. "
+            f"Lý do theo hình `{co0['hinh_phan_bo']}`: {co0['ly_do_lech']}. "
+            "Giữ trung vị khi biểu đồ lệch hoặc có từ hai đỉnh. "
+            "KTC 95% chỉ gắn hàng toàn mẫu khi dùng trung vị hoặc tỷ lệ một ước lượng, không so sánh tầng."
         ),
         n=n,
     )
@@ -599,7 +745,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             flag_row("Có tiêu chuẩn loại: chống chỉ định thuốc", df["tc_loai_chong_chi_dinh_thuoc"], 1),
             flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1),
             flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1),
-            flag_row("Dùng thuốc hỗ trợ tống sỏi khác", df["dung_thuoc_ho_tro_tong_soi_khac"], 1),
+            flag_row("Dùng thuốc hỗ trợ đào thải sỏi khác", df["dung_thuoc_ho_tro_dao_thai_soi_khac"], 1),
         ],
         extra=f"Đây là bảng kiểm tra tuân thủ lúc chọn và trong điều trị, không phải kết cục. Mẫu số N = {n}.",
         n=n,
@@ -637,24 +783,31 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         return [label, str(k), n_mau(k, denom), pct(k, denom), mau_so, ci]
 
     n_early_pass = int((passed["soi_ra_truoc_het_1_thang"] == 1).sum())
-    n_ct_remain = int((unpassed["ct_sau_1_thang_khong_con_soi_nq"] == 0).sum())
+    n_ct_remain = int((pd.to_numeric(unpassed["ct_sau_1_thang_khong_con_soi_nq"], errors="coerce") == 0).sum())
+    n_report_ct_remain = int(((df["soi_ra_truoc_het_1_thang"] == 1) & (df["soi_da_ra"] == 0)).sum())
+    n_no_report = int((df["soi_ra_truoc_het_1_thang"] == 0).sum())
+    n_report_no_ct = int((df["ngay_bao"].notna() & df["ngay_ct"].isna()).sum())
     tables["3.7"] = md_table(
         titles["3.7"],
         ["Kết cục trong 1 tháng", "n", "n/N", "%", "Mẫu số", "KTC 95% tỷ lệ"],
         [
-            outcome_row("Sỏi đã ra", n_pass, n, f"N = {n}", True),
-            outcome_row("Sỏi chưa ra", n_fail, n, f"N = {n}", True),
-            outcome_row("Sỏi ra trước hết 1 tháng", n_early, n, f"N = {n}", True),
-            outcome_row("Đã dừng tamsulosin khi sỏi ra sớm", n_stop, n, f"N = {n}", False),
-            outcome_row("Trong nhóm đã ra: ra trước hết 1 tháng", n_early_pass, n_pass, f"n đã ra = {n_pass}", False),
-            outcome_row("Trong nhóm đã ra: không chụp CT sau 1 tháng", n_pass - n_ct_pass, n_pass, f"n đã ra = {n_pass}", False),
-            outcome_row("Trong nhóm chưa ra: có CT tiết niệu không cản quang sau 1 tháng", n_ct_fail, n_fail, f"n chưa ra = {n_fail}", False),
+            outcome_row("Sỏi đã ra khi CT không còn sỏi niệu quản", n_pass, n, f"N = {n}", True),
+            outcome_row("Sỏi chưa ra", n_fail, n, f"N = {n}", False),
+            outcome_row("Người bệnh báo sỏi ra trước hết 1 tháng", n_early, n, f"N = {n}", False),
+            outcome_row("Đã dừng tamsulosin khi báo ra sớm", n_stop, n, f"N = {n}", False),
+            outcome_row("Trong nhóm đã ra: CT xác nhận không còn sỏi", n_ct_pass, n_pass, f"n đã ra = {n_pass}", False),
+            outcome_row("Trong nhóm đã ra: CT ngay khi báo", n_early_pass, n_pass, f"n đã ra = {n_pass}", False),
+            outcome_row("Báo ra nhưng CT còn sỏi, không ghi đã ra", n_report_ct_remain, n, f"N = {n}", False),
+            outcome_row("Báo ra nhưng không có CT, không ghi đã ra", n_report_no_ct, n, f"N = {n}", False),
+            outcome_row("Chưa báo ra: CT ở mốc 1 tháng", n_no_report, n, f"N = {n}", False),
             outcome_row("Trong nhóm chưa ra: CT còn sỏi niệu quản", n_ct_remain, n_fail, f"n chưa ra = {n_fail}", False),
         ],
         extra=(
             f"Hàng toàn mẫu dùng mẫu số N = {n}. Hàng trong nhóm dùng mẫu số nhóm. "
-            f"KTC 95% Wilson chỉ gắn cho tỷ lệ trên toàn bộ {n} dòng, không dùng để so sánh. "
-            "Sỏi đã ra ghi theo ngày người bệnh báo hoặc ngày khám khi ra sớm; CT sau 1 tháng không bắt buộc nếu sỏi đã ra."
+            f"KTC 95% Wilson chỉ gắn cho tỷ lệ sỏi đã ra trên toàn bộ {n} dòng, không dùng để so sánh. "
+            "Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. "
+            "Người báo ra trước 1 tháng: CT ngay khi báo. Người chưa báo ra: CT ở mốc 1 tháng. "
+            "Ngày báo chỉ để dừng thuốc, không thay CT. Báo ra nhưng không có CT: không ghi đã ra; không bịa CT."
         ),
         n=n,
     )
@@ -723,11 +876,12 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ["Nhóm sỏi đã ra", "n", "Số ngày đến khi sỏi ra", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày"],
         [
             ["Chung", str(days["n"]), days["hien_thi"], ktc_median_cell(days, True), days["min_max"]],
-            ["Cỡ lúc chọn dưới 5 mm", str(days_lt5["n"]), days_lt5["hien_thi"], "—", days_lt5["min_max"]],
-            ["Cỡ lúc chọn từ 5 mm đến dưới 10 mm", str(days_ge5["n"]), days_ge5["hien_thi"], "—", days_ge5["min_max"]],
+            ["Cỡ lúc chọn dưới 5 mm", str(days_lt5["n"]), days_lt5["hien_thi"], "—", str(days_lt5.get("min_max") or "—")],
+            ["Cỡ lúc chọn từ 5 mm đến dưới 10 mm", str(days_ge5["n"]), days_ge5["hien_thi"], "—", str(days_ge5.get("min_max") or "—")],
         ],
         extra=(
             f"Chỉ tính trên dòng sỏi đã ra. Mẫu số là số dòng đã ra trong từng nhóm. "
+            f"Số ngày lấy từ ngày bắt đầu thuốc đến ngày CT xác nhận sỏi đã ra, không lấy ngày báo. "
             f"KTC 95% trung vị ({MEDIAN_CI_NAME}) chỉ gắn hàng chung, không so sánh tầng. "
             f"Số ngày chung: {days['ly_do_lech']}."
         ),
@@ -756,6 +910,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         extra=(
             f"Mẫu số toàn bộ N = {n}. Mẫu số trong số đã ra là {n_pass}. "
             "Số mới ra là hiệu giữa hai mốc liên tiếp; mốc ngày 7 lấy từ ngày 0. "
+            "Mốc ngày tính theo ngày CT xác nhận sỏi đã ra, không theo ngày báo. "
             "Đây là đếm tích lũy, không phải Kaplan–Meier."
         ),
         n=n,
@@ -852,21 +1007,264 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         titles["3.18"],
         ["Khoảng theo dõi", "n", "Tóm tắt, ngày", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày", "n/N", "%"],
         [
-            ["Toàn bộ: đến ngày sỏi ra hoặc ngày CT", str(n), khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), pct(n, n)],
-            ["Nhóm đã ra: đến ngày sỏi ra", str(n_pass), khoang_pass["hien_thi"], "—", khoang_pass["min_max"], n_mau(n_pass, n), pct(n_pass, n)],
-            ["Nhóm chưa ra: đến ngày CT sau 1 tháng", str(n_fail), fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), pct(n_fail, n)],
-            ["Theo dõi đủ 30 ngày", str(n_du_30), "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
-            ["Kết thúc trước 30 ngày vì sỏi đã ra", str(n_truoc_30), "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
+            ["Toàn bộ: đến ngày CT kết cục", str(n), khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), pct(n, n)],
+            ["Nhóm đã ra: đến ngày CT xác nhận", str(n_pass), khoang_pass["hien_thi"], "—", khoang_pass["min_max"], n_mau(n_pass, n), pct(n_pass, n)],
+            ["Nhóm chưa ra: đến ngày CT kết cục", str(n_fail), fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), pct(n_fail, n)],
+            ["CT kết cục ở ngày 30", str(n_du_30), "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
+            ["CT kết cục trước ngày 30 vì báo ra sớm", str(n_truoc_30), "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
         ],
         extra=(
-            "Khoảng theo dõi suy ra từ ngày bắt đầu thuốc đến ngày sỏi ra nếu đã ra, hoặc đến ngày CT nếu chưa ra. "
-            "Đây là biến dẫn xuất từ các cột ngày đã khóa, không thêm biến mới. "
+            "Khoảng theo dõi suy ra từ ngày bắt đầu thuốc đến ngày CT kết cục. "
+            "Ngày báo không dùng làm mốc theo dõi. Đây là biến dẫn xuất từ các cột ngày đã khóa. "
             f"KTC 95% trung vị chỉ gắn hàng toàn bộ khi dùng trung vị. {khoang['ly_do_lech']}."
         ),
         n=n,
     )
 
-    for key, fname, _title in TABLES:
+    dai0 = summaries["dai0"]
+    rong0 = summaries["rong0"]
+    dai1 = summaries["dai1"]
+    rong1 = summaries["rong1"]
+    n_axb0 = int(df["kich_thuoc_ct_luc_chon_nguyen_ban"].astype(str).str.contains("×").sum())
+    n_hai_chieu0 = int(
+        (
+            pd.to_numeric(df["chieu_dai_soi_luc_chon_mm"], errors="coerce").notna()
+            & pd.to_numeric(df["chieu_rong_soi_luc_chon_mm"], errors="coerce").notna()
+        ).sum()
+    )
+    n_hai_chieu1 = int(
+        (
+            pd.to_numeric(unpassed["chieu_dai_soi_sau_theo_doi_mm"], errors="coerce").notna()
+            & pd.to_numeric(unpassed["chieu_rong_soi_sau_theo_doi_mm"], errors="coerce").notna()
+        ).sum()
+    )
+    n_axb1 = int(unpassed["kich_thuoc_ct_sau_theo_doi_nguyen_ban"].astype(str).str.contains("×").sum())
+    tables["3.19"] = md_table(
+        titles["3.19"],
+        ["Chỉ số", "n", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
+        [
+            ["CT nguyên bản dạng A × B lúc chọn", str(n_axb0), n_mau(n_axb0, n), pct(n_axb0, n), "—", "—"],
+            ["Đủ chiều dài và chiều rộng lúc chọn", str(n_hai_chieu0), n_mau(n_hai_chieu0, n), pct(n_hai_chieu0, n), "—", "—"],
+            ["Chiều dài lúc chọn, toàn mẫu", str(dai0["n"]), n_mau(dai0["n"], n), "—", dai0["hien_thi"], ktc_median_cell(dai0, True)],
+            ["Chiều dài lúc chọn, nhỏ nhất–lớn nhất", str(dai0["n"]), n_mau(dai0["n"], n), "—", dai0["min_max"], "—"],
+            ["Chiều rộng lúc chọn, toàn mẫu", str(rong0["n"]), n_mau(rong0["n"], n), "—", rong0["hien_thi"], ktc_median_cell(rong0, True)],
+            ["Chiều rộng lúc chọn, nhỏ nhất–lớn nhất", str(rong0["n"]), n_mau(rong0["n"], n), "—", rong0["min_max"], "—"],
+            ["Đường kính lớn nhất lúc chọn, tham chiếu", str(co0["n"]), n_mau(co0["n"], n), "—", co0["hien_thi"], "—"],
+            ["Đủ chiều dài và chiều rộng khi chưa ra", str(n_hai_chieu1), n_mau(n_hai_chieu1, n_fail), pct(n_hai_chieu1, n_fail), "—", "—"],
+            ["CT nguyên bản dạng A × B khi chưa ra", str(n_axb1), n_mau(n_axb1, n_fail), pct(n_axb1, n_fail), "—", "—"],
+            ["Chiều dài sau theo dõi, nhóm chưa ra", str(dai1["n"]), n_mau(dai1["n"], n_fail), "—", dai1["hien_thi"], "—"],
+            ["Chiều rộng sau theo dõi, nhóm chưa ra", str(rong1["n"]), n_mau(rong1["n"], n_fail), "—", rong1["hien_thi"], "—"],
+        ],
+        extra=(
+            f"Mẫu số lúc chọn N = {n}. Mẫu số sau theo dõi là nhóm chưa ra n = {n_fail}. "
+            "Bảng này chỉ mô tả đo CT: mô tả nguyên bản, chiều dài, chiều rộng. "
+            "Nếu ghi A × B thì dài = số lớn, rộng = số nhỏ, đường kính lớn nhất = số lớn. Không lấy trung bình. "
+            "Phân tích kết quả vẫn dùng đường kính lớn nhất, xem Bảng 3.2 và Bảng 3.16. "
+            f"Chiều dài lúc chọn: {dai0['ly_do_lech']}. Hình: `{dai0['hinh_phan_bo']}`. "
+            f"Chiều rộng lúc chọn: {rong0['ly_do_lech']}. Hình: `{rong0['hinh_phan_bo']}`. "
+            "KTC 95% chỉ gắn hàng toàn mẫu lúc chọn khi dùng trung vị, không so sánh tầng. "
+            "Hình phân phối giữ trong bundle, không đưa vào danh mục biểu đồ luận văn."
+        ),
+        n=n,
+    )
+
+    lv_titles = {k: t for k, _, t in LV_TABLES}
+    lv_titles["LV-1"] = f"{lv_titles['LV-1']} (n = {n})"
+    lv_titles["LV-1B"] = f"{lv_titles['LV-1B']} (n = {n})"
+    lv_titles["LV-1C"] = f"{lv_titles['LV-1C']} (n = {n})"
+    lv_titles["LV-2"] = f"{lv_titles['LV-2']} (n = {n})"
+    lv_titles["LV-3"] = f"{lv_titles['LV-3']} (n = {n})"
+    lv_titles["LV-4"] = f"{lv_titles['LV-4']} (n = {n})"
+    lv_titles["LV-4B"] = f"{lv_titles['LV-4B']} (n = {n})"
+    lv_titles["LV-5"] = f"{lv_titles['LV-5']} (n = {n})"
+    lv_titles["LV-6"] = f"{lv_titles['LV-6']} (n = {n_fail})"
+    lv_titles["LV-7"] = f"{lv_titles['LV-7']} (n = {n})"
+
+    n_chau = int((df["doan_soi_luc_chon"] == "doan_chau").sum())
+    n_sat_bq = int((df["doan_soi_luc_chon"] == "doan_sat_bang_quang").sum())
+
+    tables["LV-1"] = md_table(
+        lv_titles["LV-1"],
+        ["Đặc điểm người bệnh", "n/N", "%", "Tóm tắt", "KTC 95%"],
+        [
+            ["Tuổi, năm tròn", n_mau(tuoi["n"], n), "—", tuoi["hien_thi"], ktc_median_cell(tuoi, True)],
+            ["Tuổi nhỏ nhất–lớn nhất", n_mau(tuoi["n"], n), "—", tuoi["min_max"], "—"],
+            ["Giới nam", n_mau(n_nam, n), pct(n_nam, n), "—", "—"],
+            ["Giới nữ", n_mau(n_nu, n), pct(n_nu, n), "—", "—"],
+        ],
+        extra=(
+            f"Mẫu số N = {n} người bệnh. Đơn vị phân tích là người bệnh. "
+            f"Tuổi: {tuoi['ly_do_lech']}."
+        ),
+        n=n,
+    )
+
+    tables["LV-1B"] = md_table(
+        lv_titles["LV-1B"],
+        ["Đặc điểm sỏi lúc chọn", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
+        [
+            ["Đường kính lớn nhất lúc chọn", n_mau(n, n), "—", co0["hien_thi"], ktc_median_cell(co0, True)],
+            ["Đường kính lớn nhất, nhỏ nhất–lớn nhất", n_mau(n, n), "—", co0["min_max"], "—"],
+            ["Bên sỏi trái", n_mau(n_trai, n), pct(n_trai, n), "—", "—"],
+            ["Bên sỏi phải", n_mau(n_phai, n), pct(n_phai, n), "—", "—"],
+            ["Đoạn chậu", n_mau(n_chau, n), pct(n_chau, n), "—", "—"],
+            ["Đoạn sát bàng quang", n_mau(n_sat_bq, n), pct(n_sat_bq, n), "—", "—"],
+        ],
+        extra=(
+            "Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. "
+            "Đoạn xa gồm đoạn chậu và đoạn sát bàng quang. "
+            f"Đường kính lớn nhất là biến phân tích chính, đơn vị mm. Quy tắc lệch đường kính: {co0['ly_do_lech']}."
+        ),
+        n=n,
+    )
+
+    tables["LV-1C"] = md_table(
+        lv_titles["LV-1C"],
+        ["Chỉ số creatinin, µmol/L", "n/N", "%", "Tóm tắt", "KTC 95%"],
+        [
+            ["Creatinin lúc chọn", n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
+            ["Creatinin lúc chọn, nhỏ nhất–lớn nhất", n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
+            ["Creatinin ngày CT kết cục", n_mau(cr1["n"], n), "—", cr1["hien_thi"], ktc_median_cell(cr1, True)],
+            ["Creatinin ngày CT kết cục, nhỏ nhất–lớn nhất", n_mau(cr1["n"], n), "—", cr1["min_max"], "—"],
+        ],
+        extra=(
+            f"Mẫu số N = {n} người bệnh. Creatinin đơn vị µmol/L. Không đặt ngưỡng suy thận. "
+            f"Creatinin lúc chọn: {cr0['ly_do_lech']}. Creatinin ngày CT kết cục: {cr1['ly_do_lech']}."
+        ),
+        n=n,
+    )
+
+    tables["LV-2"] = md_table(
+        lv_titles["LV-2"],
+        ["Chỉ số đo CT", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
+        [
+            ["Chiều rộng lúc chọn, toàn mẫu", n_mau(rong0["n"], n), "—", rong0["hien_thi"], ktc_median_cell(rong0, True)],
+            ["Chiều rộng lúc chọn, nhỏ nhất–lớn nhất", n_mau(rong0["n"], n), "—", rong0["min_max"], "—"],
+            ["Chiều rộng sau theo dõi, nhóm chưa ra", n_mau(rong1["n"], n_fail), "—", rong1["hien_thi"], "—"],
+        ],
+        extra=(
+            f"Mẫu số lúc chọn N = {n}. Mẫu số sau theo dõi là nhóm chưa ra n = {n_fail}. "
+            f"Dữ liệu kỹ thuật kiểm toán nội bộ: CT dạng A × B lúc chọn {n_mau(n_axb0, n)}; đủ chiều dài và chiều rộng lúc chọn {n_mau(n_hai_chieu0, n)}. "
+            "Khi CT dạng A × B, chiều dài bằng đường kính lớn nhất; không lấy trung bình hai kích thước."
+        ),
+        n=n,
+    )
+
+    n_hotro = int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum())
+    tables["LV-3"] = md_table(
+        lv_titles["LV-3"],
+        ["Nội dung", "n/N", "%", "Tóm tắt", "KTC 95%"],
+        [
+            ["Có dùng giảm đau khi đau", n_mau(n_pain, n), pct(n_pain, n), "—", "—"],
+            ["Số lần đặt Voltaren 100 mg hậu môn", n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
+            ["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", n_mau(n_switch, n), pct(n_switch, n), "—", "—"],
+        ],
+        extra=(
+            f"Bảng dùng thuốc toàn mẫu. Mẫu số N = {n}. Dùng thuốc hỗ trợ đào thải sỏi khác: {n_mau(n_hotro, n)}. "
+            "Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày; cần lần thứ 3 trong ngày thì chuyển ngoại khoa. "
+            f"Số lần đặt: {voltaren['ly_do_lech']}. Khoảng nhỏ nhất–lớn nhất: {voltaren['min_max']}."
+        ),
+        n=n,
+    )
+
+    tables["LV-4"] = md_table(
+        lv_titles["LV-4"],
+        ["Kết cục", "n/N", "%", "KTC 95% tỷ lệ"],
+        [
+            ["Sỏi đã đào thải khi CT không còn sỏi niệu quản", n_mau(n_pass, n), pct(n_pass, n), wilson_ci_pct(n_pass, n)],
+            ["Sỏi chưa đào thải", n_mau(n_fail, n), pct(n_fail, n), "—"],
+        ],
+        extra=(
+            f"Mẫu số N = {n}. Một KTC 95% Wilson gắn tỷ lệ sỏi đã đào thải. "
+            "Ngày báo không thay CT. "
+            f"Có {n_mau(n_early, n)} người bệnh báo ra trước 1 tháng; trong đó {n_mau(n_report_ct_remain, n)} CT còn sỏi nên không ghi đã đào thải."
+        ),
+        n=n,
+    )
+
+    male_pass, male_fail, female_pass, female_fail, p_gender = compare_pass_rate(df, "gioi", "nam", "nu")
+    pelvic_pass, pelvic_fail, vj_pass, vj_fail, p_segment = compare_pass_rate(df, "doan_soi_luc_chon", "doan_chau", "doan_sat_bang_quang")
+    lt5_pass, lt5_fail, ge5_pass, ge5_fail, p_size = compare_pass_rate(df, "tang_co", "< 5 mm", "5 đến < 10 mm")
+    tables["LV-4B"] = md_table(
+        lv_titles["LV-4B"],
+        ["Nhóm so sánh", "Đã đào thải n/N (%)", "Chưa đào thải n/N (%)", "p (kiểm định)"],
+        [
+            ["Nam", f"{n_mau(male_pass, n_nam)} ({pct(male_pass, n_nam)}%)", f"{n_mau(male_fail, n_nam)} ({pct(male_fail, n_nam)}%)", p_gender],
+            ["Nữ", f"{n_mau(female_pass, n_nu)} ({pct(female_pass, n_nu)}%)", f"{n_mau(female_fail, n_nu)} ({pct(female_fail, n_nu)}%)", "—"],
+            ["Đoạn chậu", f"{n_mau(pelvic_pass, n_chau)} ({pct(pelvic_pass, n_chau)}%)", f"{n_mau(pelvic_fail, n_chau)} ({pct(pelvic_fail, n_chau)}%)", p_segment],
+            ["Đoạn sát bàng quang", f"{n_mau(vj_pass, n_sat_bq)} ({pct(vj_pass, n_sat_bq)}%)", f"{n_mau(vj_fail, n_sat_bq)} ({pct(vj_fail, n_sat_bq)}%)", "—"],
+            ["Đường kính < 5 mm", f"{n_mau(lt5_pass, n_lt5)} ({pct(lt5_pass, n_lt5)}%)", f"{n_mau(lt5_fail, n_lt5)} ({pct(lt5_fail, n_lt5)}%)", p_size],
+            ["Đường kính 5 đến < 10 mm", f"{n_mau(ge5_pass, n_ge5)} ({pct(ge5_pass, n_ge5)}%)", f"{n_mau(ge5_fail, n_ge5)} ({pct(ge5_fail, n_ge5)}%)", "—"],
+        ],
+        extra=(
+            "Bảng này chỉ để tham khảo trình bày trên dữ liệu SIM, không dùng để kết luận nghiên cứu thật. "
+            "Kiểm định ưu tiên Fisher exact khi bảng 2×2 có ô nhỏ (< 5); nếu không thì Chi-square Pearson. "
+            "n nhỏ nên công suất kiểm định thấp và p chỉ có ý nghĩa mô tả."
+        ),
+        n=n,
+    )
+
+    lv5_rows = [
+        [
+            "Số ngày đến ngày CT xác nhận, nhóm đã đào thải",
+            f"n đã đào thải = {n_pass}",
+            "—",
+            "—",
+            days["hien_thi"],
+            ktc_median_cell(days, True),
+            days["min_max"],
+        ],
+    ]
+    for moc in (7, 14, 21, 30):
+        k = int((days_s <= moc).sum())
+        lv5_rows.append([f"Tích lũy đến ngày {moc}", f"N toàn bộ = {n}", n_mau(k, n), pct(k, n), "—", "—", "—"])
+    tables["LV-5"] = md_table(
+        lv_titles["LV-5"],
+        ["Chỉ số", "Mẫu số cho hàng", "n/N toàn bộ", "% tích lũy", "Tóm tắt, ngày", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất, ngày"],
+        lv5_rows,
+        extra=(
+            f"Hàng số ngày đọc theo nhóm đã đào thải (n = {n_pass}), không dùng n/N toàn bộ như tỷ lệ đào thải. "
+            "Số ngày và mốc lấy ngày CT xác nhận, không lấy ngày báo. Đây là đếm tích lũy, không phải Kaplan–Meier."
+        ),
+        n=n,
+    )
+
+    dco = summaries["dco"]
+    co_sau = summaries["co_sau"]
+    tables["LV-6"] = md_table(
+        lv_titles["LV-6"],
+        ["Sỏi chưa ra", "n/N chưa ra", "%", "Tóm tắt, mm"],
+        [
+            ["Còn đoạn xa", n_mau(n_xa, n_fail), pct(n_xa, n_fail), "—"],
+            ["Chuyển sang đoạn gần", n_mau(n_gan, n_fail), pct(n_gan, n_fail), "—"],
+            ["Đường kính lớn nhất sau theo dõi", n_mau(co_sau["n"], n_fail), "—", dau_tru_trinh_bay(co_sau["hien_thi"])],
+            ["Thay đổi đường kính lớn nhất", n_mau(dco["n"], n_fail), "—", dau_tru_trinh_bay(dco["hien_thi"])],
+        ],
+        extra=(
+            f"Mẫu số nhóm chưa ra n = {n_fail} người bệnh. Vị trí và đường kính lấy trên CT kết cục khi còn sỏi. "
+            "Đường kính lúc chọn của toàn mẫu xem tại bảng đặc điểm sỏi."
+        ),
+        n=n,
+    )
+
+    tables["LV-7"] = md_table(
+        lv_titles["LV-7"],
+        ["Khoảng theo dõi", "Tóm tắt", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất", "n/N", "%"],
+        [
+            ["Toàn bộ: đến ngày CT kết cục, ngày", khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
+            ["CT kết cục ở ngày 30", "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
+            ["CT kết cục trước ngày 30 vì báo ra sớm", "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
+        ],
+        extra=(
+            "Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. "
+            "Mốc là ngày CT kết cục, không phải ngày báo. "
+            f"Nhóm chưa ra theo dõi riêng: {fail_tom_tat}; nhỏ nhất–lớn nhất {fail_minmax} ngày. "
+            f"{khoang['ly_do_lech']}."
+        ),
+        n=n,
+    )
+
+    for key, fname, _title in TABLES + LV_TABLES:
         write_text(out_dir / fname, tables[key])
 
     save_hist(df["tuoi_nam"], "SIM — Tuổi năm tròn lúc chọn vào", "Tuổi (năm tròn)", out_dir / "hinh-3-1-tuoi.png")
@@ -876,7 +1274,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     save_hist(passed["so_ngay_den_khi_soi_ra"], "SIM — Số ngày đến khi sỏi ra", "Số ngày", out_dir / "hinh-3-5-so-ngay-soi-ra.png")
     save_bar(["Giữ đoạn xa", "Chuyển đoạn gần"], [n_xa, n_gan], "SIM — Vị trí còn lại khi sỏi chưa ra", out_dir / "hinh-3-6-doi-doan.png")
     save_hist(unpassed["co_soi_sau_theo_doi_mm"], "SIM — Đường kính lớn nhất còn lại sau 1 tháng (mm)", "Đường kính lớn nhất (mm)", out_dir / "hinh-3-7-co-soi-sau.png")
-    save_hist(unpassed["thay_doi_co_mm"], "SIM — Thay đổi cỡ sỏi khi chưa ra (mm)", "Thay đổi cỡ (mm)", out_dir / "hinh-3-8-doi-co.png")
+    save_hist(unpassed["thay_doi_co_mm"], "SIM — Thay đổi đường kính lớn nhất khi chưa ra (mm)", "Thay đổi đường kính lớn nhất (mm)", out_dir / "hinh-3-8-doi-co.png")
     save_bar(["Có giảm đau", "Không giảm đau"], [n_pain, n - n_pain], "SIM — Dùng giảm đau khi đau", out_dir / "hinh-3-9-giam-dau.png")
     save_bar(
         ["Đến ngày 7", "Đến ngày 14", "Đến ngày 21", "Đến ngày 30"],
@@ -891,6 +1289,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "n_sim_hien_thi": str(n),
         "nen.tuoi": {k: tuoi[k] for k in tuoi if k != "hinh_phan_bo"} | {"hinh_phan_bo": tuoi["hinh_phan_bo"]},
         "nen.tuoi_hien_thi": tuoi["hien_thi"],
+        "nen.tuoi_ktc95": ((tuoi.get("ktc_trung_vi") or {}).get("hien_thi") or "—"),
         "nen.co_soi_luc_chon_mm": co0,
         "nen.co_soi_hien_thi": co0["hien_thi"],
         "ket_cuc.soi_da_ra.n": n_pass,
@@ -918,6 +1317,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "chua_ra.co_luc_chon_hien_thi": co_fail["hien_thi"],
         "chua_ra.co_sau_hien_thi": summaries["co_sau"]["hien_thi"],
         "chua_ra.thay_doi_co_hien_thi": summaries["dco"]["hien_thi"],
+        "lv.thay_doi_co_hien_thi": dau_tru_trinh_bay(summaries["dco"]["hien_thi"]),
     }
     if days.get("ktc_trung_vi"):
         values["ket_cuc.so_ngay_ktc95"] = days["ktc_trung_vi"]["hien_thi"]
@@ -927,6 +1327,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         values["theo_doi.khoang_ktc95"] = khoang["ktc_trung_vi"]["hien_thi"]
     if co0.get("ktc_trung_vi"):
         values["nen.co_soi_ktc95"] = co0["ktc_trung_vi"]["hien_thi"]
+    values.setdefault("nen.co_soi_ktc95", "—")
+    values.setdefault("nen.tuoi_ktc95", "—")
+    values.setdefault("ket_cuc.so_ngay_ktc95", "—")
+    values.setdefault("theo_doi.khoang_ktc95", "—")
     values["nen.co_soi_min_max"] = co0["min_max"]
     values["nen.co_duoi_5mm.ktc95_wilson"] = wilson_ci_pct(n_lt5, n)
     values["nen.co_tu_5mm_hien_thi"] = f"{n_mau(n_ge5, n)} ({pct(n_ge5, n)}%)"
@@ -971,10 +1375,21 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     values["ket_cuc.da_ra_giam_dau_hien_thi"] = ty_le(n_pass_pain, n_pain)
     values["ket_cuc.da_ra_khong_giam_dau_hien_thi"] = ty_le(n_pass_nopain, n - n_pain)
     values["nen.khong_giam_dau_hien_thi"] = ty_le(n - n_pain, n)
+    values["nen.ben_trai_hien_thi"] = ty_le(n_trai, n)
+    values["nen.ben_phai_hien_thi"] = ty_le(n_phai, n)
+    values["nen.doan_chau_hien_thi"] = ty_le(n_chau, n)
+    values["nen.doan_sat_bang_quang_hien_thi"] = ty_le(n_sat_bq, n)
+    values["nen.creatinin_luc_chon_hien_thi"] = cr0["hien_thi"]
+    values["nen.creatinin_luc_chon_ktc95"] = ktc_median_cell(cr0, True)
+    values["theo_doi.creatinin_ngay_ct_hien_thi"] = cr1["hien_thi"]
+    values["theo_doi.creatinin_ngay_ct_ktc95"] = ktc_median_cell(cr1, True)
+    values["nen.voltaren_hien_thi"] = voltaren["hien_thi"]
+    values["nen.voltaren_ktc95"] = ktc_median_cell(voltaren, True)
+    values["nen.chuyen_voltaren_lan_3_hien_thi"] = ty_le(n_switch, n)
 
     n_chon_dat = int((df["tc_chon_soi_doan_xa_duoi_10mm"] == 1).sum())
     n_loai = int((df["tc_loai_chi_dinh_lay_soi"] == 1).sum())
-    n_hotro = int((df["dung_thuoc_ho_tro_tong_soi_khac"] == 1).sum())
+    n_hotro = int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum())
     values["tuan_thu.chon_doan_xa_hien_thi"] = ty_le(n_chon_dat, n)
     values["tuan_thu.loai_lay_soi_hien_thi"] = ty_le(n_loai, n)
     values["tuan_thu.thuoc_ho_tro_hien_thi"] = ty_le(n_hotro, n)
@@ -992,15 +1407,26 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     values["theo_doi.truoc_30_hien_thi"] = ty_le(n_truoc_30, n)
     values["n_pass_hien_thi"] = str(n_pass)
     values["n_fail_hien_thi"] = str(n_fail)
+    values["do_ct.hai_chieu_luc_chon_hien_thi"] = ty_le(n_hai_chieu0, n)
+    values["do_ct.axb_luc_chon_hien_thi"] = ty_le(n_axb0, n)
+    values["do_ct.chieu_dai_hien_thi"] = dai0["hien_thi"]
+    values["do_ct.chieu_rong_hien_thi"] = rong0["hien_thi"]
+    values["do_ct.chieu_dai_ktc95"] = ktc_median_cell(dai0, True)
+    values["do_ct.chieu_rong_ktc95"] = ktc_median_cell(rong0, True)
+    values["do_ct.chieu_dai_ly_do"] = str(dai0.get("ly_do_lech") or "")
+    values["do_ct.chieu_rong_ly_do"] = str(rong0.get("ly_do_lech") or "")
+    values["do_ct.hai_chieu_chua_ra_hien_thi"] = ty_le(n_hai_chieu1, n_fail)
+    values["do_ct.chieu_dai_sau_hien_thi"] = dai1["hien_thi"]
+    values["do_ct.chieu_rong_sau_hien_thi"] = rong1["hien_thi"]
 
     results = {
         "data_version": DATA_VERSION,
         "profile": "SIM",
         "nhan": "SIM / mô phỏng",
         "canh_bao": footnote(n),
-        "source": "data/sim/tamsulosin-sim-v1.1.csv",
+        "source": str(SIM_LOCK["source"]),
         "dictionary": "data/dictionaries/bien-so-tamsulosin.yaml",
-        "seed": 20261231,
+        "seed": SIM_LOCK.get("seed"),
         "n_sim": n,
         "n_sim_khong_phai_co_mau_nghien_cuu": True,
         "analyzed_on": date.today().isoformat(),
@@ -1010,9 +1436,10 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         "ktc_mot_trung_vi": MEDIAN_CI_NAME,
         "lam_tron": "một chữ số thập phân, nửa lên",
         "so_bang": len(TABLES),
-        "table_titles": {k: t for k, _, t in TABLES},
+        "so_bang_lv": len(LV_TABLES),
+        "table_titles": {k: t for k, _, t in TABLES + LV_TABLES},
         "values": values,
-        "tables": files,
+        "tables": {**files, **{k: f for k, f, _ in LV_TABLES}},
         "figures": {
             "3.1": "hinh-3-1-tuoi.png",
             "3.2": "hinh-3-2-gioi.png",
@@ -1035,17 +1462,17 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
 
 def write_report(results: dict, out_dir: Path) -> Path:
-    report = ROOT / "analysis" / "reports" / "C-T9-bang-ket-qua-sim.md"
+    report = ROOT / "analysis" / "reports" / "C-T12-bang-ket-qua-sim.md"
     n = results["n_sim"]
     lines = [
-        "# C-T9 — Bảng kết quả mô phỏng theo đường kính lớn nhất",
+        f"# C-T18 — Bảng kết quả mô phỏng {DATA_VERSION} theo định nghĩa đã chốt",
         "",
         footnote(n),
         "",
         f"- Nguồn khóa: `{results['source']}`",
         f"- Dictionary: `{results['dictionary']}`",
         f"- Seed: `{results['seed']}`; n_sim = {n} — không phải cỡ mẫu nghiên cứu",
-        "- Không kiểm định so sánh. Không có p-value. Không hồi quy. Không Kaplan–Meier.",
+        "- Bảng mô tả chính không kiểm định so sánh. Có một bảng so sánh tỷ lệ theo nhóm với giá trị p tham khảo trên dữ liệu SIM.",
         f"- KTC 95% một tỷ lệ: {WILSON_NAME}. KTC 95% một trung vị: {MEDIAN_CI_NAME}. Không so sánh tầng.",
         f"- Làm tròn: {results['lam_tron']}.",
         f"- Số bảng: {results['so_bang']}",
@@ -1055,9 +1482,12 @@ def write_report(results: dict, out_dir: Path) -> Path:
         "",
     ]
     for _key, fname, title in TABLES:
-        lines.append(f"- {title} — `analysis/outputs/sim-v1.1/{fname}`")
-    lines += ["", "## Nội dung bảng", ""]
-    for _key, fname, title in TABLES:
+        lines.append(f"- {title} — `analysis/outputs/{DATA_VERSION}/{fname}`")
+    lines += ["", "## Bộ gọn LV", ""]
+    for _key, fname, title in LV_TABLES:
+        lines.append(f"- {title} — `analysis/outputs/{DATA_VERSION}/{fname}`")
+    lines += ["", "Bảng cắt tầng 3.3, 3.4, 3.8–3.12, 3.17 giữ trong bundle để kiểm toán nội bộ.", "", "## Nội dung bảng", ""]
+    for _key, fname, title in TABLES + LV_TABLES:
         body = (out_dir / fname).read_text(encoding="utf-8")
         body_lines = body.splitlines()
         if body_lines and body_lines[0].startswith("Bảng "):

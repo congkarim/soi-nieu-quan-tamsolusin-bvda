@@ -772,3 +772,169 @@ Chủ nhiệm xác nhận quy tắc đo sỏi, yêu cầu mở khóa biến và 
 
 Khi có dữ liệu thật với mô tả CT A × B hoặc một kích thước, áp dụng cùng quy tắc; không đổi quy tắc im lặng.
 
+
+## ADR-035 — Sỏi đã ra chỉ khi CT tiết niệu không cản quang xác nhận
+
+- ID: `ADR-035`
+- Ngày: `2026-12-31`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Đề cương cũ gắn sỏi đã ra với CT sau 1 tháng. Dictionary C-T2 cho ghi đã ra theo ngày người bệnh báo hoặc ngày khám, không bắt buộc CT. Chủ nhiệm đã chốt định nghĩa và cho áp dụng.
+
+### Phương án được chọn
+
+- Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản.
+- Người báo sỏi ra trước 1 tháng: chụp CT ngay khi báo.
+- Người chưa báo ra: CT ở mốc 1 tháng.
+- Kết cục phụ số ngày tống sỏi lấy ngày CT xác nhận, không lấy ngày báo.
+- Ngày báo vẫn ghi để dừng thuốc, không thay CT.
+- Người báo ra nhưng không có CT: không ghi đã ra. Không bịa CT.
+- Đơn vị phân tích: người bệnh. Biến cỡ chính: đường kính lớn nhất. Quy tắc A × B giữ nguyên.
+- Thêm biến `ngay_bao_soi_ra` để tách ngày báo khỏi ngày CT. Giữ tên cột CT cũ; đổi nhãn thành CT kết cục.
+
+### Hệ quả
+
+- LOCK-VAR `var-v1.2`, LOCK-SIM `sim-v1.3`. Giữ `sim-v1.0`, `sim-v1.1`, `sim-v1.2`.
+- Dòng SIM đã ra phải có CT xác nhận.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi lịch CT hoặc định nghĩa sỏi đã ra; không đổi im lặng.
+
+## ADR-036 — Tiêu đề và trình bày bộ gọn LV-1 đến LV-7
+
+- ID: `ADR-036`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Kiểm toán LV-1 đến LV-7 trên `sim-v1.3` không thấy lệch số. Chủ nhiệm duyệt tiêu đề đề xuất và sửa 12 lỗi trình bày bắt buộc B1–B12.
+
+### Phương án được chọn
+
+- Áp caption LV đã duyệt; giữ mã `Bảng LV-n` trên bản xem thử.
+- Sửa chú thích, cột, đơn vị mm, dấu trừ typographic trên LV-6, n/N hàng đếm LV-7.
+- Giữ nguyên số. Không đổi định nghĩa CT. Không đổi CSV hay dictionary.
+- Giữ hai KTC trung vị trên LV-1; chú thích khớp hai hàng đó.
+- Giữ một bảng LV-5; tách cột n người bệnh đã ra và cột số đã ra tích lũy.
+
+### Hệ quả
+
+- Bundle `sim-v1.3` và bộ xem thử cập nhật phần trình bày LV.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi tiêu đề, đánh số chương, hoặc chọn tách bảng LV.
+
+## ADR-037 — Tiêu đề rút gọn bộ gọn LV-1 đến LV-7
+
+- ID: `ADR-037`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chưa duyệt bộ tiêu đề dài của ADR-036 và bộ tiêu đề quá ngắn. Chủ nhiệm đã duyệt bảy tiêu đề rút gọn cho bộ xem thử LV-1 đến LV-7 trên `sim-v1.3`.
+
+### Phương án được chọn
+
+- Áp đúng bảy tiêu đề rút gọn đã duyệt; giữ mã `Bảng LV-n` trên bản xem thử.
+- Giữ nguyên số. Không đổi CSV, dictionary hay khóa.
+- Bên sỏi, creatinin và số lần đặt Voltaren đã được chủ nhiệm chốt về định nghĩa, nhưng chưa có cột trên `sim-v1.3`. Không điền số.
+- Việc còn lại sau khi được phép: mở khóa, thêm định nghĩa, sinh SIM mới có nhãn, khóa lại.
+
+### Hệ quả
+
+- Bundle `sim-v1.3` và bộ xem thử dùng caption rút gọn đã duyệt.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi tiêu đề, đánh số chương, hoặc cho mở khóa để thêm ba nhóm biến.
+
+## ADR-038 — Bên sỏi, creatinin và số lần đặt Voltaren trên SIM mới
+
+- ID: `ADR-038`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn sinh lại dữ liệu mô phỏng và thêm ba nhóm biến vào bảng LV. Phase C chưa đóng.
+
+### Phương án được chọn
+
+- Bên sỏi chỉ trái hoặc phải trên CT lúc chọn. Không nhận sỏi hai bên vì chỉ định ngoại khoa. Đưa vào LV-1.
+- Creatinin µmol/L lúc chọn vào LV-1. Creatinin ngày CT kết cục trình bày cùng LV-7. Không đặt ngưỡng suy thận.
+- Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. Cần lần thứ 3 trong ngày thì chuyển ngoại khoa. Đếm số lần đặt khi không quá 2 lần mỗi ngày, từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc. Đưa vào LV-3.
+- Giữ `dung_giam_dau_khi_dau`, khớp với số lần đặt lớn hơn 0.
+- Giữ `sim-v1.3`. Khóa `var-v1.3` và `sim-v1.4`. Giữ bảy tiêu đề đã duyệt.
+
+### Hệ quả
+
+- Bundle `sim-v1.4` và bộ xem thử dùng số SIM mới, nhãn SIM.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi định nghĩa ba nhóm biến, đặt ngưỡng creatinin, hoặc đóng phase C.
+
+## ADR-039 — Chuẩn hóa thuật ngữ đào thải sỏi và bộ khóa C-T16
+
+- ID: `ADR-039`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chốt triển khai kế hoạch làm lại biến số và bộ bảng kết quả gọn. Cần thống nhất thuật ngữ, giữ bảng kiểm toán nội bộ, và sinh vòng khóa mới mà không ghi đè bản lịch sử.
+
+### Phương án được chọn
+
+- Chuẩn hóa từ "tống sỏi" sang "đào thải sỏi" trên bộ bảng kết quả gọn, chú thích và câu trình bày.
+- Đổi tên biến kỹ thuật `dung_thuoc_ho_tro_tong_soi_khac` thành `dung_thuoc_ho_tro_dao_thai_soi_khac`.
+- Giữ cả hai biến dùng giảm đau: biến nhị phân có/không dùng giảm đau và biến số lần đặt Voltaren.
+- Bỏ hàng tiêu chuẩn chọn/loại khỏi LV-3 trong bộ gọn; giữ các hàng này ở bảng kiểm toán nội bộ.
+- Giữ bốn hình trong bộ xem thử, tất cả gắn nhãn SIM.
+- Mở khóa và khóa lại thành `LOCK-VAR var-v1.4`, `LOCK-SIM sim-v1.5`; giữ `var-v1.3` và `sim-v1.4`.
+
+### Hệ quả
+
+- Bundle mới tại `analysis/outputs/sim-v1.5/` và bộ xem thử cập nhật theo thuật ngữ mới.
+- Không mở Phase D/E. Không dùng dữ liệu thật. Không p-value.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi thuật ngữ, đổi danh mục bảng gọn, hoặc thay quy tắc Voltaren/CT xác nhận.
+
+## ADR-040 — Tách LV-1 và thêm so sánh tỷ lệ đào thải theo nhóm trên SIM
+
+- ID: `ADR-040`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm yêu cầu tách riêng bảng đặc điểm người bệnh và bảng đặc điểm sỏi, bổ sung biến đoạn sỏi lúc chọn, và thêm bảng so sánh tỷ lệ đào thải theo nhóm khi trình bày bản SIM.
+
+### Phương án được chọn
+
+- Tách LV-1 thành hai bảng: đặc điểm người bệnh và đặc điểm sỏi.
+- Thêm biến `doan_soi_luc_chon` với hai mức `doan_chau` và `doan_sat_bang_quang`.
+- Sinh khóa mới `var-v1.5` / `sim-v1.6`, giữ lịch sử `sim-v1.5`.
+- Thêm một bảng so sánh tỷ lệ đào thải theo giới, đoạn sỏi lúc chọn, và tầng đường kính lớn nhất; báo giá trị p tham khảo trên dữ liệu SIM, ghi rõ kiểm định dùng và giới hạn cỡ mẫu nhỏ.
+
+### Hệ quả
+
+- Bộ xem thử LV có thêm bảng so sánh theo nhóm nhưng vẫn gắn nhãn SIM và cảnh báo không kết luận nghiên cứu thật.
+- Phase C tiếp tục mở; không mở D/E.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi danh mục bảng hoặc quyết định bỏ/đổi bảng so sánh theo nhóm.
+

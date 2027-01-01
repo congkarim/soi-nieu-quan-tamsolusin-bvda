@@ -1,8 +1,8 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.1 locked=true synced=2026-12-31 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
 # Thiết kế nghiên cứu và chọn mẫu
 
-Cập nhật lần cuối: `2026-12-31`  
-Task: `A-T6`  
+Cập nhật lần cuối: `2027-01-01`  
+Task: `C-T15`  
 Nguồn: thông tin người dùng đã xác nhận trong `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/requirements/thong-tin-can-cung-cap.md` và `.ai/context.md`. Không suy diễn ô chưa chốt.
 
 ## 1. Loại thiết kế
@@ -25,7 +25,7 @@ Tuổi đã xác nhận: trên 18 tuổi.
 
 Giới đã xác nhận: không cố định.
 
-Tiêu chuẩn chọn và tiêu chuẩn loại đã được người dùng xác nhận. Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4, gồm tuổi trên 18. File này không thêm tiêu chuẩn mới ngoài các điểm đã xác nhận.
+Tiêu chuẩn chọn và tiêu chuẩn loại ghi tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4, gồm tuổi trên 18. Chủ nhiệm chốt thêm ngày 2027-01-01: bên sỏi chỉ trái hoặc phải trên CT lúc chọn; không nhận sỏi hai bên vì chỉ định ngoại khoa; creatinin µmol/L lúc chọn và ngày CT kết cục, không đặt ngưỡng suy thận.
 
 ## 4. Nhóm nghiên cứu và can thiệp
 
@@ -35,19 +35,21 @@ Can thiệp đã xác nhận: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 
 Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
 
-Thuốc dùng kèm đã xác nhận: chỉ dùng thuốc giảm đau theo thực hành hiện tại khi người bệnh đau; không dùng thuốc hỗ trợ tống sỏi khác.
+Thuốc dùng kèm đã xác nhận: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ đào thải sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa.
 
-Xử trí khi sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi thời điểm sỏi ra.
+Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
 
 ## 5. Theo dõi và kết cục trên CT
 
-Sỏi được coi là đã ra khi CT tiết niệu sau 1 tháng dùng thuốc không còn sỏi niệu quản.
+Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản.
 
-Nếu sỏi chưa ra, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
+Người báo sỏi ra trước 1 tháng: chụp CT tiết niệu không cản quang ngay khi báo. Người chưa báo ra: chụp CT tiết niệu không cản quang ở mốc 1 tháng. Người báo ra nhưng không có CT: không ghi đã ra; không bịa CT.
 
-Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. Quy tắc đo ghi ở mục 8a.
+Nếu CT còn sỏi, dùng kết quả CT để đo và ghi nhận thay đổi vị trí sỏi. Thay đổi vị trí đã xác nhận: phân loại đoạn gần và đoạn xa.
 
-Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến khi sỏi ra. Không thêm mốc theo dõi hay biến số chưa được xác nhận.
+Cỡ sỏi đã xác nhận: lấy từ CT tiết niệu không cản quang. Đường kính lớn nhất là biến phân tích chính. Quy tắc đo ghi ở mục 8a. Đơn vị phân tích: người bệnh.
+
+Kết cục phụ đã xác nhận: số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra. Không lấy ngày báo làm mốc kết cục phụ. Không thêm mốc theo dõi ngoài lịch CT đã xác nhận.
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
@@ -65,7 +67,7 @@ Bộ biến số chi tiết thuộc Phase C. Task này không lập dictionary v
 
 Kế hoạch thống kê đã được người dùng đồng ý. Phân tích là mô tả, trên một nhóm.
 
-- Sỏi đã ra sau 1 tháng: mô tả số lượng và tỷ lệ.
+- Sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản: mô tả số lượng và tỷ lệ.
 - Sỏi chưa ra: mô tả thay đổi giữa đoạn gần và đoạn xa, cùng thay đổi cỡ sỏi trên CT tiết niệu không cản quang.
 - Biến định lượng: mô tả bằng trung bình và độ lệch chuẩn, hoặc bằng trung vị nếu phân bố lệch.
 

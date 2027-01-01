@@ -190,18 +190,46 @@ def main() -> int:
         for col in need_cols:
             if col not in df_size.columns:
                 fail(errs, f"CSV thiếu cột đo sỏi {col}")
+        if "ngay_bao_soi_ra" in df_size.columns:
+            passed = df_size["soi_da_ra"] == 1
+            ct_day = df_size["ngay_ct_sau_1_thang"]
+            ct_clear = pd.to_numeric(df_size["ct_sau_1_thang_khong_con_soi_nq"], errors="coerce")
+            if (passed & ct_day.isna()).any():
+                fail(errs, "dòng đã ra thiếu CT xác nhận")
+            if (passed & (ct_clear != 1)).any():
+                fail(errs, "dòng đã ra không có CT xác nhận không còn sỏi niệu quản")
+            ngay_ra = pd.to_datetime(df_size["ngay_soi_ra"], errors="coerce")
+            ngay_ct = pd.to_datetime(ct_day, errors="coerce")
+            if (passed & (ngay_ra != ngay_ct)).any():
+                fail(errs, "ngày đã ra không bằng ngày CT xác nhận")
+            start = pd.to_datetime(df_size["ngay_bat_dau_tamsulosin"], errors="coerce")
+            days = pd.to_numeric(df_size["so_ngay_den_khi_soi_ra"], errors="coerce")
+            expect_days = (ngay_ct - start).dt.days
+            if (passed & (days != expect_days)).any():
+                fail(errs, "số ngày đào thải sỏi không lấy ngày CT xác nhận")
+            bao = pd.to_datetime(df_size["ngay_bao_soi_ra"], errors="coerce")
+            if ((bao.notna() & ngay_ct.isna()) & passed).any():
+                fail(errs, "báo ra nhưng không có CT vẫn ghi đã ra")
         if all(c in df_size.columns for c in need_cols):
             max0 = pd.to_numeric(df_size["duong_kinh_lon_nhat_luc_chon_mm"], errors="coerce")
             old0 = pd.to_numeric(df_size["co_soi_luc_chon_mm"], errors="coerce")
             if max0.isna().any() or not (max0 == old0).all():
                 fail(errs, "ánh xạ co_soi_luc_chon_mm không bằng đường kính lớn nhất")
-            n_blank_dai = int(df_size["chieu_dai_soi_luc_chon_mm"].isna().sum())
-            n_blank_rong = int(df_size["chieu_rong_soi_luc_chon_mm"].isna().sum())
-            if n_blank_dai != len(df_size) or n_blank_rong != len(df_size):
-                fail(
-                    errs,
-                    f"SIM hiện tại phải để trống dài/rộng lúc chọn: dài trống {n_blank_dai}, rộng trống {n_blank_rong}, n={len(df_size)}",
-                )
+            dai = pd.to_numeric(df_size["chieu_dai_soi_luc_chon_mm"], errors="coerce")
+            rong = pd.to_numeric(df_size["chieu_rong_soi_luc_chon_mm"], errors="coerce")
+            orig = df_size["kich_thuoc_ct_luc_chon_nguyen_ban"].astype(str)
+            for i, text in orig.items():
+                raw = str(text).strip()
+                if "×" in raw or "x" in raw.lower():
+                    if pd.isna(dai.loc[i]) or pd.isna(rong.loc[i]):
+                        fail(errs, f"dòng {i}: CT A × B nhưng thiếu dài hoặc rộng")
+                    elif not (float(dai.loc[i]) >= float(rong.loc[i])):
+                        fail(errs, f"dòng {i}: chiều dài phải ≥ chiều rộng")
+                    elif float(max0.loc[i]) != float(dai.loc[i]):
+                        fail(errs, f"dòng {i}: đường kính lớn nhất phải bằng chiều dài khi A × B")
+                else:
+                    if not pd.isna(dai.loc[i]) or not pd.isna(rong.loc[i]):
+                        fail(errs, f"dòng {i}: CT một kích thước thì dài/rộng phải trống")
     if counts and results.get("n_sim") != counts["n"]:
         fail(errs, f"n_sim {results.get('n_sim')} ≠ CSV {counts['n']}")
     values = results.get("values") or {}
@@ -243,16 +271,28 @@ def main() -> int:
                 fail(errs, f"{fname}: thiếu nhãn SIM / không phải cỡ mẫu nghiên cứu")
         if "Wilson" not in text and key in {"3.1", "3.2", "3.7"}:
             fail(errs, f"{fname}: thiếu tên phương pháp Wilson ở chú thích")
+        if key == "3.19":
+            if "Chiều dài" not in text or "Chiều rộng" not in text:
+                fail(errs, f"{fname}: thiếu chiều dài hoặc chiều rộng")
+            if "đường kính lớn nhất" not in text.lower() and "Đường kính lớn nhất" not in text:
+                fail(errs, f"{fname}: thiếu nhắc đường kính lớn nhất")
+            if "Không lấy trung bình" not in text and "không lấy trung bình" not in text.lower():
+                fail(errs, f"{fname}: thiếu quy tắc không lấy trung bình")
+            size_txt = str((results.get("values") or {}).get("nen.co_soi_hien_thi") or "")
+            if size_txt and size_txt not in text:
+                fail(errs, f"{fname}: hàng tham chiếu đường kính lớn nhất lệch Bảng 3.2")
         if key == "3.2":
-            if "KTC 95%" not in text:
-                fail(errs, f"{fname}: thiếu KTC 95% trung vị cỡ sỏi")
+            if "hinh-phan-bo-co0.png" not in text:
+                fail(errs, f"{fname}: thiếu tên hình phân phối đường kính lớn nhất")
             ktc = str((results.get("values") or {}).get("nen.co_soi_ktc95") or "")
-            if ktc and ktc not in text:
-                fail(errs, f"{fname}: KTC trung vị {ktc} chưa hiện trên bảng")
-            if "hai đỉnh" not in text or "hinh-phan-bo-co0.png" not in text:
-                fail(errs, f"{fname}: thiếu chú thích hình hai đỉnh đã lưu")
-            if "chờ chủ nhiệm xác nhận" not in text:
-                fail(errs, f"{fname}: thiếu câu chờ chủ nhiệm xác nhận đổi trung vị")
+            size_txt = str((results.get("values") or {}).get("nen.co_soi_hien_thi") or "")
+            if "Trung vị" in size_txt:
+                if "KTC 95%" not in text:
+                    fail(errs, f"{fname}: thiếu KTC 95% trung vị đường kính lớn nhất")
+                if ktc and ktc not in text:
+                    fail(errs, f"{fname}: KTC trung vị {ktc} chưa hiện trên bảng")
+            elif "TB ± ĐLC" not in size_txt and "TB" not in size_txt:
+                fail(errs, f"{fname}: tóm tắt đường kính lớn nhất không đọc được")
         if key in STRATUM_TABLES:
             parsed = parse_md_tables(text)
             if parsed:
@@ -277,23 +317,33 @@ def main() -> int:
                 if has_banned_p_value(joined):
                     fail(errs, f"{fname}: p-value trong hàng")
 
-    # Token dry-run: mọi TABLE trong map giải được; VALUE nhận xét mẫu nếu có file
-    sample = ROOT / "analysis" / "reports" / "C-T8-nhan-xet-18-bang.md"
+    # Token dry-run: bộ gọn C-T12; giữ inject lịch sử C-T11 nếu file còn
+    sample = ROOT / "analysis" / "reports" / "C-T12-xem-thu-lv.md"
     inject = ROOT / "scripts" / "inject_results.py"
     if not sample.is_file():
-        fail(errs, "thiếu analysis/reports/C-T8-nhan-xet-18-bang.md")
+        fail(errs, "thiếu analysis/reports/C-T12-xem-thu-lv.md")
     else:
         comment = sample.read_text(encoding="utf-8")
         if "SIM" not in comment:
-            fail(errs, "nhận xét 18 bảng thiếu nhãn SIM")
+            fail(errs, "xem thử thiếu nhãn SIM")
+        if "không phải cỡ mẫu nghiên cứu" not in comment:
+            fail(errs, "xem thử thiếu chú thích n không phải cỡ mẫu nghiên cứu")
         if has_banned_p_value(comment):
-            fail(errs, "nhận xét 18 bảng có p-value")
-        for i in range(1, 19):
-            token = "{{TABLE:3." + str(i) + "}}"
+            fail(errs, "xem thử có p-value")
+        required_tokens = ("{{TABLE:LV-1}}", "{{TABLE:LV-1B}}", "{{TABLE:LV-1C}}", "{{TABLE:LV-3}}", "{{TABLE:LV-4}}", "{{TABLE:LV-4B}}", "{{TABLE:LV-5}}", "{{TABLE:LV-6}}", "{{TABLE:LV-7}}")
+        for token in required_tokens:
             if token not in comment:
-                fail(errs, f"nhận xét thiếu {token}")
-            if f"## Bảng 3.{i}" not in comment:
-                fail(errs, f"nhận xét thiếu mục Bảng 3.{i}")
+                fail(errs, f"xem thử thiếu {token}")
+        if "{{TABLE:LV-2}}" in comment:
+            fail(errs, "xem thử gọn không được chứa LV-2")
+        for key in ("LV-1", "LV-1B", "LV-1C", "LV-3", "LV-4", "LV-4B", "LV-5", "LV-6", "LV-7"):
+            if key not in tables:
+                fail(errs, f"results.json thiếu bảng {key}")
+        for banned in ("{{TABLE:3.3}}", "{{TABLE:3.4}}", "{{TABLE:3.8}}", "{{TABLE:3.9}}", "{{TABLE:3.10}}", "{{TABLE:3.11}}", "{{TABLE:3.12}}", "{{TABLE:3.17}}"):
+            if banned in comment:
+                fail(errs, f"xem thử gọn không được đưa bảng cắt tầng {banned}")
+        if "hinh-phan-bo-" in comment:
+            fail(errs, "xem thử không được đưa hình phân phối vào danh mục luận văn")
         import subprocess
 
         proc = subprocess.run(
@@ -303,7 +353,27 @@ def main() -> int:
             text=True,
         )
         if proc.returncode != 0:
-            fail(errs, "inject dry-run nhận xét 18 bảng FAIL: " + (proc.stderr or proc.stdout).strip())
+            fail(errs, "inject dry-run xem thử C-T12 FAIL: " + (proc.stderr or proc.stdout).strip())
+        hist_preview = ROOT / "analysis" / "reports" / "C-T11-xem-thu-bang-bieu.md"
+        if hist_preview.is_file() and dv == "sim-v1.2":
+            proc_hist_preview = subprocess.run(
+                [sys.executable, str(inject), str(hist_preview), "--dry-run"],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+            )
+            if proc_hist_preview.returncode != 0:
+                fail(errs, "inject dry-run xem thử C-T11 FAIL: " + (proc_hist_preview.stderr or proc_hist_preview.stdout).strip())
+        hist = ROOT / "analysis" / "reports" / "C-T8-nhan-xet-18-bang.md"
+        if hist.is_file():
+            proc_hist = subprocess.run(
+                [sys.executable, str(inject), str(hist), "--dry-run"],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+            )
+            if proc_hist.returncode != 0:
+                fail(errs, "inject dry-run nhận xét C-T8 FAIL: " + (proc_hist.stderr or proc_hist.stdout).strip())
         docx_src = ROOT / "analysis" / "reports" / "C-T8-docx-nghiem-thu.md"
         if docx_src.is_file():
             proc2 = subprocess.run(

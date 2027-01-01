@@ -20,8 +20,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T9; quy tắc đo sỏi; khóa `var-v1.1` / `sim-v1.1`). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.1`). Khóa sim: `LOCKED` (`sim-v1.1`). Khóa real: `OPEN`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T20; SIM `sim-v1.6`; áp vòng rà soát trình bày bộ gọn). Phase D–F: `TODO`.
+- Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`.
 
 ## Bảng các phase
 
@@ -78,6 +78,17 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T7 | Nâng bảng kết quả và KTC 95% một ước lượng | `DONE` / `HANDOFF` |
 | C-T8 | Bổ sung nhận xét 18 bảng và DOCX nghiệm thu | `DONE` / `HANDOFF` |
 | C-T9 | Áp dụng quy tắc đo sỏi; khóa lại VAR/SIM | `DONE` / `HANDOFF` |
+| C-T10 | Sinh lại SIM sim-v1.2; kế hoạch bảng/biểu đồ chưa duyệt | `DONE` / `HANDOFF` |
+| C-T11 | Áp dụng danh mục đã duyệt; thêm bảng hai chiều CT; xem thử | `DONE` / `HANDOFF` |
+| C-T12 | Áp dụng định nghĩa sỏi đã ra chỉ khi CT xác nhận; sinh sim-v1.3; xem thử LV | `DONE` / `HANDOFF` |
+| C-T13 | Áp tiêu đề LV đã duyệt; sửa trình bày B1–B12; giữ nguyên số | `DONE` / `HANDOFF` |
+| C-T14 | Áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số | `DONE` / `HANDOFF` |
+| C-T15 | Sinh lại SIM sim-v1.4; thêm bên sỏi, creatinin và số lần đặt Voltaren | `DONE` / `HANDOFF` |
+| C-T16 | Làm lại bộ biến và bảng gọn; đổi thuật ngữ đào thải sỏi; khóa var-v1.4 và sim-v1.5 | `DONE` / `HANDOFF` |
+| C-T17 | Chỉnh trình bày bảng LV: thêm n ở tiêu đề, bỏ cột n, nhóm hàng | `DONE` / `HANDOFF` |
+| C-T18 | Rút gọn nội dung bảng LV, bỏ hàng lặp và hàng kỹ thuật | `DONE` / `HANDOFF` |
+| C-T19 | Tách LV-1, thêm đoạn sỏi lúc chọn và bảng so sánh theo nhóm | `DONE` / `HANDOFF` |
+| C-T20 | Bỏ LV-2 khỏi bộ gọn, chỉnh LV-5/LV-6/LV-7 theo rà soát | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -117,3 +128,14 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: C-T7 nâng skill và quy trình bảng; thêm KTC 95% một tỷ lệ Wilson và một trung vị; không kiểm định so sánh; chưa mở Phase D/E.
 - `2026-12-31`: C-T8 bổ sung nhận xét token đủ 18 bảng; DOCX nghiệm thu đủ 18 bảng; Bảng 3.2 hiện KTC 95% trung vị; chưa mở Phase D/E.
 - `2026-12-31`: C-T9 ghi quy tắc đo sỏi; mở khóa rồi khóa lại `var-v1.1` / `sim-v1.1`; dẫn xuất CSV không bịa A × B; phân tích lại trên đường kính lớn nhất; chưa mở Phase D/E.
+- `2026-12-31`: C-T10 sinh lại SIM `sim-v1.2` seed `2026123110`; giữ `sim-v1.0`/`sim-v1.1`; phân tích trên đường kính lớn nhất; kế hoạch bảng/biểu đồ chưa duyệt; phase C vẫn `DOING`.
+- `2026-12-31`: C-T11 áp dụng danh mục đã duyệt; thêm Bảng 3.19 chiều dài và chiều rộng CT; xuất bộ xem thử; phase C vẫn `DOING`.
+- `2026-12-31`: C-T12 áp dụng định nghĩa CT xác nhận; khóa `var-v1.2` / `sim-v1.3`; xuất bộ xem thử LV-1 đến LV-7; phase C vẫn `DOING`.
+- `2027-01-01`: C-T13 áp tiêu đề LV đã duyệt và sửa trình bày B1–B12; giữ nguyên số; phase C vẫn `DOING`.
+- `2027-01-01`: C-T14 áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số; không điền bên sỏi, creatinin, số lần đặt Voltaren; phase C vẫn `DOING`.
+- `2027-01-01`: C-T15 sinh lại SIM `sim-v1.4`; khóa `var-v1.3` / `sim-v1.4`; thêm bên sỏi, creatinin và số lần đặt Voltaren vào bảng LV; giữ `sim-v1.3`; phase C vẫn `DOING`.
+- `2027-01-01`: C-T16 triển khai kế hoạch đã duyệt: đổi "tống sỏi" sang "đào thải sỏi", đổi tên biến kỹ thuật, bỏ hàng tiêu chuẩn chọn/loại khỏi LV-3 bộ gọn, giữ bảng kiểm toán nội bộ, sinh và khóa `sim-v1.5` phụ thuộc `var-v1.4`; phase C vẫn `DOING`.
+- `2027-01-01`: C-T17 chỉnh trình bày bộ bảng `sim-v1.5` theo góp ý chủ nhiệm: tiêu đề LV thêm `(n = …)`, bỏ cột `n`, nhóm hàng cùng nội dung; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
+- `2027-01-01`: C-T18 rút gọn nội dung bảng `sim-v1.5`: bỏ hàng lặp và hàng kỹ thuật khỏi bảng chính, giữ các chỉ số có ý nghĩa; phần kỹ thuật chuyển vào chú thích; không đổi CSV và không đổi khóa; phase C vẫn `DOING`.
+- `2027-01-01`: C-T19 mở khóa C, thêm biến đoạn sỏi lúc chọn, sinh `sim-v1.6`, khóa `var-v1.5` / `sim-v1.6`; tách LV-1 thành hai bảng, đổi tiêu đề LV-3 và thêm bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM; phase C vẫn `DOING`.
+- `2027-01-01`: C-T20 áp vòng rà soát trình bày trên `sim-v1.6`: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng; không đổi CSV `sim-v1.6`; phase C vẫn `DOING`.
