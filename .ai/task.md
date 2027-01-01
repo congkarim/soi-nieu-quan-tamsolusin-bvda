@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T33`
+`A-T34`
 
 ## Phase
 
@@ -14,12 +14,14 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Sửa mục “Đang chờ làm rõ” để nói điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn. Giữ nguyên văn lời cũ. Không đổi quy tắc đã chốt. Không đóng bước biến.
+Ghi chín câu trả lời của chủ nhiệm. Chốt các mục đã rõ. Giữ nguyên văn các mục chưa chốt. Soạn ba đề xuất chưa khóa. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Đổi quy tắc đã chốt
-- Tự thêm quy tắc ngoài nội dung đã chọn
+- Bịa quy tắc, số liệu hay tài liệu
+- Khóa đề xuất thành quy tắc
+- Giữ số 5 lần đặt như quy tắc đã chốt
+- Tự chọn kiểm định thống kê
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -28,10 +30,8 @@ Sửa mục “Đang chờ làm rõ” để nói điểm 4, 6 và 8 đã đư�
 
 ## Còn chờ chủ nhiệm
 
-- Cách xử lý khi kết luận phim không rõ
-- Ngày bắt đầu năm 2025 nếu cần
-- Thủ thuật không khớp ba mục
-- Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
-- Mất theo dõi khi đã có CT
-- Các TODO đo lường khác chưa được hỏi
+- Thủ thuật không khớp ba mục: “Ghi thêm”, còn mở
+- Giới khi hồ sơ thiếu: “Chắc chắn đủ”, còn mở
+- Chọn hoặc sửa ba đề xuất: mã nghiên cứu; một lý do chính; ngưỡng đau không kiểm soát
+- Tiêu chuẩn chọn và loại chi tiết
 - Duyệt bộ biến và bộ bảng dự kiến

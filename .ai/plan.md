@@ -1,33 +1,29 @@
-# Plan — A-T33
+# Plan — A-T34
 
 ## Mục tiêu
 
-Sửa mục “Đang chờ làm rõ” để nói điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn. Giữ nguyên văn lời cũ. Không đổi quy tắc đã chốt. Không lập dàn ý. Không đóng bước biến.
+Ghi chín câu trả lời của chủ nhiệm vào hồ sơ biến và file quản lý. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-- Giữ nguyên văn lời cũ ở điểm 4, 6 và 8.
-- Ghi điểm 4 đã được chốt bằng đề xuất chọn phim CT.
-- Ghi điểm 6 đã được chốt bằng đề xuất thời gian đến CT.
-- Ghi điểm 8 đã được chốt bằng đề xuất biến cố không dẫn đến dừng.
-- Cập nhật bản sao store.
+Đã chốt:
+- Kết luận phim không rõ: loại khỏi nghiên cứu.
+- Hồi cứu bắt đầu: “Từ 01/2025”. Ghi từ tháng 01/2025. Không thêm ngày 01.
+- Đã có CT mà không liên lạc lại được: đánh dấu mất theo dõi.
+- Phân tích có so sánh giữa các nhóm, đúng các ví dụ chủ nhiệm nêu. Không tự chọn kiểm định.
 
-## Đã ghi
+Chưa chốt, ghi nguyên văn:
+- “Ghi thêm” về thủ thuật không khớp ba mục.
+- “Chắc chắn đủ” về giới khi hồ sơ thiếu.
 
-- Ba quy tắc đã chốt, không đổi
-
-## Còn TODO
-
-- Cách xử lý khi kết luận phim không rõ
-- Ngày bắt đầu năm 2025 nếu cần
-- Thủ thuật không khớp ba mục
-- Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
-- Mất theo dõi khi đã có CT
-- Các TODO đo lường khác chưa được hỏi
+Đề xuất, chưa khóa:
+- Mã nghiên cứu không dùng họ tên, số hồ sơ hay địa chỉ.
+- Thứ tự chọn một lý do chính.
+- Ngưỡng đau không kiểm soát: không giữ số 5 như quy tắc đã chốt; không đề xuất một con số nếu không có căn cứ.
 
 ## Ngoài phạm vi
 
-Đổi quy tắc đã chốt; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
+Khóa đề xuất; bịa tài liệu; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 

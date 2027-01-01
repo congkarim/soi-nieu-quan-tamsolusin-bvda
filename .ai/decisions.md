@@ -1898,6 +1898,46 @@ Ba đề xuất đã được chọn. Mục đang chờ làm rõ không được
 
 Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-068 — Ghi chín câu trả lời; ba đề xuất chưa khóa
+
+- ID: `ADR-068`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN` với các mục đã rõ; hai mục còn mở; ba đề xuất chưa khóa
+
+### Bối cảnh
+
+Chủ nhiệm trả lời chín mục. Một số lời đã đủ để chốt. Hai lời chưa đủ để khóa. Ba mục chủ nhiệm yêu cầu đề xuất.
+
+### Phương án được chọn
+
+- Ghi đúng lời chủ nhiệm vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Đã chốt: kết luận phim không rõ thì loại khỏi nghiên cứu.
+- Đã chốt: phần hồi cứu bắt đầu từ tháng 01/2025. Giữ “Từ 01/2025”. Không thêm ngày 01.
+- Đã chốt: đã có CT mà không liên lạc lại được thì đánh dấu mất theo dõi.
+- Đã chốt: có so sánh giữa các nhóm, đúng các ví dụ chủ nhiệm nêu. Không tự chọn kiểm định.
+- Chưa chốt: “Ghi thêm”. Không tự hiểu là ghi vào danh mục can thiệp hay chỉ ghi tên thủ thuật.
+- Chưa chốt: “Chắc chắn đủ”. Không tự hiểu là hồ sơ luôn có giới.
+- ĐỀ XUẤT chưa khóa: mã nghiên cứu; một lý do chính; ngưỡng đau không kiểm soát.
+- Không giữ số 5 như quy tắc đã chốt.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Chủ nhiệm đã trả lời. Phần chưa rõ không được tự diễn giải. Đề xuất không được khóa khi chủ nhiệm chưa chọn.
+
+### Hệ quả
+
+- Task hiện tại là A-T34.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Hai mục “Ghi thêm” và “Chắc chắn đủ” còn mở.
+- Ba đề xuất chờ chủ nhiệm chọn.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm làm rõ hai mục còn mở, chọn đề xuất, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
 
 
 
