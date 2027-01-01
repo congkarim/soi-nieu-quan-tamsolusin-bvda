@@ -2,7 +2,7 @@
 # Đề cương chi tiết
 
 Cập nhật lần cuối: `2027-01-02`  
-Task: `A-T43`  
+Task: `A-T44`  
 Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/protocol/p2-thiet-ke-chon-mau.md`, `docs/bien-phan-tich-trinh-bay-vong-moi.md`, và nguồn đã xác minh trong hồ sơ tìm tài liệu vòng mới. Chỉ ghi dữ kiện vòng mới đã xác nhận. Ô chưa chốt giữ `TODO: Cần người dùng cung cấp`.
 
 Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: người dùng xác nhận đơn vị không có file mẫu trình bày. Không có file mẫu trong repo; không tạo file mẫu.
@@ -37,8 +37,6 @@ Tổng quan tài liệu đầy đủ không viết trong file này. Chủ nhiệ
 Tại Bệnh viện đa khoa Đông Anh, tỷ lệ người bệnh phải dừng điều trị nội khoa vì biến cố và các biến cố bất lợi khác, cùng tỷ lệ người bệnh được xác nhận hết sỏi trên chụp cắt lớp vi tính hệ tiết niệu và tỷ lệ người bệnh được can thiệp, là bao nhiêu?
 
 ## 4. Mục tiêu
-
-Bỏ mục tiêu chung trùng tên đề tài. Chỉ còn hai mục tiêu, ghi nguyên văn lời chủ nhiệm đã duyệt:
 
 - Đánh giá tính an toàn của điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh phải dừng điều trị vì biến cố và các biến cố bất lợi khác được ghi nhận trong thời gian điều trị.
 - Đánh giá hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh được xác nhận hết sỏi trên CT hệ tiết niệu và tỷ lệ người bệnh được can thiệp trong thời gian theo dõi.

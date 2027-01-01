@@ -1,12 +1,10 @@
-# Checklist — A-T43
+# Checklist — A-T44
 
-- [x] Bỏ mục tiêu chung trùng tên; ghi hai mục tiêu nguyên văn
-- [x] Viết lại đặt vấn đề theo hướng đã duyệt, chỉ dùng nguồn đã xác minh
-- [x] Ghi mốc chọn phim là ngày dừng thuốc khi dừng trước viên thứ 30
-- [x] Ghi không tính hết sỏi trên phim sau khi đã lấy sỏi là đào thải do điều trị nội khoa
-- [x] Không chốt các điểm chủ nhiệm chưa duyệt
-- [x] Không đổi tiêu đề bảng; không lập dàn ý; không đóng Phase A
-- [x] Giữ khóa STALE; không mở khóa; không sửa dictionary, SIM, `library.bib`
-- [x] Cập nhật file quản lý và bản sao store protocol
-- [x] Không merge PR #3; không sửa repo template
+- [x] Gỡ câu vận hành khỏi mục 4 của đề cương và mục 6 của p1
+- [x] Giữ nguyên văn hai mục tiêu đã duyệt
+- [x] Không đổi quy tắc đo
+- [x] Không đổi câu “và quá 2 lần đặt voltarel”
+- [x] Không chốt điểm chủ nhiệm chưa duyệt
+- [x] Không lập dàn ý; không đóng Phase A; không mở khóa
+- [x] Đồng bộ bản sao store protocol
 - [x] Chạy hai lệnh kiểm tra

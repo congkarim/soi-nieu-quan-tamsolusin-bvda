@@ -2,7 +2,7 @@
 # Vấn đề nghiên cứu, PICO và mục tiêu
 
 Cập nhật lần cuối: `2027-01-02`  
-Task: `A-T43`  
+Task: `A-T44`  
 Nguồn: nội dung vòng mới đã được chủ nhiệm duyệt, các quyết định vòng mới trong `.ai/decisions.md`, và nguồn đã xác minh trong hồ sơ tìm tài liệu vòng mới. Không lấy thiết kế cũ làm mặc định khi vòng mới đã thay. Không suy diễn ô chưa chốt.
 
 ## 1. Vấn đề nghiên cứu
@@ -76,8 +76,6 @@ Nhãn sản phẩm tamsulosin đang dùng tại bệnh viện và nhãn đang l�
 Cách tuyển liên tiếp, lấy hết người đủ tiêu chuẩn, và không tính cỡ mẫu là mốc đã ghi trước khi mở lại Phase A. Vòng mới chưa nói lại các ý này. Không ghi số cỡ mẫu. Không bịa cỡ mẫu. Ngày kết thúc phần tiến cứu chưa được nói lại.
 
 ## 6. Mục tiêu
-
-Bỏ mục tiêu chung trùng tên đề tài. Chỉ còn hai mục tiêu, ghi nguyên văn lời chủ nhiệm đã duyệt:
 
 - Đánh giá tính an toàn của điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh phải dừng điều trị vì biến cố và các biến cố bất lợi khác được ghi nhận trong thời gian điều trị.
 - Đánh giá hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh được xác nhận hết sỏi trên CT hệ tiết niệu và tỷ lệ người bệnh được can thiệp trong thời gian theo dõi.
