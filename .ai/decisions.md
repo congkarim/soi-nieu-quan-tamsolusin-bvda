@@ -1829,6 +1829,42 @@ Chủ nhiệm đã trả lời. Phần chưa rõ không được tự diễn gi�
 
 Khi chủ nhiệm làm rõ ba mục còn mở, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-066 — Chọn ba đề xuất về phim, thời gian đến CT và biến cố không dẫn đến dừng
+
+- ID: `ADR-066`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn cả ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng.
+
+### Phương án được chọn
+
+- Ghi đúng nội dung đã được chọn vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Chọn phim CT: lấy phim CT hệ tiết niệu có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên, không đổi thành 30 ngày lịch. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh.
+- Thời gian đến CT: số ngày từ ngày dùng thuốc đến ngày chụp CT. Cách đếm là ngày chụp trừ ngày dùng thuốc. Nếu hồ sơ và phiếu phát thuốc khác ngày, ngày bắt đầu vẫn là ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính. Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
+- Biến cố không dẫn đến dừng: có thu thập. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
+- Giữ các quy tắc đã chốt trước đó.
+- Xóa ba TODO đã được thay bằng quy tắc.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Chủ nhiệm đã chọn cả ba đề xuất. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T32.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Ba TODO chọn phim, thời gian đến CT và biến cố không dẫn đến dừng không còn mở.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
 
 
 

@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T31`
+`A-T32`
 
 ## Phase
 
@@ -14,14 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi đúng lời chủ nhiệm về các mục đo lường còn lại. Phần đã rõ ghi là đã chốt. Phần chưa rõ chỉ ghi là đang chờ làm rõ. Không tự diễn giải. Không đóng bước biến.
+Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt: chọn phim CT, thời gian đến CT, biến cố không dẫn đến dừng. Giữ các quy tắc đã chốt trước đó. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Tự diễn giải lời chưa rõ
-- Khóa “lấy phim gần mốc 30 ngày nhất” thành quy tắc 30 ngày lịch
-- Tự thêm ngày bắt đầu năm 2025
-- Khóa thu thập biến cố không dẫn đến dừng
+- Tự thêm quy tắc ngoài nội dung đã chọn
+- Đổi “30 ngày” thành 30 ngày lịch
+- Lập danh mục cố định tác dụng phụ của thuốc
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -30,9 +29,6 @@ Ghi đúng lời chủ nhiệm về các mục đo lường còn lại. Phần �
 
 ## Còn chờ chủ nhiệm
 
-- Chọn phim khi có nhiều phim
-- Cách tính thời gian đến CT
-- Biến cố bất lợi không dẫn đến dừng
 - Cách xử lý khi kết luận phim không rõ
 - Ngày bắt đầu năm 2025 nếu cần
 - Thủ thuật không khớp ba mục

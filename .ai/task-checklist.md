@@ -1,14 +1,16 @@
-# Checklist — A-T31
+# Checklist — A-T32
 
-- [x] Ghi mục đã chốt: tuổi theo năm tuổi tròn trên hồ sơ điện tử
-- [x] Ghi mục đã chốt: cỡ sỏi làm tròn đến 0,1 mm
-- [x] Ghi mục đã chốt: khác ngày thì ngày bắt đầu là ngày dùng thuốc
-- [x] Ghi mục đã chốt: xác nhận hết sỏi bằng kết luận bác sĩ chẩn đoán hình ảnh
-- [x] Ghi mục đã chốt: từ 2025 đến 12/2026 hồi cứu; từ 01/2027 tiến cứu; không thêm ngày bắt đầu năm 2025
-- [x] Ghi mục đã chốt: bệnh viện có hẹn được CT sau khi hết 30 viên
-- [x] Ghi lời “lấy phim gần mốc 30 ngày nhất” là đang chờ làm rõ; không khóa 30 ngày lịch
-- [x] Ghi “Chưa hiểu câu hỏi”; giữ TODO thời gian đến CT
-- [x] Ghi “Có” kèm ví dụ; không khóa thu thập biến cố không dẫn đến dừng
+- [x] Ghi chọn phim: ngày chụp gần nhất với ngày hết 30 viên; bằng nhau thì lấy phim chụp sau
+- [x] Giữ “30 ngày” chỉ là tên của mốc hết 30 viên
+- [x] Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh
+- [x] Ghi thời gian đến CT: ngày chụp trừ ngày dùng thuốc
+- [x] Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi
+- [x] Ngày đái ra sỏi không dùng để tính thời gian
+- [x] Ghi có thu thập biến cố không dẫn đến dừng
+- [x] Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt
+- [x] Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị
+- [x] Chưa lập danh mục cố định tác dụng phụ của thuốc
+- [x] Xóa ba TODO đã được thay bằng quy tắc
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3

@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, rồi sau khi chủ nhiệm trả lời các mục đo lường còn lại. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, rồi sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -292,13 +292,20 @@ Giữ TODO. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng
 8. Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa.
 Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa là đã thu thập biến cố không dẫn đến dừng. Ghi nguyên văn và để mở.
 
+## Ba đề xuất chủ nhiệm đã chọn ngày 2027-01-01
+
+Ghi đúng nội dung đã được chọn. Đây là quy tắc đã chốt. Không tự thêm quy tắc.
+
+1. Chọn phim CT: lấy phim CT hệ tiết niệu có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên, không đổi thành 30 ngày lịch. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh.
+
+2. Thời gian đến CT: số ngày từ ngày dùng thuốc đến ngày chụp CT. Cách đếm là ngày chụp trừ ngày dùng thuốc. Nếu hồ sơ và phiếu phát thuốc khác ngày, ngày bắt đầu vẫn là ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính. Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
+
+3. Biến cố không dẫn đến dừng: có thu thập. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
-- Chọn phim khi có nhiều phim: chủ nhiệm viết “lấy phim gần mốc 30 ngày nhất”. Đang chờ làm rõ. Không khóa thành quy tắc 30 ngày lịch.
-- Cách tính thời gian đến CT: chủ nhiệm trả lời “Chưa hiểu câu hỏi”. `TODO: Cần người dùng cung cấp`. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng thuốc đến ngày chụp, hay cách khác.
-- Biến cố bất lợi không dẫn đến dừng: chủ nhiệm trả lời “Có” và nêu ví dụ đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Đang chờ làm rõ. Không khóa là đã thu thập biến cố không dẫn đến dừng.
 - Cách xử lý khi kết luận phim không rõ: `TODO: Cần người dùng cung cấp`. Không tự đặt.
 - Ngày bắt đầu năm 2025 của phần hồi cứu: chủ nhiệm không nêu. Không tự thêm.
 - Thủ thuật không khớp ba mục “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”: còn mở, không tự xếp.
@@ -433,7 +440,7 @@ Quyết định mới: cả hồi cứu và tiến cứu mà không có CT cũng
 
 Định nghĩa: ngày của phim chụp cắt lớp vi tính hệ tiết niệu ghi không còn sỏi niệu quản đoạn xa chỉ điểm.
 
-Cách đo theo kết cục đã khóa và lời đã ghi: lấy ngày trên phiếu kết quả chụp. Ngày người bệnh báo sỏi đã ra không thay ngày CT. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, chủ nhiệm viết: “lấy phim gần mốc 30 ngày nhất”. Điểm này đang chờ làm rõ. Mốc đã chốt là hết 30 viên. Chữ “1 tháng” và “30 ngày” chỉ là tên của mốc 30 viên. Không khóa câu này thành quy tắc 30 ngày lịch.
+Cách đo theo kết cục đã khóa và lời đã ghi: lấy ngày trên phiếu kết quả chụp. Ngày người bệnh báo sỏi đã ra không thay ngày CT. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, lấy phim CT hệ tiết niệu có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên, không đổi thành 30 ngày lịch. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh.
 
 Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CLVT để xác nhận. Ngày xác nhận vẫn là ngày CT.
 
@@ -469,9 +476,9 @@ Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên 
 
 ### Thời gian đến ngày chụp xác nhận hết sỏi
 
-Định nghĩa: số ngày từ thời điểm NB khám được cho dùng thuốc đến ngày chụp cắt lớp vi tính xác nhận hết sỏi.
+Định nghĩa: số ngày từ ngày dùng thuốc đến ngày chụp CT.
 
-Cách đo: hiệu hai ngày đã ghi. Chỉ tính ở người đạt kết cục chính. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng thuốc đến ngày chụp, hay cách khác. Chủ nhiệm trả lời: “Chưa hiểu câu hỏi”. Cách tính ngày đầu và ngày cuối còn `TODO: Cần người dùng cung cấp`. Ngày xác nhận là ngày CT, không phải ngày đái ra sỏi.
+Cách đo: ngày chụp trừ ngày dùng thuốc. Nếu hồ sơ và phiếu phát thuốc khác ngày, ngày bắt đầu vẫn là ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính. Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Nếu có nhiều phim, ngày chụp lấy theo phim đã chọn: phim có ngày chụp gần nhất với ngày hết 30 viên; nếu hai phim cách ngày hết 30 viên bằng nhau thì lấy phim chụp sau.
 
 ### Can thiệp lấy sỏi trong 1 tháng
 
@@ -567,7 +574,7 @@ Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhi�
 
 Định nghĩa: biến cố bất lợi được ghi trong thời gian điều trị, không nhất thiết làm dừng điều trị nội khoa.
 
-Cách đo: chỉ thu nếu chủ nhiệm xác nhận phần tính an toàn gồm cả nhóm này. Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa là đã thu thập biến cố không dẫn đến dừng. Ghi nguyên văn và để mở. Danh mục và cách ghi biến cố không dẫn đến dừng: `TODO: Cần người dùng cung cấp`.
+Cách đo: có thu thập biến cố không dẫn đến dừng. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
 
 ### Creatinin máu nếu có
 
@@ -590,7 +597,7 @@ Phân tích mô tả. Chưa đề xuất kiểm định so sánh.
 - Kết cục chính: số người được chụp cắt lớp vi tính xác nhận hết sỏi trên số người có CT và vào nghiên cứu.
 - Cả hai nhánh: không có CT thì loại khỏi nghiên cứu, không vào mẫu phân tích kết cục.
 - Đái ra sỏi: biến phân tích thêm, không dùng để đánh giá kết cục.
-- Thời gian đến ngày chụp xác nhận hết sỏi: chỉ tóm tắt ở người đã được xác nhận.
+- Thời gian đến CT: số ngày từ ngày dùng thuốc đến ngày chụp CT, tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
 - Tiến cứu và hồi cứu trình bày riêng.
 - Không dùng số của các nguồn đã chấp nhận làm kết quả của bệnh viện.
 - Không bịa số.
@@ -637,7 +644,7 @@ Biến dùng: có phim trong 1 tháng; kết quả chụp trong 1 tháng; xác n
 
 Mẫu số: người bệnh có CT và vào nghiên cứu. Người không có CT đã bị loại khỏi nghiên cứu.
 
-Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi; số và tỷ lệ người bệnh còn sỏi trên phim. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Trình bày riêng phần tiến cứu và phần hồi cứu. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, lời “lấy phim gần mốc 30 ngày nhất” đang chờ làm rõ; không khóa thành quy tắc 30 ngày lịch.
+Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi; số và tỷ lệ người bệnh còn sỏi trên phim. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Trình bày riêng phần tiến cứu và phần hồi cứu. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, lấy phim có ngày chụp gần nhất với ngày hết 30 viên; nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. “30 ngày” chỉ là tên của mốc hết 30 viên.
 
 ### Bảng nội bộ 4
 
@@ -653,15 +660,15 @@ Chỉ số: số người bệnh theo kết quả phim và theo can thiệp đã
 
 ### Bảng nội bộ 5
 
-Tiêu đề trình bày: Thời gian từ lúc bắt đầu điều trị nội khoa đến ngày chụp cắt lớp vi tính hệ tiết niệu xác nhận hết sỏi niệu quản đoạn xa
+Tiêu đề trình bày: Thời gian từ ngày dùng thuốc đến ngày chụp cắt lớp vi tính hệ tiết niệu sau điều trị nội khoa sỏi niệu quản đoạn xa
 
-Câu hỏi bảng trả lời: Ở người bệnh đã được phim xác nhận hết sỏi, thời gian đến ngày chụp xác nhận là bao lâu?
+Câu hỏi bảng trả lời: Ở người bệnh đã có phim CT sau điều trị, thời gian từ ngày dùng thuốc đến ngày chụp là bao lâu, kể cả khi phim còn sỏi?
 
-Biến dùng: ngày bắt đầu điều trị nội khoa; ngày chụp xác nhận hết sỏi; thời gian đến ngày chụp xác nhận hết sỏi.
+Biến dùng: ngày bắt đầu điều trị nội khoa; ngày chụp cắt lớp vi tính; thời gian đến ngày chụp CT.
 
-Mẫu số: người bệnh đã được xác nhận hết sỏi.
+Mẫu số: người bệnh đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Người không có CT đã bị loại khỏi nghiên cứu.
 
-Chỉ số: các chỉ số thời gian theo cách trình bày biến định lượng sẽ chọn khi có dữ liệu. Đơn vị là ngày. Cách tính ngày đầu và ngày cuối còn TODO vì chủ nhiệm trả lời “Chưa hiểu câu hỏi”.
+Chỉ số: các chỉ số thời gian theo cách trình bày biến định lượng sẽ chọn khi có dữ liệu. Đơn vị là ngày. Cách đếm: ngày chụp trừ ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính.
 
 ### Bảng nội bộ 6
 
@@ -709,9 +716,9 @@ Biến dùng: biến cố bất lợi khác.
 
 Mẫu số: người bệnh bắt đầu điều trị nội khoa và có CT.
 
-Chỉ số: số người bệnh có biến cố bất lợi đã ghi; loại biến cố sau khi có danh mục.
+Chỉ số: số người bệnh có biến cố không dẫn đến dừng đã ghi; nội dung hồ sơ hoặc bệnh nhân ghi nhận. Chưa lập danh mục cố định tác dụng phụ của thuốc.
 
-Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa bảng này là đã thu thập biến cố không dẫn đến dừng. Điểm này đang chờ làm rõ.
+Có thu thập. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị, không vào bảng này. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên.
 
 ### Bảng nội bộ 10
 
@@ -730,10 +737,8 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
 3. Hòa điểm a và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-4. Biến cố bất lợi không dẫn đến dừng: chủ nhiệm trả lời “Có” và nêu ví dụ đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Đang chờ làm rõ. Không khóa là đã thu thập biến cố không dẫn đến dừng.
-5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
-6. Chọn phim khi có nhiều phim: lời “lấy phim gần mốc 30 ngày nhất” đang chờ làm rõ. Không khóa thành quy tắc 30 ngày lịch.
-7. Thời gian đến CT: chủ nhiệm trả lời “Chưa hiểu câu hỏi”. Câu hỏi gốc còn TODO.
-8. Thủ thuật không khớp ba mục danh mục chủ nhiệm đưa ra: còn mở, không tự xếp.
+4. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
+5. Cách xử lý khi kết luận phim không rõ còn TODO.
+6. Thủ thuật không khớp ba mục danh mục chủ nhiệm đưa ra: còn mở, không tự xếp.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

@@ -1,35 +1,24 @@
-# Plan — A-T31
+# Plan — A-T32
 
 ## Mục tiêu
 
-Ghi lời chủ nhiệm về các mục đo lường còn lại. Không tự điền. Không sửa dictionary. Không lập dàn ý. Không đóng bước biến.
+Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt. Không tự điền. Không sửa dictionary. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-Đã chốt:
-- Tuổi tính theo năm tuổi tròn trên hồ sơ điện tử: đúng.
-- Cỡ sỏi làm tròn đến 0,1 mm: đúng.
-- Nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
-- Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh.
-- Từ 2025 đến 12/2026 là hồi cứu; từ 01/2027 là tiến cứu. Không thêm ngày bắt đầu năm 2025.
-- Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
-
-Đang chờ làm rõ:
-- “lấy phim gần mốc 30 ngày nhất”. Không khóa thành quy tắc 30 ngày lịch.
-- “Chưa hiểu câu hỏi” về thời gian đến CT.
-- “Có” kèm ví dụ đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Không khóa là đã thu thập biến cố không dẫn đến dừng.
+- Chọn phim CT: lấy phim có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh.
+- Thời gian đến CT: số ngày từ ngày dùng thuốc đến ngày chụp CT. Cách đếm là ngày chụp trừ ngày dùng thuốc. Nếu hồ sơ và phiếu phát thuốc khác ngày, ngày bắt đầu vẫn là ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính. Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
+- Biến cố không dẫn đến dừng: có thu thập. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
+- Xóa ba TODO đã được thay bằng quy tắc.
 
 ## Đã ghi
 
-- Sáu mục đã chốt
-- Ba mục đang chờ làm rõ
+- Ba quy tắc đã chốt
 
 ## Còn TODO
 
-- Chọn phim khi có nhiều phim
-- Cách tính thời gian đến CT
-- Biến cố bất lợi không dẫn đến dừng
 - Cách xử lý khi kết luận phim không rõ
+- Ngày bắt đầu năm 2025 nếu cần
 - Thủ thuật không khớp ba mục
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
