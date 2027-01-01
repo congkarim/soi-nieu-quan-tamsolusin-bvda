@@ -1599,6 +1599,43 @@ Chủ nhiệm đã nói tuổi và cỡ sỏi. Danh mục được yêu cầu đ
 
 Khi chủ nhiệm duyệt hoặc sửa đề xuất danh mục, nói ngày tính tuổi, hoặc yêu cầu sửa dictionary.
 
+## ADR-060 — Ghi danh mục can thiệp chủ nhiệm đưa ra
+
+- ID: `ADR-060`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN` với lời danh mục chủ nhiệm đưa ra; điểm stent JJ và kết cục còn mở
+
+### Bối cảnh
+
+Chủ nhiệm không chấp nhận đề xuất bốn mục. Khi được hỏi duyệt danh mục, chủ nhiệm trả lời bằng ba mục.
+
+### Phương án được chọn
+
+- Ghi nguyên văn vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`: “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”.
+- Đây là danh mục chủ nhiệm đưa ra, không phải chấp nhận đề xuất cũ.
+- Không thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng.
+- Không gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”.
+- Thủ thuật không khớp ba mục để còn mở, không tự xếp.
+- Ghi lời mới về đặt stent JJ. Không tự quyết stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là một mục ghi nhận.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đưa danh mục bằng lời riêng. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T26.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm stent JJ và kết cục còn mở.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm nói đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ ghi nhận, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

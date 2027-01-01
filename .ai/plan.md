@@ -1,27 +1,29 @@
-# Plan — A-T25
+# Plan — A-T26
 
 ## Mục tiêu
 
-Ghi lời chủ nhiệm về tuổi và cỡ sỏi. Đề xuất danh mục can thiệp lấy sỏi. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi danh mục can thiệp chủ nhiệm đưa ra. Không tự điền. Không sửa dictionary. Không lập dàn ý.
 
 ## Phạm vi
 
-- Ghi “Tuổi: chỉ tính >= 18 tuổi”. Không chọn ngày tính tuổi.
-- Ghi “Sỏi: kth dưới 10mm”. Giữ đo kích thước lớn nhất trên CT. Không đổi thành “≤ 10 mm”.
-- Đề xuất danh mục can thiệp chỉ từ nguồn đã xác minh trong 15 nguồn đã chấp nhận, nếu nguồn nêu loại can thiệp.
-- Danh mục chỉ gồm can thiệp đã làm. Chỉ ghi ĐỀ XUẤT.
+- Ghi nguyên văn: “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”.
+- Ghi đây không phải chấp nhận đề xuất bốn mục.
+- Không thêm mục ngoài ba mục. Không gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”.
+- Thủ thuật không khớp ba mục để còn mở.
+- Để mở việc đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là mục ghi nhận.
 
 ## Đã ghi
 
-- Hai lời tuổi và cỡ sỏi
-- ĐỀ XUẤT bốn mục trình bày, kèm nguồn đã mở lại
-- Ngày tính tuổi và cách làm tròn còn TODO
+- Lời nguyên văn của chủ nhiệm
+- Đề xuất bốn mục giữ như đề xuất cũ, không được chấp nhận
+- Hai điểm còn mở: stent JJ và thủ thuật không khớp
 
 ## Còn TODO
 
+- Stent JJ và kết cục cần can thiệp
+- Thủ thuật không khớp ba mục
 - Ngày tính tuổi
 - Cách làm tròn cỡ sỏi
-- Duyệt danh mục can thiệp
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi

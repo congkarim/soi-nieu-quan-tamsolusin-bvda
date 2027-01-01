@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T25`
+`A-T26`
 
 ## Phase
 
@@ -14,13 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi hai lời chủ nhiệm về tuổi và cỡ sỏi. Đề xuất danh mục can thiệp, chỉ ghi ĐỀ XUẤT. Không tự điền. Không sửa dictionary.
+Ghi nguyên văn danh mục can thiệp chủ nhiệm đưa ra. Không coi đó là chấp nhận đề xuất bốn mục. Không tự xếp thủ thuật không khớp. Không tự quyết stent JJ có tính vào kết cục cần can thiệp lấy sỏi.
 
 ## Ngoài phạm vi
 
-- Tự chọn ngày tính tuổi
-- Đổi “dưới 10 mm” thành “≤ 10 mm”
-- Khóa danh mục can thiệp
+- Thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hoặc nội soi ổ bụng vào danh mục
+- Gộp tán sỏi ngoài cơ thể vào “nội soi lấy sỏi”
+- Tự quyết stent JJ vào kết cục hay chỉ ghi nhận
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -29,9 +29,10 @@ Ghi hai lời chủ nhiệm về tuổi và cỡ sỏi. Đề xuất danh mục 
 
 ## Còn chờ chủ nhiệm
 
+- Đặt stent JJ có tính vào kết cục cần can thiệp lấy sỏi hay chỉ là một mục ghi nhận
+- Thủ thuật không khớp ba mục
 - Ngày tính tuổi
 - Cách làm tròn cỡ sỏi
-- Duyệt hoặc sửa ĐỀ XUẤT danh mục can thiệp
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến
