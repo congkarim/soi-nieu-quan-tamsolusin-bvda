@@ -462,7 +462,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     days_num = pd.to_numeric(df["so_ngay_den_khi_soi_ra"], errors="coerce")
     expected_days = (df["ngay_ct"] - df["ngay_bd"]).dt.days
     if (passed_mask & (days_num != expected_days)).any():
-        raise SystemExit("Số ngày tống sỏi phải lấy ngày CT xác nhận")
+        raise SystemExit("Số ngày đào thải sỏi phải lấy ngày CT xác nhận")
     report_no_ct = df["ngay_bao"].notna() & df["ngay_ct"].isna()
     if (report_no_ct & passed_mask).any():
         raise SystemExit("Báo ra nhưng không có CT thì không được ghi đã ra")
@@ -714,7 +714,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
             flag_row("Có tiêu chuẩn loại: chống chỉ định thuốc", df["tc_loai_chong_chi_dinh_thuoc"], 1),
             flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1),
             flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1),
-            flag_row("Dùng thuốc hỗ trợ tống sỏi khác", df["dung_thuoc_ho_tro_tong_soi_khac"], 1),
+            flag_row("Dùng thuốc hỗ trợ đào thải sỏi khác", df["dung_thuoc_ho_tro_dao_thai_soi_khac"], 1),
         ],
         extra=f"Đây là bảng kiểm tra tuân thủ lúc chọn và trong điều trị, không phải kết cục. Mẫu số N = {n}.",
         n=n,
@@ -1083,34 +1083,22 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         ),
         n=n,
     )
-    def lv3_row(cells: list[str]) -> list[str]:
-        return cells + ["—", "—"]
-
     tables["LV-3"] = md_table(
         lv_titles["LV-3"],
         ["Nội dung", "n", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            lv3_row(flag_row("Đạt tiêu chuẩn chọn: sỏi đoạn xa dưới 10 mm trên CT không cản quang", df["tc_chon_soi_doan_xa_duoi_10mm"], 1)),
-            lv3_row(flag_row("Đạt tiêu chuẩn chọn: tuổi trên 18", df["tc_chon_tuoi_tren_18"], 1)),
-            lv3_row(flag_row("Đạt tiêu chuẩn chọn: còn chỉ định điều trị nội khoa", df["tc_chon_con_chi_dinh_noi_khoa"], 1)),
-            lv3_row(flag_row("Đạt tiêu chuẩn chọn: dùng tamsulosin 0,4 mg mỗi ngày trong 1 tháng", df["tc_chon_dung_tamsulosin"], 1)),
-            lv3_row(flag_row("Đạt tiêu chuẩn chọn: điều trị tại Bệnh viện Đa khoa Đông Anh 01/2026–08/2027", df["tc_chon_dieu_tri_bvda"], 1)),
-            lv3_row(flag_row("Có tiêu chuẩn loại: chỉ định lấy sỏi", df["tc_loai_chi_dinh_lay_soi"], 1)),
-            lv3_row(flag_row("Có tiêu chuẩn loại: nhiễm khuẩn, đau không kiểm soát, hoặc thận xấu đi", df["tc_loai_nhiem_khuan_hoac_dau_hoac_than"], 1)),
-            lv3_row(flag_row("Có tiêu chuẩn loại: sỏi từ 10 mm trở lên hoặc không phải đoạn xa", df["tc_loai_soi_khong_dat"], 1)),
-            lv3_row(flag_row("Có tiêu chuẩn loại: chống chỉ định thuốc", df["tc_loai_chong_chi_dinh_thuoc"], 1)),
-            lv3_row(flag_row("Có tiêu chuẩn loại: sỏi hai bên", df["tc_loai_soi_hai_ben"], 1)),
-            lv3_row(flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1)),
-            lv3_row(flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1)),
-            lv3_row(flag_row("Dùng thuốc hỗ trợ tống sỏi khác", df["dung_thuoc_ho_tro_tong_soi_khac"], 1)),
-            lv3_row(["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n)]),
-            lv3_row(["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n)]),
+            [*flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1), "—", "—"],
+            [*flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1), "—", "—"],
+            [*flag_row("Dùng thuốc hỗ trợ đào thải sỏi khác", df["dung_thuoc_ho_tro_dao_thai_soi_khac"], 1), "—", "—"],
+            ["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n), "—", "—"],
+            ["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n), "—", "—"],
             ["Số lần đặt Voltaren 100 mg hậu môn", str(voltaren["n"]), n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
             ["Số lần đặt Voltaren, nhỏ nhất–lớn nhất", str(voltaren["n"]), n_mau(voltaren["n"], n), "—", voltaren["min_max"], "—"],
-            lv3_row(["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", str(n_switch), n_mau(n_switch, n), pct(n_switch, n)]),
+            ["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", str(n_switch), n_mau(n_switch, n), pct(n_switch, n), "—", "—"],
         ],
         extra=(
-            f"Bảng tuân thủ và thuốc dùng kèm toàn mẫu. Mẫu số N = {n}. Không phải kết cục. Không có hàng cắt tầng. "
+            f"Bảng dùng thuốc toàn mẫu. Mẫu số N = {n}. Không phải kết cục. "
+            "Hàng tiêu chuẩn chọn và tiêu chuẩn loại giữ trong bảng kiểm toán nội bộ, không đưa vào bộ gọn LV. "
             "Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày. "
             "Đếm số lần đặt khi không quá 2 lần mỗi ngày, gồm cả ngày bắt đầu tamsulosin và ngày CT kết cục, "
             "hoặc ngày dừng thuốc nếu chuyển ngoại khoa. "
@@ -1352,7 +1340,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
 
     n_chon_dat = int((df["tc_chon_soi_doan_xa_duoi_10mm"] == 1).sum())
     n_loai = int((df["tc_loai_chi_dinh_lay_soi"] == 1).sum())
-    n_hotro = int((df["dung_thuoc_ho_tro_tong_soi_khac"] == 1).sum())
+    n_hotro = int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum())
     values["tuan_thu.chon_doan_xa_hien_thi"] = ty_le(n_chon_dat, n)
     values["tuan_thu.loai_lay_soi_hien_thi"] = ty_le(n_loai, n)
     values["tuan_thu.thuoc_ho_tro_hien_thi"] = ty_le(n_hotro, n)
@@ -1428,7 +1416,7 @@ def write_report(results: dict, out_dir: Path) -> Path:
     report = ROOT / "analysis" / "reports" / "C-T12-bang-ket-qua-sim.md"
     n = results["n_sim"]
     lines = [
-        f"# C-T15 — Bảng kết quả mô phỏng {DATA_VERSION} theo định nghĩa đã chốt",
+        f"# C-T16 — Bảng kết quả mô phỏng {DATA_VERSION} theo định nghĩa đã chốt",
         "",
         footnote(n),
         "",

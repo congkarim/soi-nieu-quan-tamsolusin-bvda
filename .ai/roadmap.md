@@ -20,8 +20,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T15; SIM `sim-v1.4`; thêm bên sỏi, creatinin và số lần đặt Voltaren). Phase D–F: `TODO`.
-- Khóa variables: `LOCKED` (`var-v1.3`). Khóa sim: `LOCKED` (`sim-v1.4`). Khóa real: `OPEN`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T16; SIM `sim-v1.5`; đổi thuật ngữ và làm lại bộ bảng gọn). Phase D–F: `TODO`.
+- Khóa variables: `LOCKED` (`var-v1.4`). Khóa sim: `LOCKED` (`sim-v1.5`). Khóa real: `OPEN`.
 
 ## Bảng các phase
 
@@ -84,6 +84,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T13 | Áp tiêu đề LV đã duyệt; sửa trình bày B1–B12; giữ nguyên số | `DONE` / `HANDOFF` |
 | C-T14 | Áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số | `DONE` / `HANDOFF` |
 | C-T15 | Sinh lại SIM sim-v1.4; thêm bên sỏi, creatinin và số lần đặt Voltaren | `DONE` / `HANDOFF` |
+| C-T16 | Làm lại bộ biến và bảng gọn; đổi thuật ngữ đào thải sỏi; khóa var-v1.4 và sim-v1.5 | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -129,3 +130,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: C-T13 áp tiêu đề LV đã duyệt và sửa trình bày B1–B12; giữ nguyên số; phase C vẫn `DOING`.
 - `2027-01-01`: C-T14 áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số; không điền bên sỏi, creatinin, số lần đặt Voltaren; phase C vẫn `DOING`.
 - `2027-01-01`: C-T15 sinh lại SIM `sim-v1.4`; khóa `var-v1.3` / `sim-v1.4`; thêm bên sỏi, creatinin và số lần đặt Voltaren vào bảng LV; giữ `sim-v1.3`; phase C vẫn `DOING`.
+- `2027-01-01`: C-T16 triển khai kế hoạch đã duyệt: đổi "tống sỏi" sang "đào thải sỏi", đổi tên biến kỹ thuật, bỏ hàng tiêu chuẩn chọn/loại khỏi LV-3 bộ gọn, giữ bảng kiểm toán nội bộ, sinh và khóa `sim-v1.5` phụ thuộc `var-v1.4`; phase C vẫn `DOING`.

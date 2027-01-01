@@ -1,6 +1,6 @@
-# Xem thử bộ gọn LV-1 đến LV-7 C-T15 — chưa phải bản nộp
+# Xem thử bộ gọn LV-1 đến LV-7 C-T16 — chưa phải bản nộp
 
-Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.4`. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. File này để chủ nhiệm duyệt cách trình bày. Không đưa vào bản nộp luận văn. Không mở Phase D/E. Không kiểm định so sánh, không p-value. Phân tích cỡ sỏi dùng đường kính lớn nhất. Đơn vị phân tích là người bệnh. Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Ngày báo không thay CT. Kết cục phụ lấy ngày CT xác nhận. Bảng cắt tầng giữ kiểm toán nội bộ trong bundle, không đưa vào bộ xem thử này.
+Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.5`. n = {{VALUE:n_sim_hien_thi}} không phải cỡ mẫu nghiên cứu. File này để chủ nhiệm duyệt cách trình bày. Không đưa vào bản nộp luận văn. Không mở Phase D/E. Không kiểm định so sánh, không p-value. Phân tích cỡ sỏi dùng đường kính lớn nhất. Đơn vị phân tích là người bệnh. Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Ngày báo không thay CT. Kết cục phụ lấy ngày CT xác nhận. Bảng cắt tầng giữ kiểm toán nội bộ trong bundle, không đưa vào bộ xem thử này.
 
 ## LV-1. Đặc điểm lúc chọn
 
@@ -64,24 +64,24 @@ Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung
 
 ## Bảng kiểm toán nội bộ, không đưa vào bộ gọn
 
-Bảng 3.3, 3.4, 3.8, 3.9, 3.10, 3.11, 3.12, 3.17 và hàng tầng của Bảng 3.6, 3.13 giữ trong `analysis/outputs/sim-v1.4/` để kiểm toán nội bộ.
+Bảng 3.3, 3.4, 3.8, 3.9, 3.10, 3.11, 3.12, 3.17 và hàng tầng của Bảng 3.6, 3.13 giữ trong `analysis/outputs/sim-v1.5/` để kiểm toán nội bộ.
 
 ## Hình đề xuất kèm bộ gọn
 
 Hình 3.3. Phân bố đường kính lớn nhất của sỏi lúc chọn trên CT tiết niệu không cản quang.
 
-![Hình 3.3](../outputs/sim-v1.4/hinh-3-3-co-soi-luc-chon.png)
+![Hình 3.3](../outputs/sim-v1.5/hinh-3-3-co-soi-luc-chon.png)
 
 Hình 3.4. Sỏi niệu quản đoạn xa đã ra và chưa ra sau dùng tamsulosin.
 
-![Hình 3.4](../outputs/sim-v1.4/hinh-3-4-soi-da-ra.png)
+![Hình 3.4](../outputs/sim-v1.5/hinh-3-4-soi-da-ra.png)
 
 Hình 3.6. Vị trí sỏi còn lại ở người bệnh sỏi chưa ra.
 
-![Hình 3.6](../outputs/sim-v1.4/hinh-3-6-doi-doan.png)
+![Hình 3.6](../outputs/sim-v1.5/hinh-3-6-doi-doan.png)
 
 Hình 3.10. Số sỏi đã ra tích lũy theo mốc ngày 7, 14, 21 và 30.
 
-![Hình 3.10](../outputs/sim-v1.4/hinh-3-10-moc-tich-luy.png)
+![Hình 3.10](../outputs/sim-v1.5/hinh-3-10-moc-tich-luy.png)
 
-Chú thích mọi hình: SIM `sim-v1.4`, n_sim không phải cỡ mẫu nghiên cứu, không dùng để kết luận.
+Chú thích mọi hình: SIM `sim-v1.5`, n_sim không phải cỡ mẫu nghiên cứu, không dùng để kết luận.

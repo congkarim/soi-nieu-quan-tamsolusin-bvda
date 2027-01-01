@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.5 locked=true synced=2027-01-01 -->
 # Vấn đề nghiên cứu, PICO và mục tiêu
 
 Cập nhật lần cuối: `2027-01-01`  
@@ -32,7 +32,7 @@ Tuổi đã xác nhận: trên 18 tuổi. Giới đã xác nhận: không cố �
 | Thành phần | Nội dung đã xác nhận | Chưa xác nhận |
 | --- | --- | --- |
 | P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; cỡ sỏi dưới 10 mm, lấy từ CT tiết niệu không cản quang, đường kính lớn nhất là biến phân tích chính; tuổi trên 18; giới không cố định; tiêu chuẩn chọn và loại ở mục 4 | — |
-| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng; viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn. Thuốc dùng kèm: Voltaren 100 mg đặt hậu môn khi đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ tống sỏi khác. Nếu cần đặt Voltaren lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Nếu người bệnh báo sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi ngày báo; ngày báo không thay CT xác nhận | — |
+| I — Can thiệp | Tamsulosin 0,4 mg mỗi ngày, trong 1 tháng; viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn. Thuốc dùng kèm: Voltaren 100 mg đặt hậu môn khi đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ đào thải sỏi khác. Nếu cần đặt Voltaren lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Nếu người bệnh báo sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi ngày báo; ngày báo không thay CT xác nhận | — |
 | C — So sánh | Không có nhóm so sánh. Loại thiết kế đã xác nhận: nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh | — |
 | O — Kết cục | Chỉ công nhận sỏi đã ra khi CT tiết niệu không cản quang không còn sỏi niệu quản. Người báo sỏi ra trước 1 tháng: chụp CT ngay khi báo. Người chưa báo ra: chụp CT ở mốc 1 tháng. Người báo ra nhưng không có CT: không ghi đã ra; không bịa CT. Nếu CT còn sỏi, phân loại đoạn gần và đoạn xa trên CT để ghi nhận thay đổi vị trí sỏi. Cỡ sỏi lấy từ CT tiết niệu không cản quang; đường kính lớn nhất là biến phân tích chính. Kết cục phụ: số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra; không lấy ngày báo | — |
 

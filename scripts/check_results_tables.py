@@ -206,7 +206,7 @@ def main() -> int:
             days = pd.to_numeric(df_size["so_ngay_den_khi_soi_ra"], errors="coerce")
             expect_days = (ngay_ct - start).dt.days
             if (passed & (days != expect_days)).any():
-                fail(errs, "số ngày tống sỏi không lấy ngày CT xác nhận")
+                fail(errs, "số ngày đào thải sỏi không lấy ngày CT xác nhận")
             bao = pd.to_datetime(df_size["ngay_bao_soi_ra"], errors="coerce")
             if ((bao.notna() & ngay_ct.isna()) & passed).any():
                 fail(errs, "báo ra nhưng không có CT vẫn ghi đã ra")

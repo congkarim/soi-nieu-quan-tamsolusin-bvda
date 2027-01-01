@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.5 locked=true synced=2027-01-01 -->
 # Thiết kế nghiên cứu và chọn mẫu
 
 Cập nhật lần cuối: `2027-01-01`  
@@ -35,7 +35,7 @@ Can thiệp đã xác nhận: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 
 Dạng bào chế và cách dùng đã xác nhận: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
 
-Thuốc dùng kèm đã xác nhận: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ tống sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa.
+Thuốc dùng kèm đã xác nhận: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ đào thải sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa.
 
 Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng đã xác nhận: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
 

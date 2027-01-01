@@ -7,10 +7,10 @@ không dùng để kết luận. CSV ghi vào data/sim/ và không commit.
 Không chạy phân tích, không tính p-value.
 
 Ví dụ:
-  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010101 --n 20 \\
-    --out data/sim/tamsulosin-sim-v1.4.csv
+  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010105 --n 20 \\
+    --out data/sim/tamsulosin-sim-v1.5.csv
 
-Không ghi đè sim-v1.0 đến sim-v1.3.
+Không ghi đè sim-v1.0 đến sim-v1.4.
 """
 
 from __future__ import annotations
@@ -26,13 +26,14 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.4.csv"
+DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.5.csv"
 SIM_LABEL = "SIM"
 PROTECTED_OUT = {
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.1.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.2.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.3.csv").resolve(),
+    (ROOT / "data" / "sim" / "tamsulosin-sim-v1.4.csv").resolve(),
 }
 
 
@@ -176,7 +177,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "so_lan_dat_voltaren": voltaren,
                 "chuyen_ngoai_khoa_dat_voltaren_lan_3": switch_third,
                 "ngay_dung_dem_giam_dau": _iso(count_end),
-                "dung_thuoc_ho_tro_tong_soi_khac": 0,
+                "dung_thuoc_ho_tro_dao_thai_soi_khac": 0,
                 "ngay_bat_dau_tamsulosin": _iso(start),
                 "soi_ra_truoc_het_1_thang": int(early),
                 "ngay_bao_soi_ra": _iso(report_day) if report_day else "",
@@ -210,7 +211,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sinh CSV SIM thực hành trình bày")
-    ap.add_argument("--seed", type=int, default=2027010101)
+    ap.add_argument("--seed", type=int, default=2027010105)
     ap.add_argument(
         "--n",
         type=int,

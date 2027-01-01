@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.4 locked=true synced=2027-01-01 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.5 locked=true synced=2027-01-01 -->
 # Đề cương chi tiết
 
 Cập nhật lần cuối: `2027-01-01`  
@@ -83,7 +83,7 @@ Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
 
 - Hoạt chất và liều: tamsulosin 0,4 mg mỗi ngày, trong 1 tháng.
 - Dạng bào chế và cách dùng: viên nén bao phim Harnal Ocas; một viên mỗi sáng, trước bữa ăn.
-- Thuốc dùng kèm: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ tống sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt khi không quá 2 lần mỗi ngày, từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc.
+- Thuốc dùng kèm: Voltaren 100 mg đặt hậu môn khi người bệnh đau, tối đa 2 lần mỗi ngày; không dùng thuốc hỗ trợ đào thải sỏi khác. Nếu cần đặt lần thứ 3 trong cùng một ngày thì chuyển hướng ngoại khoa. Đếm số lần đặt khi không quá 2 lần mỗi ngày, từ ngày bắt đầu tamsulosin đến ngày CT kết cục, hoặc đến ngày dừng thuốc nếu chuyển ngoại khoa. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc.
 - Xử trí khi người bệnh báo sỏi ra trước hết 1 tháng: dừng tamsulosin và ghi ngày báo. Ngày báo không thay CT xác nhận.
 
 ## 9. Theo dõi và kết cục
@@ -115,7 +115,7 @@ Chỉ ghi các mục đã xác nhận. Bộ biến số chi tiết, bảng mã b
 | Kết cục sỏi đã ra | Chỉ công nhận khi CT tiết niệu không cản quang không còn sỏi niệu quản |
 | Lịch CT kết cục | Báo ra trước 1 tháng: CT ngay khi báo; chưa báo ra: CT ở mốc 1 tháng; báo ra nhưng không có CT: không ghi đã ra |
 | Sỏi chưa ra | Phân loại đoạn gần và đoạn xa; thay đổi đường kính lớn nhất trên CT tiết niệu không cản quang |
-| Thuốc dùng kèm | Voltaren 100 mg đặt hậu môn khi đau, tối đa 2 lần mỗi ngày; đếm số lần đặt; lần thứ 3 trong ngày thì chuyển ngoại khoa; không thuốc hỗ trợ tống sỏi khác |
+| Thuốc dùng kèm | Voltaren 100 mg đặt hậu môn khi đau, tối đa 2 lần mỗi ngày; đếm số lần đặt; lần thứ 3 trong ngày thì chuyển ngoại khoa; không thuốc hỗ trợ đào thải sỏi khác |
 | Người báo sỏi ra trước hết 1 tháng | Dừng tamsulosin; ghi ngày báo; ngày báo không thay CT |
 | Kết cục phụ | Số ngày từ lúc bắt đầu dùng thuốc đến ngày CT xác nhận sỏi đã ra |
 

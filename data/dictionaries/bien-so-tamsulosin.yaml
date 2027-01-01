@@ -6,10 +6,10 @@
 
 meta:
   de_tai: Đánh giá hiệu quả đào thải sỏi niệu quản đoạn xa sử dụng tamsulosin 0,4 mg mỗi ngày trong 1 tháng tại Bệnh viện Đa khoa Đông Anh
-  task: C-T15
+  task: C-T16
   trang_thai: CONFIRMED
-  lock_var: LOCKED
-  version: var-v1.3
+  lock_var: OPEN
+  version: var-v1.4
   nguon:
     - docs/protocol/de-cuong-chi-tiet.md
     - docs/protocol/p1-van-de-pico-muc-tieu.md
@@ -54,7 +54,7 @@ cot_csv_thu_tu:
   - so_lan_dat_voltaren
   - chuyen_ngoai_khoa_dat_voltaren_lan_3
   - ngay_dung_dem_giam_dau
-  - dung_thuoc_ho_tro_tong_soi_khac
+  - dung_thuoc_ho_tro_dao_thai_soi_khac
   - ngay_bat_dau_tamsulosin
   - soi_ra_truoc_het_1_thang
   - ngay_bao_soi_ra
@@ -285,14 +285,14 @@ bien:
     bat_buoc: true
     ghi_chu: Giữ biến có hoặc không. Tên thuốc và số lần đặt ghi ở biến riêng theo quyết định chủ nhiệm 2027-01-01. Có dùng giảm đau khi số lần đặt Voltaren lớn hơn 0.
 
-  - ten: dung_thuoc_ho_tro_tong_soi_khac
-    nhan: Dùng thuốc hỗ trợ tống sỏi khác
+  - ten: dung_thuoc_ho_tro_dao_thai_soi_khac
+    nhan: Dùng thuốc hỗ trợ đào thải sỏi khác
     kieu: binary
     vai_tro: thuoc_dung_kem
-    nguon_protocol: Không dùng thuốc hỗ trợ tống sỏi khác
+    nguon_protocol: Không dùng thuốc hỗ trợ đào thải sỏi khác
     gia_tri: {1: Có, 0: Không}
     bat_buoc: true
-    ghi_chu: Protocol đã xác nhận không dùng thuốc hỗ trợ tống sỏi khác. Biến này để ghi nhận lệch protocol nếu xảy ra.
+    ghi_chu: Protocol đã xác nhận không dùng thuốc hỗ trợ đào thải sỏi khác. Biến này để ghi nhận lệch protocol nếu xảy ra.
 
   - ten: ngay_bat_dau_tamsulosin
     nhan: Ngày bắt đầu dùng tamsulosin

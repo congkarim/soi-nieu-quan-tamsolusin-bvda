@@ -884,3 +884,31 @@ Chủ nhiệm chọn sinh lại dữ liệu mô phỏng và thêm ba nhóm biế
 
 Khi chủ nhiệm đổi định nghĩa ba nhóm biến, đặt ngưỡng creatinin, hoặc đóng phase C.
 
+## ADR-039 — Chuẩn hóa thuật ngữ đào thải sỏi và bộ khóa C-T16
+
+- ID: `ADR-039`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chốt triển khai kế hoạch làm lại biến số và bộ bảng kết quả gọn. Cần thống nhất thuật ngữ, giữ bảng kiểm toán nội bộ, và sinh vòng khóa mới mà không ghi đè bản lịch sử.
+
+### Phương án được chọn
+
+- Chuẩn hóa từ "tống sỏi" sang "đào thải sỏi" trên bộ bảng kết quả gọn, chú thích và câu trình bày.
+- Đổi tên biến kỹ thuật `dung_thuoc_ho_tro_tong_soi_khac` thành `dung_thuoc_ho_tro_dao_thai_soi_khac`.
+- Giữ cả hai biến dùng giảm đau: biến nhị phân có/không dùng giảm đau và biến số lần đặt Voltaren.
+- Bỏ hàng tiêu chuẩn chọn/loại khỏi LV-3 trong bộ gọn; giữ các hàng này ở bảng kiểm toán nội bộ.
+- Giữ bốn hình trong bộ xem thử, tất cả gắn nhãn SIM.
+- Mở khóa và khóa lại thành `LOCK-VAR var-v1.4`, `LOCK-SIM sim-v1.5`; giữ `var-v1.3` và `sim-v1.4`.
+
+### Hệ quả
+
+- Bundle mới tại `analysis/outputs/sim-v1.5/` và bộ xem thử cập nhật theo thuật ngữ mới.
+- Không mở Phase D/E. Không dùng dữ liệu thật. Không p-value.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi thuật ngữ, đổi danh mục bảng gọn, hoặc thay quy tắc Voltaren/CT xác nhận.
+

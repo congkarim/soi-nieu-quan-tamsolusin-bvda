@@ -48,7 +48,7 @@ Nhãn dữ liệu: `SIM` / `THAT`
 - Số lần đặt Voltaren 100 mg hậu môn: `____`
 - Chuyển ngoại khoa vì cần đặt Voltaren lần thứ 3 trong ngày: có / không
 - Ngày kết thúc khoảng đếm Voltaren: `YYYY-MM-DD`
-- Dùng thuốc hỗ trợ tống sỏi khác: có / không
+- Dùng thuốc hỗ trợ đào thải sỏi khác: có / không
 - Voltaren tối đa 2 lần mỗi ngày. Khoảng đếm gồm cả ngày bắt đầu và ngày kết thúc: ngày CT kết cục, hoặc ngày dừng thuốc nếu chuyển ngoại khoa.
 
 ## Theo dõi và CT kết cục

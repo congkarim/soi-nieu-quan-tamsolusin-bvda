@@ -1,4 +1,4 @@
-# Codebook biến số — C-T15
+# Codebook biến số — C-T16
 
 Trạng thái: `CONFIRMED`. Chủ nhiệm xác nhận quy tắc đo sỏi ngày `2026-12-31`. Chủ nhiệm chốt định nghĩa sỏi đã ra chỉ khi CT xác nhận ngày `2026-12-31`. Chủ nhiệm chốt bên sỏi, creatinin và Voltaren ngày `2027-01-01`. Giữ biến C-T9 còn dùng được. Giữ `ngay_bao_soi_ra`. Giữ `dung_giam_dau_khi_dau`.
 
@@ -50,7 +50,7 @@ Không có nhóm so sánh. Không kiểm định so sánh. Không ghi mức ý n
 | `so_lan_dat_voltaren` | Số lần đặt Voltaren 100 mg hậu môn | số nguyên | Tối đa 2 lần mỗi ngày; đếm khi không quá 2 lần mỗi ngày |
 | `chuyen_ngoai_khoa_dat_voltaren_lan_3` | Chuyển ngoại khoa vì cần đặt lần thứ 3 trong ngày | 0/1 | Quy tắc đã chốt |
 | `ngay_dung_dem_giam_dau` | Ngày kết thúc khoảng đếm | ngày | Ngày CT kết cục, hoặc ngày dừng thuốc nếu chuyển ngoại khoa |
-| `dung_thuoc_ho_tro_tong_soi_khac` | Thuốc hỗ trợ tống sỏi khác | 0/1 | Protocol: không dùng |
+| `dung_thuoc_ho_tro_dao_thai_soi_khac` | Thuốc hỗ trợ đào thải sỏi khác | 0/1 | Protocol: không dùng |
 | `ngay_bat_dau_tamsulosin` | Ngày bắt đầu thuốc | ngày | Mốc cho kết cục phụ và khoảng đếm Voltaren |
 | `soi_ra_truoc_het_1_thang` | Người bệnh báo sỏi ra trước hết 1 tháng | 0/1 | Chỉ để dừng thuốc và chỉ định CT ngay khi báo |
 | `ngay_bao_soi_ra` | Ngày người bệnh báo sỏi ra | ngày | Ghi để dừng thuốc; không thay CT; không làm mốc kết cục phụ |
