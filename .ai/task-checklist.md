@@ -1,15 +1,13 @@
-# Checklist — A-T34
+# Checklist — A-T35
 
-- [x] Ghi “Loại khỏi NC” khi kết luận phim không rõ
-- [x] Ghi “Từ 01/2025”; áp từ tháng 01/2025; không thêm ngày 01
-- [x] Ghi “Đánh dấu mất theo dõi” khi đã có CT mà không liên lạc lại được
-- [x] Ghi có so sánh giữa các nhóm, đúng các ví dụ chủ nhiệm nêu
-- [x] Không tự chọn kiểm định thống kê
-- [x] Ghi nguyên văn “Ghi thêm” và để mở
-- [x] Ghi nguyên văn “Chắc chắn đủ” và để mở
-- [x] Soạn đề xuất mã nghiên cứu, chưa khóa
-- [x] Soạn đề xuất một lý do chính, chưa khóa
-- [x] Không giữ số 5 như quy tắc đã chốt; soạn đề xuất ngưỡng đau, chưa khóa
+- [x] Ghi mã nghiên cứu `NC-` và bốn chữ số; không dùng họ tên, số hồ sơ hay địa chỉ
+- [x] Ghi bảng đối chiếu định danh ngoài bộ phân tích và ngoài Git
+- [x] Ghi một lý do chính: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi
+- [x] Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng
+- [x] Không dùng đề xuất cũ có can thiệp ở vị trí thứ tư
+- [x] Ghi đau không kiểm soát: nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày
+- [x] Giữ nguyên văn lời cũ có số 5; không áp số 5
+- [x] Giữ mở “Ghi thêm” và “Chắc chắn đủ”
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3

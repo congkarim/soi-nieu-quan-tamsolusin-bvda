@@ -1938,6 +1938,41 @@ Chủ nhiệm đã trả lời. Phần chưa rõ không được tự diễn gi�
 
 Khi chủ nhiệm làm rõ hai mục còn mở, chọn đề xuất, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-069 — Chọn ba đề xuất về mã, lý do chính và đau không kiểm soát
+
+- ID: `ADR-069`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn ba đề xuất về mã nghiên cứu, một lý do chính khi nhiều lý do dừng, và đau không kiểm soát. Hai mục “Ghi thêm” và “Chắc chắn đủ” vẫn mở.
+
+### Phương án được chọn
+
+- Ghi đúng nội dung đã được chọn vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Mã nghiên cứu: mỗi người một mã `NC-` và bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu định danh giữ ngoài bộ phân tích và ngoài Git.
+- Khi có nhiều lý do dừng, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng. Không dùng đề xuất cũ có can thiệp ở vị trí thứ tư.
+- Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Giữ nguyên văn lời cũ có số 5, nhưng không áp số 5.
+- Giữ mở: “Ghi thêm”; “Chắc chắn đủ”. Không tự điền.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Chủ nhiệm đã chọn cả ba đề xuất. Hai mục chưa đủ rõ không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T35.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- “Ghi thêm” và “Chắc chắn đủ” còn mở.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm làm rõ hai mục còn mở, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
 
 
 

@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T34`
+`A-T35`
 
 ## Phase
 
@@ -14,14 +14,14 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi chín câu trả lời của chủ nhiệm. Chốt các mục đã rõ. Giữ nguyên văn các mục chưa chốt. Soạn ba đề xuất chưa khóa. Không đóng bước biến.
+Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt: mã nghiên cứu; một lý do chính khi nhiều lý do dừng; đau không kiểm soát. Giữ mở “Ghi thêm” và “Chắc chắn đủ”. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Bịa quy tắc, số liệu hay tài liệu
-- Khóa đề xuất thành quy tắc
-- Giữ số 5 lần đặt như quy tắc đã chốt
-- Tự chọn kiểm định thống kê
+- Bịa quy tắc
+- Tự điền “Ghi thêm” hoặc “Chắc chắn đủ”
+- Dùng đề xuất cũ có can thiệp ở vị trí thứ tư
+- Áp số 5 như quy tắc
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -32,6 +32,7 @@ Ghi chín câu trả lời của chủ nhiệm. Chốt các mục đã rõ. Gi�
 
 - Thủ thuật không khớp ba mục: “Ghi thêm”, còn mở
 - Giới khi hồ sơ thiếu: “Chắc chắn đủ”, còn mở
-- Chọn hoặc sửa ba đề xuất: mã nghiên cứu; một lý do chính; ngưỡng đau không kiểm soát
+- Kiểm định thống kê cho phần so sánh
+- Người mất theo dõi còn trong mẫu phân tích hay không
 - Tiêu chuẩn chọn và loại chi tiết
 - Duyệt bộ biến và bộ bảng dự kiến

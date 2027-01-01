@@ -1,29 +1,19 @@
-# Plan — A-T34
+# Plan — A-T35
 
 ## Mục tiêu
 
-Ghi chín câu trả lời của chủ nhiệm vào hồ sơ biến và file quản lý. Không lập dàn ý. Không đóng bước biến.
+Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-Đã chốt:
-- Kết luận phim không rõ: loại khỏi nghiên cứu.
-- Hồi cứu bắt đầu: “Từ 01/2025”. Ghi từ tháng 01/2025. Không thêm ngày 01.
-- Đã có CT mà không liên lạc lại được: đánh dấu mất theo dõi.
-- Phân tích có so sánh giữa các nhóm, đúng các ví dụ chủ nhiệm nêu. Không tự chọn kiểm định.
-
-Chưa chốt, ghi nguyên văn:
-- “Ghi thêm” về thủ thuật không khớp ba mục.
-- “Chắc chắn đủ” về giới khi hồ sơ thiếu.
-
-Đề xuất, chưa khóa:
-- Mã nghiên cứu không dùng họ tên, số hồ sơ hay địa chỉ.
-- Thứ tự chọn một lý do chính.
-- Ngưỡng đau không kiểm soát: không giữ số 5 như quy tắc đã chốt; không đề xuất một con số nếu không có căn cứ.
+- Mã nghiên cứu: mỗi người một mã `NC-` và bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu định danh giữ ngoài bộ phân tích và ngoài Git.
+- Khi có nhiều lý do dừng, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng.
+- Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Giữ nguyên văn lời cũ có số 5, nhưng không áp số 5.
+- Giữ mở: “Ghi thêm”; “Chắc chắn đủ”.
 
 ## Ngoài phạm vi
 
-Khóa đề xuất; bịa tài liệu; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
+Bịa quy tắc; tự điền hai mục còn mở; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 

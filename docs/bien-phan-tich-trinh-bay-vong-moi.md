@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt, rồi sau khi chủ nhiệm trả lời chín mục. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt, rồi sau khi chủ nhiệm trả lời chín mục, rồi sau khi chủ nhiệm chọn ba đề xuất về mã nghiên cứu, một lý do chính và đau không kiểm soát. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -84,11 +84,11 @@ Quyết định đã chốt:
 a. Kết cục chính đã khóa: hết sỏi trên CT hệ tiết niệu trong 1 tháng; ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời hồi cứu trước đó cho phép xác nhận bằng CT sau khi người bệnh tiểu ra sỏi. Lời sau đó: ngày người bệnh tiểu ra sỏi không được dùng để xác nhận hết sỏi; Không, chỉ xác nhận bằng CT. Lời mới: trạng thái đái ra sỏi là biến phân tích thêm, không đánh giá kết cục. Hồ sơ không xóa lời hồi cứu trước đó.
 b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Lời trước đó giữ người tiến cứu không có CT trong mẫu số không còn hiệu lực cho vòng này.
 c. Lời cũ giữ nguyên: “thuốc có tamsulosin theo phác đồ trên”. Lời phác đồ giữ nguyên: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Câu đã hỏi: lời hồi cứu đầu nói “thuốc có tamsulosin”, trong khi phác đồ đã chốt là tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Hồi cứu chỉ nhận người dùng đúng phác đồ đó phải không? Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.” Áp điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
-d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Giữ nguyên văn. Chủ nhiệm vừa nói số 5 lần đặt là do chủ nhiệm nghĩ ra, và yêu cầu đề xuất. Không giữ số 5 như quy tắc đã chốt. Đề xuất ngưỡng đau không kiểm soát ghi ở mục đề xuất bên dưới, chưa khóa.
+d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Giữ nguyên văn. Chủ nhiệm nói số 5 lần đặt là do chủ nhiệm nghĩ ra. Số 5 không phải quy tắc. Không áp số 5. Chủ nhiệm đã chọn: đau không kiểm soát chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày.
 e. Đã chốt cách đọc độ thận giãn theo bốn điểm chủ nhiệm chấp nhận. Lời yêu cầu đề xuất vẫn giữ nguyên văn.
 f. Lời cũ giữ nguyên: tối đa 4 tuần (30 viên). Lời cũ giữ nguyên: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời cũ giữ nguyên: sau 1 tháng dùng thuốc. Lời mới giữ nguyên: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng. Mốc xác nhận hết sỏi là CT sau khi hết 30 viên. Chữ “1 tháng”, “sau 1 tháng dùng thuốc”, và “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” được hiểu là cách gọi của mốc 30 viên đó. Kết cục đã khóa không xóa. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
-Chưa hòa giải điểm a. Điểm d không giữ số 5 như quy tắc đã chốt; đề xuất còn chờ chủ nhiệm. Điểm c và điểm f đã được chủ nhiệm xác nhận. Chưa sửa dictionary.
+Chưa hòa giải điểm a. Điểm d: giữ nguyên văn lời cũ có số 5; không áp số 5. Điểm c và điểm f đã được chủ nhiệm xác nhận. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -335,37 +335,33 @@ Ghi nguyên văn. Không tự hiểu là ghi vào danh mục can thiệp hay ch�
 6. Giới khi hồ sơ thiếu, chủ nhiệm trả lời: “Chắc chắn đủ”.
 Ghi nguyên văn. Không tự hiểu là hồ sơ luôn có giới. Để mở.
 
-### Đề xuất, chưa khóa
+### Đề xuất đã soạn, lúc đó chưa khóa
 
 5. Mã nghiên cứu. Chủ nhiệm chưa chốt cách lập mã.
-ĐỀ XUẤT: mỗi người bệnh nhận một mã dạng `NC-` cộng số thứ tự bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu mã với định danh chỉ giữ ngoài bộ phân tích và ngoài Git. Đây là ĐỀ XUẤT, chưa khóa.
+ĐỀ XUẤT lúc đó: mỗi người bệnh nhận một mã dạng `NC-` cộng số thứ tự bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu mã với định danh chỉ giữ ngoài bộ phân tích và ngoài Git. Lúc ghi, đây là ĐỀ XUẤT, chưa khóa.
 
 7. Khi có nhiều lý do dừng, chủ nhiệm chọn một lý do chính.
-ĐỀ XUẤT thứ tự chọn một lý do chính, theo đúng thứ tự chủ nhiệm đã nêu khi chốt nhóm lý do dừng, rồi thêm can thiệp đã thực hiện nếu liên quan:
-1. nhiễm khuẩn
-2. đau không kiểm soát
-3. chức năng thận xấu đi
-4. can thiệp đã thực hiện, nếu có và chưa chọn được một trong ba lý do trên
-Nếu nhiều lý do cùng xảy ra, chọn lý do đứng trước trong thứ tự này. Vẫn ghi đủ các lý do đã có trên hồ sơ. Đây là ĐỀ XUẤT, chưa khóa. Không tự khóa thứ tự này.
+ĐỀ XUẤT lúc đó có can thiệp ở vị trí thứ tư. Không dùng đề xuất cũ đó. Chủ nhiệm đã chọn thứ tự không gồm can thiệp.
 
 8. Chủ nhiệm nói số 5 lần đặt là do chủ nhiệm nghĩ ra, và yêu cầu đề xuất.
-Giữ nguyên văn lời cũ: “dùng quá 5 lần giảm đau trong 1 tháng”; “tối đa 5 lần đặt”. Không giữ số 5 như quy tắc đã chốt.
+Giữ nguyên văn lời cũ: “dùng quá 5 lần giảm đau trong 1 tháng”; “tối đa 5 lần đặt”. Số 5 không phải quy tắc. Không áp số 5.
 Đã mở lại nguồn đã xác minh: Hướng dẫn EAU về sỏi tiết niệu, bản trình bày London 2026, ISBN 978-94-92671-32-5, https://uroweb.org/guidelines/urolithiasis/chapter/guidelines và https://uroweb.org/guidelines/urolithiasis/chapter/citation-information. Hướng dẫn nêu dừng điều trị nội khoa hỗ trợ đào thải khi nhiễm khuẩn, đau kháng trị, hoặc chức năng thận xấu đi. Chỉ định lấy sỏi niệu quản gồm đau kéo dài dù đã dùng thuốc giảm đau đủ. Nếu không giảm đau được bằng thuốc thì chỉ định dẫn lưu hoặc lấy sỏi. Hướng dẫn không nêu một số lần đặt thuốc giảm đau. Hướng dẫn AUA về xử trí phẫu thuật sỏi thận và sỏi niệu quản năm 2026, PDF https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/Surgical%20Stones%20Unabridged%202026.pdf, nêu số cơn đau và liều giảm đau như kết cục theo dõi, không đặt ngưỡng số lần đặt để gọi là đau không kiểm soát. Không dùng bài ngoài 15 nguồn đã chấp nhận. Không bịa tài liệu.
-Không có căn cứ trong nguồn đã xác minh hoặc trong lời đã chốt để đề xuất một con số lần đặt thay cho số 5.
-Lời đã chốt còn dùng được, không phải số 5: đau không kiểm soát gồm người bệnh nhập viện điều trị vì đau; giảm đau chỉ dùng voltarel 100mg đặt hậu môn; tối đa 2 lần đặt trong ngày.
-Các lựa chọn chủ nhiệm cần tự chốt, chưa khóa:
-- Chỉ dùng nhập viện điều trị vì đau, và vượt quá 2 lần đặt trong ngày, làm ngưỡng đau không kiểm soát; không đặt thêm số lần trong cả đợt.
-- Chủ nhiệm tự nêu một số lần đặt trong cả đợt, nếu vẫn muốn có số. Hồ sơ này không đề xuất số đó.
-- Dùng lời nguồn đã xác minh: đau kéo dài dù đã dùng thuốc giảm đau đủ; chủ nhiệm cần nói thế nào là thuốc giảm đau đủ tại bệnh viện.
 Không đưa các nguồn này vào `library.bib`.
+
+## Ba đề xuất chủ nhiệm đã chọn ngày 2027-01-01 về mã, lý do chính và đau không kiểm soát
+
+Ghi đúng nội dung đã được chọn. Đây là quy tắc đã chốt. Không tự thêm quy tắc.
+
+1. Mã nghiên cứu: mỗi người một mã `NC-` và bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu định danh giữ ngoài bộ phân tích và ngoài Git.
+
+2. Khi có nhiều lý do dừng, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng. Không dùng đề xuất cũ có can thiệp ở vị trí thứ tư.
+
+3. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Giữ nguyên văn lời cũ có số 5, nhưng không áp số 5.
 
 ## Còn TODO, không tự điền
 
 - Thủ thuật không khớp ba mục “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”: chủ nhiệm trả lời “Ghi thêm”. Còn mở. Không tự hiểu là ghi vào danh mục can thiệp hay chỉ ghi tên thủ thuật.
 - Giới khi hồ sơ thiếu: chủ nhiệm trả lời “Chắc chắn đủ”. Còn mở. Không tự hiểu là hồ sơ luôn có giới.
-- Mã nghiên cứu: đã soạn ĐỀ XUẤT, chưa khóa.
-- Một lý do chính khi có nhiều lý do dừng: đã soạn ĐỀ XUẤT, chưa khóa.
-- Ngưỡng đau không kiểm soát: số 5 không còn giữ như quy tắc đã chốt. Đã soạn ĐỀ XUẤT, chưa khóa. Chủ nhiệm cần tự chốt.
 - Kiểm định thống kê cho phần so sánh giữa các nhóm: chủ nhiệm chưa nói. Không tự chọn.
 - Người mất theo dõi khi đã có CT: đã chốt đánh dấu mất theo dõi. Chủ nhiệm chưa nói người này còn trong mẫu phân tích hay không. Không tự chọn.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
@@ -387,7 +383,7 @@ Không đưa họ tên, số hồ sơ hay địa chỉ vào bộ phân tích.
 
 Định nghĩa: mã thay cho định danh người bệnh trong bộ phân tích.
 
-Cách đo: gán một mã cho mỗi người bệnh khi vào nghiên cứu. Quy tắc lập mã chưa khóa. ĐỀ XUẤT: mã dạng `NC-` cộng số thứ tự bốn chữ số theo thứ tự vào nghiên cứu; không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu chỉ giữ ngoài bộ phân tích và ngoài Git. Chủ nhiệm chưa chấp nhận đề xuất này.
+Cách đo: mỗi người một mã `NC-` và bốn chữ số theo thứ tự vào nghiên cứu, ví dụ `NC-0001`. Mã không lấy từ họ tên, số hồ sơ hay địa chỉ. Bảng đối chiếu định danh giữ ngoài bộ phân tích và ngoài Git.
 
 ### Nhánh nghiên cứu
 
@@ -609,7 +605,7 @@ Lời chủ nhiệm về cách đếm giảm đau trước đó, ghi nguyên vă
 
 Lời về giảm đau, ghi nguyên văn ý: Giảm đau chỉ dùng voltarel 100mg đặt hậu môn, tối đa 2 lần đặt trong ngày, tối đa 5 lần đặt (nếu vượt quá điều kiện này) => tính là đau không kiểm soát. BN hồi cứu xác nhận các tiêu chí này qua điện thoại. Tiến cứu thì xác nhận qua lần khám sau 1 tháng.
 
-Cách đo phần đã nói: đếm số lần đặt voltarel 100mg đặt hậu môn. Ghi đúng chữ “voltarel”. Tối đa 2 lần đặt trong ngày vẫn giữ. Lời “tối đa 5 lần đặt” giữ nguyên văn; chủ nhiệm nói số 5 là do chủ nhiệm nghĩ ra. Không giữ số 5 như quy tắc đã chốt. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Không tự đổi tên biệt dược.
+Cách đo phần đã nói: đếm số lần đặt voltarel 100mg đặt hậu môn. Ghi đúng chữ “voltarel”. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Lời “tối đa 5 lần đặt” giữ nguyên văn. Số 5 không phải quy tắc. Không áp số 5. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Không tự đổi tên biệt dược.
 
 ### Biến cố phải dừng điều trị nội khoa
 
@@ -619,15 +615,15 @@ Lời chủ nhiệm về nhóm lý do phải dừng điều trị, ghi nguyên v
 
 Lời về ngưỡng, ghi nguyên văn ý: Ngưỡng nhiễm khuẩn (sốt hoặc rét run hoặc có bằng chứng NKTN), đau không kiểm soát (dùng quá 5 lần giảm đau trong 1 tháng hoặc NB nhập viện điều trị vì đau) và chức năng thận xấu đi (thận giãn độ 2 trở lên) hoặc creatinin (đề xuất cho tôi mức suy thận cấp)
 
-Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi. Bằng chứng NKTN: cấy khuẩn nước tiểu kết luận dương tính, ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN. Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô. Cách đọc độ đã chốt: dừng khi báo cáo siêu âm hoặc báo cáo CT kết luận độ SFU 2 trở lên; chỉ lấy kết luận đã ghi; một phương tiện đủ để dừng; báo cáo không ghi độ thì ghi thiếu độ. Creatinin theo KDIGO đã chấp nhận; cách ghi creatinin đã chấp nhận ở mục trên. Đau không kiểm soát vẫn gồm người bệnh nhập viện điều trị vì đau. Tối đa 2 lần đặt trong ngày vẫn giữ. Số 5 không còn giữ như quy tắc đã chốt. Khi có nhiều lý do dừng, chủ nhiệm chọn một lý do chính; thứ tự chỉ là ĐỀ XUẤT, chưa khóa.
+Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi. Bằng chứng NKTN: cấy khuẩn nước tiểu kết luận dương tính, ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN. Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô. Cách đọc độ đã chốt: dừng khi báo cáo siêu âm hoặc báo cáo CT kết luận độ SFU 2 trở lên; chỉ lấy kết luận đã ghi; một phương tiện đủ để dừng; báo cáo không ghi độ thì ghi thiếu độ. Creatinin theo KDIGO đã chấp nhận; cách ghi creatinin đã chấp nhận ở mục trên. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Không áp số 5. Khi có nhiều lý do dừng, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng.
 
-Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Giữ nguyên văn. Chủ nhiệm nói số 5 lần đặt là do chủ nhiệm nghĩ ra, và yêu cầu đề xuất. Không giữ số 5 như quy tắc đã chốt. Đau không kiểm soát vẫn gồm người bệnh nhập viện điều trị vì đau. Tối đa 2 lần đặt trong ngày vẫn giữ. Đề xuất ngưỡng ghi ở mục chín câu trả lời, chưa khóa.
+Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Giữ nguyên văn. Số 5 không phải quy tắc. Không áp số 5. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày.
 
 ### Ngày và loại biến cố phải dừng điều trị
 
 Định nghĩa: ngày xảy ra biến cố và loại biến cố dẫn đến dừng điều trị nội khoa.
 
-Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU, cách đọc độ và cách ghi creatinin đã chấp nhận. Khi có nhiều lý do dừng, chủ nhiệm chọn một lý do chính. ĐỀ XUẤT thứ tự: nhiễm khuẩn; đau không kiểm soát; chức năng thận xấu đi; can thiệp đã thực hiện nếu liên quan. Chưa khóa.
+Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU, cách đọc độ và cách ghi creatinin đã chấp nhận. Khi có nhiều lý do dừng, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng.
 
 ### Biến cố bất lợi khác
 
@@ -717,7 +713,7 @@ Biến dùng: kết quả chụp trong 1 tháng; can thiệp lấy sỏi trong 1
 
 Mẫu số: người bệnh có CT mà chưa được xác nhận hết sỏi. Người không có CT không vào bảng này vì đã bị loại khỏi nghiên cứu.
 
-Chỉ số: số người bệnh theo kết quả phim và theo can thiệp đã thực hiện. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Khi có nhiều lý do dừng, chủ nhiệm chọn một lý do chính. ĐỀ XUẤT thứ tự chọn một lý do chính: nhiễm khuẩn; đau không kiểm soát; chức năng thận xấu đi; can thiệp đã thực hiện nếu liên quan. Chưa khóa.
+Chỉ số: số người bệnh theo kết quả phim và theo can thiệp đã thực hiện. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Can thiệp ghi riêng, không đưa vào thứ tự lý do dừng.
 
 ### Bảng nội bộ 5
 
@@ -753,7 +749,7 @@ Biến dùng: đau trong thời gian theo dõi; dùng thuốc giảm đau.
 
 Mẫu số: người bệnh có dữ liệu đau hoặc dữ liệu dùng thuốc giảm đau. Hồ sơ thiếu được báo thiếu.
 
-Chỉ số phần đã nói: số người bệnh được xác định là đau nếu phải hỗ trợ bằng thuốc giảm đau; số lần đặt voltarel 100mg đặt hậu môn. Tối đa 2 lần đặt trong ngày vẫn giữ. Số 5 không còn giữ như quy tắc đã chốt. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng.
+Chỉ số phần đã nói: số người bệnh được xác định là đau nếu phải hỗ trợ bằng thuốc giảm đau; số lần đặt voltarel 100mg đặt hậu môn. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Không áp số 5. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng.
 
 ### Bảng nội bộ 8
 
@@ -765,7 +761,7 @@ Biến dùng: biến cố phải dừng điều trị nội khoa; ngày và lo�
 
 Mẫu số: người bệnh bắt đầu điều trị nội khoa và có CT, theo quyết định loại người không có CT.
 
-Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Khi có nhiều lý do, chọn một lý do chính theo đề xuất chưa khóa. Đau không kiểm soát vẫn gồm nhập viện điều trị vì đau. Số 5 không còn giữ như quy tắc đã chốt. NKTN, thang SFU, cách đọc độ và cách ghi creatinin đã chấp nhận.
+Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Khi có nhiều lý do, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Số 5 không phải quy tắc. Không áp số 5. NKTN, thang SFU, cách đọc độ và cách ghi creatinin đã chấp nhận.
 
 ### Bảng nội bộ 9
 
@@ -799,9 +795,8 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
 3. Hòa điểm a nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
 4. Chọn kiểm định thống kê cho phần so sánh giữa các nhóm. Hồ sơ này không tự chọn.
-5. Thủ thuật không khớp ba mục: chủ nhiệm trả lời “Ghi thêm”. Còn mở: ghi vào danh mục can thiệp, hay chỉ ghi tên thủ thuật?
-6. Giới khi hồ sơ thiếu: chủ nhiệm trả lời “Chắc chắn đủ”. Còn mở. Hồ sơ có luôn ghi giới hay không?
-7. Duyệt hay sửa ba đề xuất chưa khóa: mã nghiên cứu; một lý do chính; ngưỡng đau không kiểm soát.
-8. Người đã có CT và được đánh dấu mất theo dõi còn trong mẫu phân tích hay không? Chủ nhiệm chưa nói. Không tự chọn.
+5. Thủ thuật không khớp ba mục: chủ nhiệm trả lời “Ghi thêm”. Còn mở. Không tự điền.
+6. Giới khi hồ sơ thiếu: chủ nhiệm trả lời “Chắc chắn đủ”. Còn mở. Không tự điền.
+7. Người đã có CT và được đánh dấu mất theo dõi còn trong mẫu phân tích hay không? Chủ nhiệm chưa nói. Không tự chọn.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

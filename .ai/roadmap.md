@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T34; đã ghi chín câu trả lời; hai mục còn mở; ba đề xuất chưa khóa; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T35; đã ghi ba đề xuất chủ nhiệm chọn về mã, lý do chính và đau không kiểm soát; hai mục còn mở; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -79,7 +79,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T31 | Ghi các mục đo lường còn lại; ba mục đang chờ làm rõ; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T32 | Ghi ba đề xuất đã chọn: chọn phim, thời gian đến CT, biến cố không dẫn đến dừng; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T33 | Sửa mục đang chờ làm rõ: điểm 4, 6 và 8 đã chốt bằng ba đề xuất; bước biến chưa đóng | `DONE` / `HANDOFF` |
-| A-T34 | Ghi chín câu trả lời; hai mục còn mở; ba đề xuất chưa khóa; bước biến chưa đóng | `DOING` |
+| A-T34 | Ghi chín câu trả lời; hai mục còn mở; ba đề xuất chưa khóa; bước biến chưa đóng | `DONE` / `HANDOFF` |
+| A-T35 | Ghi ba đề xuất đã chọn: mã nghiên cứu, một lý do chính, đau không kiểm soát; hai mục còn mở; bước biến chưa đóng | `DOING` |
 
 ## Task Phase B
 
@@ -195,3 +196,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T32 ghi ba đề xuất chủ nhiệm đã chọn. Chọn phim: ngày chụp gần nhất với ngày hết 30 viên; bằng nhau thì lấy phim chụp sau; “30 ngày” chỉ là tên mốc hết 30 viên. Thời gian đến CT: ngày chụp trừ ngày dùng thuốc; tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Có thu thập biến cố không dẫn đến dừng; đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm dừng đã chốt; không muốn điều trị nội khoa ghi là không tiếp tục; chưa lập danh mục cố định tác dụng phụ. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T33 sửa mục đang chờ làm rõ. Giữ nguyên văn lời cũ. Điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn. Không đổi quy tắc đã chốt. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T34 ghi chín câu trả lời. Đã chốt: loại khỏi nghiên cứu khi kết luận phim không rõ; hồi cứu từ tháng 01/2025; đánh dấu mất theo dõi khi đã có CT mà không liên lạc lại được; có so sánh giữa các nhóm theo đúng ví dụ chủ nhiệm nêu, không tự chọn kiểm định. Còn mở: “Ghi thêm”; “Chắc chắn đủ”. ĐỀ XUẤT chưa khóa: mã nghiên cứu; một lý do chính; ngưỡng đau không kiểm soát. Không giữ số 5 như quy tắc đã chốt. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T35 ghi ba đề xuất chủ nhiệm đã chọn. Mã nghiên cứu `NC-` và bốn chữ số; không dùng họ tên, số hồ sơ hay địa chỉ; bảng đối chiếu ngoài bộ phân tích và ngoài Git. Một lý do chính: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi; can thiệp ghi riêng. Đau không kiểm soát: nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày; giữ nguyên văn lời cũ có số 5, không áp số 5. Giữ mở “Ghi thêm” và “Chắc chắn đủ”. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
