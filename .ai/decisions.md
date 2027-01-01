@@ -1162,4 +1162,41 @@ Không được biến phần chưa nói thành quy định, và không được
 
 Khi chủ nhiệm nêu phần còn TODO, hòa giải điểm lệch, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-048 — Ghi câu còn mở, đề xuất creatinin chưa khóa
+
+- ID: `ADR-048`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời các câu còn mở về thời gian dùng thuốc, ngưỡng dừng điều trị, mẫu hồi cứu, ngày tiểu ra sỏi và thuốc giảm đau. Chủ nhiệm yêu cầu đề xuất mức creatinin cho suy thận cấp.
+
+### Phương án được chọn
+
+- Ghi nguyên văn ý vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Ngày tiểu ra sỏi không xác nhận hết sỏi, chỉ CT.
+- Hồi cứu không có CT thì loại khỏi nghiên cứu. Không áp quy tắc này sang tiến cứu.
+- Nếu kết cục đã khóa còn giữ người không có phim trong mẫu số, ghi điểm còn mở. Không tự chọn.
+- Ghi đúng chữ voltarel.
+- Ghi cả “quá 5 lần” và “tối đa 5 lần đặt”. Không tự hòa.
+- Đề xuất định nghĩa creatinin KDIGO 2012 đã xác minh. Để ĐỀ XUẤT, chưa khóa, không ghi vào cách đo như đã khóa.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Không được biến đề xuất thành ngưỡng đã chốt, và không được hòa giải im lặng lời mới với kết cục đã khóa.
+
+### Hệ quả
+
+- Task hiện tại là A-T14.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chốt creatinin, hòa điểm còn mở, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 

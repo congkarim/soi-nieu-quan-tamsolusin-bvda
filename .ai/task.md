@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T13`
+`A-T14`
 
 ## Phase
 
@@ -14,12 +14,14 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi nguyên văn ý chủ nhiệm về các mục đo lường còn mở vào hồ sơ biến vòng mới. Không tự điền phần chưa nói. Không hòa giải ba điểm lệch. Không sửa dictionary.
+Ghi nguyên văn ý chủ nhiệm về các câu còn mở vào hồ sơ biến vòng mới. Đề xuất mức creatinin đã xác minh, chưa khóa. Không tự điền phần chưa nói. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Tự đặt thời gian dùng thuốc, ngưỡng vận hành, tên thuốc giảm đau, liều, hoặc cách ghi tiến cứu
-- Hòa giải im lặng các điểm lệch a, b, c
+- Khóa mức creatinin
+- Áp quy tắc loại CT của hồi cứu sang tiến cứu
+- Hòa im lặng “quá 5 lần” với “tối đa 5 lần đặt”
+- Đổi chữ “voltarel”
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -28,8 +30,8 @@ Ghi nguyên văn ý chủ nhiệm về các mục đo lường còn mở vào h�
 
 ## Còn chờ chủ nhiệm
 
-- Thời gian dùng thuốc
-- Ngưỡng vận hành của biến cố phải dừng điều trị
-- Tên thuốc giảm đau, liều, cách ghi dùng giảm đau ở phần tiến cứu
-- Hòa giải điểm lệch a, b, c
+- Chốt hay sửa đề xuất creatinin
+- Cách xác định bằng chứng NKTN và thang độ thận giãn
+- Hòa điểm mẫu số hồi cứu với kết cục đã khóa cho toàn mẫu
+- Nói quy tắc người không có CT ở phần tiến cứu nếu khác kết cục đã khóa
 - Duyệt bộ biến và bộ bảng dự kiến
