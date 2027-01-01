@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, rồi sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, rồi sau khi chủ nhiệm trả lời câu can thiệp. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -161,13 +161,20 @@ Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận
 
 Mốc theo dõi: lấy 30 viên. Người bệnh hết thuốc thì khám lại, chụp CT để xác định. Không tự đổi thành 30 ngày hay một tháng lịch. Lời cũ không xóa.
 
-Câu hỏi “chỉ định mà chưa làm thủ thuật có tính là đã can thiệp không” chưa được trả lời trực tiếp. Lời mới nói về tuyển chọn khi người bệnh không muốn mổ. Giữ TODO về việc tính can thiệp khi chỉ có chỉ định. Không suy từ lời tuyển chọn sang cách đếm can thiệp.
+Lời tuyển chọn khi không muốn mổ không trả lời cách đếm can thiệp. Cách đếm can thiệp ghi ở mục lời chủ nhiệm về can thiệp bên dưới.
+
+## Lời chủ nhiệm ngày 2027-01-01 về can thiệp
+
+Ghi nguyên văn. Không tự điền phần chưa nói.
+
+Đương nhiên không tính vì NB chưa được can thiệp ngoại khoa.
+
+Nghĩa đã hỏi: chỉ định lấy sỏi mà chưa làm thủ thuật thì không tính vào kết cục cần can thiệp. Chỉ tính khi đã được can thiệp ngoại khoa. Người có chỉ định nhưng không muốn mổ vẫn có thể được tuyển theo lời trước đó; tuyển vào nghiên cứu khác với tính là đã can thiệp.
 
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Phần còn khác chữ ở điểm f: “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và “sau 1 tháng dùng thuốc” còn khác chữ với mốc 30 viên. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
-- Chỉ định lấy sỏi mà chưa làm thủ thuật có tính là đã can thiệp hay không: `TODO: Cần người dùng cung cấp`. Lời tuyển chọn khi không muốn mổ không trả lời câu này.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
@@ -323,9 +330,11 @@ Cách đo: hiệu hai ngày đã ghi. Chỉ tính ở người đạt kết cụ
 
 ### Can thiệp lấy sỏi trong 1 tháng
 
-Định nghĩa: người bệnh được chỉ định hoặc thực hiện thủ thuật lấy sỏi niệu quản trong thời gian theo dõi đã chốt.
+Định nghĩa: người bệnh đã được can thiệp ngoại khoa lấy sỏi niệu quản trong thời gian theo dõi đã chốt.
 
-Cách đo: đọc hồ sơ thủ thuật hoặc chỉ định. Chỉ định mà chưa làm thủ thuật có tính là đã can thiệp hay không: `TODO: Cần người dùng cung cấp`. Lời tuyển chọn khi người bệnh không muốn mổ không trả lời câu này. Không suy từ lời tuyển chọn sang cách đếm can thiệp. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
+Lời chủ nhiệm, ghi nguyên văn: Đương nhiên không tính vì NB chưa được can thiệp ngoại khoa.
+
+Cách đo: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định lấy sỏi mà chưa làm thủ thuật thì không tính vào kết cục cần can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể được tuyển theo lời trước đó; tuyển vào nghiên cứu khác với tính là đã can thiệp. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
 
 ### Ngày và loại can thiệp lấy sỏi
 
@@ -451,13 +460,13 @@ Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi;
 
 Tiêu đề trình bày: Kết quả chụp cắt lớp vi tính hệ tiết niệu ở người bệnh còn sỏi niệu quản đoạn xa sau một tháng điều trị nội khoa
 
-Câu hỏi bảng trả lời: Ở người bệnh có CT mà chưa được xác nhận hết sỏi, phim còn sỏi như thế nào, và có can thiệp lấy sỏi trước khi có phim hết sỏi hay không?
+Câu hỏi bảng trả lời: Ở người bệnh có CT mà chưa được xác nhận hết sỏi, phim còn sỏi như thế nào, và đã được can thiệp ngoại khoa lấy sỏi trước khi có phim hết sỏi hay không? Chỉ định chưa làm thủ thuật không tính là đã can thiệp.
 
 Biến dùng: kết quả chụp trong 1 tháng; can thiệp lấy sỏi trong 1 tháng.
 
 Mẫu số: người bệnh có CT mà chưa được xác nhận hết sỏi. Người không có CT không vào bảng này vì đã bị loại khỏi nghiên cứu.
 
-Chỉ số: số người bệnh theo kết quả phim và theo can thiệp. Thứ tự ưu tiên khi có nhiều lý do: `TODO: Cần người dùng cung cấp`.
+Chỉ số: số người bệnh theo kết quả phim và theo can thiệp đã thực hiện. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Thứ tự ưu tiên khi có nhiều lý do: `TODO: Cần người dùng cung cấp`.
 
 ### Bảng nội bộ 5
 
@@ -475,13 +484,13 @@ Chỉ số: các chỉ số thời gian theo cách trình bày biến định l�
 
 Tiêu đề trình bày: Tỷ lệ người bệnh cần can thiệp lấy sỏi niệu quản trong vòng một tháng điều trị nội khoa
 
-Câu hỏi bảng trả lời: Bao nhiêu người bệnh cần can thiệp lấy sỏi trong thời gian theo dõi đã chốt?
+Câu hỏi bảng trả lời: Bao nhiêu người bệnh đã được can thiệp ngoại khoa lấy sỏi trong thời gian theo dõi đã chốt?
 
 Biến dùng: can thiệp lấy sỏi trong 1 tháng; ngày và loại can thiệp lấy sỏi.
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả. Người bệnh thiếu thông tin can thiệp được báo riêng.
 
-Chỉ số: số và tỷ lệ người bệnh có can thiệp; phân bố loại can thiệp nếu đã chốt danh mục.
+Chỉ số: số và tỷ lệ người bệnh đã được can thiệp ngoại khoa; phân bố loại can thiệp nếu đã chốt danh mục. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể đã được tuyển; tuyển vào nghiên cứu khác với tính là đã can thiệp.
 
 ### Bảng nội bộ 7
 
@@ -538,8 +547,7 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
 3. Hòa điểm a, điểm c, điểm d và phần còn khác chữ của điểm f nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-4. Chỉ định lấy sỏi mà chưa làm thủ thuật có tính là đã can thiệp hay không. Lời tuyển chọn khi không muốn mổ chưa trả lời câu này.
-5. Xác nhận có thu biến cố bất lợi khác hay không.
-6. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
+4. Xác nhận có thu biến cố bất lợi khác hay không.
+5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

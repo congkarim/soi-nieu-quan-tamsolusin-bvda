@@ -1456,6 +1456,42 @@ Chủ nhiệm đã trả lời hai điểm. Phần chưa nói và phần còn kh
 
 Khi chủ nhiệm hòa phần còn khác chữ, nêu cách đếm can thiệp khi chỉ có chỉ định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-056 — Chỉ định chưa làm thủ thuật không tính là đã can thiệp
+
+- ID: `ADR-056`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời câu can thiệp sau khi đã ghi tuyển chọn khi không muốn mổ.
+
+### Phương án được chọn
+
+- Ghi nguyên văn vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`: Đương nhiên không tính vì NB chưa được can thiệp ngoại khoa.
+- Chỉ định lấy sỏi mà chưa làm thủ thuật thì không tính vào kết cục cần can thiệp.
+- Chỉ tính khi đã được can thiệp ngoại khoa.
+- Người có chỉ định nhưng không muốn mổ vẫn có thể được tuyển theo lời trước đó.
+- Tuyển vào nghiên cứu khác với tính là đã can thiệp.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã trả lời câu can thiệp. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T22.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điều kiện xem xét lại của ADR-055 về cách đếm can thiệp đã được chủ nhiệm trả lời.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm hòa phần còn khác chữ, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 
