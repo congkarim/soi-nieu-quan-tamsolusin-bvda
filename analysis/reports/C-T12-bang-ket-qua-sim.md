@@ -38,7 +38,7 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 - Bảng LV-1. Đặc điểm người bệnh lúc chọn vào nghiên cứu — `analysis/outputs/sim-v1.6/bang-lv-1-dac-diem-nguoi-benh.md`
 - Bảng LV-1b. Đặc điểm sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu — `analysis/outputs/sim-v1.6/bang-lv-1b-dac-diem-soi.md`
 - Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính — `analysis/outputs/sim-v1.6/bang-lv-2-mo-ta-do-ct.md`
-- Bảng LV-3. Dùng tamsulosin và giảm đau trong thời gian điều trị — `analysis/outputs/sim-v1.6/bang-lv-3-tuan-thu-giam-dau.md`
+- Bảng LV-3. Dùng giảm đau trong thời gian điều trị — `analysis/outputs/sim-v1.6/bang-lv-3-tuan-thu-giam-dau.md`
 - Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa — `analysis/outputs/sim-v1.6/bang-lv-4-soi-da-ra.md`
 - Bảng LV-4b. So sánh tỷ lệ đào thải sỏi khi CT xác nhận theo nhóm lúc chọn — `analysis/outputs/sim-v1.6/bang-lv-4b-so-sanh-ty-le-dao-thai.md`
 - Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa — `analysis/outputs/sim-v1.6/bang-lv-5-so-ngay-va-moc.md`
@@ -383,12 +383,11 @@ Mẫu số lúc chọn N = 20. Mẫu số sau theo dõi là nhóm chưa ra n = 1
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không phải cỡ mẫu nghiên cứu. Các bảng mô tả chính không kiểm định so sánh. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
-## Bảng LV-3. Dùng tamsulosin và giảm đau trong thời gian điều trị
+## Bảng LV-3. Dùng giảm đau trong thời gian điều trị
 
 
 | Nội dung | n/N | % | Tóm tắt | KTC 95% |
 | --- | --- | --- | --- | --- |
-| Dùng tamsulosin 0,4 mg mỗi ngày | 20/20 | 100,0 | — | — |
 | Có dùng giảm đau khi đau | 13/20 | 65,0 | — | — |
 | Số lần đặt Voltaren 100 mg hậu môn | 20/20 | — | Trung vị (khoảng tứ phân vị): 6,5 (0,0–15,8) | 0,0–15,0 |
 | Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày | 0/20 | 0,0 | — | — |

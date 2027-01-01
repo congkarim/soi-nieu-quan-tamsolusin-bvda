@@ -60,15 +60,14 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.6`. n = 20 không p
 
 Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
 
-## LV-3. Dùng tamsulosin và giảm đau
+## LV-3. Dùng giảm đau
 
-Caption đã duyệt: Bảng LV-3. Dùng tamsulosin và giảm đau trong thời gian điều trị.
+Caption đã duyệt: Bảng LV-3. Dùng giảm đau trong thời gian điều trị.
 
-Bảng LV-3. Dùng tamsulosin và giảm đau trong thời gian điều trị (n = 20)
+Bảng LV-3. Dùng giảm đau trong thời gian điều trị (n = 20)
 
 | Nội dung | n/N | % | Tóm tắt | KTC 95% |
 | --- | --- | --- | --- | --- |
-| Dùng tamsulosin 0,4 mg mỗi ngày | 20/20 | 100,0 | — | — |
 | Có dùng giảm đau khi đau | 13/20 | 65,0 | — | — |
 | Số lần đặt Voltaren 100 mg hậu môn | 20/20 | — | Trung vị (khoảng tứ phân vị): 6,5 (0,0–15,8) | 0,0–15,0 |
 | Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày | 0/20 | 0,0 | — | — |

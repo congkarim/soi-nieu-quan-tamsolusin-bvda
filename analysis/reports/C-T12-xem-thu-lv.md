@@ -24,9 +24,9 @@ Caption đã duyệt: Bảng LV-2. Kích thước sỏi niệu quản đoạn xa
 
 Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
 
-## LV-3. Dùng tamsulosin và giảm đau
+## LV-3. Dùng giảm đau
 
-Caption đã duyệt: Bảng LV-3. Dùng tamsulosin và giảm đau trong thời gian điều trị.
+Caption đã duyệt: Bảng LV-3. Dùng giảm đau trong thời gian điều trị.
 
 {{TABLE:LV-3}}
 

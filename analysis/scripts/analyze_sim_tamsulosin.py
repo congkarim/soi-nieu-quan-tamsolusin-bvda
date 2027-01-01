@@ -90,7 +90,7 @@ LV_TABLES = [
     ("LV-1", "bang-lv-1-dac-diem-nguoi-benh.md", "Bảng LV-1. Đặc điểm người bệnh lúc chọn vào nghiên cứu"),
     ("LV-1B", "bang-lv-1b-dac-diem-soi.md", "Bảng LV-1b. Đặc điểm sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu"),
     ("LV-2", "bang-lv-2-mo-ta-do-ct.md", "Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính"),
-    ("LV-3", "bang-lv-3-tuan-thu-giam-dau.md", "Bảng LV-3. Dùng tamsulosin và giảm đau trong thời gian điều trị"),
+    ("LV-3", "bang-lv-3-tuan-thu-giam-dau.md", "Bảng LV-3. Dùng giảm đau trong thời gian điều trị"),
     ("LV-4", "bang-lv-4-soi-da-ra.md", "Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa"),
     ("LV-4B", "bang-lv-4b-so-sanh-ty-le-dao-thai.md", "Bảng LV-4b. So sánh tỷ lệ đào thải sỏi khi CT xác nhận theo nhóm lúc chọn"),
     ("LV-5", "bang-lv-5-so-ngay-va-moc.md", "Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa"),
@@ -1135,13 +1135,11 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         n=n,
     )
 
-    n_tamsu = int((df["dung_tamsulosin_0_4mg"] == 1).sum())
     n_hotro = int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum())
     tables["LV-3"] = md_table(
         lv_titles["LV-3"],
         ["Nội dung", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            ["Dùng tamsulosin 0,4 mg mỗi ngày", n_mau(n_tamsu, n), pct(n_tamsu, n), "—", "—"],
             ["Có dùng giảm đau khi đau", n_mau(n_pain, n), pct(n_pain, n), "—", "—"],
             ["Số lần đặt Voltaren 100 mg hậu môn", n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
             ["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", n_mau(n_switch, n), pct(n_switch, n), "—", "—"],
