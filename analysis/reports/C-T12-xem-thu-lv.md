@@ -4,45 +4,51 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = {{VALUE:n_s
 
 ## LV-1. Đặc điểm lúc chọn
 
-Caption đã duyệt: Bảng LV-1. Tuổi, giới và đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu trên CT tiết niệu không cản quang.
+Caption đã duyệt: Bảng LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu.
 
 {{TABLE:LV-1}}
 
 Tuổi lúc chọn: {{VALUE:nen.tuoi_hien_thi}}. Giới nam {{VALUE:nen.nam_hien_thi}}; giới nữ {{VALUE:nen.nu_hien_thi}}. Đường kính lớn nhất lúc chọn: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}.
 
-## LV-2. Cách ghi kích thước và chiều rộng
+Bên sỏi và creatinin đã được chủ nhiệm chốt, nhưng `sim-v1.3` chưa có cột và chưa có giá trị đã khóa. Không điền số vào bảng này. Bên sỏi chỉ trái hoặc phải, nguồn CT lúc chọn; không nhận sỏi hai bên. Creatinin đơn vị µmol/L, lấy lúc chọn và ngày CT kết cục.
 
-Caption đã duyệt: Bảng LV-2. Cách ghi kích thước và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang. Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
+## LV-2. Kích thước trên cắt lớp vi tính
+
+Caption đã duyệt: Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính.
 
 {{TABLE:LV-2}}
 
-## LV-3. Tuân thủ và giảm đau
+Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
 
-Caption đã duyệt: Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau.
+## LV-3. Dùng tamsulosin và giảm đau
+
+Caption đã duyệt: Bảng LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị.
 
 {{TABLE:LV-3}}
 
 Dùng giảm đau khi đau: {{VALUE:nen.giam_dau_hien_thi}}. Không dùng giảm đau: {{VALUE:nen.khong_giam_dau_hien_thi}}.
 
-## LV-4. Sỏi đã ra khi CT xác nhận
+Số lần đặt Voltaren đã được chủ nhiệm chốt: Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày; cần lần thứ 3 trong ngày thì chuyển ngoại khoa; đếm số lần đặt khi không quá 2 lần mỗi ngày. `sim-v1.3` chưa có cột số lần đặt và chưa có giá trị đã khóa. Không điền số lần đặt vào bảng này. Các hàng hiện có vẫn là số đã khóa của biến dùng giảm đau khi đau.
 
-Caption đã duyệt: Bảng LV-4. Tỷ lệ sỏi niệu quản đoạn xa đã ra khi CT tiết niệu không cản quang xác nhận.
+## LV-4. Tỷ lệ đào thải sỏi
+
+Caption đã duyệt: Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa.
 
 {{TABLE:LV-4}}
 
-Sỏi đã ra: {{VALUE:ket_cuc.soi_da_ra_hien_thi}}; KTC 95% Wilson {{VALUE:ket_cuc.soi_da_ra.ktc95_wilson}}. Sỏi chưa ra: {{VALUE:ket_cuc.soi_chua_ra_hien_thi}}.
+Sỏi đã ra: {{VALUE:ket_cuc.soi_da_ra_hien_thi}}; KTC 95% Wilson {{VALUE:ket_cuc.soi_da_ra.ktc95_wilson}}. Sỏi chưa ra: {{VALUE:ket_cuc.soi_chua_ra_hien_thi}}. Chỉ công nhận sỏi đã đào thải khi CT tiết niệu không cản quang không còn sỏi niệu quản.
 
-## LV-5. Số ngày đến ngày CT xác nhận và mốc tích lũy
+## LV-5. Thời gian đào thải sỏi
 
-Caption đã duyệt: Bảng LV-5. Số ngày từ lúc bắt đầu dùng tamsulosin đến ngày CT xác nhận sỏi đã ra và số người bệnh đã ra tích lũy đến ngày 7, 14, 21 và 30.
+Caption đã duyệt: Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa.
 
 {{TABLE:LV-5}}
 
 Số ngày đến ngày CT xác nhận: {{VALUE:ket_cuc.so_ngay_hien_thi}}; KTC 95% trung vị {{VALUE:ket_cuc.so_ngay_ktc95}}. Mẫu số n người bệnh đã ra = {{VALUE:n_pass_hien_thi}}. Không lấy ngày báo. Không Kaplan–Meier.
 
-## LV-6. Sỏi chưa ra
+## LV-6. Sỏi chưa đào thải được
 
-Caption đã duyệt: Bảng LV-6. Vị trí còn lại và thay đổi đường kính lớn nhất trên CT kết cục ở người bệnh sỏi chưa ra.
+Caption đã duyệt: Bảng LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được.
 
 {{TABLE:LV-6}}
 
@@ -50,7 +56,7 @@ Còn đoạn xa: {{VALUE:ket_cuc.con_doan_xa_hien_thi}}. Chuyển đoạn gần:
 
 ## LV-7. Thời gian theo dõi
 
-Caption đã duyệt: Bảng LV-7. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến ngày CT kết cục.
+Caption đã duyệt: Bảng LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả.
 
 {{TABLE:LV-7}}
 

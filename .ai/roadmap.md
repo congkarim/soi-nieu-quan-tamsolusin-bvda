@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T13; SIM `sim-v1.3`; sửa trình bày bộ xem thử LV-1 đến LV-7). Phase D–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T14; SIM `sim-v1.3`; áp tiêu đề rút gọn LV-1 đến LV-7). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.2`). Khóa sim: `LOCKED` (`sim-v1.3`). Khóa real: `OPEN`.
 
 ## Bảng các phase
@@ -125,3 +125,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: C-T11 áp dụng danh mục đã duyệt; thêm Bảng 3.19 chiều dài và chiều rộng CT; xuất bộ xem thử; phase C vẫn `DOING`.
 - `2026-12-31`: C-T12 áp dụng định nghĩa CT xác nhận; khóa `var-v1.2` / `sim-v1.3`; xuất bộ xem thử LV-1 đến LV-7; phase C vẫn `DOING`.
 - `2027-01-01`: C-T13 áp tiêu đề LV đã duyệt và sửa trình bày B1–B12; giữ nguyên số; phase C vẫn `DOING`.
+- `2027-01-01`: C-T14 áp tiêu đề rút gọn LV-1 đến LV-7 đã duyệt; giữ nguyên số; không điền bên sỏi, creatinin, số lần đặt Voltaren; phase C vẫn `DOING`.

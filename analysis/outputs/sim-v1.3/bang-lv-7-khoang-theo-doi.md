@@ -1,4 +1,4 @@
-Bảng LV-7. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến ngày CT kết cục
+Bảng LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả
 
 | Khoảng theo dõi | n | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày | n/N | % |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-Bảng LV-4. Tỷ lệ sỏi niệu quản đoạn xa đã ra khi CT tiết niệu không cản quang xác nhận
+Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa
 
 | Kết cục | n | n/N | % | KTC 95% tỷ lệ |
 | --- | --- | --- | --- | --- |

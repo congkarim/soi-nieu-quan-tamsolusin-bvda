@@ -1,4 +1,4 @@
-Bảng LV-1. Tuổi, giới và đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu trên CT tiết niệu không cản quang
+Bảng LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu
 
 | Đặc điểm lúc chọn | n | n/N | % | Tóm tắt | KTC 95% |
 | --- | --- | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau
+Bảng LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị
 
 | Nội dung | n | n/N | % |
 | --- | --- | --- | --- |

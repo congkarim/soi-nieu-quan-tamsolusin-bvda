@@ -831,3 +831,29 @@ Kiểm toán LV-1 đến LV-7 trên `sim-v1.3` không thấy lệch số. Chủ 
 
 Khi chủ nhiệm đổi tiêu đề, đánh số chương, hoặc chọn tách bảng LV.
 
+## ADR-037 — Tiêu đề rút gọn bộ gọn LV-1 đến LV-7
+
+- ID: `ADR-037`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chưa duyệt bộ tiêu đề dài của ADR-036 và bộ tiêu đề quá ngắn. Chủ nhiệm đã duyệt bảy tiêu đề rút gọn cho bộ xem thử LV-1 đến LV-7 trên `sim-v1.3`.
+
+### Phương án được chọn
+
+- Áp đúng bảy tiêu đề rút gọn đã duyệt; giữ mã `Bảng LV-n` trên bản xem thử.
+- Giữ nguyên số. Không đổi CSV, dictionary hay khóa.
+- Bên sỏi, creatinin và số lần đặt Voltaren đã được chủ nhiệm chốt về định nghĩa, nhưng chưa có cột trên `sim-v1.3`. Không điền số.
+- Việc còn lại sau khi được phép: mở khóa, thêm định nghĩa, sinh SIM mới có nhãn, khóa lại.
+
+### Hệ quả
+
+- Bundle `sim-v1.3` và bộ xem thử dùng caption rút gọn đã duyệt.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi tiêu đề, đánh số chương, hoặc cho mở khóa để thêm ba nhóm biến.
+

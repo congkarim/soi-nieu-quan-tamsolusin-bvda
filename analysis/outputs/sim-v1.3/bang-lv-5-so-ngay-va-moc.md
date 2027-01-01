@@ -1,4 +1,4 @@
-Bảng LV-5. Số ngày từ lúc bắt đầu dùng tamsulosin đến ngày CT xác nhận sỏi đã ra và số người bệnh đã ra tích lũy đến ngày 7, 14, 21 và 30
+Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa
 
 | Chỉ số | n người bệnh đã ra | Số người bệnh đã ra tích lũy | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày | n/N toàn bộ | % tích lũy |
 | --- | --- | --- | --- | --- | --- | --- | --- |

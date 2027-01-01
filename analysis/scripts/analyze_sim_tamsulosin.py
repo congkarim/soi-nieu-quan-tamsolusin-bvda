@@ -84,13 +84,13 @@ TABLES = [
     ("3.19", "bang-3-19-chieu-dai-rong-ct.md", "Bảng 3.19. Chiều dài và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang"),
 ]
 LV_TABLES = [
-    ("LV-1", "bang-lv-1-dac-diem-luc-chon.md", "Bảng LV-1. Tuổi, giới và đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu trên CT tiết niệu không cản quang"),
-    ("LV-2", "bang-lv-2-mo-ta-do-ct.md", "Bảng LV-2. Cách ghi kích thước và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang"),
-    ("LV-3", "bang-lv-3-tuan-thu-giam-dau.md", "Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau"),
-    ("LV-4", "bang-lv-4-soi-da-ra.md", "Bảng LV-4. Tỷ lệ sỏi niệu quản đoạn xa đã ra khi CT tiết niệu không cản quang xác nhận"),
-    ("LV-5", "bang-lv-5-so-ngay-va-moc.md", "Bảng LV-5. Số ngày từ lúc bắt đầu dùng tamsulosin đến ngày CT xác nhận sỏi đã ra và số người bệnh đã ra tích lũy đến ngày 7, 14, 21 và 30"),
-    ("LV-6", "bang-lv-6-soi-chua-ra.md", "Bảng LV-6. Vị trí còn lại và thay đổi đường kính lớn nhất trên CT kết cục ở người bệnh sỏi chưa ra"),
-    ("LV-7", "bang-lv-7-khoang-theo-doi.md", "Bảng LV-7. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến ngày CT kết cục"),
+    ("LV-1", "bang-lv-1-dac-diem-luc-chon.md", "Bảng LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu"),
+    ("LV-2", "bang-lv-2-mo-ta-do-ct.md", "Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính"),
+    ("LV-3", "bang-lv-3-tuan-thu-giam-dau.md", "Bảng LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị"),
+    ("LV-4", "bang-lv-4-soi-da-ra.md", "Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa"),
+    ("LV-5", "bang-lv-5-so-ngay-va-moc.md", "Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa"),
+    ("LV-6", "bang-lv-6-soi-chua-ra.md", "Bảng LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được"),
+    ("LV-7", "bang-lv-7-khoang-theo-doi.md", "Bảng LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả"),
 ]
 
 def sha256_file(path: Path) -> str:

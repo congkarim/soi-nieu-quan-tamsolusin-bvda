@@ -4,9 +4,9 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = 20 không p
 
 ## LV-1. Đặc điểm lúc chọn
 
-Caption đã duyệt: Bảng LV-1. Tuổi, giới và đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu trên CT tiết niệu không cản quang.
+Caption đã duyệt: Bảng LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu.
 
-Bảng LV-1. Tuổi, giới và đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu trên CT tiết niệu không cản quang
+Bảng LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu
 
 | Đặc điểm lúc chọn | n | n/N | % | Tóm tắt | KTC 95% |
 | --- | --- | --- | --- | --- | --- |
@@ -24,11 +24,13 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = 20 không p
 
 Tuổi lúc chọn: Trung vị (khoảng tứ phân vị): 47,5 (26,8–66,8). Giới nam 7/20 (35,0%); giới nữ 13/20 (65,0%). Đường kính lớn nhất lúc chọn: Trung vị (khoảng tứ phân vị): 6,0 (4,6–8,2); KTC 95% trung vị 4,6–8,2.
 
-## LV-2. Cách ghi kích thước và chiều rộng
+Bên sỏi và creatinin đã được chủ nhiệm chốt, nhưng `sim-v1.3` chưa có cột và chưa có giá trị đã khóa. Không điền số vào bảng này. Bên sỏi chỉ trái hoặc phải, nguồn CT lúc chọn; không nhận sỏi hai bên. Creatinin đơn vị µmol/L, lấy lúc chọn và ngày CT kết cục.
 
-Caption đã duyệt: Bảng LV-2. Cách ghi kích thước và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang. Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
+## LV-2. Kích thước trên cắt lớp vi tính
 
-Bảng LV-2. Cách ghi kích thước và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang
+Caption đã duyệt: Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính.
+
+Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính
 
 | Chỉ số đo CT | n | n/N | % | Tóm tắt, mm | KTC 95% |
 | --- | --- | --- | --- | --- | --- |
@@ -42,11 +44,13 @@ Mẫu số lúc chọn N = 20. Mẫu số sau theo dõi là nhóm chưa ra n = 1
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
-## LV-3. Tuân thủ và giảm đau
+Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
 
-Caption đã duyệt: Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau.
+## LV-3. Dùng tamsulosin và giảm đau
 
-Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau
+Caption đã duyệt: Bảng LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị.
+
+Bảng LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị
 
 | Nội dung | n | n/N | % |
 | --- | --- | --- | --- |
@@ -71,11 +75,13 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = 20 không p
 
 Dùng giảm đau khi đau: 12/20 (60,0%). Không dùng giảm đau: 8/20 (40,0%).
 
-## LV-4. Sỏi đã ra khi CT xác nhận
+Số lần đặt Voltaren đã được chủ nhiệm chốt: Voltaren 100 mg đặt hậu môn, tối đa 2 lần mỗi ngày; cần lần thứ 3 trong ngày thì chuyển ngoại khoa; đếm số lần đặt khi không quá 2 lần mỗi ngày. `sim-v1.3` chưa có cột số lần đặt và chưa có giá trị đã khóa. Không điền số lần đặt vào bảng này. Các hàng hiện có vẫn là số đã khóa của biến dùng giảm đau khi đau.
 
-Caption đã duyệt: Bảng LV-4. Tỷ lệ sỏi niệu quản đoạn xa đã ra khi CT tiết niệu không cản quang xác nhận.
+## LV-4. Tỷ lệ đào thải sỏi
 
-Bảng LV-4. Tỷ lệ sỏi niệu quản đoạn xa đã ra khi CT tiết niệu không cản quang xác nhận
+Caption đã duyệt: Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa.
+
+Bảng LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa
 
 | Kết cục | n | n/N | % | KTC 95% tỷ lệ |
 | --- | --- | --- | --- | --- |
@@ -89,13 +95,13 @@ Mẫu số N = 20. Một KTC 95% Wilson gắn tỷ lệ sỏi đã ra. Chỉ cô
 
 Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = 20 không phải cỡ mẫu nghiên cứu. Không kiểm định so sánh, không p-value. KTC 95% một tỷ lệ: phương pháp Wilson. KTC 95% một trung vị: khoảng nhị thức theo thống kê thứ tự. KTC không dùng để so sánh tầng. Không dùng để kết luận.
 
-Sỏi đã ra: 8/20 (40,0%); KTC 95% Wilson 21,9–61,3. Sỏi chưa ra: 12/20 (60,0%).
+Sỏi đã ra: 8/20 (40,0%); KTC 95% Wilson 21,9–61,3. Sỏi chưa ra: 12/20 (60,0%). Chỉ công nhận sỏi đã đào thải khi CT tiết niệu không cản quang không còn sỏi niệu quản.
 
-## LV-5. Số ngày đến ngày CT xác nhận và mốc tích lũy
+## LV-5. Thời gian đào thải sỏi
 
-Caption đã duyệt: Bảng LV-5. Số ngày từ lúc bắt đầu dùng tamsulosin đến ngày CT xác nhận sỏi đã ra và số người bệnh đã ra tích lũy đến ngày 7, 14, 21 và 30.
+Caption đã duyệt: Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa.
 
-Bảng LV-5. Số ngày từ lúc bắt đầu dùng tamsulosin đến ngày CT xác nhận sỏi đã ra và số người bệnh đã ra tích lũy đến ngày 7, 14, 21 và 30
+Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa
 
 | Chỉ số | n người bệnh đã ra | Số người bệnh đã ra tích lũy | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày | n/N toàn bộ | % tích lũy |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -111,11 +117,11 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = 20 không p
 
 Số ngày đến ngày CT xác nhận: Trung vị (khoảng tứ phân vị): 28,5 (10,5–30,0); KTC 95% trung vị 5,0–30,0. Mẫu số n người bệnh đã ra = 8. Không lấy ngày báo. Không Kaplan–Meier.
 
-## LV-6. Sỏi chưa ra
+## LV-6. Sỏi chưa đào thải được
 
-Caption đã duyệt: Bảng LV-6. Vị trí còn lại và thay đổi đường kính lớn nhất trên CT kết cục ở người bệnh sỏi chưa ra.
+Caption đã duyệt: Bảng LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được.
 
-Bảng LV-6. Vị trí còn lại và thay đổi đường kính lớn nhất trên CT kết cục ở người bệnh sỏi chưa ra
+Bảng LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được
 
 | Sỏi chưa ra | n | n/N chưa ra | % | Tóm tắt, mm |
 | --- | --- | --- | --- | --- |
@@ -136,9 +142,9 @@ Còn đoạn xa: 9/12 (75,0%) trong nhóm chưa ra. Chuyển đoạn gần: 3/12
 
 ## LV-7. Thời gian theo dõi
 
-Caption đã duyệt: Bảng LV-7. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến ngày CT kết cục.
+Caption đã duyệt: Bảng LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả.
 
-Bảng LV-7. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến ngày CT kết cục
+Bảng LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả
 
 | Khoảng theo dõi | n | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày | n/N | % |
 | --- | --- | --- | --- | --- | --- | --- |

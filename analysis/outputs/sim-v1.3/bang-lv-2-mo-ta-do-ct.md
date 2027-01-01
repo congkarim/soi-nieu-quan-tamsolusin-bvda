@@ -1,4 +1,4 @@
-Bảng LV-2. Cách ghi kích thước và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang
+Bảng LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính
 
 | Chỉ số đo CT | n | n/N | % | Tóm tắt, mm | KTC 95% |
 | --- | --- | --- | --- | --- | --- |

@@ -1,19 +1,18 @@
-# Plan — C-T13
+# Plan — C-T14
 
 ## Mục tiêu
 
-Áp tiêu đề LV-1 đến LV-7 đã duyệt và sửa 12 lỗi trình bày bắt buộc B1–B12. Giữ nguyên số. Không đổi định nghĩa. Không đóng phase C.
+Áp bảy tiêu đề rút gọn chủ nhiệm đã duyệt lên bộ bảng xem thử LV-1 đến LV-7. Giữ nguyên số đã có. Không điền số cho bên sỏi, creatinin và số lần đặt Voltaren vì `sim-v1.3` chưa có cột. Phase C vẫn `DOING`.
 
 ## Phạm vi
 
-- Caption, cột, chú thích, đơn vị mm, dấu trừ, n/N trên bộ gọn LV
-- Ghi chú xem thử cho khớp caption đã duyệt
-- Sinh lại bundle từ CSV đã khóa `sim-v1.3` bằng script phân tích
+- Caption LV trong script phân tích, bundle `sim-v1.3`, `results.json`, báo cáo và bộ xem thử
+- Ghi chú xem thử: ba nhóm biến đã chốt nhưng chưa có cột, không điền số
 - Không đổi CSV, dictionary, khóa
 
 ## Ngoài phạm vi
 
-Đóng phase C; mở D/E; viết chương; đổi định nghĩa; đổi số; p-value; so sánh tầng; merge PR; sửa bảng kiểm toán nội bộ 3.1–3.19 ngoài phần script dùng chung nếu không bắt buộc.
+Đóng phase C; mở D/E; viết chương; mở khóa; thêm định nghĩa vào đề cương; sinh SIM mới; đổi số; p-value; merge PR.
 
 ## Dữ kiện khóa
 
@@ -25,16 +24,19 @@
 
 ## PLAN-FIRST
 
-Yêu cầu sửa trình bày bảng kết quả. Phase chính: C. Agent: C3 phân tích. Không mở khóa.
+Yêu cầu sửa tiêu đề bảng kết quả. Phase chính: C. Agent: C3 phân tích. Không mở khóa.
 
-Chủ nhiệm đã duyệt:
+Chủ nhiệm đã duyệt bảy tiêu đề rút gọn:
 
-- Tiêu đề đề xuất trong kiểm toán LV
-- Sửa B1–B12, giữ nguyên số
+- LV-1. Đặc điểm người bệnh và sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu
+- LV-2. Kích thước sỏi niệu quản đoạn xa trên cắt lớp vi tính
+- LV-3. Dùng tamsulosin và số lần đặt Voltaren trong thời gian điều trị
+- LV-4. Tỷ lệ đào thải sỏi niệu quản đoạn xa
+- LV-5. Thời gian đào thải sỏi niệu quản đoạn xa
+- LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được
+- LV-7. Thời gian theo dõi đến ngày cắt lớp vi tính đánh giá kết quả
 
-B1: giữ hai KTC trung vị đang hiện trên LV-1; sửa chú thích cho khớp. Không bỏ KTC vì chủ nhiệm chưa chọn bỏ.
-
-B5: giữ một bảng LV-5; tách nghĩa cột `n` và cột số đã ra tích lũy. Không tách bảng vì chủ nhiệm chưa chọn tách.
+Biến đã chốt nhưng chưa có trên `sim-v1.3`: bên sỏi trái hoặc phải; creatinin µmol/L lúc chọn và ngày CT kết cục; số lần đặt Voltaren 100 mg hậu môn. Không điền số. Việc còn lại: mở khóa, thêm định nghĩa, sinh SIM mới có nhãn, khóa lại.
 
 ## Kiểm tra
 
@@ -42,5 +44,5 @@ B5: giữ một bảng LV-5; tách nghĩa cột `n` và cột số đã ra tích
 - inject bộ xem thử
 - `check_state.py`, provenance, `check_results_tables.py`
 - Checksum CSV và dictionary giữ nguyên
-- Số trên LV khớp bản trước, trừ ô trình bày `% = —` trên hàng định lượng
+- Thân bảng LV khớp bản trước, chỉ đổi caption
 - Phase C vẫn `DOING`

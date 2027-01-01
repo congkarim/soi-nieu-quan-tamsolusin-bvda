@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T13`
+`C-T14`
 
 ## Phase
 
@@ -14,18 +14,19 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Áp tiêu đề LV-1 đến LV-7 đã duyệt và sửa lỗi trình bày bắt buộc B1–B12. Giữ nguyên số. Phase C vẫn `DOING`.
+Áp bảy tiêu đề rút gọn LV-1 đến LV-7 đã duyệt. Giữ nguyên số. Không điền số cho ba nhóm biến chưa có trên `sim-v1.3`. Phase C vẫn `DOING`.
 
 ## Ngoài phạm vi
 
 - Đóng phase C
 - Mở Phase D/E
 - Viết chương luận văn
-- Đổi định nghĩa, CSV, dictionary, khóa
+- Mở khóa, thêm cột, sinh SIM mới
 - Đổi số
 - p-value / so sánh tầng
 - Merge PR
 
 ## Việc tiếp theo
 
-- Chờ chủ nhiệm xem bộ xem thử đã sửa trình bày. Không tự đóng phase C.
+- Mở khóa, thêm định nghĩa bên sỏi, creatinin và số lần đặt Voltaren, sinh SIM mới có nhãn, khóa lại. Chưa làm khi chủ nhiệm chưa cho mở khóa.
+- Không tự đóng phase C.

@@ -1,4 +1,4 @@
-Bảng LV-6. Vị trí còn lại và thay đổi đường kính lớn nhất trên CT kết cục ở người bệnh sỏi chưa ra
+Bảng LV-6. Vị trí và kích thước sỏi còn lại khi chưa đào thải được
 
 | Sỏi chưa ra | n | n/N chưa ra | % | Tóm tắt, mm |
 | --- | --- | --- | --- | --- |

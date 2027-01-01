@@ -53,6 +53,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T11: Chủ nhiệm duyệt 18 bảng 3.1–3.18, 10 biểu đồ 3.1–3.10, thêm Bảng 3.19 mô tả chiều dài và chiều rộng CT. Phân tích vẫn dùng đường kính lớn nhất. Xuất bộ xem thử. Không đóng phase C. Không mở Phase D/E.
 - C-T12: Chủ nhiệm chốt sỏi đã ra chỉ khi CT xác nhận. Cập nhật đề cương, dictionary `var-v1.2`, sinh `sim-v1.3`, khóa lại, phân tích lại, xuất bộ xem thử LV-1 đến LV-7. Giữ `sim-v1.0`–`v1.2`. Không đóng phase C. Không mở Phase D/E.
 - C-T13: Chủ nhiệm duyệt tiêu đề LV-1 đến LV-7 và sửa trình bày B1–B12. Giữ nguyên số. Không đổi định nghĩa. Không đóng phase C. Không mở Phase D/E.
+- C-T14: Chủ nhiệm duyệt bảy tiêu đề rút gọn LV-1 đến LV-7. Áp caption, giữ nguyên số. Bên sỏi, creatinin và số lần đặt Voltaren chưa có trên `sim-v1.3`; không điền số. Không mở khóa. Không đóng phase C. Không mở Phase D/E.
 
 ## Ngoài phạm vi
 
