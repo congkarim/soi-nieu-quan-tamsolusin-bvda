@@ -2,7 +2,7 @@
 # Đề cương chi tiết
 
 Cập nhật lần cuối: `2027-01-02`  
-Task: `A-T44`  
+Task: `A-T45`  
 Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/protocol/p2-thiet-ke-chon-mau.md`, `docs/bien-phan-tich-trinh-bay-vong-moi.md`, và nguồn đã xác minh trong hồ sơ tìm tài liệu vòng mới. Chỉ ghi dữ kiện vòng mới đã xác nhận. Ô chưa chốt giữ `TODO: Cần người dùng cung cấp`.
 
 Mẫu trình bày của Bệnh viện Đa khoa Đông Anh: người dùng xác nhận đơn vị không có file mẫu trình bày. Không có file mẫu trong repo; không tạo file mẫu.
@@ -19,8 +19,7 @@ Trạng thái dàn ý vòng mới: chưa lập. Dàn ý chốt ngày `2026-12-31
 - Cơ quan cấp trên: Sở Y tế Hà Nội.
 - Đơn vị: Bệnh viện Đa khoa Đông Anh.
 - Địa điểm nghiên cứu: Bệnh viện Đa khoa Đông Anh.
-- Thời gian phần hồi cứu: từ tháng 01/2025 đến 12/2026. Phần tiến cứu: từ 01/2027.
-- Thời gian 01/2026 đến 08/2027 là mốc cũ; vòng mới chưa nói lại mốc kết thúc 08/2027. Ngày kết thúc phần tiến cứu chưa chốt.
+- Thời gian phần hồi cứu: từ tháng 01/2025 đến 12/2026. Phần tiến cứu: từ 01/2027 đến hết tháng 08/2027.
 
 ## 2. Đặt vấn đề
 
@@ -41,7 +40,7 @@ Tại Bệnh viện đa khoa Đông Anh, tỷ lệ người bệnh phải dừng
 - Đánh giá tính an toàn của điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh phải dừng điều trị vì biến cố và các biến cố bất lợi khác được ghi nhận trong thời gian điều trị.
 - Đánh giá hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh được xác nhận hết sỏi trên CT hệ tiết niệu và tỷ lệ người bệnh được can thiệp trong thời gian theo dõi.
 
-Thời gian đến ngày CT, đau và dùng giảm đau vẫn được đo theo kết cục đã khóa. Đau chưa được chủ nhiệm xếp vào mục tiêu an toàn hay hiệu quả.
+Thời gian đến ngày CT, đau và dùng giảm đau vẫn được đo theo kết cục đã khóa. Không xếp đau không làm dừng điều trị vào một mục tiêu. Đau không kiểm soát vẫn là lý do dừng đã khóa.
 
 ## 5. Đối tượng nghiên cứu
 
@@ -61,11 +60,10 @@ Nội dung khóa tại `docs/protocol/p1-van-de-pico-muc-tieu.md` mục 4. Chủ
 - Sỏi niệu quản đoạn xa.
 - Tuổi >= 18.
 - Hồi cứu: bằng chứng sỏi niệu quản đoạn xa được xác nhận bằng CT. Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
+- Tiến cứu cũng chỉ nhận khi có bằng chứng sỏi niệu quản đoạn xa trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang lúc bắt đầu điều trị, cùng cách hồi cứu đã khóa.
 - Ngày bắt đầu: nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
 - Người có chỉ định ngoại khoa nhưng không muốn mổ vẫn có thể được tuyển.
 - Cỡ theo lời “kth dưới 10mm”; sỏi đúng 10 mm thì nhận.
-
-CT đầu vào của nhóm tiến cứu chưa chốt. Không tự đặt quy tắc này.
 
 ### 6.2. Điều kiện loại đã ghi
 
@@ -74,7 +72,7 @@ CT đầu vào của nhóm tiến cứu chưa chốt. Không tự đặt quy t�
 - Kết luận phim không rõ.
 - Sỏi > 10, ví dụ 10,1.
 - Tuổi không phải >= 18 thì không tính.
-- Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Cách tính lời này với mốc 30 viên chưa chốt.
+- Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Loại khi đã tự dùng quá 30 viên trước ngày bắt đầu theo dõi. Hồ sơ chỉ ghi hơn một tháng mà không đếm được số viên thì chưa áp quy tắc này, không tự điền số viên. Không đổi thành 30 ngày lịch.
 
 Người đã có CT, dù mất theo dõi, vẫn vào mẫu phân tích kết cục, cả hai nhánh.
 
@@ -106,7 +104,7 @@ Kết cục đã chọn để đo: hết sỏi trên CT; cần can thiệp; bi�
 
 ## 10. Chọn mẫu và cỡ mẫu
 
-Cách tuyển liên tiếp và không tính cỡ mẫu là mốc cũ. Vòng mới chưa nói lại. Không ghi số cỡ mẫu. Cách chọn mẫu và cỡ mẫu chưa chốt.
+Tuyển liên tiếp, lấy hết người đủ tiêu chuẩn. Hồi cứu từ tháng 01/2025 đến 12/2026. Tiến cứu từ 01/2027 đến hết tháng 08/2027. Không tính cỡ mẫu trước. Không ghi số cỡ mẫu.
 
 ## 11. Khung biến
 
@@ -131,11 +129,5 @@ Dàn ý vòng mới chưa lập. Các ô sau vẫn để trống hoặc chờ b�
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Thành viên nhóm khác.
 - Nhãn tamsulosin tại Việt Nam: `CHƯA XÁC MINH`.
-- CT đầu vào của nhóm tiến cứu: chưa chốt.
-- Cách tính lời “tự dùng thuốc > 1 tháng”: chưa chốt.
-- Cách chọn mẫu vòng mới: chưa nói lại.
-- Cỡ mẫu: chưa nói lại.
-- Ngày kết thúc phần tiến cứu: chưa chốt.
-- Xếp đau vào hiệu quả hay an toàn: chưa chốt.
 - Dictionary vòng mới: chưa ghi.
 - Dàn ý vòng mới: chưa lập.

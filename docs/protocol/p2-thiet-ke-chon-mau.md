@@ -2,7 +2,7 @@
 # Thiết kế nghiên cứu và chọn mẫu
 
 Cập nhật lần cuối: `2027-01-02`  
-Task: `A-T43`  
+Task: `A-T45`  
 Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/bien-phan-tich-trinh-bay-vong-moi.md`, và các quyết định vòng mới đã chốt. Không lấy thiết kế cũ làm mặc định khi vòng mới đã thay. Không suy diễn ô chưa chốt.
 
 ## 1. Loại thiết kế
@@ -10,7 +10,7 @@ Nguồn: `docs/protocol/p1-van-de-pico-muc-tieu.md`, `docs/bien-phan-tich-trinh-
 Thiết kế đã chốt: tiến cứu kết hợp hồi cứu.
 
 - Phần hồi cứu: từ tháng 01/2025 đến 12/2026. Ghi đúng “Từ 01/2025”. Không tự thêm ngày 01.
-- Phần tiến cứu: từ 01/2027.
+- Phần tiến cứu: từ 01/2027 đến hết tháng 08/2027.
 - Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
 
 Thiết kế cũ, nghiên cứu tiến cứu, mô tả, một nhóm, không có nhóm so sánh, chỉ còn là mốc lịch sử.
@@ -20,9 +20,9 @@ Không gắn nhãn thử nghiệm ngẫu nhiên có đối chứng.
 ## 2. Địa điểm và thời gian
 
 - Địa điểm: Bệnh viện Đa khoa Đông Anh.
-- Phần hồi cứu bắt đầu từ tháng 01/2025. Từ 2025 đến 12/2026 là hồi cứu. Từ 01/2027 là tiến cứu.
-- Thời gian nghiên cứu 01/2026 đến 08/2027 là mốc đã ghi trước khi mở lại Phase A. Vòng mới chưa nói lại mốc kết thúc 08/2027.
-- Nơi tuyển trên hồ sơ cũ: người bệnh đến khám, chữa bệnh tại Bệnh viện Đa khoa Đông Anh. Vòng mới chưa nói lại cách tuyển.
+- Phần hồi cứu bắt đầu từ tháng 01/2025. Từ 2025 đến 12/2026 là hồi cứu. Từ 01/2027 đến hết tháng 08/2027 là tiến cứu.
+- Thời gian nghiên cứu 01/2026 đến 08/2027 là mốc đã ghi trước khi mở lại Phase A. Vòng mới lấy phần tiến cứu kết thúc hết tháng 08/2027. Phần hồi cứu vẫn từ tháng 01/2025 đến 12/2026.
+- Tuyển liên tiếp, lấy hết người đủ tiêu chuẩn tại Bệnh viện Đa khoa Đông Anh.
 
 ## 3. Đối tượng nghiên cứu
 
@@ -34,6 +34,7 @@ Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đô
 - Bên có sỏi: phải hoặc trái. Sỏi hai bên loại khỏi nghiên cứu.
 - Cỡ sỏi: kích thước lớn nhất trên CT, làm tròn đến 0,1 mm. Giữ lời “kth dưới 10mm”. Sỏi đúng 10 mm thì nhận. Sỏi > 10, ví dụ 10,1, cũng loại. Nếu nhiều viên, dùng kích thước sỏi lớn nhất.
 - CT: CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Không áp lời này sang siêu âm.
+- Cả hồi cứu và tiến cứu chỉ nhận khi có bằng chứng sỏi niệu quản đoạn xa trên CT đó lúc bắt đầu điều trị.
 
 ## 4. Nhóm nghiên cứu và can thiệp
 
@@ -45,7 +46,7 @@ Dạng bào chế Harnal Ocas và cách uống trước bữa ăn thuộc mốc 
 
 Giảm đau đã nói: voltarel 100mg đặt hậu môn. Ghi đúng chữ “voltarel”. Đau không kiểm soát: chỉ dùng nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày. Lời cũ có số 5 giữ nguyên văn trên hồ sơ biến. Số 5 không phải quy tắc. Không áp số 5.
 
-Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CT để xác nhận. Nếu sạch sỏi thì lưu. Còn sỏi thì dùng thuốc đủ 4 tuần rồi dừng. Ngày đái ra sỏi không xác nhận hết sỏi. Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Cách tính lời này với mốc 30 viên chưa được chủ nhiệm chốt. Không tự đổi thành một mốc ngày.
+Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CT để xác nhận. Nếu sạch sỏi thì lưu. Còn sỏi thì dùng thuốc đủ 4 tuần rồi dừng. Ngày đái ra sỏi không xác nhận hết sỏi. Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Loại khi đã tự dùng quá 30 viên trước ngày bắt đầu theo dõi. Hồ sơ chỉ ghi hơn một tháng mà không đếm được số viên thì chưa áp quy tắc này, không tự điền số viên. Không đổi thành 30 ngày lịch.
 
 ## 5. Theo dõi và kết cục trên CT
 
@@ -69,7 +70,7 @@ Kết cục phụ đã chọn:
 
 - Thời gian đến ngày CT: số ngày từ ngày dùng thuốc đến ngày chụp CT; tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Ngày đái ra sỏi không dùng để tính. Nếu có nhiều phim, ngày chụp lấy theo phim đã chọn: gần nhất với mốc chọn phim; nếu hai phim cách mốc bằng nhau thì lấy phim chụp sau.
 - Cần can thiệp: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định chưa làm thủ thuật thì không tính. Đặt stent JJ mà chưa lấy sỏi vẫn tính là can thiệp, nhưng chưa phải lấy sỏi. Danh mục: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ. Thủ thuật đã làm không khớp ba mục ghi là “Can thiệp khác”. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp. Nếu đã lấy sỏi trước phim CT hậu điều trị, ghi riêng can thiệp và kết quả CT; không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa.
-- Đau và dùng giảm đau: đau nếu phải hỗ trợ bằng thuốc giảm đau. Đếm số lần đặt voltarel 100mg đặt hậu môn. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Hồ sơ thiếu thì báo thiếu, không điền là không đau.
+- Đau và dùng giảm đau: vẫn đo. Đau nếu phải hỗ trợ bằng thuốc giảm đau. Đếm số lần đặt voltarel 100mg đặt hậu môn. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Hồ sơ thiếu thì báo thiếu, không điền là không đau. Không xếp đau không làm dừng điều trị vào một mục tiêu. Đau không kiểm soát vẫn là lý do dừng đã khóa.
 - Biến cố phải dừng điều trị nội khoa: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Khi nhiều lý do, chọn một lý do chính theo thứ tự: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi. Vẫn ghi đủ các lý do đã có. Can thiệp ghi riêng.
 
 Ngưỡng đã chốt cho dừng điều trị:
@@ -84,7 +85,7 @@ Mỗi người một mã `NC-` và bốn chữ số, ví dụ `NC-0001`. Bảng 
 
 ## 6. Chọn mẫu và khung cỡ mẫu
 
-Cách tuyển liên tiếp, lấy hết người đủ tiêu chuẩn, và không tính cỡ mẫu là mốc đã ghi trước khi mở lại Phase A. Vòng mới chưa nói lại. Không ghi số cỡ mẫu.
+Tuyển liên tiếp, lấy hết người đủ tiêu chuẩn. Hồi cứu từ tháng 01/2025 đến 12/2026. Tiến cứu từ 01/2027 đến hết tháng 08/2027. Không tính cỡ mẫu trước. Không ghi số cỡ mẫu.
 
 ## 7. Dữ liệu
 
@@ -118,11 +119,6 @@ Quy tắc cũ ghi chiều dài, chiều rộng theo dạng A × B thuộc dictio
 ## 10. Những gì chưa chốt ở task này
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
-- CT đầu vào của nhóm tiến cứu: chưa chốt.
-- Cách tính lời “tự dùng thuốc > 1 tháng”: chưa chốt.
-- Cách chọn mẫu và cỡ mẫu của vòng mới: chưa nói lại.
-- Ngày kết thúc phần tiến cứu: chưa nói lại.
-- Xếp đau vào hiệu quả hay an toàn: chưa chốt.
 - Dàn ý vòng mới: chưa lập.
 - Dictionary vòng mới: chưa ghi.
 

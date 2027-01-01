@@ -2249,6 +2249,41 @@ Ghi đúng quyết định đã duyệt. Không điền điểm chủ nhiệm ch
 
 Khi chủ nhiệm chốt các điểm còn mở, yêu cầu lập dàn ý, hoặc mở khóa để làm lại dictionary hoặc SIM.
 
+## ADR-078 — Ngày kết thúc tiến cứu, CT đầu vào, tự dùng quá 30 viên, tuyển liên tiếp và đau không dừng điều trị
+
+- ID: `ADR-078`
+- Ngày: `2027-01-02`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn năm điểm còn mở sau khi đề xuất. Hai mục tiêu đã duyệt giữ nguyên văn.
+
+### Phương án được chọn
+
+- Phần tiến cứu kết thúc hết tháng 08/2027.
+- Tiến cứu cũng chỉ nhận khi có bằng chứng sỏi niệu quản đoạn xa trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang lúc bắt đầu điều trị, cùng cách hồi cứu đã khóa.
+- Loại khi đã tự dùng quá 30 viên trước ngày bắt đầu theo dõi. Hồ sơ chỉ ghi hơn một tháng mà không đếm được số viên thì chưa áp quy tắc, không tự điền số viên. Không đổi thành 30 ngày lịch.
+- Tuyển liên tiếp, lấy hết người đủ tiêu chuẩn. Hồi cứu 01/2025 đến 12/2026. Tiến cứu 01/2027 đến hết 08/2027. Không tính cỡ mẫu trước. Không ghi số cỡ mẫu.
+- Giữ nguyên văn hai mục tiêu. Vẫn đo đau và dùng giảm đau. Không xếp đau không làm dừng điều trị vào một mục tiêu. Đau không kiểm soát vẫn là lý do dừng đã khóa.
+- Không đổi tiêu đề bảng. Không lập dàn ý. Không đóng Phase A. Khóa cũ giữ `STALE`. Không mở khóa.
+
+### Lý do
+
+Ghi đúng lựa chọn của chủ nhiệm. Không bịa cỡ mẫu.
+
+### Hệ quả
+
+- Task hiện tại là A-T45.
+- Protocol ghi năm điểm đã chọn.
+- Khóa biến và SIM cũ vẫn `STALE`.
+- Dàn ý vòng mới chưa lập. Phase A vẫn `DOING`.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm yêu cầu lập dàn ý, đổi tiêu đề bảng, hoặc mở khóa để làm lại dictionary hoặc SIM.
+
+
 
 
 

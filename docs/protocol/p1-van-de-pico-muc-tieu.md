@@ -2,7 +2,7 @@
 # Vấn đề nghiên cứu, PICO và mục tiêu
 
 Cập nhật lần cuối: `2027-01-02`  
-Task: `A-T44`  
+Task: `A-T45`  
 Nguồn: nội dung vòng mới đã được chủ nhiệm duyệt, các quyết định vòng mới trong `.ai/decisions.md`, và nguồn đã xác minh trong hồ sơ tìm tài liệu vòng mới. Không lấy thiết kế cũ làm mặc định khi vòng mới đã thay. Không suy diễn ô chưa chốt.
 
 ## 1. Vấn đề nghiên cứu
@@ -19,7 +19,7 @@ Hết sỏi phụ thuộc cách xác nhận. Pickard và cộng sự năm 2015 x
 
 Tại Bệnh viện đa khoa Đông Anh chưa mở được bài hay luận văn công khai về điều trị nội khoa đào thải sỏi niệu quản. Trang giới thiệu bệnh viện và trang Khoa Chẩn đoán hình ảnh ghi khoa có máy chụp cắt lớp vi tính 16 lát. Chủ nhiệm đã xác nhận bệnh viện hẹn được chụp cắt lớp vi tính hệ tiết niệu sau khi hết 30 viên. Vì hết sỏi phụ thuộc cách xác nhận, tại Đông Anh cần chụp cắt lớp vi tính hệ tiết niệu để trả lời tỷ lệ người bệnh hết sỏi và tỷ lệ người bệnh phải dừng điều trị vì biến cố.
 
-Thiết kế đã chốt: tiến cứu kết hợp hồi cứu. Phần hồi cứu từ tháng 01/2025 đến 12/2026. Phần tiến cứu từ 01/2027. Không tự thêm ngày 01 cho tháng 01/2025.
+Thiết kế đã chốt: tiến cứu kết hợp hồi cứu. Phần hồi cứu từ tháng 01/2025 đến 12/2026. Phần tiến cứu từ 01/2027 đến hết tháng 08/2027. Không tự thêm ngày 01 cho tháng 01/2025.
 
 Tên cũ và thiết kế cũ, gồm nghiên cứu tiến cứu một nhóm không có nhóm so sánh, chỉ còn là mốc lịch sử. Không lấy lại làm mặc định.
 
@@ -35,10 +35,10 @@ Tại Bệnh viện đa khoa Đông Anh, tỷ lệ người bệnh phải dừng
 
 | Thành phần | Nội dung vòng mới đã chốt | Chưa xác nhận |
 | --- | --- | --- |
-| P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; đoạn xa là đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới); tuổi >= 18; cỡ sỏi theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang; tiêu chuẩn chọn và loại ở mục 4 | Cách chọn mẫu liên tiếp và không tính cỡ mẫu thuộc mốc cũ; vòng mới chưa nói lại. CT đầu vào của nhóm tiến cứu chưa chốt |
+| P — Người bệnh | Người bệnh sỏi niệu quản đoạn xa tại Bệnh viện Đa khoa Đông Anh; đoạn xa là đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới); tuổi >= 18; cỡ sỏi theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang; cả hồi cứu và tiến cứu chỉ nhận khi có bằng chứng sỏi niệu quản đoạn xa trên CT đó lúc bắt đầu điều trị; tiêu chuẩn chọn và loại ở mục 4 | — |
 | I — Can thiệp | Điều trị nội khoa. Phác đồ đã nói: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Thời gian dùng tối đa 4 tuần (30 viên). Mốc theo dõi lấy 30 viên | Dạng bào chế Harnal Ocas và cách uống trước bữa ăn thuộc mốc cũ; vòng mới chưa nói lại |
 | C — So sánh | Có so sánh giữa các nhóm, đúng các ví dụ chủ nhiệm nêu: tỉ lệ sạch sỏi giữa nam và nữ; giữa nhóm dưới 5mm và 5-10 mm; giữa đoạn chậu và sát bàng quang. Không tự thêm nhóm so sánh. Không thêm so sánh tiến cứu với hồi cứu. Tiến cứu và hồi cứu trình bày riêng | — |
-| O — Kết cục | Kết cục chính: hết sỏi trên CT hệ tiết niệu. Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi. Nếu đã lấy sỏi trước phim CT hậu điều trị, không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa. Kết cục phụ đã chọn: thời gian đến ngày CT; cần can thiệp; đau và dùng giảm đau; biến cố phải dừng điều trị nội khoa. Đau chưa được xếp vào mục tiêu an toàn hay hiệu quả | — |
+| O — Kết cục | Kết cục chính: hết sỏi trên CT hệ tiết niệu. Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi. Nếu đã lấy sỏi trước phim CT hậu điều trị, không tính hết sỏi trên phim đó là đào thải do điều trị nội khoa. Kết cục phụ đã chọn: thời gian đến ngày CT; cần can thiệp; đau và dùng giảm đau; biến cố phải dừng điều trị nội khoa. Vẫn đo đau và dùng giảm đau. Không xếp đau không làm dừng điều trị vào một mục tiêu. Đau không kiểm soát vẫn là lý do dừng đã khóa | — |
 
 ## 4. Tiêu chuẩn chọn và tiêu chuẩn loại
 
@@ -50,11 +50,10 @@ Chủ nhiệm trả lời “Không” khi hỏi còn tiêu chuẩn chọn hoặ
 - Tuổi chỉ tính >= 18. Không đổi thành “trên 18”. Tuổi tính trên EMR, lấy tại thời điểm khám dùng thuốc, theo năm tuổi tròn.
 - Giữ lời “kth dưới 10mm”. Cách đo là kích thước lớn nhất trên CT, làm tròn đến 0,1 mm. Sỏi đúng 10 mm thì nhận. Sỏi > 10, ví dụ 10,1, cũng loại.
 - Hồi cứu: bằng chứng sỏi niệu quản đoạn xa được xác nhận bằng CT. Hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng.
+- Tiến cứu cũng chỉ nhận khi có bằng chứng sỏi niệu quản đoạn xa trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang lúc bắt đầu điều trị, cùng cách hồi cứu đã khóa.
 - Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu.
 - CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang.
 - Ngày bắt đầu: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
-
-CT đầu vào của nhóm tiến cứu chưa được chủ nhiệm chốt. Không tự đặt quy tắc này.
 
 ### Tiêu chuẩn loại và điều kiện không vào mẫu đã ghi
 
@@ -63,7 +62,7 @@ CT đầu vào của nhóm tiến cứu chưa được chủ nhiệm chốt. Kh�
 - Khi kết luận phim không rõ: loại khỏi nghiên cứu.
 - Sỏi > 10, ví dụ 10,1, loại.
 - Tuổi không phải >= 18 thì không tính.
-- Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Cách tính lời này với mốc 30 viên chưa được chủ nhiệm chốt. Không tự đổi thành một mốc ngày.
+- Lời chủ nhiệm: “tự dùng thuốc > 1 tháng cũng loại”. Loại khi đã tự dùng quá 30 viên trước ngày bắt đầu theo dõi. Hồ sơ chỉ ghi hơn một tháng mà không đếm được số viên thì chưa áp quy tắc này, không tự điền số viên. Không đổi thành 30 ngày lịch.
 
 Người đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục, cả hồi cứu và tiến cứu. Ghi những gì hồ sơ còn có. Không có CT thì vẫn loại khỏi nghiên cứu.
 
@@ -73,24 +72,19 @@ Nhãn sản phẩm tamsulosin đang dùng tại bệnh viện và nhãn đang l�
 
 Địa điểm: Bệnh viện Đa khoa Đông Anh.
 
-Cách tuyển liên tiếp, lấy hết người đủ tiêu chuẩn, và không tính cỡ mẫu là mốc đã ghi trước khi mở lại Phase A. Vòng mới chưa nói lại các ý này. Không ghi số cỡ mẫu. Không bịa cỡ mẫu. Ngày kết thúc phần tiến cứu chưa được nói lại.
+Tuyển liên tiếp, lấy hết người đủ tiêu chuẩn. Hồi cứu từ tháng 01/2025 đến 12/2026. Tiến cứu từ 01/2027 đến hết tháng 08/2027. Không tính cỡ mẫu trước. Không ghi số cỡ mẫu.
 
 ## 6. Mục tiêu
 
 - Đánh giá tính an toàn của điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh phải dừng điều trị vì biến cố và các biến cố bất lợi khác được ghi nhận trong thời gian điều trị.
 - Đánh giá hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh được xác nhận hết sỏi trên CT hệ tiết niệu và tỷ lệ người bệnh được can thiệp trong thời gian theo dõi.
 
-Thời gian đến ngày CT, đau và dùng giảm đau vẫn là kết cục đã khóa để đo. Đau chưa được chủ nhiệm xếp vào mục tiêu an toàn hay hiệu quả.
+Thời gian đến ngày CT, đau và dùng giảm đau vẫn là kết cục đã khóa để đo. Không xếp đau không làm dừng điều trị vào một mục tiêu. Đau không kiểm soát vẫn là lý do dừng đã khóa.
 
 ## 7. Những gì chưa chốt ở task này
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Thành viên nhóm khác (R4b).
-- CT đầu vào của nhóm tiến cứu: chưa chốt.
-- Cách tính lời “tự dùng thuốc > 1 tháng”: chưa chốt.
-- Cách chọn mẫu và cỡ mẫu của vòng mới: chưa nói lại.
-- Ngày kết thúc phần tiến cứu: chưa nói lại.
-- Xếp đau vào hiệu quả hay an toàn: chưa chốt.
 - Dàn ý vòng mới: chưa lập.
 
 Thiết kế ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md`. File `docs/protocol/de-cuong-chi-tiet.md` đã được cập nhật dữ kiện vòng mới. Dàn ý vòng mới chưa lập. Dàn ý chốt ngày 2026-12-31 chỉ còn là mốc cũ.
