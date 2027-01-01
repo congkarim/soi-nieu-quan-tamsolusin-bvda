@@ -1129,3 +1129,37 @@ Chủ nhiệm yêu cầu bắt đầu bước 5 nhưng chưa cho sửa dictionar
 
 Khi chủ nhiệm duyệt kế hoạch, khóa phác đồ, chốt ngưỡng KP-5, hoặc yêu cầu sửa dictionary.
 
+## ADR-047 — Ghi lời đo lường còn mở, chưa đóng bước biến
+
+- ID: `ADR-047`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời các mục đo lường còn mở. Một số phần chưa nói. Lời mới lệch với kết cục đã khóa ở ba điểm.
+
+### Phương án được chọn
+
+- Ghi nguyên văn ý sáu mục chủ nhiệm nói vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Bỏ TODO chỉ ở phần đã nói.
+- Giữ `TODO: Cần người dùng cung cấp` cho thời gian dùng thuốc, ngưỡng vận hành dừng điều trị, tên thuốc giảm đau, liều, và cách ghi giảm đau ở phần tiến cứu.
+- Ghi ba điểm lệch thành điểm còn mở. Không tự chọn một phía.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Không được biến phần chưa nói thành quy định, và không được hòa giải im lặng lời mới với kết cục đã khóa.
+
+### Hệ quả
+
+- Task hiện tại là A-T13.
+- Bước biến vẫn chờ chủ nhiệm duyệt và hòa giải điểm lệch.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm nêu phần còn TODO, hòa giải điểm lệch, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+

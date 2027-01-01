@@ -1,28 +1,32 @@
-# Plan — A-T12
+# Plan — A-T13
 
 ## Mục tiêu
 
-Lập kế hoạch biến số, phân tích và trình bày vòng mới. Không sửa dictionary. Không lập dàn ý.
+Ghi lời chủ nhiệm về đo lường vào hồ sơ vòng mới. Không tự điền phần chưa nói. Không hòa giải điểm lệch. Không sửa dictionary. Không lập dàn ý.
 
-## Đã chốt
+## Đã ghi
 
-- Tên và phạm vi đoạn xa, có đánh giá an toàn
-- Kết cục KC-1 và KP-1, KP-2, KP-3, KP-5
-- 15 nguồn đã xác minh được chấp nhận
-- 8 nguồn chưa xác minh không dùng
+- Phác đồ: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng
+- Nhóm lý do phải dừng điều trị: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi
+- Lời hồi cứu của chủ nhiệm
+- Định nghĩa đoạn xa
+- Cách đo cỡ sỏi trên CT
+- Cách đo đau và cách đếm giảm đau, kèm cách xác định hồi cứu qua điện thoại
 
 ## Còn TODO
 
-- Phác đồ thuốc
-- Ngưỡng KP-5
-- Điều kiện hồi cứu với mẫu số
+- Thời gian dùng thuốc
+- Ngưỡng vận hành dừng điều trị
+- Tên thuốc giảm đau, liều, cách ghi tiến cứu
+- Điểm lệch a, b, c
 
 ## Ngoài phạm vi
 
-Sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2.
+Sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3.
 
 ## Kiểm tra
 
 - `python3 scripts/check_state.py --dry-run`
 - `python3 scripts/stamp_provenance.py --check`
 - Dictionary, CSV, bảng, `library.bib` không đổi
+- Bước biến chưa đóng

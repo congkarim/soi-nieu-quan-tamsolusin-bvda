@@ -5,7 +5,7 @@ Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay ngư�
 
 Cập nhật lần cuối: `2027-01-01`
 
-Phase A đã được chủ nhiệm đồng ý mở lại. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Chủ nhiệm đã chấp nhận 15 nguồn đã xác minh. Phác đồ thuốc vòng mới chưa khóa. Ngưỡng chi tiết an toàn KP-5: `TODO: Cần người dùng cung cấp`. Kế hoạch biến số vòng mới chưa được duyệt và chưa ghi vào dictionary.
+Phase A đã được chủ nhiệm đồng ý mở lại. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Chủ nhiệm đã chấp nhận 15 nguồn đã xác minh. Chủ nhiệm đã nói phác đồ: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Thời gian dùng thuốc: `TODO: Cần người dùng cung cấp`. Nhóm lý do phải dừng điều trị đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Ngưỡng vận hành: `TODO: Cần người dùng cung cấp`. Tên thuốc giảm đau, liều, và cách ghi giảm đau ở phần tiến cứu: `TODO: Cần người dùng cung cấp`. Ba điểm lệch về hồi cứu, mẫu số và chữ phác đồ còn mở. Kế hoạch biến số vòng mới chưa được duyệt, bước biến chưa đóng, và chưa ghi vào dictionary.
 
 ## Bắt buộc trước khi đi sâu Phase A
 

@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T12; đã nhận 15 nguồn; đang lập kế hoạch biến số, phân tích và trình bày trên store). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T13; đã ghi lời chủ nhiệm về đo lường; ba điểm lệch còn mở; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -57,7 +57,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T9 | Ghi thiết kế kết hợp và kết cục chính KC-1; còn điểm mở | `DONE` / `HANDOFF` |
 | A-T10 | Ghi đủ kết cục để đề xuất tên; chưa chốt tên | `DONE` / `HANDOFF` |
 | A-T11 | Ghi tên và phạm vi đã chốt; tìm tài liệu vòng mới; chưa xây biến số | `DONE` / `HANDOFF` |
-| A-T12 | Nhận 15 nguồn; lập kế hoạch biến số, phân tích và trình bày; chưa sửa dictionary | `DOING` |
+| A-T12 | Nhận 15 nguồn; lập kế hoạch biến số, phân tích và trình bày; chưa sửa dictionary | `DONE` / `HANDOFF` |
+| A-T13 | Ghi lời chủ nhiệm về đo lường; giữ TODO phần chưa nói; ba điểm lệch còn mở | `DOING` |
 
 ## Task Phase B
 
@@ -151,3 +152,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T10 ghi tiến cứu cũng xác nhận bằng CT hệ tiết niệu trong 1 tháng; người không có phim hoặc mất theo dõi giữ trong mẫu số, ghi chưa xác nhận hết sỏi; kết cục phụ KP-1, KP-2, KP-3, KP-5; không chọn KP-4. Bước kết cục đủ để đề xuất tên. Chưa chốt tên. Chưa sửa protocol, dictionary, SIM, bảng. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T11 ghi tên chính thức và phạm vi sỏi niệu quản đoạn xa, có đánh giá tính an toàn. KP-5 giữ; ngưỡng an toàn ghi TODO. Bắt đầu tìm tài liệu vòng mới. Chưa khóa phác đồ thuốc. Chưa xây biến số, chưa lập dàn ý, chưa sửa protocol, dictionary, SIM, bảng, `library.bib`. Chưa mở lại Phase B. Chưa đánh STALE.
 - `2027-01-01`: A-T12 chủ nhiệm chấp nhận 15 nguồn đã xác minh, không dùng 8 nguồn chưa xác minh. Lập kế hoạch biến số, phân tích và trình bày vòng mới trên store. Phác đồ thuốc và ngưỡng KP-5 vẫn TODO. Chưa sửa dictionary, SIM, bảng, `library.bib`. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T13 ghi nguyên văn ý chủ nhiệm về phác đồ, nhóm lý do dừng điều trị, điều kiện hồi cứu, định nghĩa đoạn xa, cách đo cỡ sỏi, cách đo đau và cách đếm giảm đau. Thời gian dùng thuốc, ngưỡng vận hành, tên thuốc giảm đau, liều và cách ghi tiến cứu vẫn TODO. Ba điểm lệch còn mở. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`. Chưa lập dàn ý. Chưa đánh STALE.
