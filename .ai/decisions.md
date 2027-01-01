@@ -2007,6 +2007,40 @@ Chủ nhiệm đã làm rõ hai mục còn mở bằng đúng lời đã trả l
 
 Khi chủ nhiệm duyệt kế hoạch, trả lời TODO còn lại, hoặc yêu cầu sửa dictionary.
 
+## ADR-071 — Sửa câu cũ còn nói chủ nhiệm chưa nói khi lời sau đã chốt
+
+- ID: `ADR-071`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Sau A-T36, hồ sơ biến còn vài câu cũ nói chủ nhiệm chưa nói, trong khi lời sau đã chốt. Ví dụ cách làm tròn cỡ sỏi và năm tuổi tròn.
+
+### Phương án được chọn
+
+- Giữ nguyên văn lời cũ.
+- Thêm câu nói phần sau đã chốt.
+- Không đổi quy tắc đã chốt.
+- Không tự điền TODO còn lại: kiểm định thống kê; mất theo dõi còn trong mẫu phân tích hay không; tiêu chuẩn chọn loại chi tiết; điểm a; duyệt bộ biến và bộ bảng.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Câu cũ còn nói chủ nhiệm chưa nói sẽ làm người đọc hiểu sai trạng thái hiện tại.
+
+### Hệ quả
+
+- Task hiện tại là A-T37.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- TODO còn lại không đổi.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, trả lời TODO còn lại, hoặc yêu cầu sửa dictionary.
+
 
 
 

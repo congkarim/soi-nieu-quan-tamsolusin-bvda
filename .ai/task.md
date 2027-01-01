@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T36`
+`A-T37`
 
 ## Phase
 
@@ -14,14 +14,12 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi hai mục chủ nhiệm vừa làm rõ: thủ thuật không khớp ba mục ghi là “Can thiệp khác”; hồ sơ luôn có giới. Giữ các quy tắc đã chốt. Không đóng bước biến.
+Sửa các câu cũ trong hồ sơ biến còn nói chủ nhiệm chưa nói, trong khi lời sau đã chốt. Giữ nguyên văn lời cũ. Không đổi quy tắc. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Bịa quy tắc
-- Thêm tên thủ thuật cụ thể vào danh mục
-- Thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng
-- Đặt quy tắc khi thiếu giới
+- Đổi quy tắc đã chốt
+- Tự điền TODO còn lại: kiểm định thống kê; mất theo dõi còn trong mẫu phân tích hay không; tiêu chuẩn chọn loại chi tiết; điểm a; duyệt bộ biến và bộ bảng
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi

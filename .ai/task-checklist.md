@@ -1,12 +1,9 @@
-# Checklist — A-T36
+# Checklist — A-T37
 
-- [x] Ghi câu đã hỏi và câu trả lời “Ghi là Can thiệp khác”
-- [x] Thủ thuật không khớp ba mục ghi là “Can thiệp khác”
-- [x] Không thêm tên thủ thuật cụ thể vào danh mục
-- [x] Giữ lời cũ về chỉ định chưa làm thủ thuật và đặt stent JJ
-- [x] Ghi câu đã hỏi và câu trả lời “Đúng vậy” về giới
-- [x] Giới lấy từ hồ sơ; hồ sơ luôn có giới; không đặt quy tắc khi thiếu giới
-- [x] Liệt kê TODO còn lại, chỉ mục chủ nhiệm chưa nói
+- [x] Giữ nguyên văn lời cũ
+- [x] Sửa câu cũ còn nói chủ nhiệm chưa nói, khi lời sau đã chốt
+- [x] Không đổi quy tắc đã chốt
+- [x] Không tự điền TODO còn lại
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3

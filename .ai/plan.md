@@ -1,18 +1,19 @@
-# Plan — A-T36
+# Plan — A-T37
 
 ## Mục tiêu
 
-Ghi hai mục chủ nhiệm vừa làm rõ. Không lập dàn ý. Không đóng bước biến.
+Sửa câu cũ còn nói chủ nhiệm chưa nói, khi lời sau đã chốt. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-- Câu đã hỏi về “Ghi thêm”. Chủ nhiệm trả lời: “Ghi là Can thiệp khác”. Áp: thủ thuật đã làm mà không khớp ba mục thì ghi là “Can thiệp khác”. Giữ nguyên văn cụm này. Không thêm tên thủ thuật cụ thể. Không thêm tán sỏi ngoài cơ thể, lấy sỏi qua da, hay nội soi ổ bụng. Giữ lời cũ: chỉ định chưa làm thủ thuật không tính là đã can thiệp; đặt stent JJ mà chưa lấy sỏi vẫn tính là can thiệp.
-- Câu đã hỏi về giới. Chủ nhiệm trả lời: “Đúng vậy”. Áp: giới lấy từ hồ sơ; hồ sơ luôn có giới; không đặt quy tắc khi thiếu giới.
-- Liệt kê TODO còn lại, chỉ những mục chủ nhiệm chưa nói.
+- Giữ nguyên văn lời cũ.
+- Thêm câu nói phần sau đã chốt, theo mẫu đã dùng cho kết luận phim không rõ và ngày bắt đầu hồi cứu.
+- Các chỗ cần sửa: ngày tính tuổi; cách làm tròn cỡ sỏi; năm tuổi tròn; cách đọc độ SFU; mã nghiên cứu lúc đề xuất; kết luận phim không rõ; ngày bắt đầu năm 2025; chọn phim; thời gian đến CT; biến cố không dẫn đến dừng; thủ thuật không khớp ba mục.
+- Không tự điền TODO còn lại.
 
 ## Ngoài phạm vi
 
-Bịa quy tắc; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
+Đổi quy tắc; tự điền TODO còn lại; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 
