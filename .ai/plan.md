@@ -1,27 +1,33 @@
-# Plan — A-T27
+# Plan — A-T29
 
 ## Mục tiêu
 
-Ghi xác nhận đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Hoàn tất ghi tuổi trên EMR và loại sỏi > 10 mm. Ghi câu chủ nhiệm trả lời “Nhận” về sỏi đúng 10 mm. Không tự điền. Không sửa dictionary. Không lập dàn ý.
 
 ## Phạm vi
 
-- Ghi câu hỏi và câu trả lời “Có tính”.
-- Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp.
-- Giữ danh mục đã ghi: mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ.
-- Không tự thêm thủ thuật khác.
+- Ghi nguyên văn lượt trước: “Tuổi tính trên emr, sỏi >10 ví dụ 10,1 cung. Loại”.
+- Chữ “cung” giữ đúng chữ đã viết; ý là cũng loại.
+- Tuổi tính trên EMR. Giữ chỉ tính >= 18 tuổi. Không chọn ngày lấy tuổi trên EMR.
+- Sỏi > 10, ví dụ 10,1, cũng loại. Giữ “kth dưới 10mm”.
+- Ghi câu đã hỏi: sỏi đúng 10 mm thì nhận hay loại?
+- Ghi câu trả lời: “Nhận”.
+- Áp: sỏi đúng 10 mm thì nhận.
+- Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”.
+- Không đổi cách đo kích thước lớn nhất trên CT.
+- Không đặt cách làm tròn ngoài ví dụ 10,1.
 
 ## Đã ghi
 
-- Câu hỏi và câu trả lời
-- Áp dụng vào cách đo kết cục cần can thiệp
-- Danh mục ba mục giữ nguyên
+- Lời nguyên văn tuổi EMR và sỏi > 10
+- Câu hỏi và câu trả lời về sỏi đúng 10 mm
+- Áp nhận sỏi đúng 10 mm
 
 ## Còn TODO
 
+- Ngày lấy tuổi trên EMR
+- Cách làm tròn ngoài ví dụ 10,1
 - Thủ thuật không khớp ba mục
-- Ngày tính tuổi
-- Cách làm tròn cỡ sỏi
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi

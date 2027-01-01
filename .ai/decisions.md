@@ -1672,6 +1672,84 @@ Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được t�
 
 Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-062 — Ghi tuổi trên EMR và loại sỏi trên 10
+
+- ID: `ADR-062`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời về tuổi tính trên EMR và sỏi trên 10.
+
+### Phương án được chọn
+
+- Ghi nguyên văn vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`: “Tuổi tính trên emr, sỏi >10 ví dụ 10,1 cung. Loại”.
+- Chữ “cung” giữ đúng chữ đã viết; ý là cũng loại.
+- Áp: tuổi tính trên EMR. Giữ lời cũ: chỉ tính >= 18 tuổi.
+- EMR chưa được nói là lấy tuổi lúc nào. Không tự chọn ngày tính tuổi.
+- Áp: sỏi > 10, ví dụ 10,1, cũng loại. Giữ lời cũ “kth dưới 10mm”.
+- Cách đo vẫn là kích thước lớn nhất trên CT.
+- Không tự đặt cách làm tròn ngoài ví dụ 10,1 đã nói.
+- Lúc ghi lời này, hai lời chưa nói rõ sỏi đúng 10 mm.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã nói tuổi trên EMR và loại sỏi trên 10. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task lúc đó là A-T28.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Ngày lấy tuổi trên EMR còn TODO.
+- Cách làm tròn ngoài ví dụ 10,1 còn TODO.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm nói ngày lấy tuổi trên EMR, cách làm tròn ngoài ví dụ 10,1, hoặc yêu cầu sửa dictionary.
+
+## ADR-063 — Nhận sỏi đúng 10 mm
+
+- ID: `ADR-063`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời câu sỏi đúng 10 mm thì nhận hay loại.
+
+### Phương án được chọn
+
+- Ghi đúng câu hỏi đã hỏi và câu trả lời vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Câu đã hỏi: sỏi đúng 10 mm thì nhận hay loại?
+- Chủ nhiệm trả lời: “Nhận”.
+- Áp: sỏi đúng 10 mm thì nhận.
+- Giữ nguyên văn lời cũ “kth dưới 10mm” và lời “sỏi >10 ví dụ 10,1 cũng loại”.
+- Không đổi cách đo kích thước lớn nhất trên CT.
+- Không đổi “dưới 10 mm” thành “≤ 10 mm”.
+- Không tự đặt cách làm tròn ngoài ví dụ 10,1.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T29.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm sỏi đúng 10 mm không còn mở.
+- Ngày lấy tuổi trên EMR và cách làm tròn ngoài ví dụ 10,1 còn TODO.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, nói ngày lấy tuổi trên EMR, nói cách làm tròn ngoài ví dụ 10,1, hoặc yêu cầu sửa dictionary.
+
 
 
 
