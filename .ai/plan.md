@@ -1,21 +1,23 @@
-# Plan — A-T18
+# Plan — A-T19
 
 ## Mục tiêu
 
-Ghi nguyên văn lời chủ nhiệm và viết ĐỀ XUẤT đọc độ SFU. Không khóa. Không sửa dictionary. Không lập dàn ý.
+Ghi chấp nhận đề xuất đọc độ thận giãn. Không sửa dictionary. Không lập dàn ý.
 
 ## Đã ghi
 
-- Lời nguyên văn: Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng
-- Đây là yêu cầu đề xuất, chưa phải chấp nhận cách đọc đã khóa
-- ĐỀ XUẤT chưa khóa, tách lời chủ nhiệm với đề xuất thêm
+- Đề xuất đọc độ đã có trong hồ sơ trước khi ghi chấp nhận
+- Dừng điều trị khi báo cáo siêu âm hoặc báo cáo CT kết luận thận giãn độ SFU 2 trở lên
+- Chỉ lấy kết luận đã ghi trên báo cáo; không suy độ nếu báo cáo chỉ ghi thận giãn mà không ghi độ
+- Một trong hai phương tiện kết luận độ 2 trở lên thì dừng, dù phương tiện kia không kết luận như vậy
+- Báo cáo không ghi độ: ghi thiếu độ, không ghi là không phải dừng vì thận giãn
 
 ## Còn TODO
 
-- Chủ nhiệm duyệt hay sửa ĐỀ XUẤT đọc độ SFU
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi
+- Duyệt bộ biến và bộ bảng
 
 ## Ngoài phạm vi
 

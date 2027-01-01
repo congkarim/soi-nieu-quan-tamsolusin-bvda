@@ -1346,6 +1346,43 @@ Chủ nhiệm yêu cầu đề xuất. Đề xuất chưa được chấp nhận
 
 Khi chủ nhiệm duyệt hay sửa ĐỀ XUẤT đọc độ SFU, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-053 — Chấp nhận cách đọc độ thận giãn
+
+- ID: `ADR-053`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chấp nhận đề xuất đọc độ thận giãn đã ghi ở A-T18.
+
+### Phương án được chọn
+
+- Ghi bốn điểm là đã chốt vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Dừng điều trị khi báo cáo siêu âm hoặc báo cáo CT kết luận thận giãn độ SFU 2 trở lên.
+- Chỉ lấy kết luận đã ghi trên báo cáo. Không suy độ nếu báo cáo chỉ ghi thận giãn mà không ghi độ.
+- Một trong hai phương tiện kết luận độ 2 trở lên thì dừng, dù phương tiện kia không kết luận như vậy.
+- Báo cáo không ghi độ: ghi thiếu độ, không ghi là không phải dừng vì thận giãn.
+- Không đưa nguồn đề xuất vào `library.bib`.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã chấp nhận đề xuất. Phần chưa nói vẫn không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T19.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- ĐỀ XUẤT đọc độ trong ADR-052 đã được thay bằng quyết định đã chốt.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch biến số và bảng, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

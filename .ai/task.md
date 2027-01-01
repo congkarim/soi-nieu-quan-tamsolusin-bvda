@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T18`
+`A-T19`
 
 ## Phase
 
@@ -14,13 +14,11 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi nguyên văn lời chủ nhiệm yêu cầu đề xuất cách đọc độ SFU. Viết ĐỀ XUẤT, chưa khóa. Không tự điền phần chưa nói. Không sửa dictionary.
+Ghi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn. Ghi bốn điểm là đã chốt. Không tự điền phần chưa nói. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Khóa ĐỀ XUẤT đọc độ SFU
-- Tự điền phần chủ nhiệm chưa nói thành quyết định
-- Bịa nguồn mới
+- Tự điền TODO còn lại
 - Đưa nguồn đề xuất hoặc KDIGO vào `library.bib`
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
@@ -30,7 +28,6 @@ Ghi nguyên văn lời chủ nhiệm yêu cầu đề xuất cách đọc độ 
 
 ## Còn chờ chủ nhiệm
 
-- Duyệt hay sửa ĐỀ XUẤT đọc độ SFU
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến

@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, rồi sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, rồi sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -66,15 +66,13 @@ Ghi nguyên văn. Đây là yêu cầu đề xuất, chưa phải chấp nhận 
 
 Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng
 
-## Đề xuất đọc độ SFU, chưa khóa
+## Đề xuất đọc độ SFU, đã được chấp nhận
 
-Đây là ĐỀ XUẤT. Chưa khóa. Không tự điền phần chủ nhiệm chưa nói.
+Đề xuất đã ghi xong trước khi chủ nhiệm chấp nhận. Chủ nhiệm vừa chấp nhận đề xuất đọc độ thận giãn. Ghi là đã chốt.
 
-Lời chủ nhiệm: “Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng”. Lời này nói siêu âm hoặc CT, bằng chứng kết luận thận giãn độ 2, và dừng. Lời này không nói chữ SFU, không nói “trở lên”, không nói chỉ lấy kết luận trên báo cáo, không nói xử lý khi hai phương tiện khác nhau, và không nói xử lý khi báo cáo không ghi độ.
+Lời chủ nhiệm trước đó, ghi nguyên văn: “Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng”.
 
-Quyết định đã ghi, dùng làm căn khi đề xuất: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; đánh giá bằng siêu âm hoặc CT; độ 2 là giãn bể thận và đài, chưa teo nhu mô.
-
-Đề xuất thêm để chủ nhiệm duyệt:
+Quyết định đã chốt:
 
 - Dừng điều trị khi báo cáo siêu âm hoặc báo cáo CT kết luận thận giãn độ SFU 2 trở lên.
 - Chỉ lấy kết luận đã ghi trên báo cáo. Không suy độ nếu báo cáo chỉ ghi thận giãn mà không ghi độ.
@@ -87,9 +85,9 @@ a. Kết cục chính đã khóa: hết sỏi trên CT hệ tiết niệu trong 
 b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Lời trước đó giữ người tiến cứu không có CT trong mẫu số không còn hiệu lực cho vòng này.
 c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
-e. Chủ nhiệm yêu cầu đề xuất cách đọc: “Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng”. Cách đọc chi tiết chỉ ghi ĐỀ XUẤT, chưa khóa.
+e. Đã chốt cách đọc độ thận giãn theo bốn điểm chủ nhiệm chấp nhận. Lời yêu cầu đề xuất vẫn giữ nguyên văn.
 
-Chưa hòa giải điểm a, điểm c và điểm d. Điểm e chờ chủ nhiệm duyệt ĐỀ XUẤT. Chưa sửa dictionary.
+Chưa hòa giải điểm a, điểm c và điểm d. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -119,7 +117,7 @@ Cách ghi đã chấp nhận: cấy khuẩn nước tiểu kết luận dương 
 
 ## Thận giãn đã chấp nhận
 
-Chủ nhiệm chấp nhận thang SFU độ 0 đến 4. Dừng điều trị khi độ 2 trở lên. Chủ nhiệm đánh giá bằng siêu âm hoặc CT. Định nghĩa độ 2 đã nêu: giãn bể thận và đài, chưa teo nhu mô. Không đổi sang thang Leo. Lời mới: “Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng”. Cách đọc chi tiết chỉ ghi ĐỀ XUẤT ở mục Đề xuất đọc độ SFU, chưa khóa. Nguồn đã dùng khi đề xuất ghi dưới đây. Không đưa vào `library.bib`.
+Chủ nhiệm chấp nhận thang SFU độ 0 đến 4. Dừng điều trị khi độ 2 trở lên. Chủ nhiệm đánh giá bằng siêu âm hoặc CT. Định nghĩa độ 2 đã nêu: giãn bể thận và đài, chưa teo nhu mô. Không đổi sang thang Leo. Lời mới: “Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng”. Cách đọc độ đã chốt ở mục Đề xuất đọc độ SFU, đã được chấp nhận. Nguồn đã dùng khi đề xuất ghi dưới đây. Không đưa vào `library.bib`.
 
 Phương án đã nêu khi đề xuất:
 
@@ -143,7 +141,6 @@ Cách ghi đã chấp nhận:
 
 ## Còn TODO, không tự điền
 
-- Chủ nhiệm duyệt hay sửa ĐỀ XUẤT đọc độ SFU. Đề xuất chưa khóa.
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
@@ -324,7 +321,7 @@ Lời chủ nhiệm về nhóm lý do phải dừng điều trị, ghi nguyên v
 
 Lời về ngưỡng, ghi nguyên văn ý: Ngưỡng nhiễm khuẩn (sốt hoặc rét run hoặc có bằng chứng NKTN), đau không kiểm soát (dùng quá 5 lần giảm đau trong 1 tháng hoặc NB nhập viện điều trị vì đau) và chức năng thận xấu đi (thận giãn độ 2 trở lên) hoặc creatinin (đề xuất cho tôi mức suy thận cấp)
 
-Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi. Bằng chứng NKTN: cấy khuẩn nước tiểu kết luận dương tính, ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN. Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô. Cách đọc độ chỉ ghi ĐỀ XUẤT, chưa khóa. Creatinin theo KDIGO đã chấp nhận; cách ghi creatinin đã chấp nhận ở mục trên.
+Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi. Bằng chứng NKTN: cấy khuẩn nước tiểu kết luận dương tính, ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN. Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô. Cách đọc độ đã chốt: dừng khi báo cáo siêu âm hoặc báo cáo CT kết luận độ SFU 2 trở lên; chỉ lấy kết luận đã ghi; một phương tiện đủ để dừng; báo cáo không ghi độ thì ghi thiếu độ. Creatinin theo KDIGO đã chấp nhận; cách ghi creatinin đã chấp nhận ở mục trên.
 
 Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Điểm này còn mở ở điểm d. Không tự hòa.
 
@@ -332,7 +329,7 @@ Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đa
 
 Định nghĩa: ngày xảy ra biến cố và loại biến cố dẫn đến dừng điều trị nội khoa.
 
-Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU và cách ghi creatinin đã chấp nhận. Cách đọc độ chỉ ghi ĐỀ XUẤT, chưa khóa.
+Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU, cách đọc độ và cách ghi creatinin đã chấp nhận.
 
 ### Biến cố bất lợi khác
 
@@ -350,7 +347,7 @@ Cách đo ngưỡng: đơn vị µmol/l; tăng ≥26,5 µmol/l (≥0,3 mg/dl) tr
 
 Định nghĩa: thận giãn được chủ nhiệm đánh giá bằng siêu âm hoặc CT. Thang đã chấp nhận: SFU độ 0 đến 4. Dừng điều trị khi độ 2 trở lên. Độ 2: giãn bể thận và đài, chưa teo nhu mô.
 
-Cách đo phần đã chấp nhận: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; đánh giá bằng siêu âm hoặc CT. Lời chủ nhiệm: “Đề xuất cho tôi: nếu siêu âm hoặc CT có bằng chứng kết luận thận giãn độ 2 thì dừng”. Cách đọc chi tiết chỉ ghi ĐỀ XUẤT, chưa khóa. Không đổi sang thang Leo.
+Cách đo đã chốt: thang SFU độ 0 đến 4. Dừng điều trị khi báo cáo siêu âm hoặc báo cáo CT kết luận thận giãn độ SFU 2 trở lên. Chỉ lấy kết luận đã ghi trên báo cáo. Không suy độ nếu báo cáo chỉ ghi thận giãn mà không ghi độ. Một trong hai phương tiện kết luận độ 2 trở lên thì dừng, dù phương tiện kia không kết luận như vậy. Báo cáo không ghi độ: ghi thiếu độ, không ghi là không phải dừng vì thận giãn. Không đổi sang thang Leo.
 
 ## Kế hoạch phân tích dự kiến
 
@@ -468,7 +465,7 @@ Biến dùng: biến cố phải dừng điều trị nội khoa; ngày và lo�
 
 Mẫu số: người bệnh bắt đầu điều trị nội khoa và có CT, theo quyết định loại người không có CT.
 
-Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU và cách ghi creatinin đã chấp nhận. Cách đọc độ chỉ ghi ĐỀ XUẤT, chưa khóa.
+Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU, cách đọc độ và cách ghi creatinin đã chấp nhận.
 
 ### Bảng nội bộ 9
 
@@ -500,9 +497,8 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Duyệt hay sửa ĐỀ XUẤT đọc độ SFU. Đề xuất chưa khóa.
-4. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-5. Xác nhận có thu biến cố bất lợi khác hay không.
-6. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
+3. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+4. Xác nhận có thu biến cố bất lợi khác hay không.
+5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.
