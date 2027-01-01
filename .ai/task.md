@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T24`
+`A-T25`
 
 ## Phase
 
@@ -14,12 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi câu hỏi và câu trả lời về hồi cứu chỉ nhận người dùng đúng phác đồ. Áp điểm c. Giữ lời cũ “thuốc có tamsulosin”. Không tự điền. Không sửa dictionary.
+Ghi hai lời chủ nhiệm về tuổi và cỡ sỏi. Đề xuất danh mục can thiệp, chỉ ghi ĐỀ XUẤT. Không tự điền. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Tự điền TODO còn lại
-- Xóa lời cũ “thuốc có tamsulosin”
+- Tự chọn ngày tính tuổi
+- Đổi “dưới 10 mm” thành “≤ 10 mm”
+- Khóa danh mục can thiệp
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -28,6 +29,9 @@ Ghi câu hỏi và câu trả lời về hồi cứu chỉ nhận người dùng
 
 ## Còn chờ chủ nhiệm
 
+- Ngày tính tuổi
+- Cách làm tròn cỡ sỏi
+- Duyệt hoặc sửa ĐỀ XUẤT danh mục can thiệp
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến

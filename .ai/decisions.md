@@ -1563,9 +1563,41 @@ Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được t�
 
 Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-059 — Ghi tuổi từ 18, sỏi dưới 10 mm; danh mục can thiệp chỉ đề xuất
 
+- ID: `ADR-059`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN` với hai lời tuổi và cỡ sỏi; danh mục can thiệp `ĐỀ_XUẤT`
 
+### Bối cảnh
 
+Chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp.
+
+### Phương án được chọn
+
+- Ghi nguyên văn ý vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Tuổi: chỉ tính >= 18 tuổi. Không đổi thành “trên 18”. Không tự chọn ngày tính tuổi.
+- Sỏi: kích thước dưới 10 mm. Cách đo vẫn là kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Đơn vị ghi mm theo chữ đã viết.
+- Danh mục can thiệp chỉ ghi ĐỀ XUẤT, chưa khóa: nội soi niệu quản lấy hoặc tán sỏi; tán sỏi ngoài cơ thể; lấy sỏi niệu quản qua da; phẫu thuật lấy sỏi niệu quản bằng mổ mở hoặc nội soi ổ bụng.
+- Danh mục chỉ gồm can thiệp đã làm. Chỉ định chưa làm thủ thuật không tính là đã can thiệp.
+- Nguồn đề xuất lấy từ 15 nguồn đã chấp nhận và đã mở lại. Không đưa vào `library.bib`.
+- Không sửa dictionary, SIM, bảng, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã nói tuổi và cỡ sỏi. Danh mục được yêu cầu đề xuất, chưa chấp nhận. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T25.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Ngày tính tuổi và cách làm tròn cỡ sỏi còn TODO.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt hoặc sửa đề xuất danh mục, nói ngày tính tuổi, hoặc yêu cầu sửa dictionary.
 
 
 

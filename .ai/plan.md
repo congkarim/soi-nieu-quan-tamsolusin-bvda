@@ -1,18 +1,27 @@
-# Plan — A-T24
+# Plan — A-T25
 
 ## Mục tiêu
 
-Ghi xác nhận hồi cứu chỉ nhận người dùng đúng phác đồ. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi lời chủ nhiệm về tuổi và cỡ sỏi. Đề xuất danh mục can thiệp lấy sỏi. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+
+## Phạm vi
+
+- Ghi “Tuổi: chỉ tính >= 18 tuổi”. Không chọn ngày tính tuổi.
+- Ghi “Sỏi: kth dưới 10mm”. Giữ đo kích thước lớn nhất trên CT. Không đổi thành “≤ 10 mm”.
+- Đề xuất danh mục can thiệp chỉ từ nguồn đã xác minh trong 15 nguồn đã chấp nhận, nếu nguồn nêu loại can thiệp.
+- Danh mục chỉ gồm can thiệp đã làm. Chỉ ghi ĐỀ XUẤT.
 
 ## Đã ghi
 
-- Câu đã hỏi về lời hồi cứu “thuốc có tamsulosin” và phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng
-- Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùng thuốc đó.”
-- Điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng
-- Lời cũ “thuốc có tamsulosin” giữ nguyên
+- Hai lời tuổi và cỡ sỏi
+- ĐỀ XUẤT bốn mục trình bày, kèm nguồn đã mở lại
+- Ngày tính tuổi và cách làm tròn còn TODO
 
 ## Còn TODO
 
+- Ngày tính tuổi
+- Cách làm tròn cỡ sỏi
+- Duyệt danh mục can thiệp
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi

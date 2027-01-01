@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, rồi sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, rồi sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -191,10 +191,27 @@ Chủ nhiệm trả lời: “Đúng: hồi cứu chỉ nhận người có dùn
 
 Áp điểm c: hồi cứu chỉ nhận người dùng đúng phác đồ tamsulosin 0,4 mg, uống 1 viên mỗi ngày, buổi sáng. Giữ nguyên văn lời cũ “thuốc có tamsulosin”.
 
+## Lời chủ nhiệm ngày 2027-01-01 về tuổi, cỡ sỏi và danh mục can thiệp
+
+Ghi nguyên văn ý. Không tự điền phần chưa nói.
+
+- Tuổi: chỉ tính >= 18 tuổi
+- Sỏi: kth dưới 10mm
+- Danh mục can thiệp (đề xuất cho tôi)
+
+Áp tuổi: chỉ tính >= 18 tuổi. Không đổi “>= 18 tuổi” thành “trên 18”. Chủ nhiệm chưa nói ngày tính tuổi; không tự chọn mốc tính tuổi.
+
+Áp sỏi: kích thước dưới 10 mm. Cách đo cỡ đã chốt là kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Đơn vị ghi theo chữ chủ nhiệm viết là mm. Không tự đặt đơn vị khác. Cách làm tròn chủ nhiệm chưa nói.
+
+Danh mục can thiệp: chủ nhiệm yêu cầu đề xuất. Đề xuất ghi bên dưới, chỉ là ĐỀ XUẤT, chưa khóa. Danh mục chỉ gồm can thiệp đã làm. Chỉ định chưa làm thủ thuật không tính là đã can thiệp, theo lời đã chốt.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
+- Ngày tính tuổi: `TODO: Cần người dùng cung cấp`. Không tự chọn mốc.
+- Cách làm tròn cỡ sỏi: `TODO: Cần người dùng cung cấp`.
+- Danh mục can thiệp dùng khi trình bày: đang là ĐỀ XUẤT, chờ chủ nhiệm duyệt hoặc sửa.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
 - Các TODO đo lường khác chưa được hỏi vẫn giữ.
@@ -255,9 +272,11 @@ Cách đo phần đã nói: đối chiếu hồ sơ với phác đồ tamsulosin
 
 ### Tuổi
 
-Định nghĩa: tuổi của người bệnh lúc bắt đầu điều trị nội khoa.
+Định nghĩa: tuổi của người bệnh.
 
-Cách đo: `TODO: Cần người dùng cung cấp` về mốc tính tuổi và đơn vị ghi. Không tự chọn cách tính.
+Lời chủ nhiệm, ghi nguyên văn ý: Tuổi: chỉ tính >= 18 tuổi
+
+Cách đo: chỉ tính người >= 18 tuổi. Không đổi “>= 18 tuổi” thành “trên 18”. Ngày tính tuổi chủ nhiệm chưa nói: `TODO: Cần người dùng cung cấp`. Không tự chọn mốc tính tuổi. Câu nháp trước đó “lúc bắt đầu điều trị nội khoa” không phải ngày tính tuổi đã được chủ nhiệm nói, nên không khóa mốc đó.
 
 ### Giới
 
@@ -287,7 +306,9 @@ Cách đo: lấy từ kết luận phim lúc vào. Sỏi hai bên loại khỏi 
 
 Lời chủ nhiệm về cách đo cỡ sỏi trên CT, ghi nguyên văn ý: lấy kích thước lớn nhất trên CT, nếu BN sỏi nhiều viên, dùng kích thước sỏi lớn nhất theo qui ước (kích thước lớn nhất).
 
-Cách đo: lấy kích thước lớn nhất trên CT. Nếu BN sỏi nhiều viên, dùng kích thước sỏi lớn nhất theo qui ước (kích thước lớn nhất). Đơn vị và cách làm tròn: `TODO: Cần người dùng cung cấp`. Không cắt nhóm cỡ khi chưa có ngưỡng chọn mẫu.
+Lời chủ nhiệm về ngưỡng cỡ, ghi nguyên văn ý: Sỏi: kth dưới 10mm
+
+Cách đo: lấy kích thước lớn nhất trên CT. Nếu BN sỏi nhiều viên, dùng kích thước sỏi lớn nhất theo qui ước (kích thước lớn nhất). Ghi kích thước dưới 10 mm. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Đơn vị ghi theo chữ chủ nhiệm viết: mm. Không tự đặt đơn vị khác. Cách làm tròn: `TODO: Cần người dùng cung cấp`. Ngưỡng chọn mẫu đã nói là dưới 10 mm. Không cắt nhóm cỡ khi trình bày phân bố nếu chủ nhiệm chưa yêu cầu.
 
 ### Phim chụp cắt lớp vi tính hệ tiết niệu lúc vào
 
@@ -367,7 +388,33 @@ Cách đo: chỉ tính khi đã được can thiệp ngoại khoa. Chỉ định
 
 Định nghĩa: ngày can thiệp và phương pháp lấy sỏi đã thực hiện.
 
-Cách đo: lấy từ hồ sơ thủ thuật. Danh mục loại can thiệp dùng khi trình bày: `TODO: Cần người dùng cung cấp`.
+Cách đo: lấy từ hồ sơ thủ thuật. Chỉ ghi loại can thiệp đã làm. Chỉ định chưa làm thủ thuật không tính là đã can thiệp.
+
+Lời chủ nhiệm, ghi nguyên văn ý: Danh mục can thiệp (đề xuất cho tôi)
+
+ĐỀ XUẤT danh mục ngắn dùng khi trình bày, chưa khóa:
+
+1. Nội soi niệu quản lấy hoặc tán sỏi
+2. Tán sỏi ngoài cơ thể
+3. Lấy sỏi niệu quản qua da
+4. Phẫu thuật lấy sỏi niệu quản bằng mổ mở hoặc nội soi ổ bụng
+
+Nếu hồ sơ ghi một thủ thuật lấy sỏi đã làm mà không khớp bốn mục trên, ghi nguyên tên trên hồ sơ, không tự xếp loại. Đặt thông niệu quản hoặc dẫn lưu thận đơn thuần, chưa lấy sỏi, không đưa vào danh mục lấy sỏi. Điều trị nội khoa hỗ trợ đào thải và theo dõi chưa làm thủ thuật không tính là đã can thiệp.
+
+Nguồn đã mở lại trong 15 nguồn chủ nhiệm đã chấp nhận, chỉ dùng khi nguồn nêu loại can thiệp:
+
+- Hướng dẫn EAU về sỏi tiết niệu, bản London 2026, ISBN 978-94-92671-32-5, https://uroweb.org/guidelines/urolithiasis/chapter/guidelines. Mục sỏi niệu quản nêu shock wave lithotripsy và ureteroscopy; cũng nêu percutaneous antegrade removal of ureteral stones, laparoscopic ureterolithotomy và open surgery.
+- Skolarikos và cộng sự, European Urology 2025, PMID 40268592, DOI 10.1016/j.eururo.2025.03.011. Tóm tắt nêu extracorporeal shockwave lithotripsy, ureteroscopy và percutaneous nephrolithotomy.
+- AUA Guideline Surgical Management of Kidney and Ureteral Stones (2026), PDF https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/Surgical%20Stones%20Unabridged%202026.pdf. Khi cần điều trị phẫu thuật, nêu ureteroscopy hoặc shockwave lithotripsy; nêu percutaneous antegrade approach; nêu laparoscopic/robotic ureterolithotomy. Stent hoặc ống dẫn lưu thận được nêu như dẫn lưu, không phải lấy sỏi. Câu “≤10 mm” của hướng dẫn này không dùng để đổi ngưỡng “dưới 10 mm” của đề tài.
+- Campschroer và cộng sự, Cochrane 2018, PMID 29620795, PMC6494465. Toàn văn nêu extracorporeal shockwave lithotripsy, ureteroscopy, percutaneous nephrolithotomy, open surgery, laparoscopic surgery hoặc robot-assisted surgery.
+- Quyết định 3931/QĐ-BYT ngày 21/9/2015, PDF https://kcb.vn/upload/2005611/20210723/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-ch%E1%BA%A9n-%C4%91o%C3%A1n-v%C3%A0-%C4%91i%E1%BB%81u-tr%E1%BB%8B-c%C3%A1c-b%E1%BB%87nh-Th%E1%BA%ADn-Ti%E1%BA%BFt-ni%E1%BB%87u.pdf. Phần sỏi niệu quản nêu mổ lấy sỏi, phẫu thuật nội soi lấy sỏi, lấy sỏi niệu quản qua da, tán sỏi ngoài cơ thể và tán sỏi nội soi. Văn bản viết “Phẩu thuật”; hồ sơ này không lấy lỗi chính tả đó làm tên trình bày.
+- Vũ Lê Chuyên và Trần Ngọc Sinh, Hướng dẫn chẩn đoán và điều trị sỏi tiết niệu, Hội Tiết niệu – Thận học Việt Nam, 2015, PDF https://vuna.com.vn/upload/file/chuyen_de_-_tai_lieu/2024/huong_dan/hd_dieu_tri_soi_tiet_nieu_vuna_2015.pdf. Nêu tán sỏi ngoài cơ thể, nội soi niệu quản, nội soi tán sỏi, lấy sỏi qua da, mở niệu quản lấy sỏi qua nội soi ổ bụng, và mổ mở.
+- Trịnh Anh Tuấn và Vũ Nguyễn Khải Ca, 2020, PDF https://tapchiyhocvietnam.vn/index.php/vmj/article/download/2851/2645. Nêu tán sỏi ngoài cơ thể, nội soi tán sỏi ngược dòng, và nội soi niệu quản tán sỏi. Ngưỡng cỡ của bài này không dùng để đổi lời “dưới 10 mm”.
+- Trang giới thiệu Bệnh viện đa khoa Đông Anh, https://benhviendonganh.com/gioi-thieu/gioi-thieu-chung-20230217111201586.htm. Khoa Ngoại ghi nội soi tiết niệu và tán sỏi tiết niệu ngược dòng bằng tia laze. Đây là năng lực tại chỗ, không phải danh mục đầy đủ.
+
+Các nguồn sau trong 15 nguồn đã mở lại nhưng không nêu tên loại can thiệp, nên không dùng để lập danh mục: Pickard và cộng sự, SUSPEND, 2015; Furyk và cộng sự, 2016; Ye và cộng sự, 2018; Meltzer và cộng sự, 2018; Hollingsworth và cộng sự, 2016; Đặng Văn Thắng và Đặng Văn Thởi, 2023; trang Khoa Chẩn đoán hình ảnh.
+
+Không cần nguồn ngoài danh sách 15 nguồn. Không đưa các nguồn này vào `library.bib`. Đề xuất này chưa được chủ nhiệm chấp nhận.
 
 ### Đau trong thời gian theo dõi
 
@@ -455,9 +502,9 @@ Câu hỏi bảng trả lời: Có bao nhiêu người bệnh vào phần tiến
 
 Biến dùng: nhánh nghiên cứu; dùng thuốc đúng phác đồ; có phim CT trong 1 tháng.
 
-Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
+Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Chỉ tính người >= 18 tuổi. Chỉ tính sỏi kích thước dưới 10 mm theo kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Ngày tính tuổi còn TODO. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
 
-Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh có chỉ định ngoại khoa nhưng không muốn mổ và vẫn được tuyển; số người bệnh thuộc mẫu đánh giá kết quả.
+Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh không được tính vì tuổi không phải >= 18; số người bệnh không được tính vì kích thước sỏi không dưới 10 mm; số người bệnh có chỉ định ngoại khoa nhưng không muốn mổ và vẫn được tuyển; số người bệnh thuộc mẫu đánh giá kết quả.
 
 ### Bảng nội bộ 2
 
@@ -469,7 +516,7 @@ Biến dùng: tuổi; giới; sỏi niệu quản đoạn xa lúc vào; bên có
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả.
 
-Chỉ số: phân bố tuổi; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang; xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này.
+Chỉ số: phân bố tuổi ở người >= 18 tuổi; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang, ngưỡng đã nói là dưới 10 mm; xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này. Ngày tính tuổi và cách làm tròn cỡ sỏi còn TODO.
 
 ### Bảng nội bộ 3
 
@@ -517,7 +564,7 @@ Biến dùng: can thiệp lấy sỏi trong 1 tháng; ngày và loại can thi�
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả. Người bệnh thiếu thông tin can thiệp được báo riêng.
 
-Chỉ số: số và tỷ lệ người bệnh đã được can thiệp ngoại khoa; phân bố loại can thiệp nếu đã chốt danh mục. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể đã được tuyển; tuyển vào nghiên cứu khác với tính là đã can thiệp.
+Chỉ số: số và tỷ lệ người bệnh đã được can thiệp ngoại khoa; phân bố loại can thiệp theo danh mục đã chốt. Danh mục hiện chỉ là ĐỀ XUẤT, chưa khóa. Chỉ định chưa làm thủ thuật không tính là đã can thiệp. Người có chỉ định nhưng không muốn mổ vẫn có thể đã được tuyển; tuyển vào nghiên cứu khác với tính là đã can thiệp.
 
 ### Bảng nội bộ 7
 
@@ -576,5 +623,6 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 3. Hòa điểm a và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
 4. Xác nhận có thu biến cố bất lợi khác hay không.
 5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
+6. Duyệt hay sửa ĐỀ XUẤT danh mục can thiệp. Ngày tính tuổi và cách làm tròn cỡ sỏi còn TODO.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.
