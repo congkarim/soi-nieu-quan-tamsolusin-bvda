@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T38`
+`A-T39`
 
 ## Phase
 
@@ -14,14 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi bốn câu chủ nhiệm vừa trả lời. Chốt lời xác nhận hết sỏi bằng CT và lời “Không” về tiêu chuẩn chọn loại thêm. Giữ mở lời về mất theo dõi. Soạn đề xuất kiểm định, chưa khóa. Không đóng bước biến.
+Ghi lời chủ nhiệm “Đúng”: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Ghi những gì hồ sơ còn có. Phần tiến cứu để mở vì chủ nhiệm chưa nói. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Bịa quy tắc, số liệu, kiểm định hay tài liệu
-- Tự hiểu lời mất theo dõi là giữ hay loại khỏi mẫu phân tích
+- Tự mở rộng quy tắc sang nhánh tiến cứu
+- Đổi các quy tắc vừa chốt về xác nhận hết sỏi và tiêu chuẩn chọn loại
 - Khóa đề xuất kiểm định
-- Tự thêm nhóm so sánh
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -30,6 +29,6 @@ Ghi bốn câu chủ nhiệm vừa trả lời. Chốt lời xác nhận hết s
 
 ## Còn chờ chủ nhiệm
 
-- Người đã có CT mà được đánh dấu mất theo dõi: lời “Nếu là bn hồi cứu thì có gì ghi cái đó”, còn mở
+- Người tiến cứu đã có CT mà được đánh dấu mất theo dõi: chủ nhiệm chưa nói
 - Đề xuất kiểm định chưa khóa
 - Duyệt bộ biến và bộ bảng dự kiến

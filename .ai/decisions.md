@@ -2075,6 +2075,43 @@ Ghi đúng lời chủ nhiệm. Phần chưa rõ không được tự điền. �
 
 Khi chủ nhiệm làm rõ mất theo dõi, chọn đề xuất kiểm định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-073 — Người hồi cứu đã có CT mà mất theo dõi vẫn vào mẫu phân tích kết cục
+
+- ID: `ADR-073`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN` với phần hồi cứu; phần tiến cứu chưa nói; đề xuất kiểm định chưa khóa
+
+### Bối cảnh
+
+Chủ nhiệm làm rõ phần hồi cứu sau lời còn mở “Nếu là bn hồi cứu thì có gì ghi cái đó”.
+
+### Phương án được chọn
+
+- Câu đã hỏi: người hồi cứu đã có phim CT nhưng được đánh dấu mất theo dõi vẫn được tính vào mẫu phân tích kết cục vì đã có phim CT, đúng không? Chủ nhiệm trả lời: “Đúng”.
+- Áp: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục.
+- Ghi những gì hồ sơ còn có, theo lời trước.
+- Không có CT thì vẫn loại khỏi nghiên cứu. Hết sỏi vẫn chỉ xác nhận bằng CT.
+- Không tự mở rộng quy tắc này sang nhánh tiến cứu. Phần tiến cứu ghi rõ là chủ nhiệm chưa nói.
+- Giữ quy tắc vừa chốt. Đề xuất kiểm định vẫn chưa khóa.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Ghi đúng lời chủ nhiệm. Không mở rộng sang phần chưa nói.
+
+### Hệ quả
+
+- Task hiện tại là A-T39.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Mẫu số phần hồi cứu đã rõ phần mất theo dõi khi đã có CT. Phần tiến cứu còn mở. Đề xuất kiểm định chưa khóa.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm nói về người tiến cứu đã có CT mà mất theo dõi, chọn đề xuất kiểm định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

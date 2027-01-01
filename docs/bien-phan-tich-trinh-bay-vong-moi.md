@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt, rồi sau khi chủ nhiệm trả lời chín mục, rồi sau khi chủ nhiệm chọn ba đề xuất về mã nghiên cứu, một lý do chính và đau không kiểm soát, rồi sau khi chủ nhiệm làm rõ “Can thiệp khác” và giới trên hồ sơ, rồi sau khi sửa các câu cũ còn nói chủ nhiệm chưa nói trong khi lời sau đã chốt, rồi sau khi chủ nhiệm trả lời bốn câu về mất theo dõi, xác nhận hết sỏi, kiểm định và tiêu chuẩn chọn loại. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt, rồi sau khi chủ nhiệm trả lời chín mục, rồi sau khi chủ nhiệm chọn ba đề xuất về mã nghiên cứu, một lý do chính và đau không kiểm soát, rồi sau khi chủ nhiệm làm rõ “Can thiệp khác” và giới trên hồ sơ, rồi sau khi sửa các câu cũ còn nói chủ nhiệm chưa nói trong khi lời sau đã chốt, rồi sau khi chủ nhiệm trả lời bốn câu về mất theo dõi, xác nhận hết sỏi, kiểm định và tiêu chuẩn chọn loại, rồi sau khi chủ nhiệm trả lời “Đúng” về người hồi cứu đã có CT mà được đánh dấu mất theo dõi. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -330,7 +330,7 @@ Ghi đúng lời chủ nhiệm. Phần đã rõ ghi là đã chốt. Phần chư
 Ghi đúng cách viết “Từ 01/2025”. Áp: phần hồi cứu bắt đầu từ tháng 01/2025. Lời “01/2025” đã đủ rõ là tháng, cùng cách viết với “từ 01/2027 là tiến cứu”. Không tự thêm ngày 01. Giữ lời cũ: từ 2025 đến 12/2026 là hồi cứu; từ 01/2027 là tiến cứu.
 
 4. Khi đã có phim CT mà không liên lạc lại được, chủ nhiệm trả lời: “Đánh dấu mất theo dõi”.
-Áp: đánh dấu mất theo dõi. Không có CT thì vẫn loại khỏi nghiên cứu, theo lời đã chốt. Không tự thêm số lần liên lạc hay mốc ngày.
+Áp: đánh dấu mất theo dõi. Không có CT thì vẫn loại khỏi nghiên cứu, theo lời đã chốt. Không tự thêm số lần liên lạc hay mốc ngày. Sau đó chủ nhiệm trả lời “Đúng” cho phần hồi cứu: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Phần tiến cứu: chủ nhiệm chưa nói.
 
 9. Phân tích, chủ nhiệm trả lời: “So sánh giữa các nhóm. Ví dụ tỉ lệ sạch sỏi giữa nam và nữ, giữa nhóm dưới 5mm và 5-10 mm, giữa đoạn chậu và sát bàng quang…”.
 Áp: có so sánh giữa các nhóm, với đúng các ví dụ chủ nhiệm nêu: tỉ lệ sạch sỏi giữa nam và nữ; giữa nhóm dưới 5mm và 5-10 mm; giữa đoạn chậu và sát bàng quang. Không tự thêm nhóm so sánh khác. Lúc ghi, chưa chọn kiểm định. Sau đó chủ nhiệm yêu cầu đề xuất kiểm định. Đề xuất đã soạn, chưa khóa. Giữ nguyên chữ “tỉ lệ”, “dưới 5mm” và “5-10 mm”.
@@ -389,7 +389,9 @@ Ghi đúng câu hỏi đã hỏi và câu trả lời. Không tự thêm quy t�
 
 1. Câu đã hỏi: người đã có phim CT nhưng được đánh dấu mất theo dõi vẫn giữ trong mẫu phân tích kết cục, đúng không?
 Chủ nhiệm trả lời: “Nếu là bn hồi cứu thì có gì ghi cái đó”.
-Ghi nguyên văn và để mở. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+Lúc ghi, ghi nguyên văn và để mở. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+Sau đó chủ nhiệm làm rõ phần hồi cứu. Câu đã hỏi: người hồi cứu đã có phim CT nhưng được đánh dấu mất theo dõi vẫn được tính vào mẫu phân tích kết cục vì đã có phim CT, đúng không? Chủ nhiệm trả lời: “Đúng”.
+Áp: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Ghi những gì hồ sơ còn có, theo lời trước: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Không có CT thì vẫn loại khỏi nghiên cứu. Hết sỏi vẫn chỉ xác nhận bằng CT. Phần tiến cứu: chủ nhiệm chưa nói. Không tự mở rộng quy tắc này sang nhánh tiến cứu.
 
 2. Chủ nhiệm trả lời, ghi nguyên văn: “Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.”
 Áp đúng lời này. Giữ nguyên văn lời hồi cứu cũ. Không xóa lời cũ. Điểm a: lời dùng để xác nhận hết sỏi là lời mới này.
@@ -413,11 +415,11 @@ Chủ nhiệm yêu cầu đề xuất kiểm định. Đây là ĐỀ XUẤT, ch
 - ĐỀ XUẤT dùng kiểm định Chi-square khi bảng 2×2 đủ tần số để dùng phép đó. Khi tần số ô nhỏ, ĐỀ XUẤT dùng Fisher exact.
 - Không đặt ngưỡng p. Không bịa giá trị p.
 - Trình bày riêng phần tiến cứu và phần hồi cứu, theo kế hoạch đã ghi. Không tự thêm so sánh tiến cứu với hồi cứu.
-- Người mất theo dõi còn trong mẫu phân tích hay không vẫn để mở, nên mẫu số của các so sánh chưa khóa.
+- Người hồi cứu đã có CT, dù mất theo dõi, vẫn vào mẫu phân tích kết cục, theo lời vừa chốt. Người tiến cứu đã có CT mà được đánh dấu mất theo dõi: chủ nhiệm chưa nói. Mẫu số phần tiến cứu của các so sánh chưa khóa phần này.
 
 ## Còn TODO, không tự điền
 
-- Người mất theo dõi khi đã có CT: đã chốt đánh dấu mất theo dõi. Chủ nhiệm trả lời: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Ghi nguyên văn và để mở. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+- Người tiến cứu đã có CT mà được đánh dấu mất theo dõi còn trong mẫu phân tích hay không: chủ nhiệm chưa nói. Không tự mở rộng quy tắc hồi cứu sang tiến cứu.
 - Đề xuất kiểm định đã soạn, chưa khóa. Chờ chủ nhiệm chọn.
 - Duyệt bộ biến và bộ bảng dự kiến: chủ nhiệm chưa duyệt.
 
@@ -563,7 +565,7 @@ Cách đo: đọc kết luận phim. Xác nhận hết sỏi bằng kết luận
 
 Định nghĩa: người bệnh không còn được đánh giá kết cục trong thời gian theo dõi đã chốt.
 
-Cách đo: khi đã có phim CT mà không liên lạc lại được, chủ nhiệm trả lời: “Đánh dấu mất theo dõi”. Áp: đánh dấu mất theo dõi. Quyết định mới: không có CT thì loại khỏi nghiên cứu, cả hai nhánh. Không tự thêm số lần liên lạc hoặc mốc ngày. Câu đã hỏi: người đã có phim CT nhưng được đánh dấu mất theo dõi vẫn giữ trong mẫu phân tích kết cục, đúng không? Chủ nhiệm trả lời: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Ghi nguyên văn và để mở. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+Cách đo: khi đã có phim CT mà không liên lạc lại được, chủ nhiệm trả lời: “Đánh dấu mất theo dõi”. Áp: đánh dấu mất theo dõi. Quyết định mới: không có CT thì loại khỏi nghiên cứu, cả hai nhánh. Không tự thêm số lần liên lạc hoặc mốc ngày. Lời trước: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Ghi những gì hồ sơ còn có. Câu đã hỏi sau đó: người hồi cứu đã có phim CT nhưng được đánh dấu mất theo dõi vẫn được tính vào mẫu phân tích kết cục vì đã có phim CT, đúng không? Chủ nhiệm trả lời: “Đúng”. Áp: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Không có CT thì vẫn loại khỏi nghiên cứu. Hết sỏi vẫn chỉ xác nhận bằng CT. Phần tiến cứu: chủ nhiệm chưa nói. Không tự mở rộng quy tắc này sang nhánh tiến cứu.
 
 ### Người bệnh báo sỏi đã ra
 
@@ -706,6 +708,7 @@ Phân tích mô tả, và có so sánh giữa các nhóm. Chủ nhiệm trả l�
 - Kết cục chính: số người được chụp cắt lớp vi tính xác nhận hết sỏi trên số người có CT và vào nghiên cứu.
 - Cả hai nhánh: không có CT thì loại khỏi nghiên cứu, không vào mẫu phân tích kết cục.
 - Kết luận phim không rõ: loại khỏi nghiên cứu.
+- Người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Ghi những gì hồ sơ còn có. Người tiến cứu đã có CT mà được đánh dấu mất theo dõi: chủ nhiệm chưa nói. Không tự mở rộng quy tắc hồi cứu sang tiến cứu.
 - Đái ra sỏi: biến phân tích thêm, không dùng để đánh giá kết cục.
 - Thời gian đến CT: số ngày từ ngày dùng thuốc đến ngày chụp CT, tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
 - Tiến cứu và hồi cứu trình bày riêng.
@@ -753,7 +756,7 @@ Câu hỏi bảng trả lời: Trong một tháng, bao nhiêu người bệnh đ
 
 Biến dùng: có phim trong 1 tháng; kết quả chụp trong 1 tháng; xác nhận hết sỏi trên chụp cắt lớp vi tính trong 1 tháng.
 
-Mẫu số: người bệnh có CT và vào nghiên cứu. Người không có CT đã bị loại khỏi nghiên cứu. Người có kết luận phim không rõ đã bị loại khỏi nghiên cứu.
+Mẫu số: người bệnh có CT và vào nghiên cứu. Người không có CT đã bị loại khỏi nghiên cứu. Người có kết luận phim không rõ đã bị loại khỏi nghiên cứu. Người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Người tiến cứu đã có CT mà được đánh dấu mất theo dõi: chủ nhiệm chưa nói.
 
 Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi; số và tỷ lệ người bệnh còn sỏi trên phim. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Lời chủ nhiệm: “Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.” Trình bày riêng phần tiến cứu và phần hồi cứu. Có so sánh tỉ lệ sạch sỏi giữa nam và nữ; giữa nhóm dưới 5mm và 5-10 mm; giữa đoạn chậu và sát bàng quang. Không tự thêm nhóm so sánh khác. Đề xuất kiểm định đã soạn, chưa khóa. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, lấy phim có ngày chụp gần nhất với ngày hết 30 viên; nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. “30 ngày” chỉ là tên của mốc hết 30 viên.
 
@@ -848,6 +851,6 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
 3. Đề xuất kiểm định đã soạn, chưa khóa. Chủ nhiệm chọn hay sửa đề xuất đó.
-4. Người đã có CT và được đánh dấu mất theo dõi: chủ nhiệm trả lời “Nếu là bn hồi cứu thì có gì ghi cái đó”. Còn mở. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+4. Người tiến cứu đã có CT mà được đánh dấu mất theo dõi còn trong mẫu phân tích hay không? Chủ nhiệm chưa nói. Không tự mở rộng quy tắc hồi cứu sang tiến cứu.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

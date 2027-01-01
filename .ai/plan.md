@@ -1,19 +1,22 @@
-# Plan — A-T38
+# Plan — A-T39
 
 ## Mục tiêu
 
-Ghi bốn câu chủ nhiệm vừa trả lời. Không lập dàn ý. Không đóng bước biến.
+Ghi lời làm rõ về người hồi cứu đã có CT mà được đánh dấu mất theo dõi. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-- Chốt: “Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.” Giữ nguyên văn lời hồi cứu cũ. Điểm a lấy lời mới này để xác nhận hết sỏi.
-- Chốt: không thêm tiêu chuẩn chọn hoặc loại ngoài các lời đã ghi. Chủ nhiệm trả lời “Không”.
-- Để mở: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
-- Đề xuất kiểm định, chưa khóa. Bám ba so sánh đã nêu. Nguồn 15 bài đã chấp nhận trong ghi chú đã mở không nêu tên kiểm định. Đề xuất phương pháp, không phải lời chủ nhiệm. Không bịa p hay ngưỡng.
+- Câu đã hỏi: người hồi cứu đã có phim CT nhưng được đánh dấu mất theo dõi vẫn được tính vào mẫu phân tích kết cục vì đã có phim CT, đúng không?
+- Chủ nhiệm trả lời: “Đúng”.
+- Áp: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục.
+- Ghi những gì hồ sơ còn có, theo lời trước: “Nếu là bn hồi cứu thì có gì ghi cái đó”.
+- Không có CT thì vẫn loại khỏi nghiên cứu. Hết sỏi vẫn chỉ xác nhận bằng CT.
+- Không tự mở rộng sang nhánh tiến cứu. Phần tiến cứu ghi rõ là chủ nhiệm chưa nói.
+- Giữ quy tắc vừa chốt. Đề xuất kiểm định vẫn chưa khóa.
 
 ## Ngoài phạm vi
 
-Bịa quy tắc; khóa đề xuất kiểm định; tự hiểu lời mất theo dõi; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
+Mở rộng sang tiến cứu; đổi quy tắc vừa chốt; khóa đề xuất kiểm định; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 
