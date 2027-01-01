@@ -2,7 +2,7 @@
 
 ## Quyết định mở lại Phase A
 
-Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Cùng ngày, chủ nhiệm chốt một phần bước kết cục: thiết kế tiến cứu kết hợp hồi cứu; hồi cứu chỉ lấy người bệnh dùng thuốc đúng phác đồ và có CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc; kết cục chính là KC-1, hết sỏi trên phim tại một mốc cố định. Chưa chốt tên đề tài. Chưa chốt loại phim phần tiến cứu, mẫu số người không có phim hoặc mất theo dõi, và kết cục phụ. Chưa lập dàn ý. File protocol chưa sửa thành bản khóa. Kết cục và tên ở các mục dưới đây là mốc cũ. Khóa biến và khóa SIM vẫn `LOCKED` `var-v1.5` / `sim-v1.6`. Khi file protocol Phase A bị sửa, quy tắc hiện hành yêu cầu đánh `STALE` khóa C trước khi sửa hạ nguồn.
+Ngày 2027-01-01, chủ nhiệm đồng ý mở lại Phase A và chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Kết cục đã chốt đủ để đề xuất tên, chưa chốt tên: thiết kế tiến cứu kết hợp hồi cứu; cả hai phần xác nhận bằng CT hệ tiết niệu trong 1 tháng; kết cục chính KC-1; người không có phim hoặc mất theo dõi giữ trong mẫu số và ghi chưa xác nhận hết sỏi; kết cục phụ KP-1, KP-2, KP-3, KP-5; không chọn KP-4. Hồi cứu chỉ lấy người dùng thuốc đúng phác đồ. Phác đồ vòng mới chưa khóa lại. Câu hồi cứu trước đó chỉ nhận người có CT xác nhận hết sỏi vẫn được giữ như lời đã ghi; quan hệ với mẫu số mới cần chủ nhiệm xác nhận khi khóa protocol. Chưa lập dàn ý. File protocol chưa sửa thành bản khóa. Tên ở mục dưới là mốc cũ. Khóa `var-v1.5` / `sim-v1.6` vẫn `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
 
 ## Tên dự án
 

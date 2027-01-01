@@ -5,7 +5,7 @@ Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay ngư�
 
 Cập nhật lần cuối: `2027-01-01`
 
-Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Đã chốt một phần: thiết kế tiến cứu kết hợp hồi cứu; kết cục chính KC-1. Ô R4 bên dưới là tên cũ, chưa chốt lại. Còn mở: loại phim phần tiến cứu, mẫu số, kết cục phụ. Không dùng kết cục cũ làm mặc định.
+Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Kết cục đã chốt đủ để đề xuất tên. Ô R4 bên dưới là tên cũ, chưa chốt lại. Không dùng tên cũ làm mặc định.
 
 ## Bắt buộc trước khi đi sâu Phase A
 

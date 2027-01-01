@@ -1034,3 +1034,34 @@ Chỉ ghi phần đã có quyết định. Các điểm còn mở thì chưa kh�
 
 Khi chủ nhiệm chốt các điểm còn mở, hoặc yêu cầu sửa file protocol.
 
+## ADR-044 — Chốt kết cục đủ để đề xuất tên
+
+- ID: `ADR-044`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chốt thêm phần còn lại của bước kết cục. Tên chưa chốt. Protocol chưa khóa.
+
+### Phương án được chọn
+
+- Tiến cứu cũng chỉ xác nhận bằng CT hệ tiết niệu trong 1 tháng.
+- Người không có phim hoặc mất theo dõi giữ trong mẫu số, ghi chưa xác nhận hết sỏi.
+- Kết cục phụ: KP-1, KP-2, KP-3, KP-5. Không chọn KP-4.
+- Bước kết cục đủ để đề xuất tên. Chưa chốt tên.
+- Không sửa protocol, dictionary, SIM, bảng. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã chốt các điểm kết cục được yêu cầu ở bước 2. Tên là bước sau và phải do chủ nhiệm chọn.
+
+### Hệ quả
+
+- Task hiện tại là A-T10.
+- Có thể đề xuất tên. Không được ghi tên đề xuất thành tên chính thức.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chọn tên, hoặc yêu cầu khóa protocol.
+

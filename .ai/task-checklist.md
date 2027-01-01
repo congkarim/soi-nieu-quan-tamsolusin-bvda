@@ -1,13 +1,10 @@
-# Checklist — A-T9
+# Checklist — A-T10
 
-- [x] Ghi thiết kế tiến cứu kết hợp hồi cứu
-- [x] Ghi điều kiện hồi cứu: dùng thuốc đúng phác đồ và CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc
-- [x] Ghi kết cục chính KC-1
-- [x] Không chốt tên đề tài
-- [x] Không sửa protocol thành bản khóa
-- [x] Không sửa dictionary, SIM, bảng
-- [x] Giữ khóa `LOCKED` vì file protocol chưa đổi
-- [ ] Chủ nhiệm chốt loại phim phần tiến cứu
-- [ ] Chủ nhiệm chốt mẫu số người không có phim hoặc mất theo dõi
-- [ ] Chủ nhiệm chốt kết cục phụ
+- [x] Ghi tiến cứu xác nhận bằng CT hệ tiết niệu trong 1 tháng
+- [x] Ghi mẫu số: người không có phim hoặc mất theo dõi giữ lại, ghi chưa xác nhận hết sỏi
+- [x] Ghi kết cục phụ KP-1, KP-2, KP-3, KP-5; không chọn KP-4
+- [x] Đánh dấu bước kết cục đủ để đề xuất tên
+- [x] Đề xuất tên; chưa chốt tên
+- [x] Không sửa protocol, dictionary, SIM, bảng
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2
+- [ ] Chủ nhiệm chọn tên

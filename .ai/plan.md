@@ -1,30 +1,22 @@
-# Plan — A-T9
+# Plan — A-T10
 
 ## Mục tiêu
 
-Ghi phần kết cục và thiết kế chủ nhiệm đã chốt. Không khóa protocol khi còn điểm mở.
+Ghi đủ quyết định kết cục để đề xuất tên. Chưa chốt tên. Chưa khóa protocol.
 
-## Phạm vi
+## Đã chốt
 
-- Trạng thái quản lý Phase A
-- Báo cáo phương án kết cục
+- Chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải
+- Thiết kế: tiến cứu kết hợp hồi cứu
+- Xác nhận: CT hệ tiết niệu trong 1 tháng, cả hai phần
+- Kết cục chính: KC-1
+- Mẫu số: người không có phim hoặc mất theo dõi giữ lại, ghi chưa xác nhận hết sỏi
+- Kết cục phụ: KP-1, KP-2, KP-3, KP-5
+- Không chọn KP-4
 
 ## Ngoài phạm vi
 
 Chốt tên; sửa protocol, dictionary, SIM, bảng; lập dàn ý; mở Phase D/E/F; merge PR #2.
-
-## Đã chốt
-
-- Thiết kế: tiến cứu kết hợp hồi cứu
-- Hồi cứu: chỉ người dùng thuốc đúng phác đồ và có CT hệ tiết niệu xác nhận hết sỏi trong 1 tháng dùng thuốc
-- Kết cục chính: KC-1, hết sỏi trên phim tại một mốc cố định
-
-## Còn mở
-
-- Loại phim phần tiến cứu
-- Mẫu số người không có phim hoặc mất theo dõi
-- Kết cục phụ
-- Tên đề tài
 
 ## Kiểm tra
 
