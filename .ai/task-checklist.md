@@ -1,16 +1,10 @@
-# Checklist — A-T32
+# Checklist — A-T33
 
-- [x] Ghi chọn phim: ngày chụp gần nhất với ngày hết 30 viên; bằng nhau thì lấy phim chụp sau
-- [x] Giữ “30 ngày” chỉ là tên của mốc hết 30 viên
-- [x] Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh
-- [x] Ghi thời gian đến CT: ngày chụp trừ ngày dùng thuốc
-- [x] Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi
-- [x] Ngày đái ra sỏi không dùng để tính thời gian
-- [x] Ghi có thu thập biến cố không dẫn đến dừng
-- [x] Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt
-- [x] Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị
-- [x] Chưa lập danh mục cố định tác dụng phụ của thuốc
-- [x] Xóa ba TODO đã được thay bằng quy tắc
+- [x] Giữ nguyên văn lời cũ ở điểm 4, 6 và 8
+- [x] Ghi điểm 4 đã được chốt bằng đề xuất chọn phim CT
+- [x] Ghi điểm 6 đã được chốt bằng đề xuất thời gian đến CT
+- [x] Ghi điểm 8 đã được chốt bằng đề xuất biến cố không dẫn đến dừng
+- [x] Không đổi quy tắc đã chốt
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3

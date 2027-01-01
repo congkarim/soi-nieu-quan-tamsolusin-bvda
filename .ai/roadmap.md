@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T32; đã ghi ba đề xuất chủ nhiệm chọn; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T33; đã ghi điểm 4, 6 và 8 đã chốt bằng ba đề xuất; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -77,7 +77,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T29 | Ghi “Nhận”: sỏi đúng 10 mm thì nhận; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T30 | Ghi “Lấy tại thời điểm khám dùng thuốc”: tuổi trên EMR lấy tại mốc đó; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T31 | Ghi các mục đo lường còn lại; ba mục đang chờ làm rõ; bước biến chưa đóng | `DONE` / `HANDOFF` |
-| A-T32 | Ghi ba đề xuất đã chọn: chọn phim, thời gian đến CT, biến cố không dẫn đến dừng; bước biến chưa đóng | `DOING` |
+| A-T32 | Ghi ba đề xuất đã chọn: chọn phim, thời gian đến CT, biến cố không dẫn đến dừng; bước biến chưa đóng | `DONE` / `HANDOFF` |
+| A-T33 | Sửa mục đang chờ làm rõ: điểm 4, 6 và 8 đã chốt bằng ba đề xuất; bước biến chưa đóng | `DOING` |
 
 ## Task Phase B
 
@@ -191,3 +192,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T30 ghi câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào? Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR. Không tự chọn cách tính năm tuổi tròn. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T31 ghi các mục đo lường còn lại. Đã chốt: năm tuổi tròn trên hồ sơ điện tử; làm tròn cỡ sỏi đến 0,1 mm; khác ngày thì ngày bắt đầu là ngày dùng thuốc; xác nhận hết sỏi bằng kết luận bác sĩ chẩn đoán hình ảnh; từ 2025 đến 12/2026 hồi cứu, từ 01/2027 tiến cứu, không thêm ngày bắt đầu năm 2025; bệnh viện có hẹn được CT sau khi hết 30 viên. Đang chờ làm rõ: “lấy phim gần mốc 30 ngày nhất”, không khóa 30 ngày lịch; “Chưa hiểu câu hỏi” về thời gian đến CT; “Có” kèm ví dụ, không khóa thu thập biến cố không dẫn đến dừng. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T32 ghi ba đề xuất chủ nhiệm đã chọn. Chọn phim: ngày chụp gần nhất với ngày hết 30 viên; bằng nhau thì lấy phim chụp sau; “30 ngày” chỉ là tên mốc hết 30 viên. Thời gian đến CT: ngày chụp trừ ngày dùng thuốc; tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi. Có thu thập biến cố không dẫn đến dừng; đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm dừng đã chốt; không muốn điều trị nội khoa ghi là không tiếp tục; chưa lập danh mục cố định tác dụng phụ. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T33 sửa mục đang chờ làm rõ. Giữ nguyên văn lời cũ. Điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn. Không đổi quy tắc đã chốt. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.

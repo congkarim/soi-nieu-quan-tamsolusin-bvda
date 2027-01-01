@@ -1,19 +1,20 @@
-# Plan — A-T32
+# Plan — A-T33
 
 ## Mục tiêu
 
-Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt. Không tự điền. Không sửa dictionary. Không lập dàn ý. Không đóng bước biến.
+Sửa mục “Đang chờ làm rõ” để nói điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn. Giữ nguyên văn lời cũ. Không đổi quy tắc đã chốt. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-- Chọn phim CT: lấy phim có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh.
-- Thời gian đến CT: số ngày từ ngày dùng thuốc đến ngày chụp CT. Cách đếm là ngày chụp trừ ngày dùng thuốc. Nếu hồ sơ và phiếu phát thuốc khác ngày, ngày bắt đầu vẫn là ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính. Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
-- Biến cố không dẫn đến dừng: có thu thập. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
-- Xóa ba TODO đã được thay bằng quy tắc.
+- Giữ nguyên văn lời cũ ở điểm 4, 6 và 8.
+- Ghi điểm 4 đã được chốt bằng đề xuất chọn phim CT.
+- Ghi điểm 6 đã được chốt bằng đề xuất thời gian đến CT.
+- Ghi điểm 8 đã được chốt bằng đề xuất biến cố không dẫn đến dừng.
+- Cập nhật bản sao store.
 
 ## Đã ghi
 
-- Ba quy tắc đã chốt
+- Ba quy tắc đã chốt, không đổi
 
 ## Còn TODO
 
@@ -26,7 +27,7 @@ Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt. Khô
 
 ## Ngoài phạm vi
 
-Sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi.
+Đổi quy tắc đã chốt; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 

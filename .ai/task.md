@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T32`
+`A-T33`
 
 ## Phase
 
@@ -14,13 +14,12 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi ba đề xuất chủ nhiệm đã chọn thành quy tắc đã chốt: chọn phim CT, thời gian đến CT, biến cố không dẫn đến dừng. Giữ các quy tắc đã chốt trước đó. Không đóng bước biến.
+Sửa mục “Đang chờ làm rõ” để nói điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn. Giữ nguyên văn lời cũ. Không đổi quy tắc đã chốt. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
+- Đổi quy tắc đã chốt
 - Tự thêm quy tắc ngoài nội dung đã chọn
-- Đổi “30 ngày” thành 30 ngày lịch
-- Lập danh mục cố định tác dụng phụ của thuốc
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi

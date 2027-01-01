@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, rồi sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, sau khi chủ nhiệm trả lời các mục đo lường còn lại, sau khi chủ nhiệm chọn ba đề xuất về chọn phim, thời gian đến CT và biến cố không dẫn đến dừng, rồi sau khi sửa mục đang chờ làm rõ để ghi điểm 4, 6 và 8 đã được chốt. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -281,16 +281,21 @@ Ghi đúng cách chủ nhiệm viết. Không tự thêm ngày bắt đầu năm
 9. Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
 Áp: bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên. Không đổi mốc 30 viên thành 30 ngày lịch.
 
-### Đang chờ làm rõ, không tự diễn giải
+### Lời lúc ghi còn chờ làm rõ; sau đó đã chốt bằng ba đề xuất
+
+Ghi nguyên văn lời cũ. Điểm 4, 6 và 8 sau đó đã được chốt bằng ba đề xuất chủ nhiệm chọn. Không tự thêm quy tắc ngoài nội dung đã chọn. Không đổi quy tắc đã chốt.
 
 4. Chủ nhiệm viết: “lấy phim gần mốc 30 ngày nhất”.
 Mốc đã chốt trước đó là hết 30 viên. Chữ “1 tháng” và “30 ngày” chỉ là tên của mốc 30 viên, không đổi thành 30 ngày lịch. Không khóa câu này thành quy tắc 30 ngày lịch. Điểm này đang chờ làm rõ.
+Lúc ghi, điểm này còn chờ làm rõ. Sau đó chủ nhiệm chọn đề xuất 1. Điểm này đã được chốt: lấy phim CT hệ tiết niệu có ngày chụp gần nhất với ngày hết 30 viên. “30 ngày” chỉ là tên của mốc hết 30 viên, không đổi thành 30 ngày lịch. Nếu hai phim cách ngày hết 30 viên bằng nhau, lấy phim chụp sau. Kết luận hết sỏi vẫn theo bác sĩ chẩn đoán hình ảnh.
 
 6. Chủ nhiệm trả lời: “Chưa hiểu câu hỏi”.
 Giữ TODO. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng thuốc đến ngày chụp, hay cách khác.
+Lúc ghi, điểm này còn giữ TODO. Sau đó chủ nhiệm chọn đề xuất 2. Điểm này đã được chốt: số ngày từ ngày dùng thuốc đến ngày chụp CT. Cách đếm là ngày chụp trừ ngày dùng thuốc. Nếu hồ sơ và phiếu phát thuốc khác ngày, ngày bắt đầu vẫn là ngày dùng thuốc. Ngày đái ra sỏi không dùng để tính. Tính cho mọi người đã có phim CT sau điều trị, kể cả khi phim còn sỏi.
 
 8. Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa.
 Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa là đã thu thập biến cố không dẫn đến dừng. Ghi nguyên văn và để mở.
+Lúc ghi, điểm này còn để mở. Sau đó chủ nhiệm chọn đề xuất 3. Điểm này đã được chốt: có thu thập biến cố không dẫn đến dừng. Đau quá mức và nhiễm khuẩn tiết niệu vẫn thuộc nhóm lý do dừng đã chốt. Bệnh nhân không muốn điều trị nội khoa ghi là không tiếp tục điều trị. Biến cố không dẫn đến dừng là những gì hồ sơ hoặc bệnh nhân ghi nhận mà bệnh nhân vẫn uống đủ 30 viên. Chưa lập danh mục cố định tác dụng phụ của thuốc.
 
 ## Ba đề xuất chủ nhiệm đã chọn ngày 2027-01-01
 

@@ -1865,8 +1865,38 @@ Chủ nhiệm đã chọn cả ba đề xuất. Phần chưa nói không đượ
 
 Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-067 — Ghi điểm 4, 6 và 8 đã chốt bằng ba đề xuất
 
+- ID: `ADR-067`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
 
+### Bối cảnh
+
+Mục “Đang chờ làm rõ” vẫn ghi điểm 4, 6 và 8 là chưa khóa, dù chủ nhiệm đã chọn ba đề xuất.
+
+### Phương án được chọn
+
+- Giữ nguyên văn lời cũ trong `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Sửa mục đó để nói điểm 4, 6 và 8 đã được chốt bằng ba đề xuất chủ nhiệm chọn.
+- Không đổi quy tắc đã chốt.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Ba đề xuất đã được chọn. Mục đang chờ làm rõ không được tiếp tục ghi ba điểm này là chưa khóa.
+
+### Hệ quả
+
+- Task hiện tại là A-T33.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm 4, 6 và 8 không còn là điểm chưa khóa.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
 
 
