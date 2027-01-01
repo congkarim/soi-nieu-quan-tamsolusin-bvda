@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T16`
+`C-T17`
 
 ## Phase
 
@@ -10,11 +10,11 @@ C — Biến số & dữ liệu
 
 ## Trạng thái
 
-`HANDOFF`
+`DONE`
 
 ## Mục tiêu
 
-Mở khóa theo kế hoạch đã duyệt, đổi thuật ngữ và tên biến kỹ thuật sang "đào thải sỏi", sinh `sim-v1.5`, khóa `var-v1.4` và `sim-v1.5`, làm lại LV-1 đến LV-7 theo bộ gọn. Giữ `sim-v1.3` và `sim-v1.4`. Phase C vẫn `DOING`.
+Sửa cách trình bày bộ bảng `sim-v1.5` theo góp ý chủ nhiệm, không đổi số liệu: thêm `(n = …)` ở cuối tiêu đề LV, bỏ cột `n`, nhóm các hàng cùng nội dung. Giữ chữ "đào thải sỏi", giữ bảy tiêu đề đã duyệt và chỉ thêm mẫu số. Không sinh lại CSV.
 
 ## Ngoài phạm vi
 

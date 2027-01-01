@@ -1,10 +1,9 @@
-# Checklist — C-T16
+# Checklist — C-T17
 
-- [x] PLAN-FIRST ghi trong `plan.md` trước khi sửa
-- [x] Cập nhật đề cương, dictionary, codebook, phiếu; đổi "tống sỏi" → "đào thải sỏi"
-- [x] Sinh `sim-v1.5`; giữ `sim-v1.3` và `sim-v1.4`
-- [x] Khóa lại LOCK-VAR và LOCK-SIM
-- [x] Sinh bảng LV-1 đến LV-7; giữ tiêu đề đã duyệt; nhãn SIM; bỏ hàng tiêu chuẩn chọn/loại khỏi LV-3 bộ gọn
+- [x] Không đổi số liệu SIM và không sinh lại CSV `sim-v1.5`
+- [x] Tiêu đề LV thêm `(n = …)` với mẫu số đúng theo từng bảng
+- [x] Bỏ cột `n` trong LV-1 đến LV-7
+- [x] Nhóm các hàng cùng nội dung để dễ nhìn (LV-1, LV-3, LV-4 và các bảng liên quan)
 - [x] `check_state.py` + provenance + `check_results_tables.py`
 - [x] Không đóng phase C; không mở D/E; không merge
-- [x] Commit tiếng Việt; push nhánh; cập nhật PR #2
+- [x] Commit tiếng Việt [C-T17]; push nhánh; cập nhật PR #2

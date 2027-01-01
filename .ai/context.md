@@ -55,6 +55,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T13: Chủ nhiệm duyệt tiêu đề LV-1 đến LV-7 và sửa trình bày B1–B12. Giữ nguyên số. Không đổi định nghĩa. Không đóng phase C. Không mở Phase D/E.
 - C-T14: Chủ nhiệm duyệt bảy tiêu đề rút gọn LV-1 đến LV-7. Áp caption, giữ nguyên số. Bên sỏi, creatinin và số lần đặt Voltaren chưa có trên `sim-v1.3`; không điền số. Không mở khóa. Không đóng phase C. Không mở Phase D/E.
 - C-T16: Chủ nhiệm chọn triển khai kế hoạch làm lại bộ biến và bảng. Mở khóa, đổi thuật ngữ sang "đào thải sỏi", đổi tên biến kỹ thuật, khóa `var-v1.4` và `sim-v1.5`, phân tích lại và xuất bộ xem thử LV-1 đến LV-7. Giữ `sim-v1.0`–`v1.4` và bảy tiêu đề đã duyệt. Mọi số mới nhãn SIM. Không đóng phase C. Không mở Phase D/E.
+- C-T17: Chủ nhiệm yêu cầu chỉnh cách trình bày bộ bảng `sim-v1.5`: thêm `(n = …)` ở cuối tiêu đề LV, bỏ cột `n`, nhóm các hàng cùng nội dung. Không đổi số liệu SIM, không sinh lại CSV, giữ khóa `var-v1.4` và `sim-v1.5`. Không đóng phase C. Không mở Phase D/E.
 
 ## Ngoài phạm vi
 

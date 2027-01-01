@@ -1038,21 +1038,33 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     )
 
     lv_titles = {k: t for k, _, t in LV_TABLES}
+    lv_titles["LV-1"] = f"{lv_titles['LV-1']} (n = {n})"
+    lv_titles["LV-2"] = f"{lv_titles['LV-2']} (n = {n})"
+    lv_titles["LV-3"] = f"{lv_titles['LV-3']} (n = {n})"
+    lv_titles["LV-4"] = f"{lv_titles['LV-4']} (n = {n})"
+    lv_titles["LV-5"] = f"{lv_titles['LV-5']} (n = {n})"
+    lv_titles["LV-6"] = f"{lv_titles['LV-6']} (n = {n_fail})"
+    lv_titles["LV-7"] = f"{lv_titles['LV-7']} (n = {n})"
     tables["LV-1"] = md_table(
         lv_titles["LV-1"],
-        ["Đặc điểm lúc chọn", "n", "n/N", "%", "Tóm tắt", "KTC 95%"],
+        ["Đặc điểm lúc chọn", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            ["Tuổi, năm tròn", str(tuoi["n"]), n_mau(tuoi["n"], n), "—", tuoi["hien_thi"], ktc_median_cell(tuoi, True)],
-            ["Tuổi nhỏ nhất–lớn nhất", str(tuoi["n"]), n_mau(tuoi["n"], n), "—", tuoi["min_max"], "—"],
-            ["Giới nam", str(n_nam), n_mau(n_nam, n), pct(n_nam, n), "—", "—"],
-            ["Giới nữ", str(n_nu), n_mau(n_nu, n), pct(n_nu, n), "—", "—"],
-            ["Đường kính lớn nhất lúc chọn, toàn mẫu, mm", str(n), n_mau(n, n), "—", co0["hien_thi"], ktc_median_cell(co0, True)],
-            ["Đường kính lớn nhất, nhỏ nhất–lớn nhất, mm", str(n), n_mau(n, n), "—", co0["min_max"], "—"],
-            ["Đường kính lớn nhất dưới 5 mm", str(n_lt5), n_mau(n_lt5, n), pct(n_lt5, n), "—", "—"],
-            ["Bên sỏi trái", str(n_trai), n_mau(n_trai, n), pct(n_trai, n), "—", "—"],
-            ["Bên sỏi phải", str(n_phai), n_mau(n_phai, n), pct(n_phai, n), "—", "—"],
-            ["Creatinin lúc chọn, µmol/L", str(cr0["n"]), n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
-            ["Creatinin lúc chọn, nhỏ nhất–lớn nhất, µmol/L", str(cr0["n"]), n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
+            ["Nhóm tuổi", "—", "—", "—", "—"],
+            ["Tuổi, năm tròn", n_mau(tuoi["n"], n), "—", tuoi["hien_thi"], ktc_median_cell(tuoi, True)],
+            ["Tuổi nhỏ nhất–lớn nhất", n_mau(tuoi["n"], n), "—", tuoi["min_max"], "—"],
+            ["Nhóm giới", "—", "—", "—", "—"],
+            ["Giới nam", n_mau(n_nam, n), pct(n_nam, n), "—", "—"],
+            ["Giới nữ", n_mau(n_nu, n), pct(n_nu, n), "—", "—"],
+            ["Nhóm kích thước sỏi", "—", "—", "—", "—"],
+            ["Đường kính lớn nhất lúc chọn, toàn mẫu, mm", n_mau(n, n), "—", co0["hien_thi"], ktc_median_cell(co0, True)],
+            ["Đường kính lớn nhất, nhỏ nhất–lớn nhất, mm", n_mau(n, n), "—", co0["min_max"], "—"],
+            ["Đường kính lớn nhất dưới 5 mm", n_mau(n_lt5, n), pct(n_lt5, n), "—", "—"],
+            ["Nhóm bên sỏi", "—", "—", "—", "—"],
+            ["Bên sỏi trái", n_mau(n_trai, n), pct(n_trai, n), "—", "—"],
+            ["Bên sỏi phải", n_mau(n_phai, n), pct(n_phai, n), "—", "—"],
+            ["Nhóm creatinin", "—", "—", "—", "—"],
+            ["Creatinin lúc chọn, µmol/L", n_mau(cr0["n"], n), "—", cr0["hien_thi"], ktc_median_cell(cr0, True)],
+            ["Creatinin lúc chọn, nhỏ nhất–lớn nhất, µmol/L", n_mau(cr0["n"], n), "—", cr0["min_max"], "—"],
         ],
         extra=(
             f"Mẫu số N = {n} người bệnh. Đơn vị phân tích là người bệnh. "
@@ -1066,13 +1078,15 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     )
     tables["LV-2"] = md_table(
         lv_titles["LV-2"],
-        ["Chỉ số đo CT", "n", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
+        ["Chỉ số đo CT", "n/N", "%", "Tóm tắt, mm", "KTC 95%"],
         [
-            ["CT nguyên bản dạng A × B lúc chọn", str(n_axb0), n_mau(n_axb0, n), pct(n_axb0, n), "—", "—"],
-            ["Đủ chiều dài và chiều rộng lúc chọn", str(n_hai_chieu0), n_mau(n_hai_chieu0, n), pct(n_hai_chieu0, n), "—", "—"],
-            ["Chiều rộng lúc chọn, toàn mẫu", str(rong0["n"]), n_mau(rong0["n"], n), "—", rong0["hien_thi"], ktc_median_cell(rong0, True)],
-            ["Chiều rộng lúc chọn, nhỏ nhất–lớn nhất", str(rong0["n"]), n_mau(rong0["n"], n), "—", rong0["min_max"], "—"],
-            ["Chiều rộng sau theo dõi, nhóm chưa ra", str(rong1["n"]), n_mau(rong1["n"], n_fail), "—", rong1["hien_thi"], "—"],
+            ["Nhóm lúc chọn, toàn mẫu", "—", "—", "—", "—"],
+            ["CT nguyên bản dạng A × B lúc chọn", n_mau(n_axb0, n), pct(n_axb0, n), "—", "—"],
+            ["Đủ chiều dài và chiều rộng lúc chọn", n_mau(n_hai_chieu0, n), pct(n_hai_chieu0, n), "—", "—"],
+            ["Chiều rộng lúc chọn, toàn mẫu", n_mau(rong0["n"], n), "—", rong0["hien_thi"], ktc_median_cell(rong0, True)],
+            ["Chiều rộng lúc chọn, nhỏ nhất–lớn nhất", n_mau(rong0["n"], n), "—", rong0["min_max"], "—"],
+            ["Nhóm sau theo dõi, chưa ra", "—", "—", "—", "—"],
+            ["Chiều rộng sau theo dõi, nhóm chưa ra", n_mau(rong1["n"], n_fail), "—", rong1["hien_thi"], "—"],
         ],
         extra=(
             f"Mẫu số lúc chọn N = {n}. Mẫu số sau theo dõi là nhóm chưa ra n = {n_fail}. "
@@ -1085,16 +1099,19 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     )
     tables["LV-3"] = md_table(
         lv_titles["LV-3"],
-        ["Nội dung", "n", "n/N", "%", "Tóm tắt", "KTC 95%"],
+        ["Nội dung", "n/N", "%", "Tóm tắt", "KTC 95%"],
         [
-            [*flag_row("Dùng tamsulosin 0,4 mg mỗi ngày", df["dung_tamsulosin_0_4mg"], 1), "—", "—"],
-            [*flag_row("Harnal Ocas, một viên mỗi sáng trước ăn", df["harnal_ocas_sang_truoc_an"], 1), "—", "—"],
-            [*flag_row("Dùng thuốc hỗ trợ đào thải sỏi khác", df["dung_thuoc_ho_tro_dao_thai_soi_khac"], 1), "—", "—"],
-            ["Có dùng giảm đau khi đau", str(n_pain), n_mau(n_pain, n), pct(n_pain, n), "—", "—"],
-            ["Không dùng giảm đau", str(n - n_pain), n_mau(n - n_pain, n), pct(n - n_pain, n), "—", "—"],
-            ["Số lần đặt Voltaren 100 mg hậu môn", str(voltaren["n"]), n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
-            ["Số lần đặt Voltaren, nhỏ nhất–lớn nhất", str(voltaren["n"]), n_mau(voltaren["n"], n), "—", voltaren["min_max"], "—"],
-            ["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", str(n_switch), n_mau(n_switch, n), pct(n_switch, n), "—", "—"],
+            ["Nhóm tamsulosin", "—", "—", "—", "—"],
+            ["Dùng tamsulosin 0,4 mg mỗi ngày", n_mau(int((df["dung_tamsulosin_0_4mg"] == 1).sum()), n), pct(int((df["dung_tamsulosin_0_4mg"] == 1).sum()), n), "—", "—"],
+            ["Harnal Ocas, một viên mỗi sáng trước ăn", n_mau(int((df["harnal_ocas_sang_truoc_an"] == 1).sum()), n), pct(int((df["harnal_ocas_sang_truoc_an"] == 1).sum()), n), "—", "—"],
+            ["Dùng thuốc hỗ trợ đào thải sỏi khác", n_mau(int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum()), n), pct(int((df["dung_thuoc_ho_tro_dao_thai_soi_khac"] == 1).sum()), n), "—", "—"],
+            ["Nhóm giảm đau", "—", "—", "—", "—"],
+            ["Có dùng giảm đau khi đau", n_mau(n_pain, n), pct(n_pain, n), "—", "—"],
+            ["Không dùng giảm đau", n_mau(n - n_pain, n), pct(n - n_pain, n), "—", "—"],
+            ["Nhóm Voltaren", "—", "—", "—", "—"],
+            ["Số lần đặt Voltaren 100 mg hậu môn", n_mau(voltaren["n"], n), "—", voltaren["hien_thi"], ktc_median_cell(voltaren, True)],
+            ["Số lần đặt Voltaren, nhỏ nhất–lớn nhất", n_mau(voltaren["n"], n), "—", voltaren["min_max"], "—"],
+            ["Chuyển ngoại khoa vì đặt Voltaren lần thứ 3 trong ngày", n_mau(n_switch, n), pct(n_switch, n), "—", "—"],
         ],
         extra=(
             f"Bảng dùng thuốc toàn mẫu. Mẫu số N = {n}. Không phải kết cục. "
@@ -1109,13 +1126,15 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     )
     tables["LV-4"] = md_table(
         lv_titles["LV-4"],
-        ["Kết cục", "n", "n/N", "%", "KTC 95% tỷ lệ"],
+        ["Kết cục", "n/N", "%", "KTC 95% tỷ lệ"],
         [
-            ["Sỏi đã ra khi CT không còn sỏi niệu quản", str(n_pass), n_mau(n_pass, n), pct(n_pass, n), wilson_ci_pct(n_pass, n)],
-            ["Sỏi chưa ra", str(n_fail), n_mau(n_fail, n), pct(n_fail, n), "—"],
-            ["Người bệnh báo sỏi ra trước hết 1 tháng", str(n_early), n_mau(n_early, n), pct(n_early, n), "—"],
-            ["Báo ra nhưng CT còn sỏi, không ghi đã ra", str(n_report_ct_remain), n_mau(n_report_ct_remain, n), pct(n_report_ct_remain, n), "—"],
-            ["Báo ra nhưng không có CT, không ghi đã ra", str(n_report_no_ct), n_mau(n_report_no_ct, n), pct(n_report_no_ct, n), "—"],
+            ["Nhóm kết cục đào thải", "—", "—", "—"],
+            ["Sỏi đã ra khi CT không còn sỏi niệu quản", n_mau(n_pass, n), pct(n_pass, n), wilson_ci_pct(n_pass, n)],
+            ["Sỏi chưa ra", n_mau(n_fail, n), pct(n_fail, n), "—"],
+            ["Nhóm báo ra nhưng không tính đã đào thải", "—", "—", "—"],
+            ["Người bệnh báo sỏi ra trước hết 1 tháng", n_mau(n_early, n), pct(n_early, n), "—"],
+            ["Báo ra nhưng CT còn sỏi, không ghi đã ra", n_mau(n_report_ct_remain, n), pct(n_report_ct_remain, n), "—"],
+            ["Báo ra nhưng không có CT, không ghi đã ra", n_mau(n_report_no_ct, n), pct(n_report_no_ct, n), "—"],
         ],
         extra=(
             f"Mẫu số N = {n}. Một KTC 95% Wilson gắn tỷ lệ sỏi đã ra. "
@@ -1152,7 +1171,7 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
         lv_titles["LV-5"],
         [
             "Chỉ số",
-            "n người bệnh đã ra",
+            "Mẫu số dùng cho chỉ số",
             "Số người bệnh đã ra tích lũy",
             "Tóm tắt, ngày",
             "KTC 95% trung vị",
@@ -1177,16 +1196,18 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     giu = int((unpassed["thay_doi_co_mm"] == 0).sum())
     tables["LV-6"] = md_table(
         lv_titles["LV-6"],
-        ["Sỏi chưa ra", "n", "n/N chưa ra", "%", "Tóm tắt, mm"],
+        ["Sỏi chưa ra", "n/N chưa ra", "%", "Tóm tắt, mm"],
         [
-            ["Còn đoạn xa", str(n_xa), n_mau(n_xa, n_fail), pct(n_xa, n_fail), "—"],
-            ["Chuyển sang đoạn gần", str(n_gan), n_mau(n_gan, n_fail), pct(n_gan, n_fail), "—"],
-            ["Đường kính lớn nhất lúc chọn", str(n_fail), n_mau(n_fail, n_fail), "—", dau_tru_trinh_bay(co_fail["hien_thi"])],
-            ["Đường kính lớn nhất sau theo dõi", str(co_sau["n"]), n_mau(co_sau["n"], n_fail), "—", dau_tru_trinh_bay(co_sau["hien_thi"])],
-            ["Thay đổi đường kính lớn nhất", str(dco["n"]), n_mau(dco["n"], n_fail), "—", dau_tru_trinh_bay(dco["hien_thi"])],
-            ["Đường kính giảm", str(giam), n_mau(giam, n_fail), pct(giam, n_fail), "—"],
-            ["Đường kính không đổi", str(giu), n_mau(giu, n_fail), pct(giu, n_fail), "—"],
-            ["Đường kính tăng", str(tang), n_mau(tang, n_fail), pct(tang, n_fail), "—"],
+            ["Nhóm vị trí sỏi còn lại", "—", "—", "—"],
+            ["Còn đoạn xa", n_mau(n_xa, n_fail), pct(n_xa, n_fail), "—"],
+            ["Chuyển sang đoạn gần", n_mau(n_gan, n_fail), pct(n_gan, n_fail), "—"],
+            ["Nhóm kích thước sỏi", "—", "—", "—"],
+            ["Đường kính lớn nhất lúc chọn", n_mau(n_fail, n_fail), "—", dau_tru_trinh_bay(co_fail["hien_thi"])],
+            ["Đường kính lớn nhất sau theo dõi", n_mau(co_sau["n"], n_fail), "—", dau_tru_trinh_bay(co_sau["hien_thi"])],
+            ["Thay đổi đường kính lớn nhất", n_mau(dco["n"], n_fail), "—", dau_tru_trinh_bay(dco["hien_thi"])],
+            ["Đường kính giảm", n_mau(giam, n_fail), pct(giam, n_fail), "—"],
+            ["Đường kính không đổi", n_mau(giu, n_fail), pct(giu, n_fail), "—"],
+            ["Đường kính tăng", n_mau(tang, n_fail), pct(tang, n_fail), "—"],
         ],
         extra=(
             f"Mẫu số nhóm chưa ra n = {n_fail} người bệnh. Vị trí và đường kính lấy trên CT kết cục khi còn sỏi. "
@@ -1198,13 +1219,16 @@ def analyze(df: pd.DataFrame, out_dir: Path, dictionary: dict) -> dict:
     )
     tables["LV-7"] = md_table(
         lv_titles["LV-7"],
-        ["Khoảng theo dõi", "n", "Tóm tắt", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất", "n/N", "%"],
+        ["Khoảng theo dõi", "Tóm tắt", "KTC 95% trung vị", "Nhỏ nhất–lớn nhất", "n/N", "%"],
         [
-            ["Toàn bộ: đến ngày CT kết cục, ngày", str(n), khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
-            ["Nhóm chưa ra: đến ngày CT kết cục, ngày", str(n_fail), fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), "—"],
-            ["CT kết cục ở ngày 30", str(n_du_30), "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
-            ["CT kết cục trước ngày 30 vì báo ra sớm", str(n_truoc_30), "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
-            ["Creatinin ngày CT kết cục, µmol/L", str(cr1["n"]), cr1["hien_thi"], ktc_median_cell(cr1, True), cr1["min_max"], n_mau(cr1["n"], n), "—"],
+            ["Nhóm theo dõi thời gian", "—", "—", "—", "—", "—"],
+            ["Toàn bộ: đến ngày CT kết cục, ngày", khoang["hien_thi"], ktc_median_cell(khoang, True), khoang["min_max"], n_mau(n, n), "—"],
+            ["Nhóm chưa ra: đến ngày CT kết cục, ngày", fail_tom_tat, "—", fail_minmax, n_mau(n_fail, n), "—"],
+            ["Nhóm mốc thời điểm CT", "—", "—", "—", "—", "—"],
+            ["CT kết cục ở ngày 30", "—", "—", "—", n_mau(n_du_30, n), pct(n_du_30, n)],
+            ["CT kết cục trước ngày 30 vì báo ra sớm", "—", "—", "—", n_mau(n_truoc_30, n), pct(n_truoc_30, n)],
+            ["Nhóm creatinin ngày CT kết cục", "—", "—", "—", "—", "—"],
+            ["Creatinin ngày CT kết cục, µmol/L", cr1["hien_thi"], ktc_median_cell(cr1, True), cr1["min_max"], n_mau(cr1["n"], n), "—"],
         ],
         extra=(
             "Khoảng theo dõi tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. "

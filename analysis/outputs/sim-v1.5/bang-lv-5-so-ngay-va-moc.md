@@ -1,6 +1,6 @@
-Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa
+Bảng LV-5. Thời gian đào thải sỏi niệu quản đoạn xa (n = 20)
 
-| Chỉ số | n người bệnh đã ra | Số người bệnh đã ra tích lũy | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày | n/N toàn bộ | % tích lũy |
+| Chỉ số | Mẫu số dùng cho chỉ số | Số người bệnh đã ra tích lũy | Tóm tắt, ngày | KTC 95% trung vị | Nhỏ nhất–lớn nhất, ngày | n/N toàn bộ | % tích lũy |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Số ngày đến ngày CT xác nhận, nhóm đã ra | 12 | — | Trung vị (khoảng tứ phân vị): 20,0 (9,8–30,0) | 9,0–30,0 | 6,0–30,0 | — | — |
 | Tích lũy đến ngày 7 | — | 1 | — | — | — | 1/20 | 5,0 |
