@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T37`
+`A-T38`
 
 ## Phase
 
@@ -14,12 +14,14 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Sửa các câu cũ trong hồ sơ biến còn nói chủ nhiệm chưa nói, trong khi lời sau đã chốt. Giữ nguyên văn lời cũ. Không đổi quy tắc. Không đóng bước biến.
+Ghi bốn câu chủ nhiệm vừa trả lời. Chốt lời xác nhận hết sỏi bằng CT và lời “Không” về tiêu chuẩn chọn loại thêm. Giữ mở lời về mất theo dõi. Soạn đề xuất kiểm định, chưa khóa. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Đổi quy tắc đã chốt
-- Tự điền TODO còn lại: kiểm định thống kê; mất theo dõi còn trong mẫu phân tích hay không; tiêu chuẩn chọn loại chi tiết; điểm a; duyệt bộ biến và bộ bảng
+- Bịa quy tắc, số liệu, kiểm định hay tài liệu
+- Tự hiểu lời mất theo dõi là giữ hay loại khỏi mẫu phân tích
+- Khóa đề xuất kiểm định
+- Tự thêm nhóm so sánh
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -28,8 +30,6 @@ Sửa các câu cũ trong hồ sơ biến còn nói chủ nhiệm chưa nói, tr
 
 ## Còn chờ chủ nhiệm
 
-- Kiểm định thống kê cho phần so sánh
-- Người mất theo dõi còn trong mẫu phân tích hay không
-- Tiêu chuẩn chọn và loại chi tiết
-- Hòa điểm a nếu còn khác chữ
+- Người đã có CT mà được đánh dấu mất theo dõi: lời “Nếu là bn hồi cứu thì có gì ghi cái đó”, còn mở
+- Đề xuất kiểm định chưa khóa
 - Duyệt bộ biến và bộ bảng dự kiến

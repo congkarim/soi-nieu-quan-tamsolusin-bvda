@@ -1,19 +1,19 @@
-# Plan — A-T37
+# Plan — A-T38
 
 ## Mục tiêu
 
-Sửa câu cũ còn nói chủ nhiệm chưa nói, khi lời sau đã chốt. Không lập dàn ý. Không đóng bước biến.
+Ghi bốn câu chủ nhiệm vừa trả lời. Không lập dàn ý. Không đóng bước biến.
 
 ## Phạm vi
 
-- Giữ nguyên văn lời cũ.
-- Thêm câu nói phần sau đã chốt, theo mẫu đã dùng cho kết luận phim không rõ và ngày bắt đầu hồi cứu.
-- Các chỗ cần sửa: ngày tính tuổi; cách làm tròn cỡ sỏi; năm tuổi tròn; cách đọc độ SFU; mã nghiên cứu lúc đề xuất; kết luận phim không rõ; ngày bắt đầu năm 2025; chọn phim; thời gian đến CT; biến cố không dẫn đến dừng; thủ thuật không khớp ba mục.
-- Không tự điền TODO còn lại.
+- Chốt: “Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.” Giữ nguyên văn lời hồi cứu cũ. Điểm a lấy lời mới này để xác nhận hết sỏi.
+- Chốt: không thêm tiêu chuẩn chọn hoặc loại ngoài các lời đã ghi. Chủ nhiệm trả lời “Không”.
+- Để mở: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+- Đề xuất kiểm định, chưa khóa. Bám ba so sánh đã nêu. Nguồn 15 bài đã chấp nhận trong ghi chú đã mở không nêu tên kiểm định. Đề xuất phương pháp, không phải lời chủ nhiệm. Không bịa p hay ngưỡng.
 
 ## Ngoài phạm vi
 
-Đổi quy tắc; tự điền TODO còn lại; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
+Bịa quy tắc; khóa đề xuất kiểm định; tự hiểu lời mất theo dõi; sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; đánh STALE khi protocol chưa đổi; đóng bước biến.
 
 ## Kiểm tra
 

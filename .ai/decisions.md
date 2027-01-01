@@ -2041,6 +2041,40 @@ Câu cũ còn nói chủ nhiệm chưa nói sẽ làm người đọc hiểu sai
 
 Khi chủ nhiệm duyệt kế hoạch, trả lời TODO còn lại, hoặc yêu cầu sửa dictionary.
 
+## ADR-072 — Ghi bốn câu về mất theo dõi, xác nhận hết sỏi, kiểm định và tiêu chuẩn chọn loại
+
+- ID: `ADR-072`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN` với hai lời đã chốt; mất theo dõi còn mở; đề xuất kiểm định chưa khóa
+
+### Bối cảnh
+
+Chủ nhiệm trả lời bốn câu. Hai lời đủ rõ để chốt. Một lời còn mở. Chủ nhiệm yêu cầu đề xuất kiểm định.
+
+### Phương án được chọn
+
+- Chốt lời: “Chỉ xác nhận hết sỏi dựa vào CT. Không có CT thì chưa tính hết sỏi dù đã đái ra sỏi.” Giữ nguyên văn lời hồi cứu cũ. Không xóa lời cũ. Điểm a lấy lời mới này để xác nhận hết sỏi.
+- Chốt: chủ nhiệm trả lời “Không” khi hỏi còn tiêu chuẩn chọn hoặc loại nào cần thêm. Không thêm tiêu chuẩn chọn hoặc loại ngoài các lời đã ghi.
+- Để mở lời: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Không tự hiểu là giữ hay loại khỏi mẫu phân tích.
+- Soạn đề xuất kiểm định, chưa khóa. Bám ba so sánh đã nêu. Ghi chú 15 nguồn đã chấp nhận trong repo không nêu tên kiểm định. Đề xuất phương pháp, không phải lời chủ nhiệm. Không bịa p hay ngưỡng.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Ghi đúng lời chủ nhiệm. Phần chưa rõ không được tự điền. Đề xuất chỉ để chủ nhiệm chọn.
+
+### Hệ quả
+
+- Task hiện tại là A-T38.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Mất theo dõi còn mở. Đề xuất kiểm định chưa khóa.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm làm rõ mất theo dõi, chọn đề xuất kiểm định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
 
 
 

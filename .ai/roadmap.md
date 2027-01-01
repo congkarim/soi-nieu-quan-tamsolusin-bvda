@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T37; đã sửa câu cũ còn nói chủ nhiệm chưa nói trong khi lời sau đã chốt; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T38; đã ghi bốn câu chủ nhiệm trả lời; mất theo dõi còn mở; đề xuất kiểm định chưa khóa; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -83,6 +83,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T35 | Ghi ba đề xuất đã chọn: mã nghiên cứu, một lý do chính, đau không kiểm soát; hai mục còn mở; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T36 | Ghi hai mục chủ nhiệm làm rõ: “Can thiệp khác” và giới trên hồ sơ; bước biến chưa đóng | `DONE` / `HANDOFF` |
 | A-T37 | Sửa câu cũ còn nói chủ nhiệm chưa nói khi lời sau đã chốt; bước biến chưa đóng | `DONE` / `HANDOFF` |
+| A-T38 | Ghi bốn câu chủ nhiệm trả lời; mất theo dõi còn mở; đề xuất kiểm định chưa khóa; bước biến chưa đóng | `DONE` / `HANDOFF` |
 
 ## Task Phase B
 
@@ -201,3 +202,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T35 ghi ba đề xuất chủ nhiệm đã chọn. Mã nghiên cứu `NC-` và bốn chữ số; không dùng họ tên, số hồ sơ hay địa chỉ; bảng đối chiếu ngoài bộ phân tích và ngoài Git. Một lý do chính: nhiễm khuẩn, rồi đau không kiểm soát, rồi chức năng thận xấu đi; can thiệp ghi riêng. Đau không kiểm soát: nhập viện điều trị vì đau, và quá 2 lần đặt voltarel trong ngày; giữ nguyên văn lời cũ có số 5, không áp số 5. Giữ mở “Ghi thêm” và “Chắc chắn đủ”. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T36 ghi hai mục chủ nhiệm làm rõ. Thủ thuật đã làm không khớp ba mục ghi là “Can thiệp khác”; không thêm tên thủ thuật cụ thể. Giới lấy từ hồ sơ; hồ sơ luôn có giới; không đặt quy tắc khi thiếu giới. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T37 sửa câu cũ còn nói chủ nhiệm chưa nói khi lời sau đã chốt. Giữ nguyên văn lời cũ. Không đổi quy tắc. Không tự điền TODO còn lại. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T38 ghi bốn câu chủ nhiệm trả lời. Đã chốt: chỉ xác nhận hết sỏi dựa vào CT; không có CT thì chưa tính hết sỏi dù đã đái ra sỏi; không thêm tiêu chuẩn chọn hoặc loại. Còn mở: “Nếu là bn hồi cứu thì có gì ghi cái đó”. Đề xuất kiểm định chưa khóa. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
