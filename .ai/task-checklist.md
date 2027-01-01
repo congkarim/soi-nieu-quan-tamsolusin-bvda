@@ -1,13 +1,13 @@
-# Checklist — A-T20
+# Checklist — A-T21
 
-- [x] Ghi nguyên văn: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc
-- [x] Ghi nguyên văn: CT đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang
-- [x] Ghi nguyên văn: sỏi 2 bên loại vì có chỉ định ngoại khoa
-- [x] Bỏ TODO mốc bắt đầu 1 tháng, TODO cản quang CT, và TODO xử lý sỏi hai bên
-- [x] Không đổi “1 tháng” thành 30 ngày hay một tháng lịch
-- [x] Giữ lời “tối đa 4 tuần (30 viên)”; điểm lệch mốc còn mở
-- [x] Không áp không cản quang sang siêu âm
-- [x] Giữ TODO can thiệp khi mới có chỉ định chưa làm thủ thuật
+- [x] Ghi nguyên văn, giữ chữ “đồng ya”: NB mới có chỉ định can thiệp nhưng NB không muốn chỉ định ngoại khoa (chấp nhận nguy cơ và đồng ya tham gia) vẫn tuyển vào nghiên cứu
+- [x] Ghi nguyên văn: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định
+- [x] Người không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu
+- [x] Không đổi tiêu chuẩn loại sỏi hai bên
+- [x] Mốc theo dõi lấy 30 viên; hết thuốc thì khám lại, chụp CT để xác định
+- [x] Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch
+- [x] Không xóa lời cũ về 1 tháng; phần còn khác chữ còn mở
+- [x] Giữ TODO tính can thiệp khi chỉ có chỉ định; không suy từ lời tuyển chọn
 - [x] Cập nhật bản sao store cho khớp repo
 - [x] Không sửa dictionary, SIM, bảng, `library.bib`, protocol
 - [x] Không lập dàn ý; không mở D/E/F; không merge PR #2 hoặc PR #3

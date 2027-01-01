@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, rồi sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, rồi sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -86,9 +86,9 @@ b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng 
 c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
 e. Đã chốt cách đọc độ thận giãn theo bốn điểm chủ nhiệm chấp nhận. Lời yêu cầu đề xuất vẫn giữ nguyên văn.
-f. Lời cũ: tối đa 4 tuần (30 viên). Lời mới: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Hai lời còn khác mốc. Điểm này còn mở. Không tự hòa. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
+f. Lời cũ giữ nguyên: tối đa 4 tuần (30 viên). Lời cũ giữ nguyên: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời cũ giữ nguyên: sau 1 tháng dùng thuốc. Lời mới: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Phần đã được lời mới làm rõ: giữa 4 tuần và 30 viên thì lấy mốc 30 viên; NB hết thuốc thì khám lại, chụp CT để xác định. Phần còn khác chữ: “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và “sau 1 tháng dùng thuốc” còn khác chữ với mốc 30 viên. Kết cục đã khóa vẫn ghi “trong 1 tháng”. Không tự hòa quá lời. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
 
-Chưa hòa giải điểm a, điểm c, điểm d và điểm f. Chưa sửa dictionary.
+Chưa hòa giải điểm a, điểm c, điểm d và phần còn khác chữ của điểm f. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -148,13 +148,26 @@ Ghi nguyên văn ý. Không tự điền phần chưa nói.
 - CT: đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang
 - sỏi 2 bên loại vì có chỉ định ngoại khoa
 
-Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Nếu hai lời còn khác mốc, ghi là còn mở ở điểm f. Không tự áp “không tiêm thuốc cản quang” sang siêu âm.
+Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Không tự áp “không tiêm thuốc cản quang” sang siêu âm.
+
+## Lời chủ nhiệm ngày 2027-01-01 về tuyển chọn khi không muốn mổ và mốc 30 viên
+
+Ghi nguyên văn ý. Không tự điền phần chưa nói. Chữ “đồng ya” ghi đúng chữ chủ nhiệm viết.
+
+- NB mới có chỉ định can thiệp nhưng NB không muốn chỉ định ngoại khoa (chấp nhận nguy cơ và đồng ya tham gia) vẫn tuyển vào nghiên cứu.
+- Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định
+
+Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Không tự đổi tiêu chuẩn loại sỏi hai bên. Lời cũ “sỏi 2 bên loại vì có chỉ định ngoại khoa” giữ nguyên; nếu hai lời còn khác phạm vi, ghi phần còn khác, không tự hòa.
+
+Mốc theo dõi: lấy 30 viên. Người bệnh hết thuốc thì khám lại, chụp CT để xác định. Không tự đổi thành 30 ngày hay một tháng lịch. Lời cũ không xóa.
+
+Câu hỏi “chỉ định mà chưa làm thủ thuật có tính là đã can thiệp không” chưa được trả lời trực tiếp. Lời mới nói về tuyển chọn khi người bệnh không muốn mổ. Giữ TODO về việc tính can thiệp khi chỉ có chỉ định. Không suy từ lời tuyển chọn sang cách đếm can thiệp.
 
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
-- Mốc “4 tuần (30 viên)” và “1 tháng”: còn mở ở điểm f. Cửa sổ đúng 1 tháng là ngày lịch hay 30 ngày: chủ nhiệm chưa nói.
-- Chỉ định lấy sỏi mà chưa làm thủ thuật có tính hay không: `TODO: Cần người dùng cung cấp`.
+- Phần còn khác chữ ở điểm f: “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và “sau 1 tháng dùng thuốc” còn khác chữ với mốc 30 viên. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
+- Chỉ định lấy sỏi mà chưa làm thủ thuật có tính là đã can thiệp hay không: `TODO: Cần người dùng cung cấp`. Lời tuyển chọn khi không muốn mổ không trả lời câu này.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
@@ -196,7 +209,7 @@ Cách đo: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nguồn 
 
 Lời chủ nhiệm về mốc 1 tháng, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc.
 
-Mốc 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Điểm lệch mốc còn mở ở điểm f.
+Lời cũ giữ nguyên: mốc 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định. Phần đã được lời mới làm rõ: mốc theo dõi lấy 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Phần còn khác chữ với lời “1 tháng tính từ thời điểm NB khám được cho dùng thuốc”: còn mở ở điểm f. Không tự hòa. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
 
 ### Dùng thuốc đúng phác đồ
 
@@ -206,7 +219,9 @@ Lời chủ nhiệm về phác đồ, ghi nguyên văn ý: tamsulosin 0.4 mg, u�
 
 Lời chủ nhiệm về thời gian dùng thuốc, ghi nguyên văn ý: tối đa 4 tuần (30 viên), chỉ xác nhận đã sạch sỏi bằng CT. Trong thời gian dùng thuốc nếu đái ra sỏi => chụp CLVT để xác nhận, nếu sạch sỏi thì lưu, còn sỏi dùng thuốc đủ 4 tuần rồi dừng.
 
-Cách đo phần đã nói: đối chiếu hồ sơ với phác đồ tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng; thời gian dùng tối đa 4 tuần (30 viên). Không lấy phác đồ cũ làm cách đo. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”. Điểm lệch này còn mở ở điểm c. Không tự chọn một phía.
+Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định.
+
+Cách đo phần đã nói: đối chiếu hồ sơ với phác đồ tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Lời mới: lấy mốc 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch. Không lấy phác đồ cũ làm cách đo. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”. Điểm lệch này còn mở ở điểm c. Không tự chọn một phía.
 
 ### Tuổi
 
@@ -234,7 +249,7 @@ Cách đo: xác nhận trên hồ sơ và phim lúc vào, theo định nghĩa đ
 
 Lời chủ nhiệm về sỏi hai bên, ghi nguyên văn ý: sỏi 2 bên loại vì có chỉ định ngoại khoa.
 
-Cách đo: lấy từ kết luận phim lúc vào. Sỏi hai bên loại khỏi nghiên cứu.
+Cách đo: lấy từ kết luận phim lúc vào. Sỏi hai bên loại khỏi nghiên cứu. Lời mới về tuyển chọn khi không muốn mổ không đổi tiêu chuẩn loại sỏi hai bên.
 
 ### Cỡ sỏi lúc vào
 
@@ -258,7 +273,9 @@ Cách đo: ghi có phim hay không, ngày chụp, và kết luận còn sỏi đ
 
 Lời chủ nhiệm, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. CT: đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang.
 
-Cách đo: đối chiếu ngày chụp với thời điểm NB khám được cho dùng thuốc. CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Cửa sổ đúng 1 tháng là ngày lịch hay 30 ngày: chủ nhiệm chưa nói. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên; điểm lệch mốc còn mở ở điểm f. Không áp lời không tiêm thuốc cản quang sang siêu âm.
+Lời mới về mốc theo dõi, ghi nguyên văn ý: Tôi nghĩ 4 tuần và 30 viên thì lấy mốc 30 viên, NB hết thuốc đi khám lại chụp CT để xác định.
+
+Cách đo phần đã nói: CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Lời cũ: đối chiếu ngày chụp với thời điểm NB khám được cho dùng thuốc; cửa sổ ghi “1 tháng”. Lời mới: mốc theo dõi lấy 30 viên; hết thuốc thì khám lại, chụp CT để xác định. Phần đã được lời mới làm rõ: lấy mốc 30 viên, và CT xác định khi hết thuốc rồi khám lại. Phần còn khác chữ với lời “1 tháng tính từ thời điểm NB khám được cho dùng thuốc” và lời hồi cứu “sau 1 tháng dùng thuốc”: còn mở ở điểm f. Không tự hòa. Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch. Không áp lời không tiêm thuốc cản quang sang siêu âm.
 
 Quyết định mới: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu.
 
@@ -308,7 +325,7 @@ Cách đo: hiệu hai ngày đã ghi. Chỉ tính ở người đạt kết cụ
 
 Định nghĩa: người bệnh được chỉ định hoặc thực hiện thủ thuật lấy sỏi niệu quản trong thời gian theo dõi đã chốt.
 
-Cách đo: đọc hồ sơ thủ thuật hoặc chỉ định. Chỉ định mà chưa làm thủ thuật có tính hay không: `TODO: Cần người dùng cung cấp`. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
+Cách đo: đọc hồ sơ thủ thuật hoặc chỉ định. Chỉ định mà chưa làm thủ thuật có tính là đã can thiệp hay không: `TODO: Cần người dùng cung cấp`. Lời tuyển chọn khi người bệnh không muốn mổ không trả lời câu này. Không suy từ lời tuyển chọn sang cách đếm can thiệp. Người thiếu thông tin can thiệp báo thiếu, không ghi là không can thiệp.
 
 ### Ngày và loại can thiệp lấy sỏi
 
@@ -402,9 +419,9 @@ Câu hỏi bảng trả lời: Có bao nhiêu người bệnh vào phần tiến
 
 Biến dùng: nhánh nghiên cứu; dùng thuốc đúng phác đồ; có phim CT trong 1 tháng.
 
-Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu.
+Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
 
-Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh thuộc mẫu đánh giá kết quả.
+Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh có chỉ định ngoại khoa nhưng không muốn mổ và vẫn được tuyển; số người bệnh thuộc mẫu đánh giá kết quả.
 
 ### Bảng nội bộ 2
 
@@ -520,8 +537,8 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Hòa điểm a, điểm c, điểm d và điểm f nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-4. Chỉ định lấy sỏi mà chưa làm thủ thuật có tính hay không.
+3. Hòa điểm a, điểm c, điểm d và phần còn khác chữ của điểm f nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+4. Chỉ định lấy sỏi mà chưa làm thủ thuật có tính là đã can thiệp hay không. Lời tuyển chọn khi không muốn mổ chưa trả lời câu này.
 5. Xác nhận có thu biến cố bất lợi khác hay không.
 6. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 

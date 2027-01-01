@@ -1419,6 +1419,44 @@ Chủ nhiệm đã trả lời ba mục. Phần chưa nói không được tự 
 
 Khi chủ nhiệm hòa mốc thời gian, nêu can thiệp khi mới có chỉ định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-055 — Ghi tuyển chọn khi không muốn mổ và mốc 30 viên
+
+- ID: `ADR-055`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời hai điểm còn mở về tuyển chọn và mốc theo dõi.
+
+### Phương án được chọn
+
+- Ghi nguyên văn ý vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Giữ chữ “đồng ya” đúng như đã viết.
+- Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu.
+- Không đổi tiêu chuẩn loại sỏi hai bên.
+- Mốc theo dõi lấy 30 viên. Hết thuốc thì khám lại, chụp CT để xác định.
+- Không đổi mốc 30 viên thành 30 ngày hay một tháng lịch.
+- Không xóa lời cũ về 1 tháng. Phần còn khác chữ ghi còn mở, không tự hòa quá lời.
+- Giữ TODO tính can thiệp khi chỉ có chỉ định. Không suy từ lời tuyển chọn.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã trả lời hai điểm. Phần chưa nói và phần còn khác chữ không được tự điền hoặc tự hòa.
+
+### Hệ quả
+
+- Task hiện tại là A-T21.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm hòa phần còn khác chữ, nêu cách đếm can thiệp khi chỉ có chỉ định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

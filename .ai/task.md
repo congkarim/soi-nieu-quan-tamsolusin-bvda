@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T20`
+`A-T21`
 
 ## Phase
 
@@ -14,13 +14,15 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi đúng ba lời chủ nhiệm về mốc 1 tháng, CT không cản quang và sỏi hai bên. Không tự hòa mốc 4 tuần với 1 tháng. Không sửa dictionary.
+Ghi đúng hai lời chủ nhiệm về tuyển chọn khi không muốn mổ và mốc 30 viên. Không tự hòa quá lời. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Đổi “1 tháng” thành 30 ngày hay một tháng lịch
-- Áp “không tiêm thuốc cản quang” sang siêu âm
-- Tự điền can thiệp khi mới có chỉ định
+- Sửa chữ “đồng ya” trong phần nguyên văn
+- Đổi tiêu chuẩn loại sỏi hai bên
+- Đổi mốc 30 viên thành 30 ngày hay một tháng lịch
+- Xóa lời cũ về 1 tháng
+- Suy lời tuyển chọn thành cách đếm can thiệp khi chỉ có chỉ định
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -29,8 +31,8 @@ Ghi đúng ba lời chủ nhiệm về mốc 1 tháng, CT không cản quang và
 
 ## Còn chờ chủ nhiệm
 
-- Hòa mốc “4 tuần (30 viên)” với “1 tháng” nếu còn khác
-- Can thiệp khi mới có chỉ định chưa làm thủ thuật
+- Phần còn khác chữ giữa mốc 30 viên và lời 1 tháng
+- Chỉ định mà chưa làm thủ thuật có tính là đã can thiệp hay không
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến
