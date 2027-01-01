@@ -971,3 +971,34 @@ ADR-031 cho phép ghi phase khi người dùng đã xác nhận. Chủ nhiệm �
 
 Khi chủ nhiệm chọn chủ đề, hoặc yêu cầu đánh STALE và mở khóa C.
 
+## ADR-042 — Chọn chủ đề sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải
+
+- ID: `ADR-042`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Sau danh sách so sánh chủ đề, chủ nhiệm chọn phương án 1: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Chưa chốt tên. Chưa chốt kết cục. Kết cục cũ không phải mặc định.
+
+### Phương án được chọn
+
+- Ghi chủ đề đã chọn vào trạng thái quản lý.
+- Giữ tên chính thức cũ là mốc, chưa chốt tên mới.
+- Lập phương án kết cục để chủ nhiệm chọn.
+- Không sửa file protocol, dictionary, SIM, bảng.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Bước chọn chủ đề đã có quyết định của chủ nhiệm. Bước kết cục chưa đóng. Bản đồ phase chỉ đánh STALE khi đổi nội dung Phase A. Lượt này chưa sửa file protocol.
+
+### Hệ quả
+
+- Task hiện tại là A-T8.
+- Việc tiếp theo là chủ nhiệm chọn tiến cứu hay hồi cứu, rồi chốt kết cục chính và phụ.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chốt kết cục, hoặc yêu cầu sửa file protocol.
+

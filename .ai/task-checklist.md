@@ -1,11 +1,11 @@
-# Checklist — A-T7
+# Checklist — A-T8
 
-- [x] Đọc state, bản đồ phase, ADR-026, ADR-029, ADR-031
-- [x] Ghi nhận chủ nhiệm đồng ý mở lại Phase A
-- [x] Đặt `active_phase` A và Phase A `DOING`; giữ mốc cổng cũ trong roadmap và ADR
-- [x] Giữ khóa `var-v1.5` / `sim-v1.6` ở `LOCKED` vì nội dung Phase A chưa đổi
+- [x] Ghi nhận chủ nhiệm chọn phương án 1
+- [x] Không chốt tên đề tài
+- [x] Không lấy kết cục cũ làm mặc định
+- [x] Lập phương án kết cục chính và phụ để chủ nhiệm chọn
+- [ ] Chủ nhiệm chọn tiến cứu hay hồi cứu
+- [ ] Chủ nhiệm chốt kết cục chính và phụ
 - [x] Không sửa protocol, dictionary, SIM, bảng
-- [x] Lập danh sách so sánh chủ đề khả thi; không chốt chủ đề
-- [ ] Chủ nhiệm chọn chủ đề
-- [ ] Khi nội dung Phase A đổi: đánh STALE khóa C theo bản đồ phase, sau khi có lệnh
-- [x] Không mở D/E/F; không merge PR #2
+- [x] Giữ khóa `LOCKED` vì file protocol chưa đổi
+- [x] Không lập dàn ý; không mở D/E/F; không merge PR #2

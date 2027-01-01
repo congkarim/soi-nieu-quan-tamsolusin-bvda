@@ -5,7 +5,7 @@ Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay ngư�
 
 Cập nhật lần cuối: `2027-01-01`
 
-Phase A đã được chủ nhiệm đồng ý mở lại. Các ô R1 và R4 bên dưới là mốc cũ. Chưa chọn lại chủ đề và chưa chốt lại tên. Không dùng các ô đó làm mặc định cho vòng làm lại.
+Phase A đã được chủ nhiệm đồng ý mở lại. Chủ nhiệm đã chọn chủ đề: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải. Ô R4 bên dưới là tên cũ, chưa chốt lại. Ô R1 là ý tưởng cũ, chỉ còn dùng để đối chiếu. Không dùng kết cục cũ làm mặc định.
 
 ## Bắt buộc trước khi đi sâu Phase A
 

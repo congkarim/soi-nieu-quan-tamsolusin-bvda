@@ -1,31 +1,30 @@
-# Plan — A-T7
+# Plan — A-T8
 
 ## Mục tiêu
 
-Mở lại Phase A theo quyết định của chủ nhiệm. Bắt đầu bằng so sánh chủ đề khả thi tại Bệnh viện Đa khoa Đông Anh. Không chốt chủ đề, outcome hoặc tên.
+Ghi chủ đề chủ nhiệm đã chọn. Lập phương án kết cục chính và phụ. Chưa chốt tên, chưa chốt outcome.
 
 ## Phạm vi
 
-- Trạng thái quản lý: `active_phase`, Phase A, task, roadmap, quyết định
-- Danh sách so sánh chủ đề để chủ nhiệm chọn
+- Trạng thái quản lý Phase A
+- Báo cáo phương án kết cục để chủ nhiệm chọn
 
 ## Ngoài phạm vi
 
-Outcome chính thức; tên chính thức; dàn ý; biến; SIM; bảng; Phase D/E/F; merge PR #2.
+Chốt tên; lập dàn ý; sửa protocol, dictionary, SIM, bảng; mở Phase D/E/F; merge PR #2.
 
-## Dữ kiện khóa lúc bắt đầu
+## Dữ kiện lúc bắt đầu
 
-- Trước khi mở lại: `active_phase` C; Phase A `DONE` cổng 2026-12-31; Phase B `DONE`; Phase C `DOING`
-- LOCK-VAR `var-v1.5`; LOCK-SIM `sim-v1.6`; LOCK-REAL OPEN
-- Binding SIM / `sim-v1.6`
+- `active_phase` A; Phase A `DOING`
+- Chủ đề đã chọn: sỏi niệu quản và điều trị nội khoa hỗ trợ đào thải
+- LOCK-VAR `var-v1.5`; LOCK-SIM `sim-v1.6`; chưa STALE
+- Chưa có quyết định tiến cứu hay hồi cứu
 
 ## PLAN-FIRST
 
-Phase chính: A. Agent: A1 vấn đề, chưa viết PICO.
+Phase chính: A. Agent: A1. Chưa viết PICO mới.
 
-Quyết định đã có: chủ nhiệm đồng ý mở lại Phase A và so sánh chủ đề.
-
-Chưa làm: chọn chủ đề; đánh STALE. STALE chỉ khi nội dung Phase A đổi, theo bản đồ phase mục 5 và ADR-026, ADR-029. Mở khóa C là bước sau, chưa được lệnh này cho phép.
+Kết cục cũ chỉ đưa vào để so sánh. Không sửa file protocol trong lượt này, nên chưa đánh STALE.
 
 ## Kiểm tra
 
