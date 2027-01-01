@@ -1788,6 +1788,47 @@ Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được t�
 
 Khi chủ nhiệm duyệt kế hoạch, nói cách tính năm tuổi tròn, hoặc yêu cầu sửa dictionary.
 
+## ADR-065 — Ghi các mục đo lường còn lại, giữ mở phần chưa rõ
+
+- ID: `ADR-065`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN` với các mục đã rõ; ba mục đang chờ làm rõ
+
+### Bối cảnh
+
+Chủ nhiệm trả lời các mục đo lường còn lại. Một số lời đã rõ. Ba lời chưa đủ để khóa.
+
+### Phương án được chọn
+
+- Ghi đúng lời chủ nhiệm vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Đã chốt: tuổi tính theo năm tuổi tròn trên hồ sơ điện tử: đúng.
+- Đã chốt: cỡ sỏi làm tròn đến 0,1 mm: đúng.
+- Đã chốt: nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
+- Đã chốt: xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh.
+- Đã chốt: từ 2025 đến 12/2026 là hồi cứu; từ 01/2027 là tiến cứu. Không tự thêm ngày bắt đầu năm 2025.
+- Đã chốt: bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
+- Đang chờ làm rõ: “lấy phim gần mốc 30 ngày nhất”. Không khóa thành quy tắc 30 ngày lịch.
+- Đang chờ làm rõ: “Chưa hiểu câu hỏi” về thời gian đến CT. Giữ TODO.
+- Đang chờ làm rõ: “Có” kèm ví dụ đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Không khóa là đã thu thập biến cố không dẫn đến dừng.
+- Giữ các quy tắc đã chốt trước đó.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Chủ nhiệm đã trả lời. Phần chưa rõ không được tự diễn giải.
+
+### Hệ quả
+
+- Task hiện tại là A-T31.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Ba mục đo lường còn đang chờ làm rõ.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm làm rõ ba mục còn mở, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
 
 
 

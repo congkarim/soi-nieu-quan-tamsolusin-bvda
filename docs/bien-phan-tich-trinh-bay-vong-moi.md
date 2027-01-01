@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, rồi sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử, rồi sau khi chủ nhiệm trả lời các mục đo lường còn lại. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -257,15 +257,52 @@ Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”.
 
 Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR. Không đổi “>= 18 tuổi” thành “trên 18”. Không tự chọn cách tính năm tuổi tròn nếu chủ nhiệm chưa nói.
 
+## Lời chủ nhiệm ngày 2027-01-01 về các mục đo lường còn lại
+
+Ghi đúng lời chủ nhiệm. Phần đã rõ ghi là đã chốt. Phần chưa rõ chỉ ghi là đang chờ làm rõ. Không tự diễn giải. Không tự thêm quy tắc.
+
+### Đã chốt
+
+1. Tuổi tính theo năm tuổi tròn trên hồ sơ điện tử: đúng.
+Áp: tuổi tính theo năm tuổi tròn trên hồ sơ điện tử. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR; lấy tại thời điểm khám dùng thuốc. Không đổi “>= 18 tuổi” thành “trên 18”.
+
+2. Cỡ sỏi làm tròn đến 0,1 mm: đúng.
+Áp: cỡ sỏi làm tròn đến 0,1 mm. Giữ cách đo kích thước lớn nhất trên CT. Giữ lời cũ “kth dưới 10mm” và lời “sỏi >10 ví dụ 10,1 cũng loại”. Sỏi đúng 10 mm thì nhận. Không đổi “dưới 10 mm” thành “≤ 10 mm”.
+
+3. Nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
+Áp: khi hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
+
+5. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh.
+Áp: xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Cách xử lý khi kết luận không rõ chưa được nói; không tự đặt.
+
+7. Ranh giới tiến cứu và hồi cứu: từ 2025 đến 12/2026 là hồi cứu; từ 01/2027 là tiến cứu.
+Ghi đúng cách chủ nhiệm viết. Không tự thêm ngày bắt đầu năm 2025 nếu chủ nhiệm không nêu.
+
+9. Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
+Áp: bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên. Không đổi mốc 30 viên thành 30 ngày lịch.
+
+### Đang chờ làm rõ, không tự diễn giải
+
+4. Chủ nhiệm viết: “lấy phim gần mốc 30 ngày nhất”.
+Mốc đã chốt trước đó là hết 30 viên. Chữ “1 tháng” và “30 ngày” chỉ là tên của mốc 30 viên, không đổi thành 30 ngày lịch. Không khóa câu này thành quy tắc 30 ngày lịch. Điểm này đang chờ làm rõ.
+
+6. Chủ nhiệm trả lời: “Chưa hiểu câu hỏi”.
+Giữ TODO. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng thuốc đến ngày chụp, hay cách khác.
+
+8. Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa.
+Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa là đã thu thập biến cố không dẫn đến dừng. Ghi nguyên văn và để mở.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
-- Cách tính năm tuổi tròn: chủ nhiệm chưa nói. `TODO: Cần người dùng cung cấp`. Không tự chọn.
-- Cách làm tròn cỡ sỏi ngoài ví dụ 10,1 đã nói: `TODO: Cần người dùng cung cấp`. Không tự đặt.
+- Chọn phim khi có nhiều phim: chủ nhiệm viết “lấy phim gần mốc 30 ngày nhất”. Đang chờ làm rõ. Không khóa thành quy tắc 30 ngày lịch.
+- Cách tính thời gian đến CT: chủ nhiệm trả lời “Chưa hiểu câu hỏi”. `TODO: Cần người dùng cung cấp`. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng thuốc đến ngày chụp, hay cách khác.
+- Biến cố bất lợi không dẫn đến dừng: chủ nhiệm trả lời “Có” và nêu ví dụ đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Đang chờ làm rõ. Không khóa là đã thu thập biến cố không dẫn đến dừng.
+- Cách xử lý khi kết luận phim không rõ: `TODO: Cần người dùng cung cấp`. Không tự đặt.
+- Ngày bắt đầu năm 2025 của phần hồi cứu: chủ nhiệm không nêu. Không tự thêm.
 - Thủ thuật không khớp ba mục “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”: còn mở, không tự xếp.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
-- Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
 - Các TODO đo lường khác chưa được hỏi vẫn giữ.
 
 Các nguồn đề xuất không đưa vào `library.bib`. Nguồn KDIGO cũng chưa đưa vào `library.bib`.
@@ -290,7 +327,7 @@ Cách đo: gán một mã cho mỗi người bệnh khi vào nghiên cứu. Quy 
 
 Định nghĩa: người bệnh thuộc phần tiến cứu hay phần hồi cứu của thiết kế đã chốt.
 
-Cách đo: ghi theo thời điểm thu nhận so với lúc bắt đầu điều trị. Ranh giới ngày để xếp tiến cứu hay hồi cứu: `TODO: Cần người dùng cung cấp`.
+Cách đo: ghi theo thời điểm thu nhận so với lúc bắt đầu điều trị. Lời chủ nhiệm về ranh giới, ghi đúng cách viết: từ 2025 đến 12/2026 là hồi cứu; từ 01/2027 là tiến cứu. Không tự thêm ngày bắt đầu năm 2025.
 
 Lời chủ nhiệm về hồi cứu trước đó, ghi nguyên văn ý: BN có bằng chứng sỏi niệu quản đoạn xa được xác nhận bằng CT + điều trị thuốc có tamsulosin theo phác đồ trên, được xác nhận đã hết sỏi niệu quản bằng CT hệ tiết niệu sau khi dùng thuốc 1 tháng hoặc sau thời điểm BN tiểu ra sỏi.
 
@@ -302,7 +339,7 @@ Quyết định mới, ghi nguyên văn ý: cả hồi cứu và tiến cứu m�
 
 Định nghĩa: ngày người bệnh bắt đầu dùng điều trị nội khoa để hỗ trợ đào thải sỏi niệu quản đoạn xa.
 
-Cách đo: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nguồn ngày khi hồ sơ và phiếu không khớp: `TODO: Cần người dùng cung cấp`.
+Cách đo: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc.
 
 Lời chủ nhiệm về mốc 1 tháng, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc.
 
@@ -332,7 +369,9 @@ Lời chủ nhiệm, ghi nguyên văn: “Tuổi tính trên emr, sỏi >10 ví 
 
 Lời chủ nhiệm, ghi câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào? Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”.
 
-Cách đo: chỉ tính người >= 18 tuổi. Không đổi “>= 18 tuổi” thành “trên 18”. Tuổi tính trên EMR. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Không tự chọn cách tính năm tuổi tròn: `TODO: Cần người dùng cung cấp`. Câu nháp trước đó “lúc bắt đầu điều trị nội khoa” không thay lời chủ nhiệm vừa nói.
+Lời chủ nhiệm, ghi: Tuổi tính theo năm tuổi tròn trên hồ sơ điện tử: đúng.
+
+Cách đo: chỉ tính người >= 18 tuổi. Không đổi “>= 18 tuổi” thành “trên 18”. Tuổi tính trên EMR. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Tuổi tính theo năm tuổi tròn trên hồ sơ điện tử. Câu nháp trước đó “lúc bắt đầu điều trị nội khoa” không thay lời đã chốt về thời điểm khám dùng thuốc.
 
 ### Giới
 
@@ -366,7 +405,7 @@ Lời chủ nhiệm về ngưỡng cỡ, ghi nguyên văn ý: Sỏi: kth dưới
 
 Lời chủ nhiệm, ghi nguyên văn: “Tuổi tính trên emr, sỏi >10 ví dụ 10,1 cung. Loại”
 
-Cách đo: lấy kích thước lớn nhất trên CT. Nếu BN sỏi nhiều viên, dùng kích thước sỏi lớn nhất theo qui ước (kích thước lớn nhất). Giữ lời cũ “kth dưới 10mm”. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Lời mới: sỏi > 10, ví dụ 10,1, cũng loại. Chữ “cung” giữ đúng chữ đã viết; ý là cũng loại. Đơn vị ghi theo chữ chủ nhiệm viết trước đó: mm. Không tự đặt đơn vị khác. Câu đã hỏi: sỏi đúng 10 mm thì nhận hay loại? Chủ nhiệm trả lời: “Nhận”. Áp: sỏi đúng 10 mm thì nhận. Giữ nguyên văn lời cũ “kth dưới 10mm” và lời “sỏi >10 ví dụ 10,1 cũng loại”. Không đổi cách đo kích thước lớn nhất trên CT. Không tự đặt cách làm tròn ngoài ví dụ 10,1 đã nói. Không cắt nhóm cỡ khi trình bày phân bố nếu chủ nhiệm chưa yêu cầu.
+Cách đo: lấy kích thước lớn nhất trên CT. Nếu BN sỏi nhiều viên, dùng kích thước sỏi lớn nhất theo qui ước (kích thước lớn nhất). Giữ lời cũ “kth dưới 10mm”. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Lời mới: sỏi > 10, ví dụ 10,1, cũng loại. Chữ “cung” giữ đúng chữ đã viết; ý là cũng loại. Đơn vị ghi theo chữ chủ nhiệm viết trước đó: mm. Không tự đặt đơn vị khác. Câu đã hỏi: sỏi đúng 10 mm thì nhận hay loại? Chủ nhiệm trả lời: “Nhận”. Áp: sỏi đúng 10 mm thì nhận. Giữ nguyên văn lời cũ “kth dưới 10mm” và lời “sỏi >10 ví dụ 10,1 cũng loại”. Không đổi cách đo kích thước lớn nhất trên CT. Lời chủ nhiệm: Cỡ sỏi làm tròn đến 0,1 mm: đúng. Áp: cỡ sỏi làm tròn đến 0,1 mm. Không cắt nhóm cỡ khi trình bày phân bố nếu chủ nhiệm chưa yêu cầu.
 
 ### Phim chụp cắt lớp vi tính hệ tiết niệu lúc vào
 
@@ -394,7 +433,7 @@ Quyết định mới: cả hồi cứu và tiến cứu mà không có CT cũng
 
 Định nghĩa: ngày của phim chụp cắt lớp vi tính hệ tiết niệu ghi không còn sỏi niệu quản đoạn xa chỉ điểm.
 
-Cách đo theo kết cục đã khóa và lời đã ghi: lấy ngày trên phiếu kết quả chụp. Ngày người bệnh báo sỏi đã ra không thay ngày CT. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, chọn phim nào: `TODO: Cần người dùng cung cấp`.
+Cách đo theo kết cục đã khóa và lời đã ghi: lấy ngày trên phiếu kết quả chụp. Ngày người bệnh báo sỏi đã ra không thay ngày CT. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, chủ nhiệm viết: “lấy phim gần mốc 30 ngày nhất”. Điểm này đang chờ làm rõ. Mốc đã chốt là hết 30 viên. Chữ “1 tháng” và “30 ngày” chỉ là tên của mốc 30 viên. Không khóa câu này thành quy tắc 30 ngày lịch.
 
 Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CLVT để xác nhận. Ngày xác nhận vẫn là ngày CT.
 
@@ -402,7 +441,7 @@ Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CLVT để xác
 
 Định nghĩa: trên phim trong cửa sổ đã chốt, sỏi niệu quản đoạn xa chỉ điểm còn hay không còn.
 
-Cách đo: đọc kết luận phim. Người đọc phim và cách xử lý khi kết luận không rõ: `TODO: Cần người dùng cung cấp`. Chỉ ghi hết sỏi khi phim xác nhận không còn sỏi chỉ điểm. Lời đã ghi: chỉ xác nhận đã sạch sỏi bằng CT.
+Cách đo: đọc kết luận phim. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Cách xử lý khi kết luận không rõ: `TODO: Cần người dùng cung cấp`. Chỉ ghi hết sỏi khi phim xác nhận không còn sỏi chỉ điểm. Lời đã ghi: chỉ xác nhận đã sạch sỏi bằng CT.
 
 ### Mất theo dõi
 
@@ -424,7 +463,7 @@ Cách đo: ghi có đái ra sỏi hay không và ngày nếu có. Biến này kh
 
 Câu đã hỏi: hết sỏi được xác nhận bằng CT sau khi hết 30 viên, và chữ “1 tháng” chỉ còn là cách gọi của mốc đó. Chủ nhiệm trả lời: Đúng.
 
-Cách đo: đạt chỉ khi có phim và phim ghi hết sỏi. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên: hết sỏi được xác nhận bằng CT sau khi hết 30 viên. Chữ “1 tháng” được hiểu là cách gọi của mốc đó. Ngày đái ra sỏi không xác nhận hết sỏi, chỉ CT. Trạng thái đái ra sỏi không dùng để đánh giá kết cục. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
+Cách đo: đạt chỉ khi có phim và phim ghi hết sỏi. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Cách đo mốc đã được chủ nhiệm xác nhận theo 30 viên: hết sỏi được xác nhận bằng CT sau khi hết 30 viên. Chữ “1 tháng” được hiểu là cách gọi của mốc đó. Ngày đái ra sỏi không xác nhận hết sỏi, chỉ CT. Trạng thái đái ra sỏi không dùng để đánh giá kết cục. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Bệnh viện có hẹn được CT hệ tiết niệu sau khi hết 30 viên: có.
 
 Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Người bị loại vì không có CT không vào mẫu phân tích kết cục.
 
@@ -432,7 +471,7 @@ Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên 
 
 Định nghĩa: số ngày từ thời điểm NB khám được cho dùng thuốc đến ngày chụp cắt lớp vi tính xác nhận hết sỏi.
 
-Cách đo: hiệu hai ngày đã ghi. Chỉ tính ở người đạt kết cục chính. Cách tính ngày đầu và ngày cuối: `TODO: Cần người dùng cung cấp`. Ngày xác nhận là ngày CT, không phải ngày đái ra sỏi.
+Cách đo: hiệu hai ngày đã ghi. Chỉ tính ở người đạt kết cục chính. Câu hỏi gốc: thời gian đến CT tính từ ngày khám dùng thuốc đến ngày chụp, hay cách khác. Chủ nhiệm trả lời: “Chưa hiểu câu hỏi”. Cách tính ngày đầu và ngày cuối còn `TODO: Cần người dùng cung cấp`. Ngày xác nhận là ngày CT, không phải ngày đái ra sỏi.
 
 ### Can thiệp lấy sỏi trong 1 tháng
 
@@ -528,7 +567,7 @@ Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhi�
 
 Định nghĩa: biến cố bất lợi được ghi trong thời gian điều trị, không nhất thiết làm dừng điều trị nội khoa.
 
-Cách đo: chỉ thu nếu chủ nhiệm xác nhận phần tính an toàn gồm cả nhóm này. Danh mục và cách ghi: `TODO: Cần người dùng cung cấp`.
+Cách đo: chỉ thu nếu chủ nhiệm xác nhận phần tính an toàn gồm cả nhóm này. Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa là đã thu thập biến cố không dẫn đến dừng. Ghi nguyên văn và để mở. Danh mục và cách ghi biến cố không dẫn đến dừng: `TODO: Cần người dùng cung cấp`.
 
 ### Creatinin máu nếu có
 
@@ -572,7 +611,7 @@ Câu hỏi bảng trả lời: Có bao nhiêu người bệnh vào phần tiến
 
 Biến dùng: nhánh nghiên cứu; dùng thuốc đúng phác đồ; có phim CT trong 1 tháng.
 
-Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Chỉ tính người >= 18 tuổi. Tuổi tính trên EMR; lấy tại thời điểm khám dùng thuốc. Cách tính năm tuổi tròn còn TODO. Giữ lời cũ: chỉ tính sỏi kích thước dưới 10 mm theo kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
+Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Chỉ tính người >= 18 tuổi. Tuổi tính trên EMR; lấy tại thời điểm khám dùng thuốc; tính theo năm tuổi tròn. Từ 2025 đến 12/2026 là hồi cứu; từ 01/2027 là tiến cứu. Không tự thêm ngày bắt đầu năm 2025. Nếu hồ sơ và phiếu phát thuốc ghi khác ngày, ngày bắt đầu là ngày dùng thuốc. Giữ lời cũ: chỉ tính sỏi kích thước dưới 10 mm theo kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
 
 Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh không được tính vì tuổi không phải >= 18; số người bệnh bị loại vì sỏi > 10, ví dụ 10,1; số người bệnh có sỏi đúng 10 mm được nhận; số người bệnh có chỉ định ngoại khoa nhưng không muốn mổ và vẫn được tuyển; số người bệnh thuộc mẫu đánh giá kết quả.
 
@@ -586,7 +625,7 @@ Biến dùng: tuổi; giới; sỏi niệu quản đoạn xa lúc vào; bên có
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả.
 
-Chỉ số: phân bố tuổi ở người >= 18 tuổi, tuổi tính trên EMR, lấy tại thời điểm khám dùng thuốc; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Giữ lời “kth dưới 10mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này. Cách tính năm tuổi tròn còn TODO. Cách làm tròn ngoài ví dụ 10,1 còn TODO.
+Chỉ số: phân bố tuổi ở người >= 18 tuổi, tuổi tính trên EMR, lấy tại thời điểm khám dùng thuốc, theo năm tuổi tròn; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang, làm tròn đến 0,1 mm. Giữ lời “kth dưới 10mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này.
 
 ### Bảng nội bộ 3
 
@@ -598,7 +637,7 @@ Biến dùng: có phim trong 1 tháng; kết quả chụp trong 1 tháng; xác n
 
 Mẫu số: người bệnh có CT và vào nghiên cứu. Người không có CT đã bị loại khỏi nghiên cứu.
 
-Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi; số và tỷ lệ người bệnh còn sỏi trên phim. Trình bày riêng phần tiến cứu và phần hồi cứu. Ngày đái ra sỏi không xác nhận hết sỏi.
+Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi; số và tỷ lệ người bệnh còn sỏi trên phim. Xác nhận hết sỏi bằng kết luận của bác sĩ chẩn đoán hình ảnh. Trình bày riêng phần tiến cứu và phần hồi cứu. Ngày đái ra sỏi không xác nhận hết sỏi. Nếu có nhiều phim, lời “lấy phim gần mốc 30 ngày nhất” đang chờ làm rõ; không khóa thành quy tắc 30 ngày lịch.
 
 ### Bảng nội bộ 4
 
@@ -622,7 +661,7 @@ Biến dùng: ngày bắt đầu điều trị nội khoa; ngày chụp xác nh�
 
 Mẫu số: người bệnh đã được xác nhận hết sỏi.
 
-Chỉ số: các chỉ số thời gian theo cách trình bày biến định lượng sẽ chọn khi có dữ liệu. Đơn vị là ngày.
+Chỉ số: các chỉ số thời gian theo cách trình bày biến định lượng sẽ chọn khi có dữ liệu. Đơn vị là ngày. Cách tính ngày đầu và ngày cuối còn TODO vì chủ nhiệm trả lời “Chưa hiểu câu hỏi”.
 
 ### Bảng nội bộ 6
 
@@ -672,7 +711,7 @@ Mẫu số: người bệnh bắt đầu điều trị nội khoa và có CT.
 
 Chỉ số: số người bệnh có biến cố bất lợi đã ghi; loại biến cố sau khi có danh mục.
 
-Bảng này chỉ giữ nếu chủ nhiệm xác nhận phần tính an toàn gồm cả biến cố không làm dừng điều trị.
+Chủ nhiệm trả lời “Có” và nêu ví dụ: đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Các ví dụ này là lý do dừng hoặc không tiếp tục điều trị, không phải biến cố bất lợi không dẫn đến dừng. Không khóa bảng này là đã thu thập biến cố không dẫn đến dừng. Điểm này đang chờ làm rõ.
 
 ### Bảng nội bộ 10
 
@@ -691,10 +730,10 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
 3. Hòa điểm a và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-4. Xác nhận có thu biến cố bất lợi khác hay không.
+4. Biến cố bất lợi không dẫn đến dừng: chủ nhiệm trả lời “Có” và nêu ví dụ đau quá mức, NKTN, bệnh nhân không muốn điều trị nội khoa. Đang chờ làm rõ. Không khóa là đã thu thập biến cố không dẫn đến dừng.
 5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
-6. Cách tính năm tuổi tròn còn TODO.
-7. Cách làm tròn ngoài ví dụ 10,1 còn TODO.
+6. Chọn phim khi có nhiều phim: lời “lấy phim gần mốc 30 ngày nhất” đang chờ làm rõ. Không khóa thành quy tắc 30 ngày lịch.
+7. Thời gian đến CT: chủ nhiệm trả lời “Chưa hiểu câu hỏi”. Câu hỏi gốc còn TODO.
 8. Thủ thuật không khớp ba mục danh mục chủ nhiệm đưa ra: còn mở, không tự xếp.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T30`
+`A-T31`
 
 ## Phase
 
@@ -14,13 +14,14 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi câu hỏi và câu trả lời về ngày lấy tuổi trên hồ sơ điện tử. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR. Không tự chọn cách tính năm tuổi tròn.
+Ghi đúng lời chủ nhiệm về các mục đo lường còn lại. Phần đã rõ ghi là đã chốt. Phần chưa rõ chỉ ghi là đang chờ làm rõ. Không tự diễn giải. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Tự chọn cách tính năm tuổi tròn
-- Đổi “>= 18 tuổi” thành “trên 18”
-- Đổi nguồn tuổi khỏi EMR
+- Tự diễn giải lời chưa rõ
+- Khóa “lấy phim gần mốc 30 ngày nhất” thành quy tắc 30 ngày lịch
+- Tự thêm ngày bắt đầu năm 2025
+- Khóa thu thập biến cố không dẫn đến dừng
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -29,8 +30,11 @@ Ghi câu hỏi và câu trả lời về ngày lấy tuổi trên hồ sơ đi�
 
 ## Còn chờ chủ nhiệm
 
-- Cách tính năm tuổi tròn
-- Cách làm tròn ngoài ví dụ 10,1
+- Chọn phim khi có nhiều phim
+- Cách tính thời gian đến CT
+- Biến cố bất lợi không dẫn đến dừng
+- Cách xử lý khi kết luận phim không rõ
+- Ngày bắt đầu năm 2025 nếu cần
 - Thủ thuật không khớp ba mục
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
