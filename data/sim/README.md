@@ -70,3 +70,19 @@ Giữ nguyên `tamsulosin-sim-v1.0.csv` đến `tamsulosin-sim-v1.3.csv`. Không
 python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010105 --n 20 \
   --out data/sim/tamsulosin-sim-v1.5.csv
 ```
+
+## LOCK-SIM C-T18
+
+- Script: `analysis/scripts/generate_sim_tamsulosin.py`
+- File khóa: `data/sim/tamsulosin-sim-v1.6.csv`
+- Dictionary: `var-v1.5`
+- Seed mới: `2027010118`
+- `n_sim`: `20` — **không phải cỡ mẫu nghiên cứu**
+- Nhãn `SIM`
+- Giữ các quy tắc CT xác nhận đào thải, quy tắc A × B, creatinin và Voltaren như bản khóa trước.
+- Thêm biến đoạn sỏi lúc chọn: `doan_chau` hoặc `doan_sat_bang_quang` (đều thuộc nhóm đoạn xa).
+
+```sh
+python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010118 --n 20 \
+  --out data/sim/tamsulosin-sim-v1.6.csv
+```

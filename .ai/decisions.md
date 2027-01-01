@@ -912,3 +912,29 @@ Chủ nhiệm chốt triển khai kế hoạch làm lại biến số và bộ b
 
 Khi chủ nhiệm đổi thuật ngữ, đổi danh mục bảng gọn, hoặc thay quy tắc Voltaren/CT xác nhận.
 
+## ADR-040 — Tách LV-1 và thêm so sánh tỷ lệ đào thải theo nhóm trên SIM
+
+- ID: `ADR-040`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm yêu cầu tách riêng bảng đặc điểm người bệnh và bảng đặc điểm sỏi, bổ sung biến đoạn sỏi lúc chọn, và thêm bảng so sánh tỷ lệ đào thải theo nhóm khi trình bày bản SIM.
+
+### Phương án được chọn
+
+- Tách LV-1 thành hai bảng: đặc điểm người bệnh và đặc điểm sỏi.
+- Thêm biến `doan_soi_luc_chon` với hai mức `doan_chau` và `doan_sat_bang_quang`.
+- Sinh khóa mới `var-v1.5` / `sim-v1.6`, giữ lịch sử `sim-v1.5`.
+- Thêm một bảng so sánh tỷ lệ đào thải theo giới, đoạn sỏi lúc chọn, và tầng đường kính lớn nhất; báo giá trị p tham khảo trên dữ liệu SIM, ghi rõ kiểm định dùng và giới hạn cỡ mẫu nhỏ.
+
+### Hệ quả
+
+- Bộ xem thử LV có thêm bảng so sánh theo nhóm nhưng vẫn gắn nhãn SIM và cảnh báo không kết luận nghiên cứu thật.
+- Phase C tiếp tục mở; không mở D/E.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi danh mục bảng hoặc quyết định bỏ/đổi bảng so sánh theo nhóm.
+

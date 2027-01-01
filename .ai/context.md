@@ -57,6 +57,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T16: Chủ nhiệm chọn triển khai kế hoạch làm lại bộ biến và bảng. Mở khóa, đổi thuật ngữ sang "đào thải sỏi", đổi tên biến kỹ thuật, khóa `var-v1.4` và `sim-v1.5`, phân tích lại và xuất bộ xem thử LV-1 đến LV-7. Giữ `sim-v1.0`–`v1.4` và bảy tiêu đề đã duyệt. Mọi số mới nhãn SIM. Không đóng phase C. Không mở Phase D/E.
 - C-T17: Chủ nhiệm yêu cầu chỉnh cách trình bày bộ bảng `sim-v1.5`: thêm `(n = …)` ở cuối tiêu đề LV, bỏ cột `n`, nhóm các hàng cùng nội dung. Không đổi số liệu SIM, không sinh lại CSV, giữ khóa `var-v1.4` và `sim-v1.5`. Không đóng phase C. Không mở Phase D/E.
 - C-T18: Chủ nhiệm yêu cầu rút gọn nội dung bảng `sim-v1.5`, chỉ giữ chỉ số có ý nghĩa; bỏ hàng lặp và hàng kỹ thuật khỏi bảng chính, chuyển phần kỹ thuật vào chú thích. Giữ `(n = …)` ở tiêu đề, bỏ cột `n`, giữ thuật ngữ "đào thải sỏi". Không đổi CSV và không đổi khóa. Không đóng phase C. Không mở Phase D/E.
+- C-T19: Chủ nhiệm chốt tách LV-1 thành hai bảng, đổi tiêu đề LV-3, thêm biến đoạn sỏi lúc chọn, sinh SIM mới có nhãn và thêm bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM. Giữ Phase C mở, không mở D/E.
 
 ## Ngoài phạm vi
 

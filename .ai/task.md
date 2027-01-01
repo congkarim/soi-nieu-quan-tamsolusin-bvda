@@ -2,7 +2,7 @@
 
 ## ID
 
-`C-T18`
+`C-T19`
 
 ## Phase
 
@@ -14,7 +14,7 @@ C — Biến số & dữ liệu
 
 ## Mục tiêu
 
-Rút gọn nội dung bảng LV trên `sim-v1.5`, chỉ giữ chỉ số có ý nghĩa theo yêu cầu chủ nhiệm; giữ `(n = …)` ở tiêu đề, bỏ cột `n`, giữ chữ "đào thải sỏi". Không đổi CSV.
+Chốt bộ bảng theo yêu cầu mới: đổi tiêu đề LV-3, tách LV-1 thành hai bảng, thêm biến đoạn sỏi lúc chọn, sinh SIM mới có nhãn và thêm bảng so sánh tỷ lệ đào thải theo nhóm có giá trị p tham khảo trên dữ liệu SIM.
 
 ## Ngoài phạm vi
 
@@ -22,5 +22,4 @@ Rút gọn nội dung bảng LV trên `sim-v1.5`, chỉ giữ chỉ số có ý 
 - Mở Phase D/E
 - Viết chương
 - Dữ liệu thật
-- p-value
 - Merge PR

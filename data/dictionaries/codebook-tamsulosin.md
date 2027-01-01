@@ -1,4 +1,4 @@
-# Codebook biến số — C-T16
+# Codebook biến số — C-T18
 
 Trạng thái: `CONFIRMED`. Chủ nhiệm xác nhận quy tắc đo sỏi ngày `2026-12-31`. Chủ nhiệm chốt định nghĩa sỏi đã ra chỉ khi CT xác nhận ngày `2026-12-31`. Chủ nhiệm chốt bên sỏi, creatinin và Voltaren ngày `2027-01-01`. Giữ biến C-T9 còn dùng được. Giữ `ngay_bao_soi_ra`. Giữ `dung_giam_dau_khi_dau`.
 
@@ -34,6 +34,7 @@ Không có nhóm so sánh. Không kiểm định so sánh. Không ghi mức ý n
 | `tuoi_nam` | Tuổi theo năm tròn | số nguyên | Trên 18; năm tròn |
 | `gioi` | Giới | `nam` / `nu` | Mã đã xác nhận |
 | `ben_soi` | Bên sỏi lúc chọn | `trai` / `phai` | Chỉ trái hoặc phải trên CT lúc chọn |
+| `doan_soi_luc_chon` | Đoạn sỏi lúc chọn | `doan_chau` / `doan_sat_bang_quang` | Đoạn xa gồm đoạn chậu và đoạn sát bàng quang |
 | `soi_nq_doan_xa` | Sỏi niệu quản đoạn xa lúc chọn | 0/1 | Đối tượng đã xác nhận |
 | `kich_thuoc_ct_luc_chon_nguyen_ban` | Kích thước CT lúc chọn nguyên bản | chuỗi | Giữ nguyên văn để đối chiếu |
 | `chieu_dai_soi_luc_chon_mm` | Chiều dài sỏi lúc chọn, mm | số | A × B thì số lớn hơn; một kích thước thì trống |
@@ -87,4 +88,5 @@ Không có nhóm so sánh. Không kiểm định so sánh. Không ghi mức ý n
 - Sỏi đã ra: số lượng và tỷ lệ.
 - Sỏi chưa ra: thay đổi đoạn gần–đoạn xa và thay đổi đường kính lớn nhất.
 - Biến định lượng: trung bình và độ lệch chuẩn, hoặc trung vị nếu biểu đồ lệch hoặc hai đỉnh.
-- Không kiểm định so sánh. Không p-value.
+- Bảng mô tả chính không kiểm định so sánh.
+- Bảng so sánh tỷ lệ đào thải theo nhóm trên dữ liệu SIM có p-value tham khảo; không dùng để kết luận nghiên cứu thật.

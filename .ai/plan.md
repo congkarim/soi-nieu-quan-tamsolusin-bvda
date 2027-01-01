@@ -1,39 +1,38 @@
-# Plan — C-T18
+# Plan — C-T19
 
 ## Mục tiêu
 
-Rút gọn nội dung bộ bảng LV từ bundle `sim-v1.5` theo góp ý chủ nhiệm, chỉ giữ chỉ số có ý nghĩa; vẫn giữ `(n = …)` ở tiêu đề và bỏ cột `n`. Giữ khóa hiện tại `var-v1.4` và `sim-v1.5`. Phase C vẫn `DOING`.
+Cập nhật bộ biến và bảng theo yêu cầu mới: thêm đoạn sỏi lúc chọn, sinh SIM mới `sim-v1.6`, tách LV-1, đổi tiêu đề LV-3, và bổ sung bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM. Phase C vẫn `DOING`.
 
 ## Phạm vi
 
-- Script phân tích bảng LV và các file báo cáo xem thử liên quan
-- Bundle `analysis/outputs/sim-v1.5/` và bộ xem thử LV-1 đến LV-7
+- Dictionary + script sinh SIM + script phân tích bảng LV và báo cáo xem thử
+- Bundle `analysis/outputs/sim-v1.6/` và bộ xem thử LV
 
 ## Ngoài phạm vi
 
-Đóng phase C; mở D/E; viết chương; dữ liệu thật; p-value; đổi CSV SIM; merge PR.
+Đóng phase C; mở D/E; viết chương; dữ liệu thật; merge PR.
 
 ## Dữ kiện khóa lúc bắt đầu
 
 - `active_phase` C; Phase C `DOING`
-- LOCK-VAR `var-v1.4`; LOCK-SIM `sim-v1.5`; LOCK-REAL OPEN
-- Binding SIM / `sim-v1.5`
+- LOCK-VAR `var-v1.5`; LOCK-SIM `sim-v1.6`; LOCK-REAL OPEN
+- Binding SIM / `sim-v1.6`
 
 ## PLAN-FIRST
 
-Phase chính: C. Agent: C3 phân tích trình bày bảng.
+Phase chính: C. Agent: C1 dictionary, C2 sinh SIM, C3 phân tích bảng.
 
 Định nghĩa đã chốt:
 
-- Tiêu đề bảy bảng LV giữ nguyên phần đã duyệt, thêm hậu tố `(n = …)`.
+- Tiêu đề bảng LV giữ phần đã duyệt và thêm hậu tố `(n = …)`.
 - Bỏ cột `n` trong bảng LV.
-- Lọc bỏ hàng lặp/hàng kỹ thuật trong bộ gọn, dồn phần kỹ thuật vào chú thích.
-- Giữ các chỉ số chính: LV-1 đặc điểm nền; LV-2 chiều rộng; LV-3 tamsulosin/giảm đau/Voltaren; LV-4 đào thải chính; LV-5 số ngày và mốc tích lũy; LV-6 vị trí và biến thiên kích thước chưa ra; LV-7 theo dõi chung và creatinin CT kết cục.
-
-Không thay đổi dữ liệu SIM và không sinh lại CSV nếu chỉ đổi trình bày.
+- Tách LV-1 thành bảng đặc điểm người bệnh và bảng đặc điểm sỏi.
+- Thêm biến đoạn sỏi lúc chọn: đoạn chậu hoặc đoạn sát bàng quang.
+- Giữ các bảng rút gọn, thêm một bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM.
 
 ## Kiểm tra
 
-- Checksum khóa giữ nguyên
+- Checksum khóa cập nhật theo var-v1.5 và sim-v1.6
 - `check_state.py`, provenance, `check_results_tables.py`
-- Bộ xem thử LV dùng `sim-v1.5`, nhãn SIM, bảy tiêu đề đã duyệt + hậu tố mẫu số, bảng gọn theo chỉ số có ý nghĩa
+- Bộ xem thử LV dùng `sim-v1.6`, nhãn SIM, tiêu đề có hậu tố mẫu số, có bảng so sánh theo nhóm

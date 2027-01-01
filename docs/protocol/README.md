@@ -1,4 +1,4 @@
-<!-- provenance: phase=C profile=SIM data_version=sim-v1.5 locked=true synced=2027-01-01 -->
+<!-- provenance: phase=C profile=SIM data_version=sim-v1.6 locked=true synced=2027-01-01 -->
 # Protocol
 
 Thư mục đề cương / phương pháp. Điền từ Phase A (vấn đề & đề cương) của đề tài mới.

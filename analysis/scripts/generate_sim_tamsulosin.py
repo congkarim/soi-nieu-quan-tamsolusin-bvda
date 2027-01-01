@@ -7,8 +7,8 @@ không dùng để kết luận. CSV ghi vào data/sim/ và không commit.
 Không chạy phân tích, không tính p-value.
 
 Ví dụ:
-  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010105 --n 20 \\
-    --out data/sim/tamsulosin-sim-v1.5.csv
+  python3 analysis/scripts/generate_sim_tamsulosin.py --seed 2027010118 --n 20 \\
+    --out data/sim/tamsulosin-sim-v1.6.csv
 
 Không ghi đè sim-v1.0 đến sim-v1.4.
 """
@@ -26,7 +26,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DICT = ROOT / "data" / "dictionaries" / "bien-so-tamsulosin.yaml"
-DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.5.csv"
+DEFAULT_OUT = ROOT / "data" / "sim" / "tamsulosin-sim-v1.6.csv"
 SIM_LABEL = "SIM"
 PROTECTED_OUT = {
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.0.csv").resolve(),
@@ -34,6 +34,7 @@ PROTECTED_OUT = {
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.2.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.3.csv").resolve(),
     (ROOT / "data" / "sim" / "tamsulosin-sim-v1.4.csv").resolve(),
+    (ROOT / "data" / "sim" / "tamsulosin-sim-v1.5.csv").resolve(),
 }
 
 
@@ -99,6 +100,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
         size0 = float(size0_ct["max"])
         start = start0 + timedelta(days=int(rng.integers(0, 200)))
         side = str(rng.choice(["trai", "phai"]))
+        doan_luc_chon = str(rng.choice(["doan_chau", "doan_sat_bang_quang"]))
         # Khoảng giả định chỉ để thực hành cột SIM. Không phải giá trị Bệnh viện Đa khoa Đông Anh.
         # Không dùng để phân loại suy thận.
         creat0 = int(np.clip(np.rint(rng.normal(78, 12)), 45, 120))
@@ -153,6 +155,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
                 "tuoi_nam": age,
                 "gioi": sex,
                 "ben_soi": side,
+                "doan_soi_luc_chon": doan_luc_chon,
                 "soi_nq_doan_xa": 1,
                 "kich_thuoc_ct_luc_chon_nguyen_ban": size0_ct["nguyen_ban"],
                 "chieu_dai_soi_luc_chon_mm": size0_ct["dai"],
@@ -211,7 +214,7 @@ def generate_rows(seed: int, n: int) -> list[dict[str, object]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sinh CSV SIM thực hành trình bày")
-    ap.add_argument("--seed", type=int, default=2027010105)
+    ap.add_argument("--seed", type=int, default=2027010118)
     ap.add_argument(
         "--n",
         type=int,
