@@ -1,31 +1,25 @@
-# Plan — A-T29
+# Plan — A-T30
 
 ## Mục tiêu
 
-Hoàn tất ghi tuổi trên EMR và loại sỏi > 10 mm. Ghi câu chủ nhiệm trả lời “Nhận” về sỏi đúng 10 mm. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi câu chủ nhiệm trả lời về ngày lấy tuổi trên hồ sơ điện tử. Không tự điền. Không sửa dictionary. Không lập dàn ý.
 
 ## Phạm vi
 
-- Ghi nguyên văn lượt trước: “Tuổi tính trên emr, sỏi >10 ví dụ 10,1 cung. Loại”.
-- Chữ “cung” giữ đúng chữ đã viết; ý là cũng loại.
-- Tuổi tính trên EMR. Giữ chỉ tính >= 18 tuổi. Không chọn ngày lấy tuổi trên EMR.
-- Sỏi > 10, ví dụ 10,1, cũng loại. Giữ “kth dưới 10mm”.
-- Ghi câu đã hỏi: sỏi đúng 10 mm thì nhận hay loại?
-- Ghi câu trả lời: “Nhận”.
-- Áp: sỏi đúng 10 mm thì nhận.
-- Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”.
-- Không đổi cách đo kích thước lớn nhất trên CT.
-- Không đặt cách làm tròn ngoài ví dụ 10,1.
+- Ghi câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào?
+- Ghi câu trả lời: “Lấy tại thời điểm khám dùng thuốc”.
+- Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc.
+- Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR.
+- Không tự chọn cách tính năm tuổi tròn.
 
 ## Đã ghi
 
-- Lời nguyên văn tuổi EMR và sỏi > 10
-- Câu hỏi và câu trả lời về sỏi đúng 10 mm
-- Áp nhận sỏi đúng 10 mm
+- Câu hỏi và câu trả lời về ngày lấy tuổi trên EMR
+- Áp lấy tuổi tại thời điểm khám dùng thuốc
 
 ## Còn TODO
 
-- Ngày lấy tuổi trên EMR
+- Cách tính năm tuổi tròn
 - Cách làm tròn ngoài ví dụ 10,1
 - Thủ thuật không khớp ba mục
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”

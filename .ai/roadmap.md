@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T29; đã ghi tuổi tính trên EMR, loại sỏi > 10, và nhận sỏi đúng 10 mm; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T30; đã ghi tuổi trên EMR lấy tại thời điểm khám dùng thuốc; bước biến chưa đóng). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; bộ bảng chưa duyệt; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.5`). Khóa sim: `LOCKED` (`sim-v1.6`). Khóa real: `OPEN`. Chưa đánh `STALE` vì file protocol Phase A chưa đổi.
 
 ## Bảng các phase
@@ -74,7 +74,8 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T26 | Ghi danh mục chủ nhiệm đưa ra; stent JJ và kết cục còn mở | `DONE` / `HANDOFF` |
 | A-T27 | Ghi “Có tính”: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp | `DONE` / `HANDOFF` |
 | A-T28 | Ghi tuổi tính trên EMR và sỏi > 10 cũng loại; lúc đó sỏi đúng 10 mm còn mở | `DONE` / `HANDOFF` |
-| A-T29 | Ghi “Nhận”: sỏi đúng 10 mm thì nhận; bước biến chưa đóng | `DOING` |
+| A-T29 | Ghi “Nhận”: sỏi đúng 10 mm thì nhận; bước biến chưa đóng | `DONE` / `HANDOFF` |
+| A-T30 | Ghi “Lấy tại thời điểm khám dùng thuốc”: tuổi trên EMR lấy tại mốc đó; bước biến chưa đóng | `DOING` |
 
 ## Task Phase B
 
@@ -185,3 +186,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-01`: A-T27 ghi câu đã hỏi: đặt stent JJ mà chưa lấy sỏi có tính vào kết cục cần can thiệp lấy sỏi không? Chủ nhiệm trả lời: “Có tính”. Áp: đặt stent JJ mà chưa lấy sỏi vẫn tính vào kết cục cần can thiệp. Giữ danh mục đã ghi. Không tự thêm thủ thuật khác. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T28 ghi nguyên văn: “Tuổi tính trên emr, sỏi >10 ví dụ 10,1 cung. Loại”. Chữ “cung” giữ đúng chữ đã viết; ý là cũng loại. Tuổi tính trên EMR; giữ chỉ tính >= 18; không chọn ngày tính tuổi. Sỏi > 10, ví dụ 10,1, cũng loại; giữ “kth dưới 10mm”; lúc đó sỏi đúng 10 mm còn mở; không đặt cách làm tròn ngoài ví dụ 10,1. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
 - `2027-01-01`: A-T29 ghi câu đã hỏi: sỏi đúng 10 mm thì nhận hay loại? Chủ nhiệm trả lời: “Nhận”. Áp: sỏi đúng 10 mm thì nhận. Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”. Không đổi cách đo kích thước lớn nhất trên CT. Ngày lấy tuổi trên EMR và cách làm tròn ngoài ví dụ 10,1 còn TODO. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.
+- `2027-01-01`: A-T30 ghi câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào? Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR. Không tự chọn cách tính năm tuổi tròn. Bước biến chưa đóng. Chưa sửa dictionary, SIM, bảng, `library.bib`, protocol. Chưa lập dàn ý. Chưa đánh STALE.

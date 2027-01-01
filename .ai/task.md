@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T29`
+`A-T30`
 
 ## Phase
 
@@ -14,14 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Hoàn tất ghi tuổi trên EMR và loại sỏi > 10 mm nếu chưa xong. Ghi câu hỏi và câu trả lời về sỏi đúng 10 mm. Áp: sỏi đúng 10 mm thì nhận. Giữ nguyên văn lời cũ. Không đổi cách đo kích thước lớn nhất trên CT.
+Ghi câu hỏi và câu trả lời về ngày lấy tuổi trên hồ sơ điện tử. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR. Không tự chọn cách tính năm tuổi tròn.
 
 ## Ngoài phạm vi
 
-- Tự chọn ngày lấy tuổi trên EMR
-- Tự đặt cách làm tròn ngoài ví dụ 10,1
-- Đổi “dưới 10 mm” thành “≤ 10 mm”
-- Đổi cách đo kích thước lớn nhất trên CT
+- Tự chọn cách tính năm tuổi tròn
+- Đổi “>= 18 tuổi” thành “trên 18”
+- Đổi nguồn tuổi khỏi EMR
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -30,7 +29,7 @@ Hoàn tất ghi tuổi trên EMR và loại sỏi > 10 mm nếu chưa xong. Ghi 
 
 ## Còn chờ chủ nhiệm
 
-- Ngày lấy tuổi trên EMR
+- Cách tính năm tuổi tròn
 - Cách làm tròn ngoài ví dụ 10,1
 - Thủ thuật không khớp ba mục
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”

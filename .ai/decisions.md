@@ -1750,6 +1750,44 @@ Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được t�
 
 Khi chủ nhiệm duyệt kế hoạch, nói ngày lấy tuổi trên EMR, nói cách làm tròn ngoài ví dụ 10,1, hoặc yêu cầu sửa dictionary.
 
+## ADR-064 — Tuổi trên EMR lấy tại thời điểm khám dùng thuốc
+
+- ID: `ADR-064`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời câu tuổi trên hồ sơ điện tử lấy tại ngày nào.
+
+### Phương án được chọn
+
+- Ghi đúng câu hỏi đã hỏi và câu trả lời vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào?
+- Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”.
+- Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc.
+- Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR.
+- Không đổi “>= 18 tuổi” thành “trên 18”.
+- Không tự chọn cách tính năm tuổi tròn.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã xác nhận câu hỏi. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T30.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Điểm ngày lấy tuổi trên EMR không còn mở.
+- Cách tính năm tuổi tròn còn TODO.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt kế hoạch, nói cách tính năm tuổi tròn, hoặc yêu cầu sửa dictionary.
+
 
 
 

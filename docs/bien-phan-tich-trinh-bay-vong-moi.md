@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, rồi sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên, sau khi chủ nhiệm trả lời hai điểm về tuyển chọn khi không muốn mổ và mốc 30 viên, sau khi chủ nhiệm trả lời câu can thiệp, sau khi chủ nhiệm trả lời “Đúng” cho câu về mốc xác nhận hết sỏi, sau khi chủ nhiệm trả lời câu hồi cứu chỉ nhận người dùng đúng phác đồ, sau khi chủ nhiệm trả lời ba mục về tuổi, cỡ sỏi và danh mục can thiệp, sau khi chủ nhiệm đưa danh mục can thiệp bằng lời riêng, sau khi chủ nhiệm trả lời “Có tính” cho câu đặt stent JJ mà chưa lấy sỏi, sau khi chủ nhiệm trả lời về tuổi trên EMR và sỏi trên 10, sau khi chủ nhiệm trả lời “Nhận” cho câu sỏi đúng 10 mm, rồi sau khi chủ nhiệm trả lời “Lấy tại thời điểm khám dùng thuốc” cho câu tuổi trên hồ sơ điện tử. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -247,11 +247,21 @@ Chủ nhiệm trả lời: “Nhận”.
 
 Áp: sỏi đúng 10 mm thì nhận. Giữ nguyên văn lời cũ “kth dưới 10mm” và lời “sỏi >10 ví dụ 10,1 cũng loại”. Không đổi cách đo kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”.
 
+## Câu hỏi đã hỏi ngày 2027-01-01 về ngày lấy tuổi trên hồ sơ điện tử
+
+Ghi đúng câu hỏi đã hỏi và câu trả lời. Không tự điền thêm.
+
+Câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào?
+
+Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”.
+
+Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Giữ lời cũ: chỉ tính >= 18 tuổi; tuổi tính trên EMR. Không đổi “>= 18 tuổi” thành “trên 18”. Không tự chọn cách tính năm tuổi tròn nếu chủ nhiệm chưa nói.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
-- Ngày tính tuổi: tuổi tính trên EMR, nhưng EMR chưa được nói là lấy tuổi lúc nào. `TODO: Cần người dùng cung cấp`. Không tự chọn mốc.
+- Cách tính năm tuổi tròn: chủ nhiệm chưa nói. `TODO: Cần người dùng cung cấp`. Không tự chọn.
 - Cách làm tròn cỡ sỏi ngoài ví dụ 10,1 đã nói: `TODO: Cần người dùng cung cấp`. Không tự đặt.
 - Thủ thuật không khớp ba mục “Mổ mở lấy sỏi; nội soi lấy sỏi; đặt stent JJ”: còn mở, không tự xếp.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
@@ -320,7 +330,9 @@ Lời chủ nhiệm, ghi nguyên văn ý: Tuổi: chỉ tính >= 18 tuổi
 
 Lời chủ nhiệm, ghi nguyên văn: “Tuổi tính trên emr, sỏi >10 ví dụ 10,1 cung. Loại”
 
-Cách đo: chỉ tính người >= 18 tuổi. Không đổi “>= 18 tuổi” thành “trên 18”. Tuổi tính trên EMR. EMR chưa được nói là lấy tuổi lúc nào: `TODO: Cần người dùng cung cấp`. Không tự chọn ngày tính tuổi. Câu nháp trước đó “lúc bắt đầu điều trị nội khoa” không phải ngày tính tuổi đã được chủ nhiệm nói, nên không khóa mốc đó.
+Lời chủ nhiệm, ghi câu đã hỏi: tuổi trên hồ sơ điện tử lấy tại ngày nào? Chủ nhiệm trả lời: “Lấy tại thời điểm khám dùng thuốc”.
+
+Cách đo: chỉ tính người >= 18 tuổi. Không đổi “>= 18 tuổi” thành “trên 18”. Tuổi tính trên EMR. Áp: tuổi trên EMR lấy tại thời điểm khám dùng thuốc. Không tự chọn cách tính năm tuổi tròn: `TODO: Cần người dùng cung cấp`. Câu nháp trước đó “lúc bắt đầu điều trị nội khoa” không thay lời chủ nhiệm vừa nói.
 
 ### Giới
 
@@ -560,7 +572,7 @@ Câu hỏi bảng trả lời: Có bao nhiêu người bệnh vào phần tiến
 
 Biến dùng: nhánh nghiên cứu; dùng thuốc đúng phác đồ; có phim CT trong 1 tháng.
 
-Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Chỉ tính người >= 18 tuổi. Tuổi tính trên EMR; ngày lấy tuổi trên EMR còn TODO. Giữ lời cũ: chỉ tính sỏi kích thước dưới 10 mm theo kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
+Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu. Chỉ tính người >= 18 tuổi. Tuổi tính trên EMR; lấy tại thời điểm khám dùng thuốc. Cách tính năm tuổi tròn còn TODO. Giữ lời cũ: chỉ tính sỏi kích thước dưới 10 mm theo kích thước lớn nhất trên CT. Không đổi “dưới 10 mm” thành “≤ 10 mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Giữ nguyên văn “kth dưới 10mm” và “sỏi >10 ví dụ 10,1 cũng loại”. Người có chỉ định ngoại khoa nhưng không muốn mổ, chấp nhận nguy cơ và đồng ý tham gia: vẫn tuyển vào nghiên cứu. Lời mới không đổi tiêu chuẩn loại sỏi hai bên.
 
 Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh không được tính vì tuổi không phải >= 18; số người bệnh bị loại vì sỏi > 10, ví dụ 10,1; số người bệnh có sỏi đúng 10 mm được nhận; số người bệnh có chỉ định ngoại khoa nhưng không muốn mổ và vẫn được tuyển; số người bệnh thuộc mẫu đánh giá kết quả.
 
@@ -574,7 +586,7 @@ Biến dùng: tuổi; giới; sỏi niệu quản đoạn xa lúc vào; bên có
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả.
 
-Chỉ số: phân bố tuổi ở người >= 18 tuổi, tuổi tính trên EMR; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Giữ lời “kth dưới 10mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này. Ngày lấy tuổi trên EMR còn TODO. Cách làm tròn ngoài ví dụ 10,1 còn TODO.
+Chỉ số: phân bố tuổi ở người >= 18 tuổi, tuổi tính trên EMR, lấy tại thời điểm khám dùng thuốc; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Giữ lời “kth dưới 10mm”. Sỏi > 10, ví dụ 10,1, cũng loại. Sỏi đúng 10 mm thì nhận. Xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này. Cách tính năm tuổi tròn còn TODO. Cách làm tròn ngoài ví dụ 10,1 còn TODO.
 
 ### Bảng nội bộ 3
 
@@ -681,7 +693,7 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 3. Hòa điểm a và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
 4. Xác nhận có thu biến cố bất lợi khác hay không.
 5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
-6. Ngày lấy tuổi trên EMR còn TODO.
+6. Cách tính năm tuổi tròn còn TODO.
 7. Cách làm tròn ngoài ví dụ 10,1 còn TODO.
 8. Thủ thuật không khớp ba mục danh mục chủ nhiệm đưa ra: còn mở, không tự xếp.
 
