@@ -804,3 +804,30 @@ Khi có dữ liệu thật với mô tả CT A × B hoặc một kích thước,
 
 Khi chủ nhiệm đổi lịch CT hoặc định nghĩa sỏi đã ra; không đổi im lặng.
 
+## ADR-036 — Tiêu đề và trình bày bộ gọn LV-1 đến LV-7
+
+- ID: `ADR-036`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Kiểm toán LV-1 đến LV-7 trên `sim-v1.3` không thấy lệch số. Chủ nhiệm duyệt tiêu đề đề xuất và sửa 12 lỗi trình bày bắt buộc B1–B12.
+
+### Phương án được chọn
+
+- Áp caption LV đã duyệt; giữ mã `Bảng LV-n` trên bản xem thử.
+- Sửa chú thích, cột, đơn vị mm, dấu trừ typographic trên LV-6, n/N hàng đếm LV-7.
+- Giữ nguyên số. Không đổi định nghĩa CT. Không đổi CSV hay dictionary.
+- Giữ hai KTC trung vị trên LV-1; chú thích khớp hai hàng đó.
+- Giữ một bảng LV-5; tách cột n người bệnh đã ra và cột số đã ra tích lũy.
+
+### Hệ quả
+
+- Bundle `sim-v1.3` và bộ xem thử cập nhật phần trình bày LV.
+- Không đóng phase C. Không mở Phase D/E. Không viết chương.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm đổi tiêu đề, đánh số chương, hoặc chọn tách bảng LV.
+

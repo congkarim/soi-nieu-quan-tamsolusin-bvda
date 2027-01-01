@@ -52,6 +52,7 @@ Quản lý toàn bộ quá trình xây dựng đề tài cơ sở theo AI Projec
 - C-T10: Sinh lại SIM `sim-v1.2` seed `2026123110`, n_sim=20 không phải cỡ mẫu. Giữ `sim-v1.0` và `sim-v1.1`. CT dạng A × B theo quy tắc đo. Phân tích trên đường kính lớn nhất. Lập kế hoạch bảng/biểu đồ chưa duyệt. Không đóng phase C. Không mở Phase D/E.
 - C-T11: Chủ nhiệm duyệt 18 bảng 3.1–3.18, 10 biểu đồ 3.1–3.10, thêm Bảng 3.19 mô tả chiều dài và chiều rộng CT. Phân tích vẫn dùng đường kính lớn nhất. Xuất bộ xem thử. Không đóng phase C. Không mở Phase D/E.
 - C-T12: Chủ nhiệm chốt sỏi đã ra chỉ khi CT xác nhận. Cập nhật đề cương, dictionary `var-v1.2`, sinh `sim-v1.3`, khóa lại, phân tích lại, xuất bộ xem thử LV-1 đến LV-7. Giữ `sim-v1.0`–`v1.2`. Không đóng phase C. Không mở Phase D/E.
+- C-T13: Chủ nhiệm duyệt tiêu đề LV-1 đến LV-7 và sửa trình bày B1–B12. Giữ nguyên số. Không đổi định nghĩa. Không đóng phase C. Không mở Phase D/E.
 
 ## Ngoài phạm vi
 

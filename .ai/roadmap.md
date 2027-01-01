@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **C**.
-- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T12; SIM `sim-v1.3`; định nghĩa sỏi đã ra chỉ khi CT xác nhận; bộ xem thử LV-1 đến LV-7). Phase D–F: `TODO`.
+- Phase A: `DONE` (A-T6; cổng đã đủ). Phase B: `DONE` (B-T7; cổng đóng theo chấp nhận của người dùng; tiếng Việt 3/30). Phase C: `DOING` (C-T13; SIM `sim-v1.3`; sửa trình bày bộ xem thử LV-1 đến LV-7). Phase D–F: `TODO`.
 - Khóa variables: `LOCKED` (`var-v1.2`). Khóa sim: `LOCKED` (`sim-v1.3`). Khóa real: `OPEN`.
 
 ## Bảng các phase
@@ -81,6 +81,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | C-T10 | Sinh lại SIM sim-v1.2; kế hoạch bảng/biểu đồ chưa duyệt | `DONE` / `HANDOFF` |
 | C-T11 | Áp dụng danh mục đã duyệt; thêm bảng hai chiều CT; xem thử | `DONE` / `HANDOFF` |
 | C-T12 | Áp dụng định nghĩa sỏi đã ra chỉ khi CT xác nhận; sinh sim-v1.3; xem thử LV | `DONE` / `HANDOFF` |
+| C-T13 | Áp tiêu đề LV đã duyệt; sửa trình bày B1–B12; giữ nguyên số | `DONE` / `HANDOFF` |
 
 ## Nhật ký
 
@@ -123,3 +124,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2026-12-31`: C-T10 sinh lại SIM `sim-v1.2` seed `2026123110`; giữ `sim-v1.0`/`sim-v1.1`; phân tích trên đường kính lớn nhất; kế hoạch bảng/biểu đồ chưa duyệt; phase C vẫn `DOING`.
 - `2026-12-31`: C-T11 áp dụng danh mục đã duyệt; thêm Bảng 3.19 chiều dài và chiều rộng CT; xuất bộ xem thử; phase C vẫn `DOING`.
 - `2026-12-31`: C-T12 áp dụng định nghĩa CT xác nhận; khóa `var-v1.2` / `sim-v1.3`; xuất bộ xem thử LV-1 đến LV-7; phase C vẫn `DOING`.
+- `2027-01-01`: C-T13 áp tiêu đề LV đã duyệt và sửa trình bày B1–B12; giữ nguyên số; phase C vẫn `DOING`.

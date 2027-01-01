@@ -4,21 +4,21 @@ Chú thích: Số liệu SIM / mô phỏng từ bộ `sim-v1.3`. n = {{VALUE:n_s
 
 ## LV-1. Đặc điểm lúc chọn
 
-Tên bảng theo đề xuất kiểm toán: tuổi và giới lúc chọn; đường kính lớn nhất của sỏi lúc chọn.
+Caption đã duyệt: Bảng LV-1. Tuổi, giới và đường kính lớn nhất của sỏi niệu quản đoạn xa lúc chọn vào nghiên cứu trên CT tiết niệu không cản quang.
 
 {{TABLE:LV-1}}
 
 Tuổi lúc chọn: {{VALUE:nen.tuoi_hien_thi}}. Giới nam {{VALUE:nen.nam_hien_thi}}; giới nữ {{VALUE:nen.nu_hien_thi}}. Đường kính lớn nhất lúc chọn: {{VALUE:nen.co_soi_hien_thi}}; KTC 95% trung vị {{VALUE:nen.co_soi_ktc95}}.
 
-## LV-2. Mô tả đo CT
+## LV-2. Cách ghi kích thước và chiều rộng
 
-Tên bảng theo đề xuất kiểm toán: chiều dài và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang. Bộ gọn nhấn mô tả nguyên bản và chiều rộng; khi A × B, chiều dài bằng đường kính lớn nhất.
+Caption đã duyệt: Bảng LV-2. Cách ghi kích thước và chiều rộng sỏi niệu quản đoạn xa trên CT tiết niệu không cản quang. Bảng đếm cách ghi A × B; khi A × B, chiều dài bằng đường kính lớn nhất.
 
 {{TABLE:LV-2}}
 
-## LV-3. Tuân thủ và giảm đau toàn mẫu
+## LV-3. Tuân thủ và giảm đau
 
-Tên bảng theo đề xuất kiểm toán: tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại và cách dùng tamsulosin 0,4 mg; dùng thuốc giảm đau khi đau trong thời gian dùng tamsulosin.
+Caption đã duyệt: Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau.
 
 {{TABLE:LV-3}}
 
@@ -26,7 +26,7 @@ Dùng giảm đau khi đau: {{VALUE:nen.giam_dau_hien_thi}}. Không dùng giảm
 
 ## LV-4. Sỏi đã ra khi CT xác nhận
 
-Tên bảng theo đề xuất kiểm toán: tỷ lệ sỏi niệu quản đoạn xa đã ra sau khi dùng tamsulosin.
+Caption đã duyệt: Bảng LV-4. Tỷ lệ sỏi niệu quản đoạn xa đã ra khi CT tiết niệu không cản quang xác nhận.
 
 {{TABLE:LV-4}}
 
@@ -34,27 +34,27 @@ Sỏi đã ra: {{VALUE:ket_cuc.soi_da_ra_hien_thi}}; KTC 95% Wilson {{VALUE:ket_
 
 ## LV-5. Số ngày đến ngày CT xác nhận và mốc tích lũy
 
-Tên bảng theo đề xuất kiểm toán: số ngày từ lúc bắt đầu dùng tamsulosin đến khi sỏi niệu quản ra; số sỏi đã ra tích lũy theo mốc ngày 7, 14, 21 và 30.
+Caption đã duyệt: Bảng LV-5. Số ngày từ lúc bắt đầu dùng tamsulosin đến ngày CT xác nhận sỏi đã ra và số người bệnh đã ra tích lũy đến ngày 7, 14, 21 và 30.
 
 {{TABLE:LV-5}}
 
-Số ngày đến ngày CT xác nhận: {{VALUE:ket_cuc.so_ngay_hien_thi}}; KTC 95% trung vị {{VALUE:ket_cuc.so_ngay_ktc95}}. Mẫu số n đã ra = {{VALUE:n_pass_hien_thi}}. Không lấy ngày báo. Không Kaplan–Meier.
+Số ngày đến ngày CT xác nhận: {{VALUE:ket_cuc.so_ngay_hien_thi}}; KTC 95% trung vị {{VALUE:ket_cuc.so_ngay_ktc95}}. Mẫu số n người bệnh đã ra = {{VALUE:n_pass_hien_thi}}. Không lấy ngày báo. Không Kaplan–Meier.
 
 ## LV-6. Sỏi chưa ra
 
-Tên bảng theo đề xuất kiểm toán: vị trí sỏi còn lại trên CT ở người bệnh sỏi chưa ra; đường kính lớn nhất và thay đổi đường kính ở người bệnh sỏi chưa ra.
+Caption đã duyệt: Bảng LV-6. Vị trí còn lại và thay đổi đường kính lớn nhất trên CT kết cục ở người bệnh sỏi chưa ra.
 
 {{TABLE:LV-6}}
 
-Còn đoạn xa: {{VALUE:ket_cuc.con_doan_xa_hien_thi}}. Chuyển đoạn gần: {{VALUE:ket_cuc.chuyen_doan_gan_hien_thi}}. Thay đổi đường kính lớn nhất: {{VALUE:chua_ra.thay_doi_co_hien_thi}}. Mẫu số n chưa ra = {{VALUE:n_fail_hien_thi}}.
+Còn đoạn xa: {{VALUE:ket_cuc.con_doan_xa_hien_thi}}. Chuyển đoạn gần: {{VALUE:ket_cuc.chuyen_doan_gan_hien_thi}}. Thay đổi đường kính lớn nhất: {{VALUE:lv.thay_doi_co_hien_thi}}. Mẫu số n chưa ra = {{VALUE:n_fail_hien_thi}}.
 
 ## LV-7. Thời gian theo dõi
 
-Tên bảng theo đề xuất kiểm toán: thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến khi sỏi ra hoặc đến ngày CT.
+Caption đã duyệt: Bảng LV-7. Thời gian theo dõi từ lúc bắt đầu dùng tamsulosin đến ngày CT kết cục.
 
 {{TABLE:LV-7}}
 
-Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung vị {{VALUE:theo_doi.khoang_ktc95}}. Tách khỏi số ngày tống sỏi. Mốc là ngày CT kết cục, không phải ngày báo.
+Khoảng theo dõi toàn bộ: {{VALUE:theo_doi.khoang_hien_thi}}; KTC 95% trung vị {{VALUE:theo_doi.khoang_ktc95}}. Tách khỏi số ngày đến ngày CT xác nhận sỏi đã ra. Mốc là ngày CT kết cục, không phải ngày báo.
 
 ## Bảng kiểm toán nội bộ, không đưa vào bộ gọn
 

@@ -1,4 +1,4 @@
-Bảng LV-3. Tuân thủ chọn, loại, dùng thuốc và giảm đau toàn mẫu
+Bảng LV-3. Tuân thủ tiêu chuẩn chọn, tiêu chuẩn loại, cách dùng tamsulosin 0,4 mg và dùng thuốc giảm đau khi đau
 
 | Nội dung | n | n/N | % |
 | --- | --- | --- | --- |
