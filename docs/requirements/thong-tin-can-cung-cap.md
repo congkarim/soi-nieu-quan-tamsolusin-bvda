@@ -5,7 +5,7 @@ Tài liệu bootstrap Phase A (AI Project OS v2). Không tự điền thay ngư�
 
 Cập nhật lần cuối: `2027-01-01`
 
-Phase A đã được chủ nhiệm đồng ý mở lại. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Chủ nhiệm đã chấp nhận 15 nguồn đã xác minh. Chủ nhiệm đã nói phác đồ: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng; thời gian dùng tối đa 4 tuần (30 viên). Ngưỡng nhiễm khuẩn, đau không kiểm soát và thận giãn độ 2 trở lên đã được nói. Mức creatinin chỉ là ĐỀ XUẤT, chưa khóa. Giảm đau: voltarel 100mg đặt hậu môn. Hồi cứu không có CT thì loại khỏi nghiên cứu; quy tắc này chưa áp sang tiến cứu. Điểm mẫu số với kết cục đã khóa cho toàn mẫu còn mở. Kế hoạch biến số vòng mới chưa được duyệt, bước biến chưa đóng, và chưa ghi vào dictionary.
+Phase A đã được chủ nhiệm đồng ý mở lại. Tên chính thức vòng mới đã chốt ở ô R4. Phạm vi đã khóa: sỏi niệu quản đoạn xa; có đánh giá tính an toàn. Chủ nhiệm đã chấp nhận 15 nguồn đã xác minh. Chủ nhiệm đã nói phác đồ: tamsulosin 0.4 mg, uống 1 viên mỗi ngày, buổi sáng; thời gian dùng tối đa 4 tuần (30 viên). Ngưỡng nhiễm khuẩn, đau không kiểm soát và thận giãn độ 2 trở lên đã được nói. Chủ nhiệm chấp nhận creatinin KDIGO; đơn vị µmol/l; mức nền lấy lúc nào: `TODO: Cần người dùng cung cấp`. Giảm đau: voltarel 100mg đặt hậu môn. Tiến cứu: người không có CT sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi. Hồi cứu: không có CT thì loại khỏi nghiên cứu. Cách xác định bằng chứng NKTN và thang độ thận giãn: `TODO: Cần người dùng cung cấp`. Kế hoạch biến số vòng mới chưa được duyệt, bước biến chưa đóng, và chưa ghi vào dictionary.
 
 ## Bắt buộc trước khi đi sâu Phase A
 

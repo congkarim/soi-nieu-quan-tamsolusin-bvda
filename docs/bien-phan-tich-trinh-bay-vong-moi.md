@@ -1,13 +1,13 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau khi chủ nhiệm trả lời các mục đo lường còn mở, rồi sau khi chủ nhiệm trả lời các câu còn mở. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau khi chủ nhiệm trả lời các mục đo lường còn mở, sau khi chủ nhiệm trả lời các câu còn mở, rồi sau khi chủ nhiệm chốt creatinin và quy tắc CT của hai nhánh. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
 - Tên: Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh.
 - Phạm vi: sỏi niệu quản đoạn xa; có đánh giá tính an toàn.
 - Thiết kế: tiến cứu kết hợp hồi cứu.
-- Kết cục chính: hết sỏi trên chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng. Người không có phim hoặc mất theo dõi giữ trong mẫu số, ghi chưa xác nhận hết sỏi. Ngày người bệnh báo sỏi đã ra không thay ngày chụp cắt lớp vi tính.
+- Kết cục chính: hết sỏi trên chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng. Ngày người bệnh báo sỏi đã ra không thay ngày chụp cắt lớp vi tính. Lời khóa trước đó nói người không có phim hoặc mất theo dõi giữ trong mẫu số, ghi chưa xác nhận hết sỏi. Quyết định mới tách hai nhánh: tiến cứu giữ quy tắc đó khi không có CT sau 1 tháng; hồi cứu loại người không có CT.
 - Kết cục phụ đã chọn: thời gian đến ngày chụp cắt lớp vi tính xác nhận hết sỏi; cần can thiệp lấy sỏi; đau và dùng giảm đau; biến cố phải dừng điều trị nội khoa. Không chọn kết cục phụ về vị trí và cỡ sỏi còn lại.
 - Nguồn được dùng: 15 nguồn chủ nhiệm đã chấp nhận. Không dùng 8 nguồn chưa xác minh.
 - Khi nêu tài liệu Việt Nam: Đặng Văn Thắng và Đặng Văn Thởi; Trịnh Anh Tuấn và Vũ Nguyễn Khải Ca; Vũ Lê Chuyên và Trần Ngọc Sinh.
@@ -33,48 +33,51 @@ Ghi nguyên văn ý. Không điền phần chủ nhiệm chưa nói.
 4. Ngày người bệnh tiểu ra sỏi có được dùng để xác nhận hết sỏi không? Không, chỉ xác nhận bằng CT
 5. Giảm đau đếm thuốc nào, và phần tiến cứu lấy số lần dùng từ đâu? Giảm đau chỉ dùng voltarel 100mg đặt hậu môn, tối đa 2 lần đặt trong ngày, tối đa 5 lần đặt (nếu vượt quá điều kiện này) => tính là đau không kiểm soát. BN hồi cứu xác nhận các tiêu chí này qua điện thoại. Tiến cứu thì xác nhận qua lần khám sau 1 tháng.
 
+## Quyết định chủ nhiệm ngày 2027-01-01
+
+Ghi đúng lựa chọn. Không điền phần còn TODO.
+
+1. Creatinin: chấp nhận KDIGO. Chức năng thận xấu đi theo creatinin khi tăng creatinin huyết thanh ≥26,5 µmol/l (≥0,3 mg/dl) trong 48 giờ, hoặc tăng lên ≥1,5 lần mức nền, đã biết hoặc được cho là xảy ra trong 7 ngày trước đó. Nguồn: Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney International Supplements. 2012;2:1–138. Section 2: AKI Definition. Kidney International Supplements. 2012;2(1):19–36. DOI 10.1038/kisup.2011.32. PMID 25018918. Không thêm tiêu chí lượng nước tiểu. Mức nền lấy lúc nào vẫn TODO nếu chủ nhiệm chưa nói. Đơn vị ghi trong đề tài: µmol/l.
+2. Tiến cứu: người không có chụp cắt lớp vi tính sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi, như kết cục đã khóa. Hồi cứu vẫn loại người không có CT, theo lời đã ghi. Hai nhánh khác nhau. Không áp quy tắc loại của hồi cứu sang tiến cứu.
+
 ## Điểm còn mở, không tự chọn một phía
 
-a. Kết cục chính đã khóa: hết sỏi trên CT hệ tiết niệu trong 1 tháng; ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời hồi cứu trước đó cho phép xác nhận bằng CT sau khi người bệnh tiểu ra sỏi. Lời mới: ngày người bệnh tiểu ra sỏi không được dùng để xác nhận hết sỏi; Không, chỉ xác nhận bằng CT. Lời mới này được ghi. Hồ sơ không xóa lời hồi cứu trước đó, và không tự chọn nếu hai lời còn khác nhau về thời điểm chụp.
-b. Kết cục đã khóa cho toàn mẫu: người không có phim hoặc mất theo dõi giữ trong mẫu số, ghi chưa xác nhận hết sỏi. Lời mới về hồi cứu: Chỉ giữ người có CT, k có CT loại khỏi NC. Lời này chỉ ghi cho phần hồi cứu. Chưa áp quy tắc loại CT này sang phần tiến cứu. Điểm còn mở giữa lời mới về hồi cứu và kết cục đã khóa cho toàn mẫu. Không tự chọn một phía.
-c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Lời mới nói Tamsulosin dùng trong bao lâu. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
+a. Kết cục chính đã khóa: hết sỏi trên CT hệ tiết niệu trong 1 tháng; ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời hồi cứu trước đó cho phép xác nhận bằng CT sau khi người bệnh tiểu ra sỏi. Lời sau đó: ngày người bệnh tiểu ra sỏi không được dùng để xác nhận hết sỏi; Không, chỉ xác nhận bằng CT. Lời này được ghi. Hồ sơ không xóa lời hồi cứu trước đó, và không tự chọn nếu hai lời còn khác nhau về thời điểm chụp.
+b. Đã chốt: tiến cứu và hồi cứu khác nhau về người không có CT. Điểm lệch cũ về mẫu số toàn mẫu không còn để mở theo cùng một quy tắc cho cả hai nhánh.
+c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Lời sau nói Tamsulosin dùng trong bao lâu. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
-e. Mức creatinin cho suy thận cấp chỉ là ĐỀ XUẤT, chưa chốt. Không ghi vào cách đo như đã khóa.
 
-Chưa hòa giải các điểm trên. Chưa sửa định nghĩa kết cục chính đã khóa.
+Chưa hòa giải điểm a, điểm c và điểm d. Chưa sửa dictionary.
 
-## Đề xuất creatinin, chưa chốt
+## Creatinin đã chấp nhận
 
-Chủ nhiệm yêu cầu đề xuất mức creatinin cho suy thận cấp. Đây là ĐỀ XUẤT, chưa khóa.
+Chủ nhiệm chấp nhận KDIGO. Không thêm tiêu chí lượng nước tiểu. Nguồn ghi trong hồ sơ biến. Không đưa vào `library.bib` vì chủ nhiệm chưa yêu cầu dùng nguồn đó như tài liệu tham khảo của đề tài.
 
-Nguồn đã xác minh: Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney International Supplements. 2012;2:1–138. Định nghĩa nằm ở Section 2: AKI Definition. Kidney International Supplements. 2012;2(1):19–36. DOI: 10.1038/kisup.2011.32. PMID: 25018918. Đã mở bản hướng dẫn tại https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf, bản chương tại https://pmc.ncbi.nlm.nih.gov/articles/PMC4089595/, và bản ghi PubMed PMID 25018918.
+Nguồn: Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney International Supplements. 2012;2:1–138. Section 2: AKI Definition. Kidney International Supplements. 2012;2(1):19–36. DOI: 10.1038/kisup.2011.32. PMID: 25018918.
 
-Định nghĩa creatinin đã công bố, ghi theo nguồn, chưa đưa vào cách đo đã khóa:
+Cách đo đã chấp nhận, đơn vị ghi µmol/l:
 
-- Tăng creatinin huyết thanh ≥0,3 mg/dl (≥26,5 μmol/l) trong 48 giờ; hoặc
+- Tăng creatinin huyết thanh ≥26,5 µmol/l (≥0,3 mg/dl) trong 48 giờ; hoặc
 - Tăng creatinin huyết thanh lên ≥1,5 lần mức nền, đã biết hoặc được cho là xảy ra trong 7 ngày trước đó.
 
-Nguồn còn tiêu chí lượng nước tiểu <0,5 ml/kg/giờ trong 6 giờ. Chủ nhiệm hỏi mức creatinin, nên tiêu chí nước tiểu không được đề xuất làm quy tắc của đề tài.
-
-Hồ sơ bệnh viện đang ghi creatinin theo µmol/L ở mốc cũ; đơn vị dùng cho vòng mới chưa được chủ nhiệm chốt. Mức nền lấy lúc nào: `TODO: Cần người dùng cung cấp`.
+Mức nền lấy lúc nào: `TODO: Cần người dùng cung cấp`.
 
 ## Còn TODO, không tự điền
 
-- Chốt mức creatinin đề xuất: chủ nhiệm chưa chấp nhận. Không khóa.
 - Cách xác định bằng chứng NKTN: `TODO: Cần người dùng cung cấp`.
 - Thang độ thận giãn: `TODO: Cần người dùng cung cấp`. Chủ nhiệm nói thận giãn độ 2 trở lên, chưa nêu thang.
+- Mức nền creatinin lấy lúc nào: `TODO: Cần người dùng cung cấp`.
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
-- Quy tắc người không có CT ở phần tiến cứu: chủ nhiệm chưa nói. Không áp quy tắc loại của hồi cứu.
-- Người mất theo dõi ở phần tiến cứu: kết cục đã khóa còn ghi giữ trong mẫu số. Chưa có lời mới cho tiến cứu.
-- Điều kiện hồi cứu với kết cục đã khóa cho toàn mẫu: còn mở ở điểm b. Không tự chọn.
+- Người mất theo dõi: lời khóa trước đó giữ trong mẫu số. Quyết định mới chỉ nói người không có CT sau 1 tháng ở từng nhánh. Chưa có lời mới riêng về mất theo dõi.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
+- Các TODO đo lường khác chưa được hỏi vẫn giữ.
 
-Các nguồn đã chấp nhận có nêu thuốc hoặc cách xác nhận khác với kết cục đã khóa. Không lấy thuốc, liều, hay cách xác nhận của nguồn làm quy định đo lường của đề tài. Đề xuất creatinin KDIGO không nằm trong 15 nguồn đã chấp nhận; nguồn này chỉ dùng để trả lời yêu cầu đề xuất mức suy thận cấp, chưa đưa vào `library.bib`.
+Các nguồn đã chấp nhận có nêu thuốc hoặc cách xác nhận khác với kết cục đã khóa. Không lấy thuốc, liều, hay cách xác nhận của nguồn làm quy định đo lường của đề tài. Nguồn KDIGO chỉ dùng cho ngưỡng creatinin đã chấp nhận, chưa đưa vào `library.bib`.
 
 ## Nguyên tắc mô tả biến
 
-Mỗi biến ghi định nghĩa và cách đo. Cách đo chỉ viết phần đã chốt hoặc lời chủ nhiệm vừa nói. Phần chưa chốt ghi `TODO: Cần người dùng cung cấp`. Đề xuất chưa chốt ghi ĐỀ XUẤT, không ghi như cách đo đã khóa. Không tự đặt ngưỡng, tên thuốc, liều, hay cách đo.
+Mỗi biến ghi định nghĩa và cách đo. Cách đo chỉ viết phần đã chốt hoặc lời chủ nhiệm vừa nói. Phần chưa chốt ghi `TODO: Cần người dùng cung cấp`. Không tự đặt ngưỡng, tên thuốc, liều, hay cách đo.
 
 Mã nội bộ chỉ dùng trong hồ sơ làm việc. Khi trình bày, gọi biến bằng tên chuyên môn.
 
@@ -96,9 +99,9 @@ Cách đo: ghi theo thời điểm thu nhận so với lúc bắt đầu điều
 
 Lời chủ nhiệm về hồi cứu trước đó, ghi nguyên văn ý: BN có bằng chứng sỏi niệu quản đoạn xa được xác nhận bằng CT + điều trị thuốc có tamsulosin theo phác đồ trên, được xác nhận đã hết sỏi niệu quản bằng CT hệ tiết niệu sau khi dùng thuốc 1 tháng hoặc sau thời điểm BN tiểu ra sỏi.
 
-Lời mới về hồi cứu, ghi nguyên văn ý: BN hồi cứu xác định chỉ chọn nếu có CT xác nhận còn sỏi hay không sau 1 tháng dùng thuốc. tự dùng thuốc > 1 tháng cũng loại, không có CT sau 1 tháng cũng loại. Chỉ giữ người có CT, k có CT loại khỏi NC.
+Lời về hồi cứu, ghi nguyên văn ý: BN hồi cứu xác định chỉ chọn nếu có CT xác nhận còn sỏi hay không sau 1 tháng dùng thuốc. tự dùng thuốc > 1 tháng cũng loại, không có CT sau 1 tháng cũng loại. Chỉ giữ người có CT, k có CT loại khỏi NC.
 
-Quy tắc loại khi không có CT chỉ ghi cho phần hồi cứu. Chưa áp sang phần tiến cứu. Quan hệ với kết cục đã khóa cho toàn mẫu còn mở ở điểm b. Không tự chọn một phía.
+Quyết định mới: hồi cứu vẫn loại người không có CT. Tiến cứu không áp quy tắc loại này.
 
 ### Ngày bắt đầu điều trị nội khoa
 
@@ -162,43 +165,43 @@ Cách đo: ghi có phim hay không, ngày chụp, và kết luận còn sỏi đ
 
 Cách đo: đối chiếu ngày chụp với ngày bắt đầu điều trị. Cửa sổ đúng 1 tháng tính theo ngày lịch hay theo 30 ngày: `TODO: Cần người dùng cung cấp`.
 
-Lời mới: không có CT sau 1 tháng cũng loại, nói trong câu về hồi cứu. Phần hồi cứu: Chỉ giữ người có CT, k có CT loại khỏi NC. Phần tiến cứu: chủ nhiệm chưa nói quy tắc loại khi không có CT. Kết cục đã khóa còn nói người không có phim giữ trong mẫu số. Điểm này còn mở ở điểm b. Không tự chọn một phía.
+Hai nhánh khác nhau. Tiến cứu: người không có chụp cắt lớp vi tính sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi. Hồi cứu: không có CT thì loại khỏi nghiên cứu. Không áp quy tắc loại của hồi cứu sang tiến cứu.
 
 ### Ngày chụp cắt lớp vi tính xác nhận hết sỏi
 
 Định nghĩa: ngày của phim chụp cắt lớp vi tính hệ tiết niệu ghi không còn sỏi niệu quản đoạn xa chỉ điểm.
 
-Cách đo theo kết cục đã khóa và lời mới: lấy ngày trên phiếu kết quả chụp. Ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời mới: Không, chỉ xác nhận bằng CT. Nếu có nhiều phim, chọn phim nào: `TODO: Cần người dùng cung cấp`.
+Cách đo theo kết cục đã khóa và lời đã ghi: lấy ngày trên phiếu kết quả chụp. Ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời đã ghi: Không, chỉ xác nhận bằng CT. Nếu có nhiều phim, chọn phim nào: `TODO: Cần người dùng cung cấp`.
 
-Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CLVT để xác nhận, theo lời mới. Ngày xác nhận vẫn là ngày CT.
+Nếu đái ra sỏi trong thời gian dùng thuốc thì chụp CLVT để xác nhận. Ngày xác nhận vẫn là ngày CT.
 
 ### Kết quả chụp cắt lớp vi tính trong 1 tháng
 
 Định nghĩa: trên phim trong cửa sổ đã chốt, sỏi niệu quản đoạn xa chỉ điểm còn hay không còn.
 
-Cách đo: đọc kết luận phim. Người đọc phim và cách xử lý khi kết luận không rõ: `TODO: Cần người dùng cung cấp`. Chỉ ghi hết sỏi khi phim xác nhận không còn sỏi chỉ điểm. Lời mới: chỉ xác nhận đã sạch sỏi bằng CT.
+Cách đo: đọc kết luận phim. Người đọc phim và cách xử lý khi kết luận không rõ: `TODO: Cần người dùng cung cấp`. Chỉ ghi hết sỏi khi phim xác nhận không còn sỏi chỉ điểm. Lời đã ghi: chỉ xác nhận đã sạch sỏi bằng CT.
 
 ### Mất theo dõi
 
 Định nghĩa: người bệnh không còn được đánh giá kết cục trong thời gian theo dõi đã chốt.
 
-Cách đo: `TODO: Cần người dùng cung cấp` về số lần liên lạc hoặc mốc ngày để gọi là mất theo dõi. Kết cục đã chốt: người mất theo dõi giữ trong mẫu số và ghi chưa xác nhận hết sỏi. Lời mới về loại khi không có CT được nói cho hồi cứu. Chưa áp sang mất theo dõi ở tiến cứu.
+Cách đo: `TODO: Cần người dùng cung cấp` về số lần liên lạc hoặc mốc ngày để gọi là mất theo dõi. Lời khóa trước đó: người mất theo dõi giữ trong mẫu số và ghi chưa xác nhận hết sỏi. Quyết định mới chỉ tách quy tắc người không có CT theo từng nhánh. Chưa có lời mới riêng về mất theo dõi.
 
 ### Người bệnh báo sỏi đã ra
 
 Định nghĩa: người bệnh báo nhìn thấy sỏi ra hoặc nộp được sỏi. Lời chủ nhiệm dùng cả cụm “BN tiểu ra sỏi” và “đái ra sỏi”.
 
-Cách đo: ghi có báo hay không và ngày báo nếu có. Lời mới: Ngày người bệnh tiểu ra sỏi có được dùng để xác nhận hết sỏi không? Không, chỉ xác nhận bằng CT. Trong thời gian dùng thuốc nếu đái ra sỏi thì chụp CLVT để xác nhận.
+Cách đo: ghi có báo hay không và ngày báo nếu có. Lời đã ghi: Ngày người bệnh tiểu ra sỏi có được dùng để xác nhận hết sỏi không? Không, chỉ xác nhận bằng CT. Trong thời gian dùng thuốc nếu đái ra sỏi thì chụp CLVT để xác nhận.
 
 ### Xác nhận hết sỏi trên chụp cắt lớp vi tính trong 1 tháng
 
 Định nghĩa: kết cục chính. Đạt khi phim chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng không còn sỏi niệu quản đoạn xa chỉ điểm.
 
-Cách đo theo kết cục đã khóa: đạt chỉ khi có phim trong cửa sổ đã chốt và phim ghi hết sỏi. Người không có phim, mất theo dõi, phim còn sỏi, hoặc đã can thiệp lấy sỏi trước khi có phim hết sỏi: ghi chưa xác nhận hết sỏi. Các trường hợp này vẫn ở trong mẫu số theo kết cục đã khóa.
+Cách đo: đạt chỉ khi có phim trong cửa sổ đã chốt và phim ghi hết sỏi. Ngày tiểu ra sỏi không xác nhận hết sỏi, chỉ CT.
 
-Lời mới về hồi cứu: Chỉ giữ người có CT, k có CT loại khỏi NC. Không áp quy tắc này sang tiến cứu. Điểm lệch với kết cục đã khóa cho toàn mẫu còn mở ở điểm b. Không tự chọn một phía.
+Tiến cứu: người không có CT sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi. Người mất theo dõi, phim còn sỏi, hoặc đã can thiệp lấy sỏi trước khi có phim hết sỏi: ghi chưa xác nhận hết sỏi theo lời khóa trước đó.
 
-Lời mới: ngày tiểu ra sỏi không xác nhận hết sỏi, chỉ CT. Đã ghi.
+Hồi cứu: không có CT thì loại khỏi nghiên cứu. Không áp quy tắc loại này sang tiến cứu.
 
 ### Thời gian đến ngày chụp xác nhận hết sỏi
 
@@ -224,7 +227,7 @@ Cách đo: lấy từ hồ sơ thủ thuật. Danh mục loại can thiệp dùn
 
 Lời chủ nhiệm về cách đo đau, ghi nguyên văn ý: BN được xác định là đau nếu phải hỗ trợ bằng thuốc giảm đau. BN hồi cứu được xác định qua điện thoại liên hệ lại người bệnh.
 
-Lời mới, ghi nguyên văn ý: Giảm đau chỉ dùng voltarel 100mg đặt hậu môn, tối đa 2 lần đặt trong ngày, tối đa 5 lần đặt (nếu vượt quá điều kiện này) => tính là đau không kiểm soát. BN hồi cứu xác nhận các tiêu chí này qua điện thoại. Tiến cứu thì xác nhận qua lần khám sau 1 tháng.
+Lời về giảm đau, ghi nguyên văn ý: Giảm đau chỉ dùng voltarel 100mg đặt hậu môn, tối đa 2 lần đặt trong ngày, tối đa 5 lần đặt (nếu vượt quá điều kiện này) => tính là đau không kiểm soát. BN hồi cứu xác nhận các tiêu chí này qua điện thoại. Tiến cứu thì xác nhận qua lần khám sau 1 tháng.
 
 Cách đo phần đã nói: BN được xác định là đau nếu phải hỗ trợ bằng thuốc giảm đau. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Hồ sơ thiếu thì báo thiếu, không điền là không đau.
 
@@ -234,7 +237,7 @@ Cách đo phần đã nói: BN được xác định là đau nếu phải hỗ 
 
 Lời chủ nhiệm về cách đếm giảm đau trước đó, ghi nguyên văn ý: cách đếm (số lần dùng giảm đau, BN hồi cứu được xác định qua điện thoại liên hệ lại người bệnh.
 
-Lời mới, ghi nguyên văn ý: Giảm đau chỉ dùng voltarel 100mg đặt hậu môn, tối đa 2 lần đặt trong ngày, tối đa 5 lần đặt (nếu vượt quá điều kiện này) => tính là đau không kiểm soát. BN hồi cứu xác nhận các tiêu chí này qua điện thoại. Tiến cứu thì xác nhận qua lần khám sau 1 tháng.
+Lời về giảm đau, ghi nguyên văn ý: Giảm đau chỉ dùng voltarel 100mg đặt hậu môn, tối đa 2 lần đặt trong ngày, tối đa 5 lần đặt (nếu vượt quá điều kiện này) => tính là đau không kiểm soát. BN hồi cứu xác nhận các tiêu chí này qua điện thoại. Tiến cứu thì xác nhận qua lần khám sau 1 tháng.
 
 Cách đo phần đã nói: đếm số lần đặt voltarel 100mg đặt hậu môn. Ghi đúng chữ “voltarel”. Hồi cứu xác nhận qua điện thoại. Tiến cứu xác nhận qua lần khám sau 1 tháng. Không tự đổi tên biệt dược.
 
@@ -244,9 +247,9 @@ Cách đo phần đã nói: đếm số lần đặt voltarel 100mg đặt hậu
 
 Lời chủ nhiệm về nhóm lý do phải dừng điều trị, ghi nguyên văn ý: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi.
 
-Lời mới về ngưỡng, ghi nguyên văn ý: Ngưỡng nhiễm khuẩn (sốt hoặc rét run hoặc có bằng chứng NKTN), đau không kiểm soát (dùng quá 5 lần giảm đau trong 1 tháng hoặc NB nhập viện điều trị vì đau) và chức năng thận xấu đi (thận giãn độ 2 trở lên) hoặc creatinin (đề xuất cho tôi mức suy thận cấp)
+Lời về ngưỡng, ghi nguyên văn ý: Ngưỡng nhiễm khuẩn (sốt hoặc rét run hoặc có bằng chứng NKTN), đau không kiểm soát (dùng quá 5 lần giảm đau trong 1 tháng hoặc NB nhập viện điều trị vì đau) và chức năng thận xấu đi (thận giãn độ 2 trở lên) hoặc creatinin (đề xuất cho tôi mức suy thận cấp)
 
-Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi, theo các ngưỡng chủ nhiệm vừa nêu. Cách xác định bằng chứng NKTN: `TODO: Cần người dùng cung cấp`. Thang độ thận giãn: `TODO: Cần người dùng cung cấp`. Mức creatinin chỉ là ĐỀ XUẤT, chưa khóa.
+Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi, theo các ngưỡng chủ nhiệm đã nêu. Cách xác định bằng chứng NKTN: `TODO: Cần người dùng cung cấp`. Thang độ thận giãn: `TODO: Cần người dùng cung cấp`. Creatinin theo KDIGO đã chấp nhận, ghi ở mục Creatinin đã chấp nhận. Mức nền lấy lúc nào: `TODO: Cần người dùng cung cấp`.
 
 Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Điểm này còn mở ở điểm d. Không tự hòa.
 
@@ -254,7 +257,7 @@ Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đa
 
 Định nghĩa: ngày xảy ra biến cố và loại biến cố dẫn đến dừng điều trị nội khoa.
 
-Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Ngưỡng vận hành phần đã nói ghi ở biến biến cố phải dừng điều trị nội khoa. Mức creatinin chưa khóa.
+Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Ngưỡng vận hành phần đã nói ghi ở biến biến cố phải dừng điều trị nội khoa. Creatinin theo KDIGO đã chấp nhận. Mức nền lấy lúc nào vẫn TODO.
 
 ### Biến cố bất lợi khác
 
@@ -264,9 +267,9 @@ Cách đo: chỉ thu nếu chủ nhiệm xác nhận phần tính an toàn gồm
 
 ### Creatinin máu nếu có
 
-Định nghĩa: kết quả creatinin máu nếu hồ sơ có, dùng khi đánh giá chức năng thận.
+Định nghĩa: kết quả creatinin máu, dùng khi đánh giá chức năng thận.
 
-Cách đo: lấy giá trị và ngày xét nghiệm trên hồ sơ. Chủ nhiệm nói chức năng thận xấu đi gồm thận giãn độ 2 trở lên hoặc creatinin, và yêu cầu đề xuất mức suy thận cấp. Đề xuất KDIGO ghi ở mục Đề xuất creatinin, chưa chốt. Không ghi mức đó vào cách đo như đã khóa. Có bắt buộc thu creatinin hay không: `TODO: Cần người dùng cung cấp`. Mức nền lấy lúc nào: `TODO: Cần người dùng cung cấp`.
+Cách đo: lấy giá trị và ngày xét nghiệm trên hồ sơ. Đơn vị ghi µmol/l. Chức năng thận xấu đi theo creatinin khi tăng creatinin huyết thanh ≥26,5 µmol/l (≥0,3 mg/dl) trong 48 giờ, hoặc tăng lên ≥1,5 lần mức nền, đã biết hoặc được cho là xảy ra trong 7 ngày trước đó. Không thêm tiêu chí lượng nước tiểu. Mức nền lấy lúc nào: `TODO: Cần người dùng cung cấp`. Có bắt buộc thu creatinin hay không: `TODO: Cần người dùng cung cấp`.
 
 ## Kế hoạch phân tích dự kiến
 
@@ -274,10 +277,11 @@ Phân tích mô tả. Chưa đề xuất kiểm định so sánh.
 
 - Biến định tính: số người và tỷ lệ, luôn kèm mẫu số.
 - Biến định lượng: cách trình bày chọn sau khi xem phân bố trên dữ liệu vòng mới. Chưa có dữ liệu thì chưa chốt trung bình hay trung vị cho từng biến.
-- Kết cục chính đã khóa: số người được chụp cắt lớp vi tính xác nhận hết sỏi trên số người trong mẫu số. Người không có phim hoặc mất theo dõi nằm trong nhóm chưa xác nhận hết sỏi.
-- Lời mới về hồi cứu loại người không có CT khỏi nghiên cứu. Chưa đổi mẫu số đã khóa. Điểm b còn mở.
+- Kết cục chính: số người được chụp cắt lớp vi tính xác nhận hết sỏi trên số người trong mẫu số của từng nhánh.
+- Tiến cứu: người không có CT sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi.
+- Hồi cứu: người không có CT loại khỏi nghiên cứu, không vào mẫu số hồi cứu.
 - Thời gian đến ngày chụp xác nhận hết sỏi: chỉ tóm tắt ở người đã được xác nhận. Đồng thời báo số người chưa xác nhận.
-- Tiến cứu và hồi cứu trình bày riêng. Chưa gộp khi các điểm còn mở chưa được chủ nhiệm hòa giải.
+- Tiến cứu và hồi cứu trình bày riêng. Hai nhánh khác nhau về người không có CT.
 - Không dùng số của các nguồn đã chấp nhận làm kết quả của bệnh viện.
 - Không bịa số.
 
@@ -297,9 +301,9 @@ Câu hỏi bảng trả lời: Có bao nhiêu người bệnh vào phần tiến
 
 Biến dùng: nhánh nghiên cứu; dùng thuốc đúng phác đồ; mất theo dõi.
 
-Mẫu số: người bệnh được xem xét thu nhận. Mẫu đánh giá kết quả là người bệnh vào nghiên cứu và bắt đầu điều trị nội khoa. Lời mới về hồi cứu: Chỉ giữ người có CT, k có CT loại khỏi NC. Kết cục đã khóa cho toàn mẫu còn giữ người không có phim trong mẫu số. Điểm b còn mở. Không tự chọn một phía.
+Mẫu số: người bệnh được xem xét thu nhận. Mẫu đánh giá kết quả là người bệnh vào nghiên cứu và bắt đầu điều trị nội khoa. Hồi cứu loại người không có CT. Tiến cứu giữ người không có CT sau 1 tháng trong mẫu số.
 
-Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh mất theo dõi; số người bệnh thuộc mẫu đánh giá kết quả.
+Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh mất theo dõi; số người bệnh thuộc mẫu đánh giá kết quả; số người hồi cứu bị loại vì không có CT.
 
 ### Bảng nội bộ 2
 
@@ -309,7 +313,7 @@ Câu hỏi bảng trả lời: Người bệnh sỏi niệu quản đoạn xa l�
 
 Biến dùng: tuổi; giới; sỏi niệu quản đoạn xa lúc vào; bên có sỏi; cỡ sỏi lúc vào; phim chụp cắt lớp vi tính hệ tiết niệu lúc vào.
 
-Mẫu số: người bệnh thuộc mẫu đánh giá kết quả.
+Mẫu số: người bệnh thuộc mẫu đánh giá kết quả của từng nhánh.
 
 Chỉ số: phân bố tuổi; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT; xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới).
 
@@ -321,7 +325,9 @@ Câu hỏi bảng trả lời: Trong một tháng, bao nhiêu người bệnh đ
 
 Biến dùng: có phim trong 1 tháng; kết quả chụp trong 1 tháng; mất theo dõi; xác nhận hết sỏi trên chụp cắt lớp vi tính trong 1 tháng.
 
-Mẫu số: người bệnh vào nghiên cứu và bắt đầu điều trị nội khoa. Kết cục đã khóa: người không có phim hoặc mất theo dõi vẫn nằm trong mẫu số. Lời mới về hồi cứu loại người không có CT khỏi nghiên cứu. Điểm b còn mở. Không tự chọn một phía.
+Mẫu số tiến cứu: người bệnh tiến cứu vào nghiên cứu và bắt đầu điều trị nội khoa. Người không có CT sau 1 tháng vẫn nằm trong mẫu số, ghi chưa xác nhận hết sỏi.
+
+Mẫu số hồi cứu: người bệnh hồi cứu có CT. Người không có CT đã bị loại khỏi nghiên cứu, không vào mẫu số hồi cứu.
 
 Chỉ số: số và tỷ lệ người bệnh được xác nhận hết sỏi; số và tỷ lệ người bệnh chưa xác nhận hết sỏi. Trình bày riêng phần tiến cứu và phần hồi cứu. Ngày tiểu ra sỏi không xác nhận hết sỏi.
 
@@ -333,7 +339,7 @@ Câu hỏi bảng trả lời: Ở người bệnh chưa được xác nhận h�
 
 Biến dùng: có phim trong 1 tháng; kết quả chụp trong 1 tháng; mất theo dõi; can thiệp lấy sỏi trong 1 tháng.
 
-Mẫu số: người bệnh chưa được xác nhận hết sỏi.
+Mẫu số: người bệnh chưa được xác nhận hết sỏi. Ở hồi cứu, người không có CT đã bị loại khỏi nghiên cứu nên không vào bảng này như người chưa xác nhận hết sỏi. Ở tiến cứu, người không có CT sau 1 tháng vẫn là người chưa xác nhận hết sỏi.
 
 Chỉ số: số người bệnh theo từng lý do. Một người bệnh chỉ ghi một lý do chính. Thứ tự ưu tiên khi có nhiều lý do: `TODO: Cần người dùng cung cấp`.
 
@@ -357,7 +363,7 @@ Câu hỏi bảng trả lời: Bao nhiêu người bệnh cần can thiệp lấ
 
 Biến dùng: can thiệp lấy sỏi trong 1 tháng; ngày và loại can thiệp lấy sỏi.
 
-Mẫu số: người bệnh thuộc mẫu đánh giá kết quả. Người bệnh thiếu thông tin can thiệp được báo riêng.
+Mẫu số: người bệnh thuộc mẫu đánh giá kết quả của từng nhánh. Người bệnh thiếu thông tin can thiệp được báo riêng.
 
 Chỉ số: số và tỷ lệ người bệnh có can thiệp; phân bố loại can thiệp nếu đã chốt danh mục.
 
@@ -381,9 +387,9 @@ Câu hỏi bảng trả lời: Bao nhiêu người bệnh phải dừng điều 
 
 Biến dùng: biến cố phải dừng điều trị nội khoa; ngày và loại biến cố phải dừng điều trị; creatinin máu.
 
-Mẫu số: người bệnh bắt đầu điều trị nội khoa.
+Mẫu số: người bệnh bắt đầu điều trị nội khoa, theo mẫu số từng nhánh đã chốt.
 
-Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi, theo các ngưỡng chủ nhiệm đã nêu. Mức creatinin chỉ ghi là ĐỀ XUẤT, chưa chốt.
+Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. Creatinin theo KDIGO đã chấp nhận, đơn vị µmol/l. Mức nền lấy lúc nào vẫn TODO.
 
 ### Bảng nội bộ 9
 
@@ -393,7 +399,7 @@ Câu hỏi bảng trả lời: Ngoài biến cố phải dừng điều trị, c
 
 Biến dùng: biến cố bất lợi khác.
 
-Mẫu số: người bệnh bắt đầu điều trị nội khoa.
+Mẫu số: người bệnh bắt đầu điều trị nội khoa, theo mẫu số từng nhánh đã chốt.
 
 Chỉ số: số người bệnh có biến cố bất lợi đã ghi; loại biến cố sau khi có danh mục.
 
@@ -403,12 +409,12 @@ Bảng này chỉ giữ nếu chủ nhiệm xác nhận phần tính an toàn g�
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Chấp nhận hay sửa đề xuất creatinin KDIGO. Hiện chỉ là ĐỀ XUẤT.
+3. Nêu mức nền creatinin lấy lúc nào.
 4. Nêu cách xác định bằng chứng NKTN và thang độ thận giãn.
-5. Hòa điểm b, điểm c và điểm d. Hồ sơ này không tự chọn một phía.
-6. Nói quy tắc người không có CT ở phần tiến cứu, nếu khác kết cục đã khóa.
+5. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+6. Nêu quy tắc mất theo dõi nếu khác lời khóa trước đó.
 7. Xác nhận có thu biến cố bất lợi khác hay không.
 8. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 9. Duyệt thứ tự lý do khi một người bệnh vừa mất theo dõi vừa không có phim.
 
-Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng. Mức creatinin chưa khóa.
+Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

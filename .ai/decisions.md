@@ -1198,5 +1198,43 @@ Không được biến đề xuất thành ngưỡng đã chốt, và không đ�
 
 Khi chủ nhiệm chốt creatinin, hòa điểm còn mở, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-049 — Chấp nhận creatinin KDIGO và tách quy tắc CT hai nhánh
+
+- ID: `ADR-049`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chốt creatinin theo KDIGO và chốt quy tắc người không có CT khác nhau giữa tiến cứu và hồi cứu.
+
+### Phương án được chọn
+
+- Ghi chấp nhận KDIGO vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Đơn vị ghi µmol/l. Không thêm tiêu chí lượng nước tiểu.
+- Mức nền lấy lúc nào giữ `TODO: Cần người dùng cung cấp`.
+- Nguồn KDIGO ghi trong hồ sơ biến. Không đưa vào `library.bib`.
+- Tiến cứu: người không có CT sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi.
+- Hồi cứu: không có CT thì loại khỏi nghiên cứu.
+- Không áp quy tắc loại của hồi cứu sang tiến cứu.
+- Giữ TODO bằng chứng NKTN, thang độ thận giãn, và TODO đo lường khác chưa hỏi.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã chọn hai điểm này. Phần chưa nói không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T15.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm nêu TODO còn lại, duyệt kế hoạch, yêu cầu đưa KDIGO vào tài liệu tham khảo, hoặc yêu cầu sửa dictionary.
+
+
 
 

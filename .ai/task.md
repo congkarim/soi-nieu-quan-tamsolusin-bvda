@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T14`
+`A-T15`
 
 ## Phase
 
@@ -14,14 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi nguyên văn ý chủ nhiệm về các câu còn mở vào hồ sơ biến vòng mới. Đề xuất mức creatinin đã xác minh, chưa khóa. Không tự điền phần chưa nói. Không sửa dictionary.
+Ghi đúng hai quyết định của chủ nhiệm: chấp nhận creatinin KDIGO, và quy tắc CT khác nhau của tiến cứu với hồi cứu. Không tự điền phần còn TODO. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Khóa mức creatinin
+- Tự điền mức nền creatinin, bằng chứng NKTN, thang độ thận giãn
 - Áp quy tắc loại CT của hồi cứu sang tiến cứu
-- Hòa im lặng “quá 5 lần” với “tối đa 5 lần đặt”
-- Đổi chữ “voltarel”
+- Thêm KDIGO vào `library.bib`
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -30,8 +29,7 @@ Ghi nguyên văn ý chủ nhiệm về các câu còn mở vào hồ sơ biến 
 
 ## Còn chờ chủ nhiệm
 
-- Chốt hay sửa đề xuất creatinin
+- Mức nền creatinin lấy lúc nào
 - Cách xác định bằng chứng NKTN và thang độ thận giãn
-- Hòa điểm mẫu số hồi cứu với kết cục đã khóa cho toàn mẫu
-- Nói quy tắc người không có CT ở phần tiến cứu nếu khác kết cục đã khóa
+- Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến

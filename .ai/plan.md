@@ -1,29 +1,25 @@
-# Plan — A-T14
+# Plan — A-T15
 
 ## Mục tiêu
 
-Ghi lời chủ nhiệm về các câu còn mở. Đề xuất creatinin chưa khóa. Không tự điền. Không sửa dictionary. Không lập dàn ý.
+Ghi hai quyết định đã chốt. Không tự điền TODO còn lại. Không sửa dictionary. Không lập dàn ý.
 
 ## Đã ghi
 
-- Thời gian dùng tamsulosin tối đa 4 tuần (30 viên)
-- Ngưỡng nhiễm khuẩn, đau không kiểm soát, thận giãn độ 2 trở lên
-- Hồi cứu không có CT thì loại khỏi nghiên cứu
-- Ngày tiểu ra sỏi không xác nhận hết sỏi, chỉ CT
-- voltarel 100mg đặt hậu môn; tiến cứu xác nhận qua lần khám sau 1 tháng
-- Đề xuất creatinin KDIGO, chưa chốt
+- Creatinin chấp nhận KDIGO; đơn vị µmol/l; không thêm tiêu chí nước tiểu
+- Tiến cứu: không có CT sau 1 tháng giữ trong mẫu số, ghi chưa xác nhận hết sỏi
+- Hồi cứu: không có CT thì loại khỏi nghiên cứu
 
-## Còn TODO hoặc còn mở
+## Còn TODO
 
-- Chốt mức creatinin
-- Bằng chứng NKTN và thang độ thận giãn
-- Mẫu số hồi cứu với kết cục đã khóa cho toàn mẫu
-- Quy tắc không có CT ở tiến cứu
-- Chữ “quá 5 lần” và “tối đa 5 lần đặt”
+- Mức nền creatinin lấy lúc nào
+- Bằng chứng NKTN
+- Thang độ thận giãn
+- Các TODO đo lường khác chưa được hỏi
 
 ## Ngoài phạm vi
 
-Sửa dictionary, SIM, bảng, `library.bib`, protocol; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3; khóa creatinin.
+Sửa dictionary, SIM, bảng, `library.bib`, protocol; thêm KDIGO vào `library.bib`; lập dàn ý; mở Phase D/E/F; merge PR #2 hoặc PR #3.
 
 ## Kiểm tra
 
