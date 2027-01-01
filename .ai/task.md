@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T15`
+`A-T16`
 
 ## Phase
 
@@ -14,13 +14,15 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi đúng hai quyết định của chủ nhiệm: chấp nhận creatinin KDIGO, và quy tắc CT khác nhau của tiến cứu với hồi cứu. Không tự điền phần còn TODO. Không sửa dictionary.
+Ghi đúng lời chủ nhiệm: cả hai nhánh không có CT thì loại khỏi nghiên cứu; đái ra sỏi là biến phân tích thêm. Ghi ĐỀ XUẤT về NKTN, thang thận giãn và cách ghi creatinin. Không khóa đề xuất. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Tự điền mức nền creatinin, bằng chứng NKTN, thang độ thận giãn
-- Áp quy tắc loại CT của hồi cứu sang tiến cứu
-- Thêm KDIGO vào `library.bib`
+- Khóa ĐỀ XUẤT thành quyết định
+- Tự chọn một ngưỡng CFU khi nguồn đã mở không cùng ngưỡng
+- Tự đổi “độ 2” sang một mức của thang đề xuất
+- Loại tiêu chí creatinin khi chủ nhiệm chưa chọn
+- Đưa nguồn đề xuất hoặc KDIGO vào `library.bib`
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -29,7 +31,8 @@ Ghi đúng hai quyết định của chủ nhiệm: chấp nhận creatinin KDIG
 
 ## Còn chờ chủ nhiệm
 
-- Mức nền creatinin lấy lúc nào
-- Cách xác định bằng chứng NKTN và thang độ thận giãn
+- Chấp nhận hay sửa ĐỀ XUẤT NKTN
+- Chấp nhận hay sửa ĐỀ XUẤT thang thận giãn
+- Chấp nhận hay sửa ĐỀ XUẤT cách ghi creatinin, hoặc chọn loại tiêu chí creatinin
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến

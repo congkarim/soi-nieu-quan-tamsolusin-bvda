@@ -1235,6 +1235,47 @@ Chủ nhiệm đã chọn hai điểm này. Phần chưa nói không được t�
 
 Khi chủ nhiệm nêu TODO còn lại, duyệt kế hoạch, yêu cầu đưa KDIGO vào tài liệu tham khảo, hoặc yêu cầu sửa dictionary.
 
+## ADR-050 — Loại cả hai nhánh khi không có CT; đề xuất chưa khóa
+
+- ID: `ADR-050`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất về NKTN, thang thận giãn và cách ghi creatinin.
+
+### Phương án được chọn
+
+- Ghi nguyên văn ý vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- Cả hồi cứu và tiến cứu không có CT thì loại khỏi nghiên cứu.
+- Quyết định này thay lời giữ người tiến cứu không có CT trong mẫu số.
+- Ngày đái ra sỏi vẫn không xác nhận hết sỏi.
+- Đái ra sỏi là biến phân tích thêm, không dùng để đánh giá kết cục.
+- NKTN, thang thận giãn và cách ghi creatinin chỉ ghi ĐỀ XUẤT, chưa khóa.
+- Không tự chọn một ngưỡng CFU khi nguồn đã mở không cùng ngưỡng.
+- Không tự đổi “độ 2” sang một mức của thang đề xuất.
+- Chưa loại tiêu chí creatinin.
+- Không đưa nguồn đề xuất vào `library.bib`.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã đổi quy tắc CT. Phần đề xuất chưa được chấp nhận thì không được ghi như đã khóa.
+
+### Hệ quả
+
+- Task hiện tại là A-T16.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Quy tắc CT khác nhau của hai nhánh trong ADR-049 không còn hiệu lực cho vòng này. Chấp nhận creatinin KDIGO trong ADR-049 vẫn giữ.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm chấp nhận hay sửa đề xuất, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 
