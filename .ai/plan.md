@@ -1,22 +1,19 @@
-# Plan — A-T16
+# Plan — A-T17
 
 ## Mục tiêu
 
-Ghi quyết định đã chốt và các ĐỀ XUẤT chủ nhiệm yêu cầu. Không khóa đề xuất. Không sửa dictionary. Không lập dàn ý.
+Ghi ba lựa chọn đã chấp nhận. Không tự điền phần còn mở. Không sửa dictionary. Không lập dàn ý.
 
 ## Đã ghi
 
-- Cả hồi cứu và tiến cứu không có CT thì loại khỏi nghiên cứu
-- Quyết định này thay lời giữ người tiến cứu không có CT trong mẫu số
-- Ngày đái ra sỏi không xác nhận hết sỏi
-- Đái ra sỏi là biến phân tích thêm, không đánh giá kết cục
-- ĐỀ XUẤT NKTN dựa trên cấy khuẩn nước tiểu của bệnh viện; không khóa một ngưỡng CFU
-- ĐỀ XUẤT các thang thận giãn đã xác minh; khuyến nghị mức không, nhẹ, vừa, nặng theo Leo; chưa khóa; chưa đổi “độ 2”
-- ĐỀ XUẤT cách ghi creatinin theo KDIGO đã chấp nhận; chưa khóa; chưa loại
+- NKTN: cấy khuẩn nước tiểu kết luận dương tính; ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN
+- Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô; đánh giá bằng siêu âm hoặc CT; không đổi sang thang Leo
+- Cách đọc độ SFU trên CT còn mở
+- Creatinin: giữ tiêu chí; mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị nếu hồ sơ có; ba nhóm chỉ dùng số đã có; thiếu số thì ghi thiếu; không bỏ tiêu chí
 
 ## Còn TODO
 
-- Chủ nhiệm chấp nhận hay sửa từng ĐỀ XUẤT
+- Cách đọc độ SFU trên CT
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Mất theo dõi khi đã có CT
 - Các TODO đo lường khác chưa được hỏi

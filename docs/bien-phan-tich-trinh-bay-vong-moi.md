@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, rồi sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, rồi sau khi chủ nhiệm chấp nhận ba đề xuất. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -52,14 +52,23 @@ Ghi nguyên văn ý. Phần đề xuất chỉ ghi là ĐỀ XUẤT, chưa khóa
 - tôi đánh giá thận giãn qua siêu âm hoặc CT (đề xuất thang đo)
 - đề xuất cho tôi cách ghi nhận được creatinin (vì cả nội trú và ngoại trú cũng như có BN hồi cứu) nếu khó quá đề xuất loại tiêu chí này
 
+## Quyết định chủ nhiệm ngày 2027-01-01 về ba đề xuất
+
+Ghi đúng lựa chọn đã hiện. Không tự điền phần còn mở.
+
+1. NKTN: cấy khuẩn nước tiểu kết luận dương tính, ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU. Sốt hoặc rét run vẫn ghi riêng. Không có kết quả cấy thì không ghi bằng chứng NKTN.
+2. Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên. Chủ nhiệm đánh giá bằng siêu âm hoặc CT. Ghi định nghĩa độ 2 đã nêu: giãn bể thận và đài, chưa teo nhu mô. Không tự đổi sang thang Leo. Nếu cách đọc độ SFU trên CT chưa được chủ nhiệm nói riêng, ghi là còn mở, không tự đặt.
+3. Creatinin: giữ tiêu chí. Mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị, nếu hồ sơ có. Nội trú, ngoại trú và hồi cứu chỉ dùng số đã có. Thiếu số thì ghi thiếu, không ghi là thận không xấu đi. Không bỏ tiêu chí creatinin.
+
 ## Điểm còn mở, không tự chọn một phía
 
 a. Kết cục chính đã khóa: hết sỏi trên CT hệ tiết niệu trong 1 tháng; ngày người bệnh báo sỏi đã ra không thay ngày CT. Lời hồi cứu trước đó cho phép xác nhận bằng CT sau khi người bệnh tiểu ra sỏi. Lời sau đó: ngày người bệnh tiểu ra sỏi không được dùng để xác nhận hết sỏi; Không, chỉ xác nhận bằng CT. Lời mới: trạng thái đái ra sỏi là biến phân tích thêm, không đánh giá kết cục. Hồ sơ không xóa lời hồi cứu trước đó.
 b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu. Lời trước đó giữ người tiến cứu không có CT trong mẫu số không còn hiệu lực cho vòng này.
 c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
+e. Cách đọc độ SFU trên CT chưa được chủ nhiệm nói riêng. Điểm này còn mở. Không tự đặt.
 
-Chưa hòa giải điểm a, điểm c và điểm d. Chưa sửa dictionary.
+Chưa hòa giải điểm a, điểm c, điểm d và điểm e. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -72,11 +81,11 @@ Ngưỡng đã chấp nhận, đơn vị ghi µmol/l:
 - Tăng creatinin huyết thanh ≥26,5 µmol/l (≥0,3 mg/dl) trong 48 giờ; hoặc
 - Tăng creatinin huyết thanh lên ≥1,5 lần mức nền, đã biết hoặc được cho là xảy ra trong 7 ngày trước đó.
 
-Cách ghi mức nền và xử lý khi thiếu xét nghiệm chỉ là ĐỀ XUẤT ở mục dưới. Chưa khóa. Chưa loại tiêu chí creatinin.
+Cách ghi mức nền và xử lý khi thiếu số đã được chấp nhận ở mục dưới. Không bỏ tiêu chí creatinin.
 
-## Đề xuất NKTN, chưa chốt
+## NKTN đã chấp nhận
 
-Đây là ĐỀ XUẤT. Chủ nhiệm nói ở viện thì cấy khuẩn nước tiểu. Không khóa.
+Chủ nhiệm chấp nhận cách ghi NKTN. Không khóa một ngưỡng CFU. Nguồn đã dùng khi đề xuất ghi dưới đây. Không đưa vào `library.bib`.
 
 Nguồn đã xác minh:
 
@@ -85,39 +94,35 @@ Nguồn đã xác minh:
 - Quyết định 3612/QĐ-BYT ngày 21/11/2025, đã mở trang https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3612-QD-BYT-2025-huong-dan-chi-dinh-su-dung-xet-nghiem-vi-sinh-lam-sang-681789.aspx. Ngưỡng vi khuẩn có ý nghĩa dao động ≥10³ đến ≥10⁵ CFU/mL tùy bệnh cảnh.
 - Quyết định 3925/QĐ-BYT ngày 15/12/2026, đã mở trang https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3925-QD-BYT-2026-giam-sat-nhiem-khuan-tiet-nieu-benh-vien-738699.aspx. Tiêu chuẩn NKTN-A dùng cho giám sát nhiễm khuẩn bệnh viện, văn bản ghi không thay thế chẩn đoán và điều trị lâm sàng. NKTN-A gồm triệu chứng và cấy nước tiểu dương tính ≥10⁵ CFU/mL, không quá 2 loài.
 
-Khuyến nghị ĐỀ XUẤT: bằng chứng NKTN ghi khi hồ sơ có kết quả cấy khuẩn nước tiểu của bệnh viện, lấy kết luận phòng xét nghiệm và số CFU nếu hồ sơ ghi. Không tự chọn một ngưỡng CFU duy nhất vì các nguồn đã mở không cùng một ngưỡng, và tiêu chuẩn giám sát 3925 không thay chẩn đoán lâm sàng. Sốt hoặc rét run vẫn là nhánh nhiễm khuẩn chủ nhiệm đã nói, không thay bằng cấy. Nếu không có kết quả cấy, ghi thiếu bằng chứng NKTN, không suy từ triệu chứng đơn thuần cho nhánh NKTN.
+Cách ghi đã chấp nhận: cấy khuẩn nước tiểu kết luận dương tính thì ghi bằng chứng NKTN; ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU. Sốt hoặc rét run vẫn ghi riêng. Không có kết quả cấy thì không ghi bằng chứng NKTN.
 
-## Đề xuất thang thận giãn, chưa chốt
+## Thận giãn đã chấp nhận
 
-Đây là ĐỀ XUẤT. Chủ nhiệm đánh giá thận giãn qua siêu âm hoặc CT. Chưa khóa. Chủ nhiệm đã nói thận giãn độ 2 trở lên.
+Chủ nhiệm chấp nhận thang SFU độ 0 đến 4. Dừng điều trị khi độ 2 trở lên. Chủ nhiệm đánh giá bằng siêu âm hoặc CT. Định nghĩa độ 2 đã nêu: giãn bể thận và đài, chưa teo nhu mô. Không đổi sang thang Leo. Cách đọc độ SFU trên CT chưa được chủ nhiệm nói riêng: còn mở, không tự đặt. Nguồn đã dùng khi đề xuất ghi dưới đây. Không đưa vào `library.bib`.
 
-Phương án đã xác minh:
+Phương án đã nêu khi đề xuất:
 
 1. Thang SFU, độ 0 đến 4, mô tả trên siêu âm. Bài gốc: Fernbach SK, Maizels M, Conway JJ. Ultrasound grading of hydronephrosis: introduction to the system used by the Society for Fetal Urology. Pediatr Radiol. 1993;23(6):478-480. DOI 10.1007/BF02012459. PMID 8255658. Đã mở PubMed. Tóm tắt xác nhận thang dựa vào đài, bể thận và nhu mô trên siêu âm; không liệt kê từng độ. Mô tả từng độ lấy từ Radiopaedia đã mở lại ngày 2027-01-01, https://radiopaedia.org/articles/sfu-grading-system-of-hydronephrosis, DOI trang 10.53347/rID-26383: độ 0 không giãn, thành đài áp vào nhau; độ 1 giãn bể thận, chưa giãn đài, chưa teo nhu mô; độ 2 giãn nhẹ bể thận và đài, còn hình đài bể, chưa teo nhu mô; độ 3 giãn vừa bể và đài, đài tù, có thể mỏng vỏ nhẹ; độ 4 giãn nhiều, mất ranh giới bể và đài, mỏng vỏ. Radiopaedia là bài tham chiếu, không phải bài gốc.
 2. Thang Onen, độ 0 đến 4, trên siêu âm trẻ sơ sinh. Onen A. J Pediatr Urol. 2007;3(3):200-205. DOI 10.1016/j.jpurol.2006.08.002. PMID 18947735. Đã mở PubMed. Tóm tắt ghi: 0 không thận giãn; 1 chỉ giãn bể; 2 thêm giãn đài; 3 thêm mất nhu mô dưới một nửa; 4 mất nhu mô trên một nửa.
 3. Mức không, nhẹ, vừa, nặng dùng được trên cả siêu âm và CT ở người lớn nghi cơn đau quặn thận. Leo MM và cộng sự. West J Emerg Med. 2017;18(4):559–568. DOI 10.5811/westjem.2017.04.33119. PMC5468059. Đã mở toàn văn PMC. Bài ghi mức siêu âm và CT là none, mild, moderate, severe. Chú thích hình đã mở: nhẹ là giãn bể thận gần; vừa là giãn bể thận và đài; nặng là giãn lớn bể thận và đài kèm mỏng vỏ. Bài không dùng chữ “độ 2”.
 4. Ito Y và cộng sự chấm thận giãn độ 0 đến 4 trên CT hoặc MRI ở người lớn ung thư đường tiết niệu trên. J Urol. 2011;185(5):1621-1626. DOI 10.1016/j.juro.2010.12.035. PMID 21419429. Đã mở bản ghi và tóm tắt. Tóm tắt không mô tả từng độ. Không dùng Ito để định nghĩa độ 2.
 
-Khuyến nghị ĐỀ XUẤT: dùng mức không, nhẹ, vừa, nặng theo Leo, vì chủ nhiệm đánh giá thận giãn qua siêu âm hoặc CT, và bài đã mở dùng cùng bốn mức trên cả hai phương tiện ở người lớn nghi sỏi. Chủ nhiệm đã nói thận giãn độ 2 trở lên. Hồ sơ không tự đổi “độ 2” sang mức vừa của Leo. Nếu chủ nhiệm muốn giữ chữ “độ”, thang SFU là phương án số đã xác minh trên siêu âm; bài gốc SFU không phải nghiên cứu CT người lớn.
+Lựa chọn đã chấp nhận: thang SFU độ 0 đến 4. Không dùng thang Leo cho cách ghi vòng này.
 
-## Đề xuất cách ghi creatinin, chưa chốt
+## Cách ghi creatinin đã chấp nhận
 
-Đây là ĐỀ XUẤT. Ngưỡng KDIGO đã được chủ nhiệm chấp nhận. Cách ghi dưới đây chưa khóa. Chưa loại tiêu chí creatinin.
+Chủ nhiệm giữ tiêu chí creatinin. Ngưỡng KDIGO đã chấp nhận vẫn giữ. Nguồn KDIGO ghi ở mục Creatinin đã chấp nhận. Không đưa vào `library.bib`.
 
-Nguồn: cùng hướng dẫn KDIGO 2012 đã ghi ở mục Creatinin đã chấp nhận. Bản đã mở dùng chữ mức nền đã biết hoặc được cho là xảy ra. Ví dụ trong hướng dẫn ghi: nếu không có mức nền đo được, vẫn có thể chẩn đoán bằng mức nền ước lượng; giá trị creatinin thấp nhất trong đợt nằm viện thường bằng hoặc cao hơn mức nền và được dùng để chẩn đoán. Hồ sơ này không tự chọn công thức ước lượng mức nền.
+Cách ghi đã chấp nhận:
 
-Cách ghi ĐỀ XUẤT:
-
-- Mức nền: creatinin huyết thanh gần nhất có trước hoặc đúng ngày bắt đầu điều trị nội khoa, nếu hồ sơ có. Đơn vị µmol/l. Nếu không có số đo này, ghi thiếu mức nền. Không tự điền mức nền ước lượng khi chủ nhiệm chưa chấp nhận cách ước lượng.
-- Nội trú: ghi creatinin lúc bắt đầu điều trị; ghi thêm creatinin trong 48 giờ nếu hồ sơ có, để xét tiêu chí tăng ≥26,5 µmol/l trong 48 giờ; ghi lại khi có chỉ định lâm sàng.
-- Ngoại trú: ghi creatinin ở lần khám bắt đầu điều trị nếu có; ghi lại nếu có lần xét sau. Tiêu chí tăng trong 48 giờ chỉ xét khi có hai giá trị trong 48 giờ. Tiêu chí ≥1,5 lần chỉ xét khi có mức nền đo được và có lần sau trong cửa sổ 7 ngày đã chấp nhận.
-- Hồi cứu: chỉ dùng kết quả đã có trên hồ sơ. Không điền số thiếu. Không gọi điện để tạo số creatinin nếu hồ sơ không có.
-- Thiếu mức nền đo được: không áp tiêu chí ≥1,5 lần. Thiếu hai giá trị trong 48 giờ: không áp tiêu chí tăng trong 48 giờ. Ghi thiếu, không ghi là chức năng thận không xấu đi theo creatinin.
-- Cách ghi này làm được trên nội trú khi có xét nghiệm. Trên ngoại trú và hồi cứu, hai lần xét trong 48 giờ và mức nền đo được có thể không có. Nếu chủ nhiệm thấy không ghi được trên cả ba nhóm, đề xuất loại tiêu chí creatinin và giữ tiêu chí thận giãn. Đây chỉ là đề xuất dự phòng. Chưa loại.
+- Mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị, nếu hồ sơ có.
+- Nội trú, ngoại trú và hồi cứu chỉ dùng số đã có.
+- Thiếu số thì ghi thiếu, không ghi là thận không xấu đi.
+- Không bỏ tiêu chí creatinin.
 
 ## Còn TODO, không tự điền
 
-- Chủ nhiệm chấp nhận hay sửa từng ĐỀ XUẤT về NKTN, thang thận giãn, và cách ghi creatinin.
+- Cách đọc độ SFU trên CT: còn mở, chủ nhiệm chưa nói riêng.
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
@@ -128,7 +133,7 @@ Các nguồn đề xuất không đưa vào `library.bib`. Nguồn KDIGO cũng c
 
 ## Nguyên tắc mô tả biến
 
-Mỗi biến ghi định nghĩa và cách đo. Cách đo chỉ viết phần đã chốt hoặc lời chủ nhiệm vừa nói. Phần chưa chốt ghi `TODO: Cần người dùng cung cấp`. Đề xuất chưa chốt ghi ĐỀ XUẤT. Không tự đặt ngưỡng, tên thuốc, liều, hay cách đo.
+Mỗi biến ghi định nghĩa và cách đo. Cách đo chỉ viết phần đã chốt hoặc lời chủ nhiệm vừa nói. Phần chưa chốt ghi `TODO: Cần người dùng cung cấp`. Không tự đặt ngưỡng, tên thuốc, liều, hay cách đo.
 
 Mã nội bộ chỉ dùng trong hồ sơ làm việc. Khi trình bày, gọi biến bằng tên chuyên môn.
 
@@ -298,7 +303,7 @@ Lời chủ nhiệm về nhóm lý do phải dừng điều trị, ghi nguyên v
 
 Lời về ngưỡng, ghi nguyên văn ý: Ngưỡng nhiễm khuẩn (sốt hoặc rét run hoặc có bằng chứng NKTN), đau không kiểm soát (dùng quá 5 lần giảm đau trong 1 tháng hoặc NB nhập viện điều trị vì đau) và chức năng thận xấu đi (thận giãn độ 2 trở lên) hoặc creatinin (đề xuất cho tôi mức suy thận cấp)
 
-Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi. Bằng chứng NKTN: ĐỀ XUẤT ở mục Đề xuất NKTN, chưa chốt. Thang thận giãn: ĐỀ XUẤT ở mục Đề xuất thang thận giãn, chưa chốt. Creatinin theo KDIGO đã chấp nhận. Cách ghi creatinin: ĐỀ XUẤT, chưa chốt.
+Cách đo phần đã nói: ghi có hoặc không phải dừng điều trị vì nhiễm khuẩn, đau không kiểm soát, hoặc chức năng thận xấu đi. Bằng chứng NKTN: cấy khuẩn nước tiểu kết luận dương tính, ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU; sốt hoặc rét run ghi riêng; không có kết quả cấy thì không ghi bằng chứng NKTN. Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên; độ 2 là giãn bể thận và đài, chưa teo nhu mô. Cách đọc độ SFU trên CT còn mở. Creatinin theo KDIGO đã chấp nhận; cách ghi creatinin đã chấp nhận ở mục trên.
 
 Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Điểm này còn mở ở điểm d. Không tự hòa.
 
@@ -306,7 +311,7 @@ Lời về số lần giảm đau còn ghi cả “dùng quá 5 lần giảm đa
 
 Định nghĩa: ngày xảy ra biến cố và loại biến cố dẫn đến dừng điều trị nội khoa.
 
-Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang thận giãn và cách ghi creatinin còn là ĐỀ XUẤT.
+Cách đo: lấy từ hồ sơ. Loại biến cố theo nhóm lý do chủ nhiệm đã nêu: nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU và cách ghi creatinin đã chấp nhận. Cách đọc độ SFU trên CT còn mở.
 
 ### Biến cố bất lợi khác
 
@@ -318,13 +323,13 @@ Cách đo: chỉ thu nếu chủ nhiệm xác nhận phần tính an toàn gồm
 
 Định nghĩa: kết quả creatinin máu, dùng khi đánh giá chức năng thận.
 
-Cách đo ngưỡng: đơn vị µmol/l; tăng ≥26,5 µmol/l (≥0,3 mg/dl) trong 48 giờ, hoặc tăng lên ≥1,5 lần mức nền trong 7 ngày. Không thêm tiêu chí lượng nước tiểu. Cách ghi mức nền và xử lý thiếu xét nghiệm: ĐỀ XUẤT, chưa chốt. Chưa loại tiêu chí này.
+Cách đo ngưỡng: đơn vị µmol/l; tăng ≥26,5 µmol/l (≥0,3 mg/dl) trong 48 giờ, hoặc tăng lên ≥1,5 lần mức nền trong 7 ngày. Không thêm tiêu chí lượng nước tiểu. Mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị, nếu hồ sơ có. Nội trú, ngoại trú và hồi cứu chỉ dùng số đã có. Thiếu số thì ghi thiếu, không ghi là thận không xấu đi. Không bỏ tiêu chí creatinin.
 
 ### Thận giãn trên siêu âm hoặc CT
 
-Định nghĩa: thận giãn được chủ nhiệm đánh giá qua siêu âm hoặc CT. Ngưỡng đã nói: thận giãn độ 2 trở lên.
+Định nghĩa: thận giãn được chủ nhiệm đánh giá bằng siêu âm hoặc CT. Thang đã chấp nhận: SFU độ 0 đến 4. Dừng điều trị khi độ 2 trở lên. Độ 2: giãn bể thận và đài, chưa teo nhu mô.
 
-Cách đo: ĐỀ XUẤT mức không, nhẹ, vừa, nặng theo Leo, chưa chốt. Xem mục Đề xuất thang thận giãn. Không tự đổi “độ 2” sang một mức.
+Cách đo: ghi độ SFU trên siêu âm hoặc CT. Cách đọc độ SFU trên CT chưa được chủ nhiệm nói riêng: còn mở, không tự đặt. Không đổi sang thang Leo.
 
 ## Kế hoạch phân tích dự kiến
 
@@ -442,7 +447,7 @@ Biến dùng: biến cố phải dừng điều trị nội khoa; ngày và lo�
 
 Mẫu số: người bệnh bắt đầu điều trị nội khoa và có CT, theo quyết định loại người không có CT.
 
-Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang thận giãn và cách ghi creatinin còn là ĐỀ XUẤT.
+Chỉ số: số và tỷ lệ người bệnh phải dừng điều trị; số người bệnh theo nhiễm khuẩn, đau không kiểm soát, chức năng thận xấu đi. NKTN, thang SFU và cách ghi creatinin đã chấp nhận. Cách đọc độ SFU trên CT còn mở.
 
 ### Bảng nội bộ 9
 
@@ -474,11 +479,9 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Chấp nhận hay sửa ĐỀ XUẤT NKTN.
-4. Chấp nhận hay sửa ĐỀ XUẤT thang thận giãn.
-5. Chấp nhận hay sửa ĐỀ XUẤT cách ghi creatinin, hoặc chọn loại tiêu chí creatinin.
-6. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-7. Xác nhận có thu biến cố bất lợi khác hay không.
-8. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
+3. Nêu cách đọc độ SFU trên CT, nếu khác cách đọc trên siêu âm. Hồ sơ này không tự đặt.
+4. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+5. Xác nhận có thu biến cố bất lợi khác hay không.
+6. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

@@ -1275,6 +1275,43 @@ Chủ nhiệm đã đổi quy tắc CT. Phần đề xuất chưa được chấ
 
 Khi chủ nhiệm chấp nhận hay sửa đề xuất, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-051 — Chấp nhận NKTN, thang SFU và cách ghi creatinin
+
+- ID: `ADR-051`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chấp nhận ba đề xuất về NKTN, thang thận giãn và cách ghi creatinin.
+
+### Phương án được chọn
+
+- Ghi đúng lựa chọn đã hiện vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- NKTN: cấy khuẩn nước tiểu kết luận dương tính; ghi số khuẩn lạc nếu có; không khóa một ngưỡng CFU. Sốt hoặc rét run ghi riêng. Không có kết quả cấy thì không ghi bằng chứng NKTN.
+- Thận giãn: thang SFU độ 0 đến 4; dừng điều trị khi độ 2 trở lên. Đánh giá bằng siêu âm hoặc CT. Độ 2: giãn bể thận và đài, chưa teo nhu mô. Không đổi sang thang Leo.
+- Cách đọc độ SFU trên CT còn mở. Không tự đặt.
+- Creatinin: giữ tiêu chí. Mức nền là số gần nhất trước hoặc đúng ngày bắt đầu điều trị, nếu hồ sơ có. Nội trú, ngoại trú và hồi cứu chỉ dùng số đã có. Thiếu số thì ghi thiếu, không ghi là thận không xấu đi. Không bỏ tiêu chí creatinin.
+- Không đưa nguồn đề xuất vào `library.bib`.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã chọn ba điểm đã hiện. Phần chưa nói, gồm cách đọc độ SFU trên CT, không được tự điền.
+
+### Hệ quả
+
+- Task hiện tại là A-T17.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+- Các ĐỀ XUẤT trong ADR-050 về ba điểm này đã được thay bằng lựa chọn đã chấp nhận. Quy tắc CT hai nhánh trong ADR-050 vẫn giữ.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm nêu cách đọc độ SFU trên CT, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 

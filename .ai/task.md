@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T16`
+`A-T17`
 
 ## Phase
 
@@ -14,14 +14,14 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi đúng lời chủ nhiệm: cả hai nhánh không có CT thì loại khỏi nghiên cứu; đái ra sỏi là biến phân tích thêm. Ghi ĐỀ XUẤT về NKTN, thang thận giãn và cách ghi creatinin. Không khóa đề xuất. Không sửa dictionary.
+Ghi đúng ba lựa chọn chủ nhiệm đã chấp nhận về NKTN, thang SFU và cách ghi creatinin. Không tự điền cách đọc độ SFU trên CT. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Khóa ĐỀ XUẤT thành quyết định
-- Tự chọn một ngưỡng CFU khi nguồn đã mở không cùng ngưỡng
-- Tự đổi “độ 2” sang một mức của thang đề xuất
-- Loại tiêu chí creatinin khi chủ nhiệm chưa chọn
+- Tự đặt cách đọc độ SFU trên CT
+- Đổi thang SFU sang thang Leo
+- Khóa một ngưỡng CFU
+- Bỏ tiêu chí creatinin
 - Đưa nguồn đề xuất hoặc KDIGO vào `library.bib`
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
@@ -31,8 +31,7 @@ Ghi đúng lời chủ nhiệm: cả hai nhánh không có CT thì loại khỏi
 
 ## Còn chờ chủ nhiệm
 
-- Chấp nhận hay sửa ĐỀ XUẤT NKTN
-- Chấp nhận hay sửa ĐỀ XUẤT thang thận giãn
-- Chấp nhận hay sửa ĐỀ XUẤT cách ghi creatinin, hoặc chọn loại tiêu chí creatinin
+- Cách đọc độ SFU trên CT
+- Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến
