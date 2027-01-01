@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T39`
+`A-T40`
 
 ## Phase
 
@@ -14,21 +14,20 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi lời chủ nhiệm “Đúng”: người hồi cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Ghi những gì hồ sơ còn có. Phần tiến cứu để mở vì chủ nhiệm chưa nói. Không đóng bước biến.
+Ghi hai mục chủ nhiệm vừa chọn thành quy tắc đã chốt: kiểm định Chi-square và Fisher exact; người tiến cứu đã có CT mà mất theo dõi vẫn vào mẫu phân tích kết cục, giống người hồi cứu. Không đóng bước biến.
 
 ## Ngoài phạm vi
 
-- Tự mở rộng quy tắc sang nhánh tiến cứu
-- Đổi các quy tắc vừa chốt về xác nhận hết sỏi và tiêu chuẩn chọn loại
-- Khóa đề xuất kiểm định
+- Bịa quy tắc, p, hoặc ngưỡng tần số
+- Tự đặt con số cho “đủ tần số” hay “tần số ô nhỏ”
+- Đóng bước biến
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
 - Mở Phase D, E, F
 - Merge PR #2 hoặc PR #3
+- Sửa repo template
 
 ## Còn chờ chủ nhiệm
 
-- Người tiến cứu đã có CT mà được đánh dấu mất theo dõi: chủ nhiệm chưa nói
-- Đề xuất kiểm định chưa khóa
-- Duyệt bộ biến và bộ bảng dự kiến
+- Duyệt bộ biến và bộ bảng dự kiến. Chỉ còn mục này.

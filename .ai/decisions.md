@@ -2111,6 +2111,40 @@ Ghi đúng lời chủ nhiệm. Không mở rộng sang phần chưa nói.
 
 Khi chủ nhiệm nói về người tiến cứu đã có CT mà mất theo dõi, chọn đề xuất kiểm định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
 
+## ADR-074 — Chốt kiểm định Chi-square và Fisher exact; mất theo dõi tiến cứu giống hồi cứu
+
+- ID: `ADR-074`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm chọn hai mục còn mở sau A-T39.
+
+### Phương án được chọn
+
+- Kiểm định: chủ nhiệm chọn “Đồng ý đề xuất Chi-square và Fisher exact”. Áp đúng đề xuất đã hiện. Không đặt ngưỡng p. Không bịa p. Không tự đặt một con số cho “đủ tần số” hay “tần số ô nhỏ”. Đây là lựa chọn của chủ nhiệm trên đề xuất phương pháp. 15 nguồn đã chấp nhận không nêu tên kiểm định.
+- Mất theo dõi tiến cứu: chủ nhiệm chọn “Có, giống người hồi cứu”. Người tiến cứu đã có phim CT, dù được đánh dấu mất theo dõi, vẫn vào mẫu phân tích kết cục. Không có CT thì vẫn loại khỏi nghiên cứu. Hết sỏi vẫn chỉ xác nhận bằng CT.
+- Giữ các quy tắc đã chốt.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE` vì file protocol chưa đổi.
+
+### Lý do
+
+Ghi đúng lựa chọn chủ nhiệm. Không bịa p hay ngưỡng tần số.
+
+### Hệ quả
+
+- Task hiện tại là A-T40.
+- Chỉ còn chờ chủ nhiệm duyệt bộ biến và bộ bảng.
+- Bước biến vẫn chưa đóng.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm duyệt hoặc sửa bộ biến và bộ bảng, hoặc yêu cầu sửa dictionary.
+
+
 
 
 
