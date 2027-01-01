@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T19`
+`A-T20`
 
 ## Phase
 
@@ -14,12 +14,13 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn. Ghi bốn điểm là đã chốt. Không tự điền phần chưa nói. Không sửa dictionary.
+Ghi đúng ba lời chủ nhiệm về mốc 1 tháng, CT không cản quang và sỏi hai bên. Không tự hòa mốc 4 tuần với 1 tháng. Không sửa dictionary.
 
 ## Ngoài phạm vi
 
-- Tự điền TODO còn lại
-- Đưa nguồn đề xuất hoặc KDIGO vào `library.bib`
+- Đổi “1 tháng” thành 30 ngày hay một tháng lịch
+- Áp “không tiêm thuốc cản quang” sang siêu âm
+- Tự điền can thiệp khi mới có chỉ định
 - Sửa dictionary, SIM, bảng, `library.bib`, protocol
 - Lập dàn ý
 - Đánh STALE khi file protocol chưa đổi
@@ -28,6 +29,8 @@ Ghi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn. Ghi bố
 
 ## Còn chờ chủ nhiệm
 
+- Hòa mốc “4 tuần (30 viên)” với “1 tháng” nếu còn khác
+- Can thiệp khi mới có chỉ định chưa làm thủ thuật
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”
 - Các TODO đo lường khác chưa được hỏi
 - Duyệt bộ biến và bộ bảng dự kiến

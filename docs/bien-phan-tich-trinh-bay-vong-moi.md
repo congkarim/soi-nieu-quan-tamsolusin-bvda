@@ -1,6 +1,6 @@
 # Biến số, kế hoạch phân tích và cách trình bày vòng mới
 
-Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, rồi sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
+Ngày lập: 2027-01-01. Sửa cùng ngày sau khi chủ nhiệm chưa chấp nhận khung biến và bảng, sau các lần chủ nhiệm trả lời đo lường, sau khi chốt creatinin và quy tắc CT hai nhánh, sau khi chủ nhiệm đổi quy tắc CT và yêu cầu đề xuất, sau khi chủ nhiệm chấp nhận ba đề xuất, sau khi chủ nhiệm yêu cầu đề xuất cách đọc độ SFU, sau khi chủ nhiệm chấp nhận đề xuất đọc độ thận giãn, rồi sau khi chủ nhiệm trả lời ba mục về mốc 1 tháng, CT không cản quang và sỏi hai bên. Đây vẫn là bản để duyệt. Bước biến chưa đóng. Chưa ghi dictionary. Chưa sinh số. Chưa lập dàn ý. Không lấy bộ biến hay bảng cũ làm mặc định.
 
 ## Căn cứ đã chốt
 
@@ -86,8 +86,9 @@ b. Đã chốt lại: cả hồi cứu và tiến cứu mà không có CT cũng 
 c. Lời hồi cứu trước đó nói “thuốc có tamsulosin theo phác đồ trên”; lời phác đồ nói tamsulosin 0.4 mg. Chữ “thuốc có tamsulosin” chưa được chủ nhiệm nói lại. Điểm này còn mở.
 d. Lời về đau không kiểm soát ghi cả hai cụm: “dùng quá 5 lần giảm đau trong 1 tháng” và “tối đa 5 lần đặt (nếu vượt quá điều kiện này)”. Chưa hòa nếu còn khác chữ.
 e. Đã chốt cách đọc độ thận giãn theo bốn điểm chủ nhiệm chấp nhận. Lời yêu cầu đề xuất vẫn giữ nguyên văn.
+f. Lời cũ: tối đa 4 tuần (30 viên). Lời mới: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Hai lời còn khác mốc. Điểm này còn mở. Không tự hòa. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
 
-Chưa hòa giải điểm a, điểm c và điểm d. Chưa sửa dictionary.
+Chưa hòa giải điểm a, điểm c, điểm d và điểm f. Chưa sửa dictionary.
 
 ## Creatinin đã chấp nhận
 
@@ -139,9 +140,21 @@ Cách ghi đã chấp nhận:
 - Thiếu số thì ghi thiếu, không ghi là thận không xấu đi.
 - Không bỏ tiêu chí creatinin.
 
+## Lời chủ nhiệm ngày 2027-01-01 về mốc 1 tháng, CT và sỏi hai bên
+
+Ghi nguyên văn ý. Không tự điền phần chưa nói.
+
+- 1 tháng tính từ thời điểm NB khám được cho dùng thuốc
+- CT: đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang
+- sỏi 2 bên loại vì có chỉ định ngoại khoa
+
+Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Nếu hai lời còn khác mốc, ghi là còn mở ở điểm f. Không tự áp “không tiêm thuốc cản quang” sang siêu âm.
+
 ## Còn TODO, không tự điền
 
 - Hòa chữ “quá 5 lần” và “tối đa 5 lần đặt”: còn mở ở điểm d.
+- Mốc “4 tuần (30 viên)” và “1 tháng”: còn mở ở điểm f. Cửa sổ đúng 1 tháng là ngày lịch hay 30 ngày: chủ nhiệm chưa nói.
+- Chỉ định lấy sỏi mà chưa làm thủ thuật có tính hay không: `TODO: Cần người dùng cung cấp`.
 - Người mất theo dõi: quyết định mới loại người không có CT khỏi nghiên cứu. Chưa có lời riêng về mất theo dõi khi đã có CT.
 - Tiêu chuẩn chọn và loại chi tiết, ngoài phạm vi đoạn xa đã khóa và các lời đã ghi: `TODO: Cần người dùng cung cấp`.
 - Khả năng hẹn chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng tại bệnh viện: `TODO: Cần người dùng cung cấp`.
@@ -179,7 +192,11 @@ Quyết định mới, ghi nguyên văn ý: cả hồi cứu và tiến cứu m�
 
 Định nghĩa: ngày người bệnh bắt đầu dùng điều trị nội khoa để hỗ trợ đào thải sỏi niệu quản đoạn xa.
 
-Cách đo: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nguồn ngày khi hồ sơ và phiếu không khớp: `TODO: Cần người dùng cung cấp`. Mốc 1 tháng tính từ ngày này, theo quyết định đã chốt.
+Cách đo: lấy ngày ghi trên hồ sơ hoặc phiếu phát thuốc. Nguồn ngày khi hồ sơ và phiếu không khớp: `TODO: Cần người dùng cung cấp`.
+
+Lời chủ nhiệm về mốc 1 tháng, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc.
+
+Mốc 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên. Điểm lệch mốc còn mở ở điểm f.
 
 ### Dùng thuốc đúng phác đồ
 
@@ -213,9 +230,11 @@ Cách đo: xác nhận trên hồ sơ và phim lúc vào, theo định nghĩa đ
 
 ### Bên có sỏi
 
-Định nghĩa: niệu quản phải, niệu quản trái, hoặc cả hai bên nếu hồ sơ ghi nhận.
+Định nghĩa: niệu quản phải hoặc niệu quản trái. Sỏi hai bên bị loại khỏi nghiên cứu.
 
-Cách đo: lấy từ kết luận phim lúc vào. Cách xử lý sỏi hai bên: `TODO: Cần người dùng cung cấp`.
+Lời chủ nhiệm về sỏi hai bên, ghi nguyên văn ý: sỏi 2 bên loại vì có chỉ định ngoại khoa.
+
+Cách đo: lấy từ kết luận phim lúc vào. Sỏi hai bên loại khỏi nghiên cứu.
 
 ### Cỡ sỏi lúc vào
 
@@ -229,13 +248,17 @@ Cách đo: lấy kích thước lớn nhất trên CT. Nếu BN sỏi nhiều vi
 
 Định nghĩa: phim dùng để xác nhận có sỏi niệu quản đoạn xa trước điều trị.
 
-Cách đo: ghi có phim hay không, ngày chụp, và kết luận còn sỏi đoạn xa. Có dùng thuốc cản quang hay không: `TODO: Cần người dùng cung cấp`. Kết cục đã chốt yêu cầu chụp cắt lớp vi tính hệ tiết niệu; chưa khóa thêm điều kiện cản quang.
+Lời chủ nhiệm về CT, ghi nguyên văn ý: CT: đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang.
+
+Cách đo: ghi có phim hay không, ngày chụp, và kết luận còn sỏi đoạn xa. CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Không áp lời này sang siêu âm.
 
 ### Có phim chụp cắt lớp vi tính hệ tiết niệu trong 1 tháng
 
-Định nghĩa: người bệnh có phim chụp cắt lớp vi tính hệ tiết niệu trong vòng 1 tháng sau ngày bắt đầu điều trị, dùng để xác nhận còn hay hết sỏi.
+Định nghĩa: người bệnh có phim chụp cắt lớp vi tính hệ tiết niệu trong vòng 1 tháng, dùng để xác nhận còn hay hết sỏi.
 
-Cách đo: đối chiếu ngày chụp với ngày bắt đầu điều trị. Cửa sổ đúng 1 tháng tính theo ngày lịch hay theo 30 ngày: `TODO: Cần người dùng cung cấp`.
+Lời chủ nhiệm, ghi nguyên văn ý: 1 tháng tính từ thời điểm NB khám được cho dùng thuốc. CT: đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang.
+
+Cách đo: đối chiếu ngày chụp với thời điểm NB khám được cho dùng thuốc. CT dùng là CT hệ tiết niệu thường quy không tiêm thuốc cản quang. Không đổi “1 tháng” thành 30 ngày hay một tháng lịch. Cửa sổ đúng 1 tháng là ngày lịch hay 30 ngày: chủ nhiệm chưa nói. Lời cũ “tối đa 4 tuần (30 viên)” giữ nguyên; điểm lệch mốc còn mở ở điểm f. Không áp lời không tiêm thuốc cản quang sang siêu âm.
 
 Quyết định mới: cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên cứu.
 
@@ -277,7 +300,7 @@ Cả hồi cứu và tiến cứu mà không có CT cũng loại khỏi nghiên 
 
 ### Thời gian đến ngày chụp xác nhận hết sỏi
 
-Định nghĩa: số ngày từ ngày bắt đầu điều trị nội khoa đến ngày chụp cắt lớp vi tính xác nhận hết sỏi.
+Định nghĩa: số ngày từ thời điểm NB khám được cho dùng thuốc đến ngày chụp cắt lớp vi tính xác nhận hết sỏi.
 
 Cách đo: hiệu hai ngày đã ghi. Chỉ tính ở người đạt kết cục chính. Cách tính ngày đầu và ngày cuối: `TODO: Cần người dùng cung cấp`. Ngày xác nhận là ngày CT, không phải ngày đái ra sỏi.
 
@@ -379,9 +402,9 @@ Câu hỏi bảng trả lời: Có bao nhiêu người bệnh vào phần tiến
 
 Biến dùng: nhánh nghiên cứu; dùng thuốc đúng phác đồ; có phim CT trong 1 tháng.
 
-Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả.
+Mẫu số: người bệnh được xem xét thu nhận. Người không có CT, cả tiến cứu và hồi cứu, bị loại khỏi nghiên cứu và không vào mẫu đánh giá kết quả. Người sỏi hai bên bị loại khỏi nghiên cứu.
 
-Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh thuộc mẫu đánh giá kết quả.
+Chỉ số: số người bệnh từng nhánh; số người bệnh dùng thuốc đúng phác đồ; số người bệnh bị loại vì không có CT; số người bệnh bị loại vì sỏi hai bên; số người bệnh thuộc mẫu đánh giá kết quả.
 
 ### Bảng nội bộ 2
 
@@ -393,7 +416,7 @@ Biến dùng: tuổi; giới; sỏi niệu quản đoạn xa lúc vào; bên có
 
 Mẫu số: người bệnh thuộc mẫu đánh giá kết quả.
 
-Chỉ số: phân bố tuổi; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT; xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới).
+Chỉ số: phân bố tuổi; giới; bên có sỏi; cỡ sỏi trên phim lúc vào theo kích thước lớn nhất trên CT hệ tiết niệu thường quy không tiêm thuốc cản quang; xác nhận vị trí đoạn xa theo đoạn chậu và đoạn sát bàng quang (1/3 giữa + 1/3 dưới). Người sỏi hai bên đã bị loại khỏi nghiên cứu nên không vào bảng này.
 
 ### Bảng nội bộ 3
 
@@ -497,8 +520,9 @@ Chỉ số: số và tỷ lệ người bệnh đái ra sỏi. Bảng này khôn
 
 1. Duyệt hay sửa phần định nghĩa và cách đo của từng biến.
 2. Duyệt hay sửa tiêu đề trình bày của từng bảng.
-3. Hòa điểm a, điểm c và điểm d nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
-4. Xác nhận có thu biến cố bất lợi khác hay không.
-5. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
+3. Hòa điểm a, điểm c, điểm d và điểm f nếu còn khác chữ. Hồ sơ này không tự chọn một phía.
+4. Chỉ định lấy sỏi mà chưa làm thủ thuật có tính hay không.
+5. Xác nhận có thu biến cố bất lợi khác hay không.
+6. Xác nhận phân tích chỉ mô tả, hay còn câu hỏi so sánh.
 
 Chưa làm: sửa dictionary, SIM, bảng kết quả, `library.bib`; lập dàn ý; điền số. Bước biến chưa đóng.

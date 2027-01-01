@@ -1382,6 +1382,44 @@ Chủ nhiệm đã chấp nhận đề xuất. Phần chưa nói vẫn không đ
 
 Khi chủ nhiệm duyệt kế hoạch biến số và bảng, hoặc yêu cầu sửa dictionary.
 
+## ADR-054 — Ghi mốc 1 tháng, CT không cản quang và loại sỏi hai bên
+
+- ID: `ADR-054`
+- Ngày: `2027-01-01`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm trả lời ba mục đo lường còn mở.
+
+### Phương án được chọn
+
+- Ghi nguyên văn ý vào `docs/bien-phan-tich-trinh-bay-vong-moi.md`.
+- 1 tháng tính từ thời điểm NB khám được cho dùng thuốc.
+- CT: đều dùng CT hệ tiết niệu thường quy không tiêm thuốc cản quang.
+- Sỏi hai bên loại khỏi nghiên cứu.
+- Không đổi “1 tháng” thành 30 ngày hay một tháng lịch.
+- Giữ lời “tối đa 4 tuần (30 viên)”. Nếu hai lời còn khác mốc, ghi còn mở, không tự hòa.
+- Không áp “không tiêm thuốc cản quang” sang siêu âm.
+- Giữ TODO can thiệp khi mới có chỉ định chưa làm thủ thuật.
+- Không sửa dictionary, SIM, bảng, `library.bib`, protocol.
+- Không đóng bước biến.
+- Giữ khóa `LOCKED`. Chưa đánh `STALE`.
+
+### Lý do
+
+Chủ nhiệm đã trả lời ba mục. Phần chưa nói không được tự điền, và hai mốc chưa được hòa thì không được tự chọn.
+
+### Hệ quả
+
+- Task hiện tại là A-T20.
+- Bước biến vẫn chờ chủ nhiệm duyệt.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm hòa mốc thời gian, nêu can thiệp khi mới có chỉ định, duyệt kế hoạch, hoặc yêu cầu sửa dictionary.
+
+
 
 
 
