@@ -22,7 +22,7 @@ Phase A đã được chủ nhiệm đồng ý mở lại. Tên chính thức v�
 | ID | Thông tin | Trạng thái hiện tại | Ghi chú |
 | --- | --- | --- | --- |
 | R5 | Đơn vị đào tạo / cơ quan | Bệnh viện Đa khoa Đông Anh | |
-| R6 | Mẫu trình bày luận văn | Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày. Dàn ý vòng mới đã lập. Đặt vấn đề đã viết lại. Dàn ý tổng quan tài liệu đã có. Dàn ý chốt ngày 2026-12-31 chỉ còn là mốc cũ | Không có file mẫu; không tạo file mẫu. Xác nhận người dùng |
+| R6 | Mẫu trình bày luận văn | Bệnh viện Đa khoa Đông Anh không có file mẫu trình bày. Dàn ý vòng mới đã lập. Đặt vấn đề đã rút gọn. Dàn ý tổng quan tài liệu đứng trước phần phương pháp. Dàn ý chốt ngày 2026-12-31 chỉ còn là mốc cũ | Không có file mẫu; không tạo file mẫu. Xác nhận người dùng |
 | R7 | Địa điểm–thời gian dự kiến | Địa điểm: Bệnh viện Đa khoa Đông Anh. Hồi cứu từ tháng 01/2025 đến 12/2026. Tiến cứu từ 01/2027 đến hết tháng 08/2027. Tuyển liên tiếp, lấy hết người đủ tiêu chuẩn. Không tính cỡ mẫu trước | Không ghi số cỡ mẫu |
 | R8 | Nguồn đối tượng / dữ liệu | Tiến cứu kết hợp hồi cứu | Thiết kế vòng mới đã chốt |
 | R9 | Trạng thái đạo đức nghiên cứu | Chờ phê duyệt nghiên cứu; đang giai đoạn xét đề cương nghiên cứu | Số quyết định phê duyệt để trống có chủ đích; bản in để trống để điền tay sau. Không bịa số |

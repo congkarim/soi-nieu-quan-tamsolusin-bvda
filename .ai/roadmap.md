@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T47; đã viết lại đặt vấn đề và thêm dàn ý tổng quan; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T48; đã rút gọn đặt vấn đề; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `STALE` (`var-v1.5`). Khóa sim: `STALE` (`sim-v1.6`). Khóa real: `OPEN`. Đánh `STALE` vì protocol vòng mới đổi nội dung Phase A; dictionary và SIM cũ không còn khớp. Không tự mở khóa.
 
 ## Bảng các phase
@@ -93,6 +93,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T45 | Ghi ngày kết thúc tiến cứu, CT đầu vào, loại khi tự dùng quá 30 viên, tuyển liên tiếp, và không xếp đau không dừng điều trị vào mục tiêu | `DONE` / `HANDOFF` |
 | A-T46 | Lập dàn ý đề cương chi tiết vòng mới; chưa đóng Phase A | `DONE` / `HANDOFF` |
 | A-T47 | Viết lại đặt vấn đề và thêm dàn ý tổng quan tài liệu; chưa đóng Phase A | `DONE` / `HANDOFF` |
+| A-T48 | Rút gọn đặt vấn đề cho liền mạch; mỗi mục tiêu chỉ ghi một lần; chưa đóng Phase A | `DONE` / `HANDOFF` |
 
 ## Task Phase B
 
@@ -221,3 +222,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-02`: A-T45 ghi năm điểm chủ nhiệm chọn: tiến cứu hết tháng 08/2027; CT đầu vào nhóm tiến cứu; loại khi tự dùng quá 30 viên; tuyển liên tiếp không tính cỡ mẫu; không xếp đau không làm dừng điều trị vào mục tiêu. Không đổi tiêu đề bảng. Chưa lập dàn ý. Chưa đóng Phase A. Khóa cũ vẫn STALE. Không mở khóa.
 - `2027-01-02`: A-T46 lập dàn ý đề cương chi tiết vòng mới từ protocol và hồ sơ biến đã duyệt. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
 - `2027-01-02`: A-T47 viết lại đặt vấn đề và thêm dàn ý tổng quan tài liệu trên dàn ý vòng mới. Giữ hai mục tiêu và mười tiêu đề bảng. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
+- `2027-01-02`: A-T48 rút gọn đặt vấn đề cho liền mạch. Mỗi mục tiêu chỉ ghi một lần. Tổng quan vẫn đứng trước phương pháp. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.

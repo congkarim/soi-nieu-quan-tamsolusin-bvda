@@ -2348,6 +2348,33 @@ Chủ nhiệm đã đồng ý dàn ý nhưng chưa chấp nhận đặt vấn đ
 
 Khi chủ nhiệm xác nhận đóng Phase A, đổi nội dung đề cương, hoặc mở khóa để làm lại dictionary hoặc SIM.
 
+## ADR-081 — Rút gọn đặt vấn đề cho liền mạch
+
+- ID: `ADR-081`
+- Ngày: `2027-01-02`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+A-T47 chưa đạt yêu cầu liền mạch. Đặt vấn đề còn giống tổng quan thu nhỏ, đoạn dài, và hai mục tiêu bị ghi hai lần.
+
+### Phương án được chọn
+
+- Rút gọn đặt vấn đề còn khoảng 450–600 từ, theo mạch lâm sàng từ khoa Ngoại tổng hợp.
+- Kết bằng tên đề tài rồi hai mục tiêu đánh số. Mỗi mục tiêu chỉ ghi một lần trong mỗi file.
+- Giữ dàn ý tổng quan trước phần phương pháp.
+- Không đổi lời hai mục tiêu, mười tiêu đề bảng, khóa, phase, SIM hay `library.bib`.
+
+### Hệ quả
+
+- Task hiện tại là A-T48.
+- Phase A vẫn `DOING`.
+- Khóa cũ vẫn `STALE`.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm xác nhận đóng Phase A, đổi nội dung đề cương, hoặc mở khóa để làm lại dictionary hoặc SIM.
+
 
 
 

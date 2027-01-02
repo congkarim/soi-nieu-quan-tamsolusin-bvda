@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T47`
+`A-T48`
 
 ## Phase
 
@@ -14,16 +14,15 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Viết lại đặt vấn đề và thêm dàn ý tổng quan tài liệu trên dàn ý đề cương vòng mới. Không đóng Phase A.
+Rút gọn đặt vấn đề cho liền mạch sau khi A-T47 chưa đạt yêu cầu. Không đóng Phase A.
 
 ## Ngoài phạm vi
 
 - Đóng Phase A
-- Đổi hai mục tiêu hoặc mười tiêu đề bảng
+- Đổi lời hai mục tiêu hoặc mười tiêu đề bảng
 - Thêm tiêu chuẩn đúng phác đồ cho nhánh tiến cứu
 - Sửa dictionary, SIM, bảng kết quả, `library.bib`
-- Mở khóa; tạo SIM mới
-- Mở phase khác
+- Mở khóa
 - Merge PR #3
 - Sửa repo template
 

@@ -1,11 +1,11 @@
-# Checklist — A-T47
+# Checklist — A-T48
 
-- [x] Viết lại đặt vấn đề trên dàn ý và đồng bộ P1
-- [x] Thêm dàn ý tổng quan tài liệu đánh số trước phần phương pháp
-- [x] Giữ hai mục tiêu nguyên văn và mười tiêu đề bảng
-- [x] Không thêm tiêu chuẩn đúng phác đồ cho nhánh tiến cứu
-- [x] Không bịa số liệu hay nguồn; ô chưa có giữ TODO
+- [x] Rút gọn đặt vấn đề còn 5 đoạn, khoảng 450–600 từ
+- [x] Kết bằng tên đề tài rồi hai mục tiêu đánh số
+- [x] Mỗi mục tiêu chỉ xuất hiện một lần trong mỗi file
+- [x] Câu hỏi nghiên cứu không chen giữa tên đề tài và mục tiêu
+- [x] Giữ tổng quan tài liệu trước phần phương pháp
+- [x] Giữ mười tiêu đề bảng và các quyết định đã khóa
 - [x] Không đóng Phase A; không mở khóa
-- [x] Không sửa dictionary, SIM, `library.bib`
 - [x] Đồng bộ bản sao store protocol
 - [x] Chạy hai lệnh kiểm tra
