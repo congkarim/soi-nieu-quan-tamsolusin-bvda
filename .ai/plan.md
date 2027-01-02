@@ -1,38 +1,27 @@
-# Plan — C-T20
+# Plan — A-T48
 
 ## Mục tiêu
 
-Tinh chỉnh trình bày bộ gọn trên `sim-v1.6` theo vòng rà soát mới: bỏ LV-2 khỏi bộ gọn, chỉnh mẫu số LV-5, rút LV-6, tách creatinin khỏi LV-7 sang bảng riêng cạnh lúc chọn. Phase C vẫn `DOING`.
+Sửa đặt vấn đề A-T48 theo góp ý cuối. Giữ dàn ý tổng quan trước phần phương pháp. Không đóng Phase A.
 
 ## Phạm vi
 
-- Dictionary + script sinh SIM + script phân tích bảng LV và báo cáo xem thử
-- Bundle `analysis/outputs/sim-v1.6/` và bộ xem thử LV
+- `docs/protocol/de-cuong-chi-tiet.md`: viết lại đặt vấn đề khoảng 450–600 từ; kết bằng tên đề tài và hai mục tiêu đánh số; mỗi mục tiêu chỉ xuất hiện một lần; câu hỏi nghiên cứu không chen giữa tên và mục tiêu.
+- `docs/protocol/p1-van-de-pico-muc-tieu.md`: đồng bộ phần vấn đề.
+- Cập nhật file quản lý và bản sao store.
 
 ## Ngoài phạm vi
 
-Đóng phase C; mở D/E; viết chương; dữ liệu thật; merge PR.
+Đóng Phase A; đổi lời hai mục tiêu hoặc mười tiêu đề bảng; thêm tiêu chuẩn đúng phác đồ cho tiến cứu; dictionary; SIM; `library.bib`; merge PR #3; repo template; viết chương tổng quan đầy đủ; `stamp_provenance.py --write`.
 
-## Dữ kiện khóa lúc bắt đầu
+## Dữ kiện bị khóa
 
-- `active_phase` C; Phase C `DOING`
-- LOCK-VAR `var-v1.5`; LOCK-SIM `sim-v1.6`; LOCK-REAL OPEN
-- Binding SIM / `sim-v1.6`
-
-## PLAN-FIRST
-
-Phase chính: C. Agent: C1 dictionary, C2 sinh SIM, C3 phân tích bảng.
-
-Định nghĩa đã chốt:
-
-- Tiêu đề bảng LV giữ phần đã duyệt và thêm hậu tố `(n = …)`.
-- Bỏ cột `n` trong bảng LV.
-- Tách LV-1 thành bảng đặc điểm người bệnh và bảng đặc điểm sỏi.
-- Thêm biến đoạn sỏi lúc chọn: đoạn chậu hoặc đoạn sát bàng quang.
-- Giữ các bảng rút gọn, thêm một bảng so sánh tỷ lệ đào thải theo nhóm với giá trị p tham khảo trên dữ liệu SIM.
+Tên đề tài, hai mục tiêu nguyên văn, thiết kế, mốc đo, mười tiêu đề bảng. Khóa cũ vẫn `STALE`.
 
 ## Kiểm tra
 
-- Checksum khóa cập nhật theo var-v1.5 và sim-v1.6
-- `check_state.py`, provenance, `check_results_tables.py`
-- Bộ xem thử LV dùng `sim-v1.6`, nhãn SIM, tiêu đề có hậu tố mẫu số, có bảng so sánh theo nhóm
+- Đặt vấn đề 450–600 từ, 5–6 đoạn.
+- Mỗi mục tiêu xuất hiện đúng một lần trong mỗi file.
+- Tổng quan vẫn đứng trước phương pháp.
+- `python3 scripts/check_state.py --dry-run`
+- `python3 scripts/stamp_provenance.py --check`

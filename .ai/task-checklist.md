@@ -1,10 +1,15 @@
-# Checklist — C-T20
+# Checklist — A-T48
 
-- [x] Bỏ LV-2 khỏi bộ gọn (giữ bảng kiểm toán nội bộ)
-- [x] LV-5: hàng số ngày dùng mẫu số nhóm đã đào thải; mốc tích lũy dùng n/N toàn bộ
-- [x] LV-6: giữ vị trí còn lại và thay đổi đường kính; bỏ ba hàng giảm/không đổi/tăng
-- [x] LV-7: bỏ creatinin khỏi bảng theo dõi; tách sang bảng riêng có (n = …)
-- [x] Giữ LV-1, LV-1b, LV-3, LV-4, LV-4b
-- [x] `check_state.py` + provenance + `check_results_tables.py`
-- [x] Không đóng phase C; không mở D/E; không merge
-- [x] Commit tiếng Việt [C-T20]; push nhánh; cập nhật PR #2
+- [x] Rút gọn đặt vấn đề còn 5 đoạn, khoảng 450–600 từ
+- [x] Kết bằng tên đề tài rồi hai mục tiêu đánh số
+- [x] Mỗi mục tiêu chỉ xuất hiện một lần trong mỗi file
+- [x] Câu hỏi nghiên cứu không chen giữa tên đề tài và mục tiêu
+- [x] Giữ tổng quan tài liệu trước phần phương pháp
+- [x] Giữ mười tiêu đề bảng và các quyết định đã khóa
+- [x] Không đóng Phase A; không mở khóa
+- [x] Đồng bộ bản sao store protocol
+- [x] Chạy hai lệnh kiểm tra
+- [x] Tần suất sỏi niệu quản ghi theo thực hành tiết niệu chung, không gắn khoa của bệnh viện khác
+- [x] Khoảng trống tại chỗ gắn với tài liệu đã tìm; bỏ “chưa mở được” và “đã mở”
+- [x] Câu hỏi tư vấn: hết sỏi không lấy sỏi, hoặc phải dừng hay can thiệp
+- [x] Can thiệp thuộc hiệu quả; hỗ trợ đào thải tách khỏi dẫn lưu cấp cứu

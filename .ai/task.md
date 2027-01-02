@@ -2,24 +2,35 @@
 
 ## ID
 
-`C-T20`
+`A-T48`
 
 ## Phase
 
-C — Biến số & dữ liệu
+A — Vấn đề & đề cương
 
 ## Trạng thái
 
-`DONE`
+`DONE` / `HANDOFF`
 
 ## Mục tiêu
 
-Áp dụng rà soát trình bày: bỏ LV-2 khỏi bộ gọn; chỉnh LV-5 theo mẫu số nhóm đã đào thải; rút gọn LV-6; tách creatinin khỏi LV-7 sang bảng riêng cạnh creatinin lúc chọn; giữ các bảng chủ nhiệm yêu cầu.
+Sửa đặt vấn đề A-T48: tần suất theo thực hành tiết niệu chung, khoảng trống gắn với tài liệu đã tìm, câu hỏi tư vấn tại chỗ, và tách hỗ trợ đào thải khỏi cấp cứu. Không đóng Phase A.
 
 ## Ngoài phạm vi
 
-- Đóng phase C
-- Mở Phase D/E
-- Viết chương
-- Dữ liệu thật
-- Merge PR
+- Đóng Phase A
+- Đổi lời hai mục tiêu hoặc mười tiêu đề bảng
+- Thêm tiêu chuẩn đúng phác đồ cho nhánh tiến cứu
+- Sửa dictionary, SIM, bảng kết quả, `library.bib`
+- Mở khóa
+- Merge PR #3
+- Sửa repo template
+
+## Còn lại
+
+- Chưa đóng Phase A
+- Dictionary vòng mới chưa ghi; khóa cũ STALE
+- Phase B chưa mở lại; `library.bib` chưa sửa
+- Số phê duyệt đạo đức để trống
+- Thành viên nhóm khác
+- Nhãn tamsulosin: CHƯA XÁC MINH
