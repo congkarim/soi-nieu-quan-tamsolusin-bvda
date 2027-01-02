@@ -2,7 +2,7 @@
 
 ## ID
 
-`A-T45`
+`A-T46`
 
 ## Phase
 
@@ -14,23 +14,23 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Ghi năm điểm chủ nhiệm đã chọn vào protocol vòng mới. Chưa lập dàn ý. Không đóng Phase A.
+Lập dàn ý đề cương chi tiết vòng mới từ protocol và hồ sơ biến đã duyệt. Không đóng Phase A.
 
 ## Ngoài phạm vi
 
-- Lập dàn ý
+- Đóng Phase A
 - Đổi tiêu đề bảng
 - Sửa dictionary, SIM, bảng kết quả, `library.bib`
 - Mở khóa; tạo SIM mới
-- Đóng Phase A; mở phase khác
+- Mở phase khác
 - Merge PR #3
 - Sửa repo template
 
 ## Còn lại
 
-- Chưa lập dàn ý
 - Chưa đóng Phase A
-- Đổi tiêu đề bảng đã duyệt: chưa yêu cầu
+- Dictionary vòng mới chưa ghi; khóa cũ STALE
 - Phase B chưa mở lại; `library.bib` chưa sửa
-- Khóa cũ vẫn STALE, chưa mở khóa
-- Dictionary vòng mới chưa ghi
+- Số phê duyệt đạo đức để trống
+- Thành viên nhóm khác
+- Nhãn tamsulosin: CHƯA XÁC MINH

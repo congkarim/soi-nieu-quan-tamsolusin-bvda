@@ -1,26 +1,29 @@
-# Plan — A-T45
+# Plan — A-T46
 
 ## Mục tiêu
 
-Ghi năm điểm chủ nhiệm đã chọn vào protocol. Không lập dàn ý. Không đóng Phase A.
+Lập dàn ý đề cương chi tiết vòng mới. Không đóng Phase A.
 
 ## Phạm vi
 
-- `docs/protocol/p1-van-de-pico-muc-tieu.md`, `p2-thiet-ke-chon-mau.md`, `de-cuong-chi-tiet.md`
-- Hồ sơ biến khi câu chọn mẫu hoặc loại mẫu không còn khớp
-- File quản lý `.ai` và bản sao store protocol
+- `docs/protocol/de-cuong-chi-tiet.md`
+- Cập nhật câu trạng thái dàn ý ở protocol, hồ sơ biến, README và file quản lý
+- Bản sao store protocol
 
 ## Ngoài phạm vi
 
-Dàn ý; đổi tiêu đề bảng; dictionary; SIM; `library.bib`; mở khóa; đóng Phase A; merge PR #3; repo template; `stamp_provenance.py --write`.
+Đóng Phase A; mở khóa; dictionary; SIM; `library.bib`; đổi tiêu đề bảng; merge PR #3; repo template; tổng quan đầy đủ; `stamp_provenance.py --write`.
 
 ## Dữ kiện bị khóa
 
-Hai mục tiêu nguyên văn. Tên đề tài, thiết kế, kết cục, ba so sánh, Chi-square và Fisher exact, mười tiêu đề bảng. Khóa cũ vẫn `STALE`.
+Tên đề tài, hai mục tiêu, thiết kế, mốc 30 viên, ngày dừng thuốc, không tính hết sỏi trên CT sau lấy sỏi, CT đầu vào cả hai nhánh, loại khi tự dùng quá 30 viên, tuyển liên tiếp, tiến cứu đến hết 08/2027, mười tiêu đề bảng, Chi-square và Fisher exact. Khóa cũ vẫn `STALE`.
+
+## Agent
+
+A3 lập dàn ý. A1 và A2 đã có protocol nguồn.
 
 ## Kiểm tra
 
 - `python3 scripts/check_state.py --dry-run`
 - `python3 scripts/stamp_provenance.py --check`
-- Dictionary, CSV, `library.bib` không đổi
 - Phase A vẫn `DOING`

@@ -119,7 +119,7 @@ Quy tắc cũ ghi chiều dài, chiều rộng theo dạng A × B thuộc dictio
 ## 10. Những gì chưa chốt ở task này
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
-- Dàn ý vòng mới: chưa lập.
+- Dàn ý vòng mới: đã lập tại `docs/protocol/de-cuong-chi-tiet.md`. Phase A chưa đóng.
 - Dictionary vòng mới: chưa ghi.
 
 ## 11. Mười tiêu đề bảng đã duyệt

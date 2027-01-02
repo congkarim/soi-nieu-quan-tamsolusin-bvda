@@ -2283,6 +2283,39 @@ Ghi đúng lựa chọn của chủ nhiệm. Không bịa cỡ mẫu.
 
 Khi chủ nhiệm yêu cầu lập dàn ý, đổi tiêu đề bảng, hoặc mở khóa để làm lại dictionary hoặc SIM.
 
+## ADR-079 — Duyệt đề cương hiện tại và lập dàn ý chi tiết vòng mới
+
+- ID: `ADR-079`
+- Ngày: `2027-01-02`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm duyệt đề cương hiện tại và yêu cầu lập dàn ý chi tiết vòng mới.
+
+### Phương án được chọn
+
+- Lập dàn ý tại `docs/protocol/de-cuong-chi-tiet.md` từ protocol và hồ sơ biến đã duyệt.
+- Giữ tên, hai mục tiêu, thiết kế, các mốc đo đã khóa, mười tiêu đề bảng, Chi-square và Fisher exact.
+- Không bịa số liệu hay nguồn. Ô chưa có giữ TODO.
+- Không đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
+
+### Lý do
+
+Chủ nhiệm đã duyệt đề cương và cho lập dàn ý. Cổng Phase A vẫn chờ xác nhận đóng.
+
+### Hệ quả
+
+- Task hiện tại là A-T46.
+- Dàn ý vòng mới đã lập.
+- Phase A vẫn `DOING`.
+- Khóa biến và SIM cũ vẫn `STALE`.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm xác nhận đóng Phase A, đổi nội dung đề cương, hoặc mở khóa để làm lại dictionary hoặc SIM.
+
+
 
 
 

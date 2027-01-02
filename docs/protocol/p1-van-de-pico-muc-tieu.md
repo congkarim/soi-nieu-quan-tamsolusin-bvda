@@ -85,6 +85,6 @@ Thời gian đến ngày CT, đau và dùng giảm đau vẫn là kết cục đ
 
 - Số phê duyệt đạo đức: để trống có chủ đích trên bản in, điền tay sau.
 - Thành viên nhóm khác (R4b).
-- Dàn ý vòng mới: chưa lập.
+- Dàn ý vòng mới: đã lập tại `docs/protocol/de-cuong-chi-tiet.md`. Phase A chưa đóng.
 
-Thiết kế ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md`. File `docs/protocol/de-cuong-chi-tiet.md` đã được cập nhật dữ kiện vòng mới. Dàn ý vòng mới chưa lập. Dàn ý chốt ngày 2026-12-31 chỉ còn là mốc cũ.
+Thiết kế ghi tại `docs/protocol/p2-thiet-ke-chon-mau.md`. Dàn ý vòng mới đã lập. Dàn ý chốt ngày 2026-12-31 chỉ còn là mốc cũ.

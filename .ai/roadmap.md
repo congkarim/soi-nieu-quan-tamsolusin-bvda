@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T45; đã ghi năm điểm chủ nhiệm chọn; chưa lập dàn ý; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T46; đã lập dàn ý vòng mới; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `STALE` (`var-v1.5`). Khóa sim: `STALE` (`sim-v1.6`). Khóa real: `OPEN`. Đánh `STALE` vì protocol vòng mới đổi nội dung Phase A; dictionary và SIM cũ không còn khớp. Không tự mở khóa.
 
 ## Bảng các phase
@@ -91,6 +91,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T43 | Ghi hai mục tiêu nguyên văn, viết lại đặt vấn đề, ghi mốc chọn phim khi dừng sớm và quy tắc lấy sỏi trước CT; chưa lập dàn ý | `DONE` / `HANDOFF` |
 | A-T44 | Gỡ câu vận hành khỏi mục tiêu trên đề cương và p1; giữ nguyên văn hai mục tiêu | `DONE` / `HANDOFF` |
 | A-T45 | Ghi ngày kết thúc tiến cứu, CT đầu vào, loại khi tự dùng quá 30 viên, tuyển liên tiếp, và không xếp đau không dừng điều trị vào mục tiêu | `DONE` / `HANDOFF` |
+| A-T46 | Lập dàn ý đề cương chi tiết vòng mới; chưa đóng Phase A | `DONE` / `HANDOFF` |
 
 ## Task Phase B
 
@@ -217,3 +218,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-02`: A-T43 ghi hai mục tiêu nguyên văn, viết lại đặt vấn đề theo nguồn đã xác minh, ghi mốc chọn phim khi dừng thuốc trước viên thứ 30, và không tính hết sỏi trên phim sau khi đã lấy sỏi là đào thải do điều trị nội khoa. Không đổi tiêu đề bảng. Chưa lập dàn ý. Chưa đóng Phase A. Khóa cũ vẫn STALE. Không mở khóa.
 - `2027-01-02`: A-T44 gỡ câu vận hành “Bỏ mục tiêu chung trùng tên đề tài. Chỉ còn hai mục tiêu, ghi nguyên văn lời chủ nhiệm đã duyệt” khỏi phần mục tiêu của đề cương và p1. Giữ nguyên văn hai mục tiêu. Không đổi quy tắc đo. Chưa lập dàn ý. Chưa đóng Phase A.
 - `2027-01-02`: A-T45 ghi năm điểm chủ nhiệm chọn: tiến cứu hết tháng 08/2027; CT đầu vào nhóm tiến cứu; loại khi tự dùng quá 30 viên; tuyển liên tiếp không tính cỡ mẫu; không xếp đau không làm dừng điều trị vào mục tiêu. Không đổi tiêu đề bảng. Chưa lập dàn ý. Chưa đóng Phase A. Khóa cũ vẫn STALE. Không mở khóa.
+- `2027-01-02`: A-T46 lập dàn ý đề cương chi tiết vòng mới từ protocol và hồ sơ biến đã duyệt. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
