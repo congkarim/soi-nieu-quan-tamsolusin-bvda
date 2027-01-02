@@ -2,7 +2,7 @@
 
 ## Mục tiêu
 
-Rút gọn đặt vấn đề cho liền mạch. Giữ dàn ý tổng quan trước phần phương pháp. Không đóng Phase A.
+Sửa đặt vấn đề A-T48 theo góp ý cuối. Giữ dàn ý tổng quan trước phần phương pháp. Không đóng Phase A.
 
 ## Phạm vi
 

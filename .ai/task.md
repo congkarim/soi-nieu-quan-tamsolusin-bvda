@@ -14,7 +14,7 @@ A — Vấn đề & đề cương
 
 ## Mục tiêu
 
-Rút gọn đặt vấn đề cho liền mạch sau khi A-T47 chưa đạt yêu cầu. Không đóng Phase A.
+Sửa đặt vấn đề A-T48: tần suất theo thực hành tiết niệu chung, khoảng trống gắn với tài liệu đã tìm, câu hỏi tư vấn tại chỗ, và tách hỗ trợ đào thải khỏi cấp cứu. Không đóng Phase A.
 
 ## Ngoài phạm vi
 

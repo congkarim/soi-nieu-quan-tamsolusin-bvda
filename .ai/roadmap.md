@@ -20,7 +20,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 
 - OS: **v2.0.0** — đề tài mới đã clone; bootstrap Phase A.
 - `active_phase` trong `.ai/state.yaml`: **A**.
-- Phase A: `DOING` (A-T48; đã rút gọn đặt vấn đề; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
+- Phase A: `DOING` (A-T48; đã sửa đặt vấn đề; chưa đóng Phase A). Mốc cũ: Phase A từng `DONE` tại A-T6, cổng `2026-12-31`. Phase B: `DONE` (B-T7; mốc cũ, chưa mở lại, chưa sửa `library.bib`). Phase C: `DOING` nhưng tạm dừng (C-T20; SIM `sim-v1.6`; chưa sửa dictionary). Phase D–F: `TODO`.
 - Khóa variables: `STALE` (`var-v1.5`). Khóa sim: `STALE` (`sim-v1.6`). Khóa real: `OPEN`. Đánh `STALE` vì protocol vòng mới đổi nội dung Phase A; dictionary và SIM cũ không còn khớp. Không tự mở khóa.
 
 ## Bảng các phase
@@ -93,7 +93,7 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 | A-T45 | Ghi ngày kết thúc tiến cứu, CT đầu vào, loại khi tự dùng quá 30 viên, tuyển liên tiếp, và không xếp đau không dừng điều trị vào mục tiêu | `DONE` / `HANDOFF` |
 | A-T46 | Lập dàn ý đề cương chi tiết vòng mới; chưa đóng Phase A | `DONE` / `HANDOFF` |
 | A-T47 | Viết lại đặt vấn đề và thêm dàn ý tổng quan tài liệu; chưa đóng Phase A | `DONE` / `HANDOFF` |
-| A-T48 | Rút gọn đặt vấn đề cho liền mạch; mỗi mục tiêu chỉ ghi một lần; chưa đóng Phase A | `DONE` / `HANDOFF` |
+| A-T48 | Rút gọn đặt vấn đề; sửa tần suất, khoảng trống tài liệu đã tìm và câu hỏi tư vấn; chưa đóng Phase A | `DONE` / `HANDOFF` |
 
 ## Task Phase B
 
@@ -223,3 +223,4 @@ Chi tiết ánh xạ và định tuyến: `docs/requirements/ban-do-phase-a-f.md
 - `2027-01-02`: A-T46 lập dàn ý đề cương chi tiết vòng mới từ protocol và hồ sơ biến đã duyệt. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
 - `2027-01-02`: A-T47 viết lại đặt vấn đề và thêm dàn ý tổng quan tài liệu trên dàn ý vòng mới. Giữ hai mục tiêu và mười tiêu đề bảng. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
 - `2027-01-02`: A-T48 rút gọn đặt vấn đề cho liền mạch. Mỗi mục tiêu chỉ ghi một lần. Tổng quan vẫn đứng trước phương pháp. Chưa đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
+- `2027-01-02`: A-T48 sửa đặt vấn đề: tần suất theo thực hành tiết niệu chung; khoảng trống gắn với tài liệu đã tìm; câu hỏi tư vấn về hết sỏi không lấy sỏi hoặc phải dừng hay can thiệp; can thiệp thuộc hiệu quả. Chưa đóng Phase A.

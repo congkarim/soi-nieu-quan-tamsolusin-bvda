@@ -7,20 +7,36 @@ Nguồn: nội dung vòng mới đã được chủ nhiệm duyệt, các quyế
 
 ## 1. Vấn đề nghiên cứu
 
-Tại khoa Ngoại tổng hợp, sỏi niệu quản là bệnh thường gặp [1]. Người bệnh thường đến vì cơn đau quặn thận. Sau khi đau đã giảm, bác sĩ còn phải quyết định cho người bệnh về theo dõi, hay cần dẫn lưu hoặc lấy sỏi. Sỏi kẹt có thể gây tắc nghẽn, nhiễm khuẩn và suy giảm chức năng thận.
+Trong thực hành tiết niệu, sỏi niệu quản là bệnh thường gặp [1]. Tại khoa Ngoại tổng hợp, người bệnh thường đến vì cơn đau quặn thận. Khi đau đã giảm, vẫn phải chọn theo dõi bảo tồn hay dẫn lưu hoặc lấy sỏi, vì sỏi kẹt có thể gây tắc nghẽn, nhiễm khuẩn và suy giảm chức năng thận.
 
-Nếu thận bị tắc kèm sốt, dấu hiệu nhiễm khuẩn hoặc vô niệu, đây là cấp cứu và cần dẫn lưu khẩn. Việc lấy sỏi để sau khi nhiễm khuẩn đã được kiểm soát. Đau không hết dù đã giảm đau đủ, tắc nghẽn kéo dài hoặc chức năng thận xấu đi cũng cần dẫn lưu hoặc lấy sỏi. Khi người bệnh đã đỡ đau, không có các dấu hiệu đó và chưa có chỉ định lấy sỏi, có thể điều trị bảo tồn có theo dõi. Điều trị nội khoa chỉ đặt ra trong nhóm này.
+Cấp cứu khác với theo dõi bảo tồn. Thận tắc kèm sốt, nhiễm khuẩn hoặc vô niệu cần dẫn lưu khẩn; lấy sỏi để sau khi nhiễm khuẩn đã kiểm soát [2]. Đau không đáp ứng giảm đau hoặc chức năng thận xấu đi cũng cần dẫn lưu hoặc lấy sỏi [2,3]. Giảm đau cơn đau quặn là xử trí triệu chứng [3]. Hỗ trợ đào thải là hướng khác, được cân nhắc khi chưa cần lấy sỏi ngay [2,4].
 
-Sỏi niệu quản đoạn xa có khả năng tự ra trong thời gian theo dõi. Ở người bệnh còn điều trị bảo tồn, tamsulosin là một lựa chọn hỗ trợ đào thải, dùng khi chưa có chỉ định lấy sỏi. Đây không phải thuốc dùng cho mọi sỏi niệu quản. Nếu có nhiễm khuẩn, đau không kiểm soát hoặc chức năng thận xấu đi, phải dừng thuốc và chuyển hướng xử trí. Lợi ích của cách dùng chọn lọc này chưa thống nhất giữa các tài liệu đã công bố.
+Sỏi niệu quản nhỏ có thể tự ra khi được theo dõi [2,3]. Khi còn theo dõi bảo tồn, tamsulosin là một thuốc chẹn alpha được nêu để hỗ trợ đào thải sỏi đoạn xa [4,5]. Kết quả không đồng đều và thay đổi theo cỡ sỏi: một số nghiên cứu thấy khác biệt rõ hơn ở sỏi đoạn xa lớn hơn, còn ở sỏi nhỏ hơn thì khác biệt kém rõ hoặc không thấy [6,7,8]. Nếu có nhiễm khuẩn, đau không kiểm soát hoặc chức năng thận xấu đi, phải dừng điều trị hỗ trợ đào thải [2].
 
-Trong lúc chờ sỏi ra, người bệnh có thể sốt, nhiễm khuẩn, đau trở lại hoặc chức năng thận xấu đi. An toàn được theo dõi trên lâm sàng qua lý do dừng điều trị, biến cố khác và nhu cầu can thiệp. Hết sỏi là câu hỏi riêng. Lời người bệnh, siêu âm hoặc chụp X quang không cùng cách xác nhận với chụp cắt lớp vi tính (CT). Đề tài dùng CT hệ tiết niệu để xác nhận hết sỏi. CT không thay cho theo dõi an toàn.
+An toàn được theo dõi trên lâm sàng qua lý do dừng điều trị và biến cố bất lợi khác. Hiệu quả là khả năng hết sỏi mà không phải lấy sỏi, cùng với việc có phải can thiệp hay không. Các nghiên cứu không dùng cùng một định nghĩa hết sỏi: có nghiên cứu xác nhận bằng chụp cắt lớp vi tính, có nghiên cứu dựa trên người bệnh nhìn thấy hoặc lấy được sỏi, siêu âm hoặc chụp X quang [1,6,7,9]. Định nghĩa khác nhau nên tỷ lệ đã công bố không thay số liệu tư vấn tại chỗ. Đề tài xác nhận hết sỏi bằng chụp cắt lớp vi tính (CT) hệ tiết niệu. An toàn dựa trên diễn biến lâm sàng.
 
-Tại Bệnh viện đa khoa Đông Anh, Khoa Ngoại có nội soi tiết niệu và tán sỏi ngược dòng bằng laser, và Khoa Chẩn đoán hình ảnh có máy CT. Bệnh viện hẹn được chụp sau thời gian dùng thuốc. Chưa có số liệu công khai tại bệnh viện về hết sỏi, dừng điều trị hay can thiệp sau điều trị nội khoa đào thải sỏi niệu quản đoạn xa. Thiếu số liệu này, tư vấn và theo dõi chưa dựa được trên kết quả tại chỗ. Vì cần số liệu đó, đề tài được thực hiện với tên: Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh.
+Tại Bệnh viện đa khoa Đông Anh, Khoa Ngoại có nội soi tiết niệu và tán sỏi ngược dòng bằng laser, Khoa Chẩn đoán hình ảnh có máy CT, và bệnh viện hẹn được chụp sau thời gian dùng thuốc. Trong phần tài liệu đã tìm cho đề tài, chưa thấy nghiên cứu tại bệnh viện về khả năng hết sỏi mà không phải lấy sỏi, cũng như khả năng phải dừng điều trị hoặc phải can thiệp. Xuất phát từ nhu cầu có số liệu tại chỗ để tư vấn hai khả năng này, chúng tôi thực hiện đề tài “Đánh giá tính an toàn và hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh” với hai mục tiêu sau:
 
 1. Đánh giá tính an toàn của điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh phải dừng điều trị vì biến cố và các biến cố bất lợi khác được ghi nhận trong thời gian điều trị.
 2. Đánh giá hiệu quả điều trị nội khoa đào thải sỏi niệu quản đoạn xa tại Bệnh viện đa khoa Đông Anh qua tỷ lệ người bệnh được xác nhận hết sỏi trên CT hệ tiết niệu và tỷ lệ người bệnh được can thiệp trong thời gian theo dõi.
 
-[1] Trịnh Anh Tuấn, Vũ Nguyễn Khải Ca. Kết quả điều trị sỏi niệu quản 1/3 dưới bằng tamsulosin tại Bệnh viện Đại học Y Hà Nội. Tạp chí Y học Việt Nam. 2020;496(2):245-248.
+[1] Đặng Văn Thắng, Đặng Văn Thởi. Đánh giá kết quả của tamsulosin trong điều trị tống sỏi niệu quản đoạn chậu tại Bệnh viện Đà Nẵng. Tạp chí Y Dược học Cần Thơ. 2023;58:1-5.
+
+[2] European Association of Urology. EAU Guidelines on Urolithiasis. Edition presented at the EAU Annual Congress London. 2026.
+
+[3] Bộ Y tế. Hướng dẫn chẩn đoán và điều trị một số bệnh về thận – tiết niệu. Ban hành kèm Quyết định số 3931/QĐ-BYT ngày 21 tháng 9 năm 2015.
+
+[4] American Urological Association. Surgical Management of Kidney and Ureteral Stones: AUA Guideline. 2026.
+
+[5] Hội Tiết niệu – Thận học Việt Nam. Hướng dẫn chẩn đoán và điều trị sỏi tiết niệu. Chủ biên: Vũ Lê Chuyên, Trần Ngọc Sinh. Hà Nội: Nhà xuất bản Y học; 2015.
+
+[6] Furyk JS, Chu K, Banks C, et al. Distal ureteric stones and tamsulosin: a double-blind, placebo-controlled, randomized, multicenter trial. Ann Emerg Med. 2016;67(1):86-95.e2.
+
+[7] Ye Z, Zeng G, Yang H, et al. Efficacy and safety of tamsulosin in medical expulsive therapy for distal ureteral stones with renal colic: a multicenter, randomized, double-blind, placebo-controlled trial. Eur Urol. 2018;73(3):385-391.
+
+[8] Campschroer T, Zhu X, Vernooij RW, Lock MT. Alpha-blockers as medical expulsive therapy for ureteral stones. Cochrane Database Syst Rev. 2018;4:CD008509.
+
+[9] Meltzer AC, Burrows PK, Wolfson AB, et al. Effect of tamsulosin on passage of symptomatic ureteral stones: a randomized clinical trial. JAMA Intern Med. 2018;178(8):1051-1057.
 
 Thiết kế đã chốt: tiến cứu kết hợp hồi cứu. Phần hồi cứu từ tháng 01/2025 đến 12/2026. Phần tiến cứu từ 01/2027 đến hết tháng 08/2027. Không tự thêm ngày 01 cho tháng 01/2025.
 

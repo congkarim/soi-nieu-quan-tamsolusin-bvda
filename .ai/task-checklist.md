@@ -9,3 +9,7 @@
 - [x] Không đóng Phase A; không mở khóa
 - [x] Đồng bộ bản sao store protocol
 - [x] Chạy hai lệnh kiểm tra
+- [x] Tần suất sỏi niệu quản ghi theo thực hành tiết niệu chung, không gắn khoa của bệnh viện khác
+- [x] Khoảng trống tại chỗ gắn với tài liệu đã tìm; bỏ “chưa mở được” và “đã mở”
+- [x] Câu hỏi tư vấn: hết sỏi không lấy sỏi, hoặc phải dừng hay can thiệp
+- [x] Can thiệp thuộc hiệu quả; hỗ trợ đào thải tách khỏi dẫn lưu cấp cứu

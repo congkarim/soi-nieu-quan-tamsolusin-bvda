@@ -2370,6 +2370,7 @@ A-T47 chưa đạt yêu cầu liền mạch. Đặt vấn đề còn giống t�
 - Task hiện tại là A-T48.
 - Phase A vẫn `DOING`.
 - Khóa cũ vẫn `STALE`.
+- Cùng ngày, đặt vấn đề được sửa tiếp: tần suất theo thực hành tiết niệu chung; khoảng trống gắn với tài liệu đã tìm; câu hỏi tư vấn tại chỗ; can thiệp thuộc hiệu quả; hỗ trợ đào thải tách khỏi cấp cứu. Không đổi hai mục tiêu hay mười tiêu đề bảng.
 
 ### Điều kiện xem xét lại
 
