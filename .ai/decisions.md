@@ -2315,6 +2315,40 @@ Chủ nhiệm đã duyệt đề cương và cho lập dàn ý. Cổng Phase A v
 
 Khi chủ nhiệm xác nhận đóng Phase A, đổi nội dung đề cương, hoặc mở khóa để làm lại dictionary hoặc SIM.
 
+## ADR-080 — Viết lại đặt vấn đề và thêm dàn ý tổng quan tài liệu
+
+- ID: `ADR-080`
+- Ngày: `2027-01-02`
+- Trạng thái: `CHẤP_NHẬN`
+
+### Bối cảnh
+
+Chủ nhiệm đồng ý dàn ý, nhưng yêu cầu viết lại đặt vấn đề cho liền mạch, khái quát vấn đề và lý do nghiên cứu từ vị trí bác sĩ khoa ngoại tổng hợp, và yêu cầu thấy tổng quan tài liệu trên dàn ý.
+
+### Phương án được chọn
+
+- Viết lại đặt vấn đề tại `docs/protocol/de-cuong-chi-tiet.md` và đồng bộ `docs/protocol/p1-van-de-pico-muc-tieu.md`.
+- Thêm mục tổng quan tài liệu đánh số, theo chủ đề, trước phần phương pháp. Không viết chương tổng quan đầy đủ.
+- Giữ tên, hai mục tiêu nguyên văn, thiết kế, các mốc đo đã khóa và mười tiêu đề bảng.
+- Không thêm tiêu chuẩn đúng phác đồ cho nhánh tiến cứu.
+- Không bịa số liệu hay nguồn. Không đóng Phase A. Không mở khóa. Không sửa dictionary, SIM, `library.bib`.
+
+### Lý do
+
+Chủ nhiệm đã đồng ý dàn ý nhưng chưa chấp nhận đặt vấn đề hiện tại, và chưa thấy tổng quan tài liệu trên dàn ý.
+
+### Hệ quả
+
+- Task hiện tại là A-T47.
+- Đặt vấn đề đã viết lại. Dàn ý tổng quan tài liệu đã có.
+- Phase A vẫn `DOING`.
+- Khóa biến và SIM cũ vẫn `STALE`.
+
+### Điều kiện xem xét lại
+
+Khi chủ nhiệm xác nhận đóng Phase A, đổi nội dung đề cương, hoặc mở khóa để làm lại dictionary hoặc SIM.
+
+
 
 
 

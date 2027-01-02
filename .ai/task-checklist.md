@@ -1,8 +1,9 @@
-# Checklist — A-T46
+# Checklist — A-T47
 
-- [x] Lập dàn ý chi tiết vòng mới tại `docs/protocol/de-cuong-chi-tiet.md`
-- [x] Giữ tên, hai mục tiêu, thiết kế và các mốc đo đã khóa
-- [x] Giữ mười tiêu đề bảng, Chi-square và Fisher exact
+- [x] Viết lại đặt vấn đề trên dàn ý và đồng bộ P1
+- [x] Thêm dàn ý tổng quan tài liệu đánh số trước phần phương pháp
+- [x] Giữ hai mục tiêu nguyên văn và mười tiêu đề bảng
+- [x] Không thêm tiêu chuẩn đúng phác đồ cho nhánh tiến cứu
 - [x] Không bịa số liệu hay nguồn; ô chưa có giữ TODO
 - [x] Không đóng Phase A; không mở khóa
 - [x] Không sửa dictionary, SIM, `library.bib`
